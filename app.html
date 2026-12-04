@@ -13,7 +13,7 @@
 <div id="splash" style="visibility:hidden"><div id="bstage"></div><div class="sp-in"><div class="emblem">LEX-01</div><div class="wm">LANG CARDS</div><div class="sp-bar"><i></i></div>
 <div class="hud">ENGLISH · 日本語 · 中文</div><button class="btn p big sp-go">點一下開始 · TAP TO START</button></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="tbgoo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10" result="g"/><feComposite in="SourceGraphic" in2="g" operator="atop"/></filter></defs></svg>
-<script>const APP_VER="1.1.176";</script>
+<script>const APP_VER="1.1.178";</script>
 <script>window.LEX_BANK_EXT=true;</script>
 <script>/* ================= web / Mac build only: stands in for the Claude runtime =================
 AI      -> Google Gemini with the user's OWN key (typed in Settings, kept in this browser only; no key is in the code)
@@ -404,10 +404,10 @@ try{localStorage.removeItem(KEY)}catch(e){}
 location.reload();return true}catch(e){window.LEX_RESETTING=false;if(force)throw e;return false}}
 function webPulled(){webResetCheck().then(w=>{if(w)return;GA.pulled=true;gChip();try{S.onb&&pushRemote()}catch(e){}})}
 async function livePull(){if(document.hidden||!GA.pulled||!(FB.refresh||gTok())||GA.busy||GA.pend||!S.onb||!BOOTED)return;if(document.querySelector('.ov,.coach,.gacha,.play,.quiz,.sess'))return;
-try{const mt=await stMeta();if(!mt||mt.t<=(GA.stT||0))return;const r=await stGet();if(r&&r.v===3&&r.onb&&(r.savedAt||0)>(S.savedAt||0)+500&&!GA.pend){S=merge(DEF(),JSON.parse(JSON.stringify(r)));afterLoad();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}onRemoteLoad();toast(t('已同步另一台裝置的進度','Synced from your other device','別の端末の進捗を同期しました'))}}catch(e){}}
+try{const mt=await stMeta();if(!mt||mt.t<=(GA.stT||0))return;const r=await stGet();if(applyReset(r))return;if(r&&r.v===3&&r.onb&&(r.savedAt||0)>(S.savedAt||0)+500&&!GA.pend){S=merge(DEF(),JSON.parse(JSON.stringify(r)));afterLoad();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}onRemoteLoad();toast(t('已同步另一台裝置的進度','Synced from your other device','別の端末の進捗を同期しました'))}}catch(e){}}
 setInterval(livePull,40e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(livePull,800)});
 const gUserApi={async id(){const u=gUser();if(!u)return null;await fbAuth();return FB.uid||u.id||u.email},async me(){const u=gUser()||{};return{name:u.name,picture:u.picture,email:u.email}},async profiles(){return{}}};
-async function webResync(){try{GA.ids=null;const r=await stGet();GA.pulled=true;
+async function webResync(){try{GA.ids=null;const r=await stGet();if(applyReset(r))return;GA.pulled=true;
 if(remoteWins(r)){if(GA.pend){delete GA.pend[ST_FILE];if(!Object.keys(GA.pend).length)GA.pend=null}
 S=merge(DEF(),JSON.parse(JSON.stringify(r)));afterLoad();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}onRemoteLoad();toast(t('已載入雲端上較新的進度','Loaded newer progress from the cloud','クラウドの新しい進捗を読み込みました'))}
 else pushRemote();if(GA.pend)gFlush();
@@ -1763,7 +1763,8 @@ const TEST_MODE=false;
 let S=(()=>{const prefs=()=>{try{const p=JSON.parse(localStorage.getItem(KEY+'-prefs'));if(p)return merge(DEF(),p)}catch(e){}return DEF()};if(TEST_MODE)return prefs();try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.v===3)return merge(DEF(),j)}catch(e){}return prefs()})();
 const t=(zh,en,ja)=>S.main==='en'?en:S.main==='ja'?(ja??JA[zh]??en):zh;
 const lname=l=>t(LANGS[l].zh,LANGS[l].en);
-const rawMeaning=w=>S.main==='en'?(w.en||(w.lang==='en'?(w.r||'·'):w.zh)):S.main==='ja'?(w.ja||w.en||w.zh):(w.zh||w.en);
+const onlyL=l=>S.main===l?`\nOVERRIDE (beats any rule above): the student's own language and the target language are both ${TLN()}. Write EVERYTHING (questions, options, hints, explanations, feedback, lesson text, examples) in ${TLN()} only. Never use ${l==='en'?'Chinese or Japanese':'English or any other language'}, give no translations (paraphrase in simpler words instead) and make no "translate" items.`:'';
+const rawMeaning=w=>S.main==='en'?(w.en||(w.lang==='en'?(w.r||'·'):w.zh)):S.main==='ja'?(w.ja||(w.lang==='ja'?(w.r||w.w):(w.en||w.zh))):(w.zh||(w.lang==='zh'?(w.r||w.w):w.en));
 /* what students see as a word's meaning (cards, options, answers): the big banks carry raw dictionary text (CEDICT "(Taiwan pr. [han4])", "CL:", "used in 上声";
 JMdict "-- honorific form for 人 --", "new, unused, new"; ECDICT "vi. 給文章加標點", "測定...的時間" on a noun) and up to 6+ senses. In a quiz a longer or messier
 option is easy to guess, so: strip the markup, drop repeated / junk senses, keep the first sense and at most 3 short ones. Cached per raw string. */
@@ -1880,7 +1881,15 @@ try{await DB.collection('data/users/'+UID).doc('state3').set(JSON.parse(JSON.str
 saving=false;if(again){again=false;pushRemote()}}
 /* which copy to keep when this device and the cloud differ: real progress always beats a blank copy that hasn't been set up yet
 (a new device saves a few settings at start-up, so its time stamp alone would look newer); otherwise the newer save wins */
-function remoteWins(r){if(!r||r.v!==3)return false;if(r.onb&&!S.onb)return true;if(S.onb&&!r.onb)return false;return (r.savedAt||0)>(S.savedAt||0)}
+function remoteWins(r){if(!r||r.v!==3)return false;if((+r.rst||0)!==(+S.rst||0))return (+r.rst||0)>(+S.rst||0);/* a reset on any device beats older progress */if(r.onb&&!S.onb)return true;if(S.onb&&!r.onb)return false;return (r.savedAt||0)>(S.savedAt||0)}
+function applyReset(r){if(!S.onb||!r||r.v!==3||r.onb||(+r.rst||0)<=(+S.rst||0))return false;window.LEX_RESETTING=true;try{localStorage.setItem(KEY,JSON.stringify(r))}catch(e){}location.reload();return true}
+async function selfReset(){const T=Date.now(),b=JSON.parse(JSON.stringify(DEF()));b.v=3;b.rst=T;b.savedAt=T;window.LEX_RESETTING=true;
+try{if(DB&&UID){if(window.LEX_WEB){GA.pulled=true;const p=DB.collection('data/users/'+UID).doc('state3').set(b);gFlush();await Promise.race([p,wait(20000).then(()=>{throw 0})])}
+else await DB.collection('data/users/'+UID).doc('state3').set(b);
+try{clearTimeout(lbTimer);clearInterval(lbBeat);await lbHide()}catch(e){}}
+else if(window.LEX_WEB)throw 0;
+localStorage.setItem(KEY,JSON.stringify(b));location.reload()}
+catch(e){if(window.LEX_WEB&&GA.pend)delete GA.pend[ST_FILE];window.LEX_RESETTING=false;toast(t('重設失敗，請確認網路連線後再試','Reset failed — check your connection and try again','リセットできませんでした。接続を確認してください'))}}
 async function initCaps(){
 for(let i=0;i<30&&!(window.claude&&window.claude.use);i++)await wait(100);
 if(!(window.claude&&window.claude.use)){AIST=false;onCaps();return}
@@ -1892,7 +1901,7 @@ if(!db||!user)return;let id=null;try{id=await user.id()}catch(e){}if(!id){try{ne
 if(TEST_MODE){SYNC='local';return}
 const snap=await Promise.race([db.collection('data/users/'+id).doc('state3').get(),wait(10000).then(()=>null)]);
 const pulled=()=>{typeof webPulled==='function'&&webPulled()};
-if(snap&&snap.exists){const r=snap.data();pulled();if(remoteWins(r)){S=merge(DEF(),JSON.parse(JSON.stringify(r)));afterLoad();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}onRemoteLoad()}else pushRemote()}
+if(snap&&snap.exists){const r=snap.data();if(applyReset(r))return;pulled();if(remoteWins(r)){S=merge(DEF(),JSON.parse(JSON.stringify(r)));afterLoad();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}onRemoteLoad()}else pushRemote()}
 else if(snap){pulled();pushRemote()}
 else if(typeof webResync==='function')setTimeout(webResync,3000);SYNC='cloud';
 }catch(e){SYNC='local'}
@@ -3062,12 +3071,12 @@ function confirmAddLang(l){
 const ov=overlay(`<div class="sess" style="justify-content:center"><div class="panel" style="width:min(480px,100%);display:flex;flex-direction:column;gap:12px">
 <h2>${t('確定要開始學','Start learning ','')}${lname(l)}${t('嗎？','?','を始めますか？')}</h2>
 <ul class="dim" style="margin:0;padding-left:1.2em;line-height:1.75;font-size:calc(14px * var(--fs))">
-<li>${t('先做一個程度測驗（大約 3 分鐘），決定你從第幾級開始。','First a short level check (about 3 minutes) decides your starting level.','まず約3分のレベルチェックで開始レベルを決めます。')}</li>
+<li>${t('先選起點等級就從那裡開始；選「不確定」才做程度測驗（約 3 分鐘）。','Pick a starting level, or choose “Not sure” to take a short level check (about 3 minutes).','開始レベルを選びます。「わからない」を選ぶと約3分のレベルチェックを行います。')}</li>
 <li>${t('這個語言有自己的等級、卡片、抽數、保底、抽卡紀錄和每日／每週任務；一開始送 20 抽。','It has its own level, cards, pulls, pity, pull history and daily / weekly tasks — and starts with 20 pulls.','レベル・カード・ガチャ数・天井・履歴・ミッションは言語ごとに別。最初に20回分。')}</li>
 <li>${t('連續天數、名字和外觀設定是共用的。','Streak, name and look settings are shared.','連続日数・名前・見た目の設定は共通です。')}</li>
 <li>${t('現在的語言進度不會消失，隨時可以從上方的語言按鈕切換回去。','Your current language stays as it is — switch back any time from the language button at the top.','今の言語の進み具合は消えません。上の言語ボタンでいつでも戻れます。')}</li>
 <li>${t('排行榜會多顯示這個語言的等級。','The leaderboard will also show your level in it.','ランキングにこの言語のレベルも表示されます。')}</li></ul>
-<div class="row" style="gap:8px;justify-content:flex-end"><button class="btn s" id="caN">${t('取消','Cancel','キャンセル')}</button><button class="btn p" id="caY">${t('開始測驗','Start the check','チェック開始')} →</button></div></div></div>`);
+<div class="row" style="gap:8px;justify-content:flex-end"><button class="btn s" id="caN">${t('取消','Cancel','キャンセル')}</button><button class="btn p" id="caY">${t('下一步','Next','次へ')} →</button></div></div></div>`);
 $('#caN',ov).onclick=()=>ov.close();$('#caY',ov).onclick=()=>{ov.close();setTimeout(()=>addLangFlow(l),280)}}
 function addLangFlow(l){
 const ov=overlay(`<div class="sess" style="justify-content:center"><div class="step" style="display:flex;flex-direction:column;gap:12px;width:min(560px,100%)"><span class="hud">PLACEMENT · ${t('程度測驗','level check','レベルチェック')}</span><h2>${t('先測一下你的','Let\'s check your ','まずは')}${lname(l)}${t('程度',' level','のレベルをチェック')}</h2><p class="dim">${t('先選一個大概的起點，再回答約 30 題，過程不會告訴你對錯。不會就按「不知道」，不用猜。','Pick a rough starting point, then answer about 30 questions; nothing shows right or wrong. Tap "Don\'t know" instead of guessing.','開始レベルを選び、約30問に答えます（正誤は表示されません）。わからなければ「わからない」を。')}</p>
@@ -3294,8 +3303,8 @@ $$('#perfS button',m).forEach(b=>b.onclick=()=>{S.set.perfF=b.dataset.p;if(b.dat
 $$('#mot button',m).forEach(b=>b.onclick=()=>{S.set.motion=b.dataset.m;$$('#mot button',m).forEach(x=>x.classList.toggle('on',x===b));applyTheme(S.theme);save()});
 const fb=$('#fxBox',m);[['rare',t('稀有抽卡演出','Rare pull cinematics')],['fx',t('粒子特效','Particles')],['gyro',t('陀螺儀傾斜（手機）','Gyro tilt (phone)')]].forEach(([k,ti])=>{const r=el(`<div class="set-row"><div class="tx"><b>${ti}</b></div></div>`);r.append(makeToggle(S.set[k]!==false,v=>{S.set[k]=v;save()},ti));fb.append(r)});
 {const cb=$('#credB',m);if(cb)cb.onclick=()=>credits()}$('#replay',m).onclick=()=>coachTour(true);
-$('#reset',m).onclick=()=>{const ov=overlay(`<div class="sess" style="justify-content:center"><div class="panel" style="text-align:center"><h2>${t('確定要重設？','Reset everything?')}</h2><p class="dim">${t('所有語言的卡片、程度和設定都會清除。','All cards, levels and settings will be erased.')}</p><div class="row" style="justify-content:center"><button class="btn s" id="rn">${t('取消','Cancel')}</button><button class="btn p" id="ry">${t('全部重設','Reset')}</button></div></div></div>`);
-$('#rn',ov).onclick=()=>ov.close();$('#ry',ov).onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}S=DEF();save();location.reload()}};
+$('#reset',m).onclick=()=>{const ov=overlay(`<div class="sess" style="justify-content:center"><div class="panel" style="text-align:center"><h2>${t('確定要重設？','Reset everything?')}</h2><p class="dim">${t('你自己的所有語言卡片、程度、設定和排行榜紀錄都會清除，其他裝置也會一起歸零，無法復原。AI 金鑰會保留。','All your cards, levels, settings and leaderboard entry are erased on every device. This cannot be undone. Your AI key is kept.','あなたの全言語のカード・レベル・設定・ランキング記録が全端末で消去されます。元に戻せません。AIキーは残ります。')}</p><div class="row" style="justify-content:center"><button class="btn s" id="rn">${t('取消','Cancel')}</button><button class="btn p" id="ry">${t('全部重設','Reset','すべてリセット')}</button></div></div></div>`);
+$('#rn',ov).onclick=()=>ov.close();$('#ry',ov).onclick=()=>{const y=$('#ry',ov);y.disabled=true;selfReset().then(()=>{y.disabled=false})}};
 foldPanels(m);
 }
 let ME_OPEN={};
@@ -3740,7 +3749,8 @@ if(!answered&&q.ty==='tiles'&&!q.typing){if(e.key==='Backspace'){const l=$$('#al
 show();
 }
 const ITEM_SCHEMA=`{"items":[{"type":"choice|fill|translate|write|listen|speak|order","q":"question or instruction","passage":"optional reading text","options":["4 options; one equals answer"],"answer":"correct answer text","tokens":["for order: answer split into tokens in correct order"],"audio":"for listen: sentence to read aloud","d":0,"skill":"vocab|grammar|reading|listening|writing|speaking","hint":"short hint","explain":"1-2 sentence explanation"}]}`;
-function itemRules(lang){const T=LANGS[lang].full;return `LANGUAGE RULE (strict): every "q", "passage", "options", "answer", "tokens" and "audio" must be written in ${T} — the language being tested — using simple ${T} wording that matches the learner level. Never write the question itself in ${TLN()}. The ONLY exception: a "translate" item may show a short ${TLN()} sentence in "q" to be translated into ${T} (answer and options in ${T}). Only "hint" and "explain" are in ${TLN()}. For "fill", "translate" and "listen" ALWAYS also give 4 "options" (one equals the answer) so they can be shown as multiple choice. For "order" give "tokens" (2-8 tokens). ${envPrompt(lang)}${lang==='zh'?' Use Traditional Chinese characters.':''}`}
+function itemRules(lang){return itemRules0(lang)+onlyL(lang)}
+function itemRules0(lang){const T=LANGS[lang].full;return `LANGUAGE RULE (strict): every "q", "passage", "options", "answer", "tokens" and "audio" must be written in ${T} — the language being tested — using simple ${T} wording that matches the learner level. Never write the question itself in ${TLN()}. The ONLY exception: a "translate" item may show a short ${TLN()} sentence in "q" to be translated into ${T} (answer and options in ${T}). Only "hint" and "explain" are in ${TLN()}. For "fill", "translate" and "listen" ALWAYS also give 4 "options" (one equals the answer) so they can be shown as multiple choice. For "order" give "tokens" (2-8 tokens). ${envPrompt(lang)}${lang==='zh'?' Use Traditional Chinese characters.':''}`}
 function scriptOK(lang,txt){txt=String(txt||'');if(!txt.trim())return true;if(lang==='en')return /[A-Za-z]/.test(txt);if(lang==='zh')return /[一-鿿]/.test(txt);return /[぀-ヿ一-鿿]/.test(txt)}
 function validItem(lang,q){try{
 if(!q||!q.type||q.answer==null||!(q.q||q.audio))return false;
@@ -3842,7 +3852,7 @@ const pend=items.map((q,i)=>({i,q,a:ans[i]})).filter(x=>x.a&&x.a.score==null);
 if(pend.length&&SAMPLE){box.innerHTML=loadHTML(t('AI 批改中','AI is grading'));foot.innerHTML='';
 try{const G=await SAMPLE.json(`Grade a ${LANGS[lang].full} learner's answers (level ${S.L[lang].lv}/100). Score 0-100 each (meaning and grammar count; small spelling slips -5~10; blank = 0). Feedback in ${TLN()}, encouraging, max 2 sentences, and "fix" = corrected version of the learner's answer.
 Items: ${JSON.stringify(pend.map(x=>({i:x.i,type:x.q.type,question:x.q.type==='listen'?'(dictation) '+(x.q.audio||x.q.answer):x.q.q,model_answer:x.q.answer,learner_answer:x.a.a||'(blank)'})))}
-Reply with JSON only: {"results":[{"i":0,"score":0,"feedback":"","fix":""}]}`,{modelTier:'default'});
+Reply with JSON only: {"results":[{"i":0,"score":0,"feedback":"","fix":""}]}`+onlyL(S.cur),{modelTier:'default'});
 (G&&G.results||[]).forEach(r=>{const a=ans[+r.i];if(a){a.score=clamp(+r.score||0,0,100);a.fb=r.feedback;a.fix=r.fix}})}catch(e){}}
 pend.forEach(x=>{if(x.a.score==null){const a=norm(x.a.a),b=norm(x.q.answer);x.a.score=a?Math.max(0,Math.round(100-lev(a,b)/Math.max(1,b.length)*100)):0}});
 const bi=[],ba=[];items.forEach((q,i)=>{if(!q.again){bi.push(q);ba.push(ans[i])}});
@@ -3975,7 +3985,8 @@ Mix grammar points, word usage and useful patterns right for this level. Titles 
 Reply with JSON only: {"lessons":[{"title":"","focus":"","kind":"grammar|usage|pattern"}]}`,{modelTier:'default'});
 const plan=(out&&out.lessons||[]).filter(x=>x&&x.title).slice(0,5);if(!plan.length)throw 0;L.les[L.lv]={plan,done:{},c:{}};save()}catch(e){toast(aiErr(e))}
 ov.close();render()}
-function routePrompt(l,L,it){const T=LANGS[l].full,lv=it.lv,P=ROUTE[l][it.u],topicEn=ROUTE_T[it.u][1];
+function routePrompt(l,L,it){return routePrompt0(l,L,it)+onlyL(l)}
+function routePrompt0(l,L,it){const T=LANGS[l].full,lv=it.lv,P=ROUTE[l][it.u],topicEn=ROUTE_T[it.u][1];
 const before=P.slice(0,2*it.k+(it.kind==='grammar'?it.j:2)).slice(-8).join('; ')||'none (first lesson of the unit)';
 const head=`You write lessons for a fixed ${T} course. Learner level ${lv}/100 (${cefr(l,lv)}). ${SCALE}${memBlock(l,'brief')}
 Course position: unit ${it.u+1}/10 ("${topicEn}"), level ${lv}. Points already taught just before: ${before}.
@@ -3999,7 +4010,7 @@ Then up to 6 key words, then 5 practice items about the dialogue and its phrases
 ${itemRules(l)}
 Reply with JSON only: {"title":"","intro":"","points":[{"head":"","body":"","ex":[{"t":"","tr":""}]}],"words":[{"w":"","r":"","m":"","d":0}],"items":${ITEM_SCHEMA.replace('{"items":','').slice(0,-1)}}`}
 function gl0(l,it){if(it.kind!=='grammar'||it.u>8||typeof GL0==='undefined')return null;const r=GL0[l]&&GL0[l][it.u*20+2*it.k+it.j];return r||null}
-function gl0Lesson(l,L,it,r){const m=S.main,pickTr=ex=>{const ord={en:{zh:1,ja:2},ja:{zh:1,en:2},zh:{en:1,ja:2}}[l];const i=ord[m];return i?ex[i]:(l==='ja'?(ex[2]||''):l==='en'?'':(ex[1]||''))/* same language (ja→ja): English, never Chinese */};
+function gl0Lesson(l,L,it,r){const m=S.main,pickTr=ex=>{const ord={en:{zh:1,ja:2},ja:{zh:1,en:2},zh:{en:1,ja:2}}[l];const i=ord[m];return i?ex[i]:''/* same language (ja→ja): no translation at all */};
 let body=m==='zh'?r[0]:m==='ja'&&r[3]?r[3]:r[1];
 const gd=(typeof GD!=='undefined'&&GD[l]&&GD[l][it.u*20+2*it.k+it.j])||null;
 if(gd){const nt=m==='zh'?gd[3]:m==='ja'?gd[5]:gd[4];body+=(gd[0]?'\n\n'+t('形式','Pattern','形')+'：'+gd[0]:'')+(gd[1]?'\n'+t('常見錯誤','Common mistake','よくある間違い')+'：✗ '+gd[1]+'  →  ✓ '+gd[2]:'')+(nt?'\n'+nt:'')}
@@ -4080,7 +4091,7 @@ const sys=`You are the language tutor inside the LEX-01 app. The student (${S.na
 - Use short lines starting with "- " and **bold** for the key word. No tables, no headings.
 - If the student writes a sentence to check: one line "✗ wrong part → ✓ fixed", then one short reason.
 - The app's built-in word meanings come from open dictionaries and can be wrong or odd. If a meaning you are shown or asked about looks wrong, say so first: "✗ app: … → ✓ correct: …", and tell the student they can tap "Check meaning" on the card to fix it.
-- Never give exercises, quizzes or questions for the student to answer unless the student explicitly asks for practice. If they do: at most 3 numbered items that can be answered by typing a short reply in this chat (nothing to listen to, say aloud, look at, or tap). When they reply, mark each ✓ or ✗ and give the right answer.`;
+- Never give exercises, quizzes or questions for the student to answer unless the student explicitly asks for practice. If they do: at most 3 numbered items that can be answered by typing a short reply in this chat (nothing to listen to, say aloud, look at, or tap). When they reply, mark each ✓ or ✗ and give the right answer.`+onlyL(l);
 const hist=H.slice(-12).filter(x=>x.content);while(hist.length&&hist[0].role!=='user')hist.shift();
 const msgs=hist.map((x,i)=>({role:x.role,content:i===0?`[Tutor setup]\n${sys}\n\n[Student]\n${x.content}`:x.content}));
 const a={role:'assistant',content:''};H.push(a);draw();CHATBUSY=true;
@@ -4194,9 +4205,11 @@ else out.push({type:'choice',skill:'zhuyin',d:w.d,q:t('這個字的注音是？'
 return out.filter(q=>q.options?new Set(q.options).size===q.options.length:true)}
 const STR_RULES=[['十',0,'先橫後豎','Horizontal before vertical','横が先、縦が後'],['人',1,'先撇後捺','Left-falling before right-falling','左払いが先、右払いが後'],['三',2,'先上後下','Top to bottom','上から下へ'],['川',3,'先左後右','Left to right','左から右へ'],['月',4,'先外後內','Outside before inside','外側が先、内側が後'],['小',5,'先中間後兩邊','Middle before the two sides','中が先、左右が後'],['國',6,'先外後內，最後封口','Outside first, close the box last','外側が先、最後に口を閉じる'],['中',7,'貫穿的豎最後寫','The piercing vertical comes last','貫く縦画は最後']];
 const STR_Q=[['十','「十」的第一筆是？',['橫','豎'],0],['人','「人」的第一筆是？',['撇（左下）','捺（右下）','橫'],0],['三','「三」的第一筆是哪一橫？',['最上面','最下面','中間'],0],['川','「川」的第一筆在哪個位置？',['最左邊','中間','最右邊'],0],['月','「月」的第一筆是？',['左邊的撇','橫折鉤','裡面的橫'],0],['小','「小」的第一筆是？',['中間的豎鉤','左邊的點','右邊的點'],0],['國','「國」裡的「口」框，最後一筆是？',['下面封口的橫','右邊的豎','左邊的豎'],0],['中','「中」字中間那一豎，什麼時候寫？',['最後','第一筆','寫完口之前'],0],['王','「王」的第三筆是？',['中間的豎','最下面的橫','最上面的橫'],0],['火','「火」的第一筆是？',['左邊的點','中間的撇','右邊的捺'],0],['木','「木」的第二筆是？',['豎','撇','捺'],0],['口','「口」的第一筆是？',['左邊的豎','上面的橫','右邊的豎'],0],['水','「水」的第一筆是？',['中間的豎鉤','左邊的點','右邊的撇'],0],['山','「山」的第一筆是？',['中間的豎','左邊的豎','右邊的豎'],0],['大','「大」的最後一筆是？',['捺','撇','橫'],0],['女','「女」的第一筆是？',['撇點','橫','撇']  ,0],['田','「田」的最後一筆是？',['下面封口的橫','中間的豎','右邊的豎'],0]];
+const STR_O={'橫':['horizontal','横画'],'豎':['vertical','縦画'],'撇':['left-falling stroke','左払い'],'捺':['right-falling stroke','右払い'],'撇點':['the left-then-dot stroke','くの字の画（撇点）'],'撇（左下）':['left-falling (to lower left)','左払い（左下へ）'],'捺（右下）':['right-falling (to lower right)','右払い（右下へ）'],'最上面':['the top one','いちばん上'],'最下面':['the bottom one','いちばん下'],'中間':['the middle one','真ん中'],'最左邊':['far left','いちばん左'],'最右邊':['far right','いちばん右'],'左邊的撇':['the left sweeping stroke','左の払い'],'橫折鉤':['the horizontal-turn-hook','横折れはね'],'裡面的橫':['an inner horizontal','内側の横画'],'中間的豎鉤':['the middle vertical hook','中央の縦はね'],'左邊的點':['the left dot','左の点'],'右邊的點':['the right dot','右の点'],'下面封口的橫':['the closing bottom horizontal','下を閉じる横画'],'右邊的豎':['the right vertical','右の縦画'],'左邊的豎':['the left vertical','左の縦画'],'最後':['last','最後'],'第一筆':['first','最初'],'寫完口之前':['before finishing the box','口を書き終える前'],'中間的豎':['the middle vertical','中央の縦画'],'最下面的橫':['the bottom horizontal','いちばん下の横画'],'最上面的橫':['the top horizontal','いちばん上の横画'],'中間的撇':['the middle sweeping stroke','中央の払い'],'右邊的捺':['the right falling stroke','右の払い'],'上面的橫':['the top horizontal','上の横画'],'右邊的撇':['the right sweeping stroke','右の払い']};
+const strO=x=>STR_O[x]?t(x,STR_O[x][0],STR_O[x][1]):x;
 function strokeItems(n){const out=[];const qs=shuffle(STR_Q.slice());const T=s=>s;
 for(const [c,q,o,a] of qs){if(out.length>=n)break;const ans=o[a];const mk=shuffle(o.slice());const rule=STR_RULES.find(r=>r[0]===c);
-out.push({type:'choice',skill:'stroke',d:5,q:t(q,'Stroke order: '+c+' — '+({'十':'first stroke?','人':'first stroke?','三':'which bar first?','川':'where does it start?','月':'first stroke?','小':'first stroke?','國':'last stroke of the box?','中':'when is the middle vertical written?','王':'third stroke?','火':'first stroke?','木':'second stroke?','口':'first stroke?','水':'first stroke?','山':'first stroke?','大':'last stroke?','女':'first stroke?','田':'last stroke?'}[c]||''),c+' の筆順：'+({'十':'最初の画は？','人':'最初の画は？','三':'最初の横画は？','川':'どこから書く？','月':'最初の画は？','小':'最初の画は？','國':'口の最後の画は？','中':'中の縦画はいつ？','王':'3画目は？','火':'最初の画は？','木':'2画目は？','口':'最初の画は？','水':'最初の画は？','山':'最初の画は？','大':'最後の画は？','女':'最初の画は？','田':'最後の画は？'}[c]||'')),options:mk,answer:ans,explain:c+(rule?'：'+t(rule[2],rule[3],rule[4]):'')})}
+out.push({type:'choice',skill:'stroke',d:5,q:t(q,'Stroke order: '+c+' — '+({'十':'first stroke?','人':'first stroke?','三':'which bar first?','川':'where does it start?','月':'first stroke?','小':'first stroke?','國':'last stroke of the box?','中':'when is the middle vertical written?','王':'third stroke?','火':'first stroke?','木':'second stroke?','口':'first stroke?','水':'first stroke?','山':'first stroke?','大':'last stroke?','女':'first stroke?','田':'last stroke?'}[c]||''),c+' の筆順：'+({'十':'最初の画は？','人':'最初の画は？','三':'最初の横画は？','川':'どこから書く？','月':'最初の画は？','小':'最初の画は？','國':'口の最後の画は？','中':'中の縦画はいつ？','王':'3画目は？','火':'最初の画は？','木':'2画目は？','口':'最初の画は？','水':'最初の画は？','山':'最初の画は？','大':'最後の画は？','女':'最初の画は？','田':'最後の画は？'}[c]||'')),options:mk.map(strO),answer:strO(ans),explain:c+(rule?'：'+t(rule[2],rule[3],rule[4]):'')})}
 return out}
 function exShell(ttl,body){return overlay(`<div class="sess"><div class="sess-top"><span class="hud grow">${ttl}</span></div><div class="sess-body" id="exb">${body}</div><div id="exf"><button class="btn s block" id="exx">${t('關閉','Close','閉じる')}</button></div></div>`,{onClose:()=>render()})}
 async function exRun(ov,items,lang,label,xpMax,again,extraAfter){const ab=$('#exb',ov),af=$('#exf',ov);
@@ -4221,15 +4234,15 @@ function listenItems(n){const l=S.cur,B=(typeof LC!=='undefined'&&LC[l])||[];if(
 let c=B.map((x,i)=>({x,i})).filter(o=>!used.includes(o.i)).sort((a,b)=>Math.abs(a.x.d-L.lv)-Math.abs(b.x.d-L.lv)).slice(0,5);if(c.length<3){L.lcu=[];c=B.map((x,i)=>({x,i})).sort((a,b)=>Math.abs(a.x.d-L.lv)-Math.abs(b.x.d-L.lv)).slice(0,5)}
 const pk=shuffle(c).slice(0,3);const out=[];pk.forEach(({x,i})=>{used.push(i);while(used.length>40)used.shift();x.q.forEach(q=>{const sh=shuffle(q.o.map((o,j)=>({o,c:j===q.a})));out.push({fc:1,type:'listen',skill:'listen',d:x.d,q:q.q,audio:x.text,options:sh.map(z=>z.o),answer:q.o[q.a],explain:p3(q.w)+'\n\n▶ '+x.text})})});return out}
 async function listenRun(){const l=S.cur;if(!canSpeak()||!S.env.listen){toast(!canSpeak()?t('這裡沒有語音可以播放','No speech available here','音声が使えません'):t('請先到「我的」設定打開「聽力」','Turn on Listening in Me → settings first','「マイページ」設定で「リスニング」をオンにしてください'));return}
-const ov=exShell(t('聽力理解','Listening comprehension','聞き取り'),loadHTML(t('準備中','Loading')));const go=()=>{const it=listenItems();if(!it.length){$('#exb',ov).innerHTML=`<div class="fb bad">${t('這個語言還沒有聽力題庫','No listening bank yet','この言語にはまだありません')}</div>`;return}exRun(ov,it,l,t('聽力理解','Listening','聞き取り'),20,()=>go())};
+const ov=exShell(t('聽力理解','Listening comprehension','聞き取り'),loadHTML(t('準備中','Loading','準備中')));const go=()=>{const it=listenItems();if(!it.length){$('#exb',ov).innerHTML=`<div class="fb bad">${t('這個語言還沒有聽力題庫','No listening bank yet','この言語にはまだありません')}</div>`;return}exRun(ov,it,l,t('聽力理解','Listening','聞き取り'),20,()=>go())};
 $('#exx',ov).onclick=()=>ov.close();go()}
 const scenes=l=>(typeof SCN!=='undefined'&&SCN[l])||[];
-const scTr=(l,x)=>l==='ja'?(S.main==='en'?x.en:x.zh):l==='zh'?(S.main==='ja'?x.ja:x.en):(S.main==='ja'?x.ja:x.zh);
+const scTr=(l,x)=>S.main===l?'':(x[S.main]||'');/* never fall back to a third language */
 function sceneItems(sc){return sc.q.map(q=>{const sh=shuffle(q.o.map((o,j)=>({o,c:j===q.a})));return{type:'choice',skill:'talk',d:sc.d,q:q.q,options:sh.map(z=>z.o),answer:q.o[q.a],explain:p3(q.w)}})}
 function sceneLesson(l,L,it){const B=scenes(l);if(!B.length)return null;L.scu=L.scu||[];let c=B.map((x,i)=>({x,i})).filter(o=>!L.scu.includes(o.i)).sort((a,b)=>Math.abs(a.x.d-it.lv)-Math.abs(b.x.d-it.lv));if(!c.length){L.scu=[];c=B.map((x,i)=>({x,i})).sort((a,b)=>Math.abs(a.x.d-it.lv)-Math.abs(b.x.d-it.lv))}
 const {x,i}=c[0];L.scu.push(i);const ttl=p3(x.t);
 return{title:ttl,intro:t('先看對話，再學重點句型，最後做 3 題。（離線版，不用 AI）','Read the dialogue, learn the key phrases, then 3 questions. (Offline, no AI)','会話を読み、重要表現を学び、3問。（オフライン・AI不要）'),offline:true,
-points:[{head:ttl,body:'',ex:x.lines.map(z=>({t:z.sp+'：'+z.x,tr:scTr(l,z)}))},{head:t('值得學的句型','Key phrases','重要表現'),body:'',ex:x.k.map(k=>({t:k.p,tr:(l==='ja'?(S.main==='en'?k.en:k.zh):l==='zh'?(S.main==='ja'?k.ja:k.en):(S.main==='ja'?k.ja:k.zh))||''}))}],words:[],items:sceneItems(x)}}
+points:[{head:ttl,body:'',ex:x.lines.map(z=>({t:z.sp+'：'+z.x,tr:scTr(l,z)}))},{head:t('值得學的句型','Key phrases','重要表現'),body:'',ex:x.k.map(k=>({t:k.p,tr:scTr(l,k)}))}],words:[],items:sceneItems(x)}}
 function sceneMenu(){const l=S.cur,B=scenes(l);if(!B.length){toast(t('這個語言還沒有情境會話','No scenes yet','この言語の場面会話はまだありません'));return}const L=curL();L.scd=L.scd||{};
 const ov=exShell(t('情境會話','Scene conversations','場面会話'),`<div class="dim" style="line-height:1.6;margin-bottom:10px">${t('每個情境一段對話＋重點句型＋3 題。不用 AI。','Each scene: a dialogue, key phrases, 3 questions. No AI.','各場面：会話・重要表現・3問。AI不要。')}</div>${B.map((s,i)=>`<button class="lrow panel rf in" data-sc="${i}"><span class="tx"><b>${L.scd[i]?'✓ ':''}${esc(p3(s.t))}</b><span>Lv ${s.d}${s.d>L.lv+15?' · '+t('偏難','harder','難しめ'):''}</span></span><span class="go">›</span></button>`).join('')}`);
 $('#exx',ov).onclick=()=>ov.close();
@@ -4243,7 +4256,7 @@ const allR=[...new Set(KJ.map(r=>r.kr))];
 while(out.length<n&&g++<80){const r=rnd(P);
 if(out.length%3===2){const o=[t('音讀（中國傳來的讀音）','On (Chinese-derived)','音読み'),t('訓讀（日本原有的讀音）','Kun (native Japanese)','訓読み')];out.push({type:'choice',skill:'kanji',d:r.d,q:t(`「${r.k}」在「${r.w}」裡是音讀還是訓讀？`,`Is 「${r.k}」 on or kun in 「${r.w}」?`,`「${r.w}」の「${r.k}」は音読み？訓読み？`),options:o,answer:r.t==='on'?o[0]:o[1],explain:`${r.w}（${r.wr}）· ${r.k} = ${r.kr} · ${r.t==='on'?'音':'訓'}`});continue}
 const same=KJ.filter(x=>x.k===r.k&&x.kr!==r.kr).map(x=>x.kr);const sim=allR.filter(x=>x!==r.kr&&x.length===r.kr.length);const ds=[...new Set([...same,...shuffle(sim)])].slice(0,3);if(ds.length<3)continue;
-out.push({type:'choice',skill:'kanji',d:r.d,q:t(`「${r.w}」的「${r.k}」怎麼唸？`,`How is 「${r.k}」 read in 「${r.w}」?`,`「${r.w}」の「${r.k}」の読み方は？`)+'\n'+p3([r.zh,r.en,r.en]),options:shuffle([r.kr,...ds]),answer:r.kr,explain:`${r.w}（${r.wr}）· ${r.k} = ${r.kr} · ${r.t==='on'?'音':'訓'}`})}
+out.push({type:'choice',skill:'kanji',d:r.d,q:t(`「${r.w}」的「${r.k}」怎麼唸？`,`How is 「${r.k}」 read in 「${r.w}」?`,`「${r.w}」の「${r.k}」の読み方は？`)+(S.main==='ja'?'':'\n'+p3([r.zh,r.en,r.en])),options:shuffle([r.kr,...ds]),answer:r.kr,explain:`${r.w}（${r.wr}）· ${r.k} = ${r.kr} · ${r.t==='on'?'音':'訓'}`})}
 return out}
 function makeItems(n){const l=S.cur,L=curL();const col=Object.keys(L.col).map(id=>WORDS[id]).filter(w=>w&&w.lang===l&&w.d<=L.lv+10);const pool=col.length>=6?col:wordsOf(l).filter(w=>Math.abs(w.d-L.lv)<=12);
 return shuffle(pool.slice()).filter(w=>w.w.length>=2||l==='en').slice(0,n).map(w=>({ft:1,type:'write',skill:'writing',d:w.d,q:t(`用「${w.w}」造一個句子（${meaning(w)}）`,`Write a sentence using “${w.w}” (${meaning(w)})`,`「${w.w}」を使って文を作ってください（${meaning(w)}）`),answer:w.ex||w.w,explain:w.ex?t('參考：','Example: ','例：')+w.ex:''}))}
@@ -4613,7 +4626,7 @@ if(st==='lang'){const av=Object.keys(LANGS);
 h=`<div class="step"><span class="hud">STEP 2 · ${t('要學的語言','LANGUAGE TO LEARN','学ぶ言語')}</span><h2>${t('你想學什麼語言？','Which language do you want to learn?','どの言語を学びますか？')}</h2><p class="lead">${t('三種都能選，包括你自己的語言。一次專心學一種，之後隨時能加其他語言。','All three are available — including your own language. One at a time; add more later.','3つすべて選べます（自分の言語も）。1つずつ集中して、あとで追加もできます。')}</p>
 <div class="optgrid">${av.map(l=>`<button class="optcard panel rf ${ob.lang===l?'sel':''}" data-l="${l}"><span class="gl">${LANGS[l].glyph}</span><span><b>${lname(l)}</b><span>${LANGS[l].up}${l===S.main?' · '+t('你的語言','your language','あなたの言語'):''}</span></span></button>`).join('')}</div>
 ${ob.lang===S.main?`<p class="dim" style="font-size:calc(13px * var(--fs))">${t('學自己的語言：字卡會顯示讀音，解釋先用字庫裡有的其他語言；開啟 AI 後新字會用你的語言解釋。','Learning your own language: cards show readings; explanations use another language from the word bank until AI adds same-language ones.','自分の言語を学ぶ場合：読みを表示し、解説は単語帳にある別の言語になります（AIで同じ言語の解説が追加されます）。')}</p>`:''}</div>${foot(ob.lang)}`}
-if(st==='place')h=`<div class="step" style="flex:1"><span class="hud">PLACEMENT · ${t('程度測驗','level check')}</span><h2>${t('測一下你的實力','Let\'s check your level')}</h2><p class="lead">${t('先選一個你覺得大概的起點，再回答約 30 題。題目會依你的回答調整難度，過程不會告訴你對錯，最後停在最適合你的程度。不會就按「不知道」，不用猜。','Pick a rough starting point, then answer about 30 questions. The difficulty adapts to you and nothing tells you right or wrong; it settles on your level at the end. Not sure? Tap "Don\'t know" — no guessing.','おおよその開始レベルを選び、約30問に答えます。難易度は自動で調整され、正誤は表示されません。わからなければ「わからない」を押してください。')}</p>
+if(st==='place')h=`<div class="step" style="flex:1"><span class="hud">PLACEMENT · ${t('程度測驗','level check')}</span><h2>${t('測一下你的實力','Let\'s check your level')}</h2><p class="lead">${t('選一個起點等級就直接從那裡開始。不知道自己的程度就選「不確定」，回答最多 30 題幫你測；過程不會告訴你對錯。','Pick a level to start right there. If you are not sure, choose “Not sure” and answer up to 30 questions; no right/wrong is shown.','レベルを選ぶとそこから始めます。わからない場合は「わからない」を選ぶと、最大30問で判定します（正誤は表示しません）。')}</p>
 <div class="panel" id="plc" style="display:flex;flex-direction:column;gap:12px"></div><button class="btn s" id="newb">${t('我完全沒學過，從 Lv1 開始','I\'m a total beginner — start at Lv1')}</button></div><div class="onb-foot"><button class="btn s" id="ob-b">←</button></div>`;
 if(st==='gift')h=`<div class="step" style="flex:1;justify-content:center"><div class="gift"><span class="hud">${t('見面禮','WELCOME GIFT')}</span><div class="num">20</div><h2>${t('送你 20 抽！','20 free pulls!')}</h2><p class="lead" style="max-width:420px">${t(`你的${lname(ob.lang||'en')}程度：Lv ${ob.start||1}。之後每天自動送 ${DAILY_GIFT} 抽，完成每日任務再拿 10 抽，還有每週任務；升級 +10，進階考試 +30。`,`Your ${lname(ob.lang||'en')} level: Lv ${ob.start||1}. +${DAILY_GIFT} pulls every day automatically, +10 more from daily tasks, plus weekly tasks; +10 per level, +30 per exam.`,`${lname(ob.lang||'en')}のレベル：Lv ${ob.start||1}。毎日自動で${DAILY_GIFT}ガチャ、デイリーミッションでさらに10、ウィークリーミッションもあり。レベルアップ+10、昇級試験+30。`)}</p></div></div>${foot(true,t('開始學習','Start learning'))}`;
 B.innerHTML=h;const stEl=$('.step',B);if(stEl&&dir<0)stEl.classList.add('back');if(stEl&&dir===0)stEl.style.animation='none';
@@ -4634,7 +4647,9 @@ function placement(lang,box,done,skip){
 if(window.LEX_BANK_EXT&&BANKS[lang]!=='done'){box.innerHTML=`<div class="dim" style="padding:20px;text-align:center">${t('載入單字庫…','Loading the word bank…','単語データを読み込み中…')}</div>`;loadBank(lang).then(()=>{if(BANKS[lang]!=='done'){/* the word file did not load (offline / not uploaded): show a retry instead of looping forever */box.innerHTML=`<div class="dim" style="padding:20px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">${t('單字庫載入失敗，請檢查網路','Could not load the word bank — check your connection','単語データを読み込めませんでした')}<button class="btn p" id="bkr">${t('重試','Retry','再試行')}</button></div>`;box.querySelector('#bkr').onclick=()=>placement(lang,box,done,skip);return}placement(lang,box,done,skip)});return}
 if(!box._st){const nb0=(box.parentElement&&box.parentElement.querySelector('#newb'))||$('#newb');nb0&&(nb0.onclick=skipGuard(nb0,skip));const PK={ja:[['N5',8],['N4',22],['N3',37],['N2',52],['N1',68]],zh:[['HSK1',6],['HSK2',17],['HSK3',28],['HSK4',41],['HSK5',55],['HSK6',69],['HSK7+',82]],en:[['A1',8],['A2',22],['B1',37],['B2',52],['C1',68],['C2',85]]}[lang]||[];
 box.innerHTML=`<div class="hud">${t('你大概從哪裡開始？','Where do you roughly start?','どのあたりから始めますか？')}</div><div class="row wrap" style="gap:8px">${PK.map(([n,d])=>`<button class="chipbtn" data-d="${d}">${n}</button>`).join('')}<button class="chipbtn" data-d="24">${t('不確定','Not sure','わからない')}</button></div>`;
-$$('[data-d]',box).forEach(b=>b.onclick=()=>{sfx('tick');box._st=+b.dataset.d;placement(lang,box,done,skip)});return}
+$$('[data-d]',box).forEach(b=>b.onclick=()=>{sfx('tick');const d=+b.dataset.d,n=b.textContent;if(!PK.some(x=>x[0]===n)){box._st=d;placement(lang,box,done,skip);return}
+const keep=[...box.children];box.innerHTML=`<div class="hud">${t(`確定從 ${n} 開始？`,`Start at ${n}?`,`${n} から始めますか？`)}</div><div class="dim" style="line-height:1.7">${t(`會直接從 ${n}（Lv ${d}）開始，不做程度測驗。確定後不能再改。`,`You start at ${n} (Lv ${d}) with no placement test. This cannot be changed later.`,`テストなしで ${n}（Lv ${d}）から始めます。後から変更できません。`)}</div><div class="row" style="gap:8px;margin-top:10px"><button class="btn s grow" data-no>${t('返回','Back','戻る')}</button><button class="btn p grow" data-yes>${t('確定','Confirm','決定')}</button></div>`;
+$('[data-no]',box).onclick=()=>{box.replaceChildren(...keep)};$('[data-yes]',box).onclick=e=>{e.currentTarget.disabled=true;done(d)}});return}
 const same=S.main===lang,gm=w=>same?gl(w):meaning(w);/* same language: the word bank has no gloss in that language, so show readings (zh/ja) or part of speech + masked letters (en) instead of falling back to English */const pool=wordsOf(lang).filter(w=>same?clozeOK(w):meaning(w));const asked=new Set();
 /* Chinese speakers can read Japanese kanji (and Japanese speakers Chinese hanzi) without knowing the language:
 then the word is shown only by its reading (kana / pinyin), and the options use readings too */
