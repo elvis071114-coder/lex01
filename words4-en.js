@@ -1,3 +1,4 @@
+CT.en=[{"lv":5,"t":["this / that / these / those","this / that / these / those","this / that / these / those"],"s":["this、these 指近的；that、those 指遠的。","This/these point to near things; that/those point to far things.","this・these は近いもの、that・those は遠いものを指す。"],"rows":[{"f":"this","u":["近的單數事物，或剛提到的事","a near single thing, or what you just mentioned","近くの単数のもの・今言ったこと"],"e":"This is my book.","et":["這是我的書。","","これは私の本です。"]},{"f":"that","u":["遠的單數事物","a far single thing","遠くの単数のもの"],"e":"That building is a bank.","et":["那棟建築是銀行。","","あの建物は銀行です。"]},{"f":"these / those","u":["複數：these 近，those 遠","plural: these = near, those = far","複数：these は近く、those は遠く"],"e":"These apples are fresh, but those are old.","et":["這些蘋果很新鮮，但那些很舊。","","このりんごは新鮮ですが、あれは古いです。"]},{"f":"電話用法","u":["自我介紹用 this，問對方用 that","on the phone: this = me, that = you","電話では this は自分、that は相手"],"e":"Hi, this is Tom. Is that Anna?","et":["喂，我是湯姆。是安娜嗎？","","もしもし、トムです。アンナさんですか。"]}],"q":[{"s":"___ pen in my hand is blue.","o":["This","That","Those"],"a":0,"w":["手上的筆很近，用 this。","The pen is in my hand, so use this.","手の中のペンは近いので this。"]},{"s":"Look at ___ birds over there!","o":["these","those","this"],"a":1,"w":["over there 是遠處的複數，用 those。","Over there is far and plural: those.","over there は遠くの複数なので those。"]},{"s":"Hello, ___ is Mary speaking.","o":["this","that","these"],"a":0,"w":["電話裡介紹自己用 this。","On the phone you introduce yourself with this.","電話で自分を名乗るときは this。"]}]},{"lv":10,"t":["a/an 與 the","a/an vs the","a/an と the"],"s":["第一次提到或泛指用 a/an，雙方都知道是哪一個用 the。","Use a/an for something new or general; use the when both people know which one.","初出や不特定なら a/an、お互いに特定できるなら the。"],"rows":[{"f":"a / an","u":["第一次提到、不特定的單數可數名詞","first mention, one of many (singular, countable)","初めて話題にする不特定の単数可算名詞"],"e":"I saw a dog in the park.","et":["我在公園看到一隻狗。","","公園で犬を見ました。"]},{"f":"the","u":["已提過或雙方都知道的特定事物","already mentioned or known to both people","すでに出た、または双方が知っている特定のもの"],"e":"The dog was very big.","et":["那隻狗很大。","","その犬はとても大きかった。"]},{"f":"a vs an","u":["看「發音」不是拼字：子音音用 a，母音音用 an","depends on sound, not spelling: a before consonant sounds, an before vowel sounds","綴りでなく発音で決まる：子音の音の前は a、母音の音の前は an"],"e":"He is an honest man and a university student.","et":["他是個誠實的人，也是大學生。","","彼は正直な男で、大学生です。"]},{"f":"the","u":["獨一無二的東西","things that are unique","世界に一つしかないもの"],"e":"The sun rises in the east.","et":["太陽從東方升起。","","太陽は東から昇ります。"]}],"q":[{"s":"I have ___ umbrella in my bag.","o":["a","an","the"],"a":1,"w":["umbrella 以母音音開頭，用 an。","Umbrella starts with a vowel sound, so use an.","umbrella は母音で始まるので an。"]},{"s":"Look at ___ moon tonight!","o":["a","an","the"],"a":2,"w":["月亮只有一個，用 the。","There is only one moon, so use the.","月は一つしかないので the。"]},{"s":"She is ___ university student.","o":["a","an","the"],"a":0,"w":["university 以 /j/ 子音音開頭，用 a。","University begins with a /j/ consonant sound, so use a.","university は /j/ の子音で始まるので a。"]},{"s":"He waited for ___ hour.","o":["a","an","the"],"a":1,"w":["hour 的 h 不發音，母音音開頭，用 an。","The h in hour is silent, so it starts with a vowel sound: an.","hour の h は発音しないので an。"]}]},{"lv":10,"t":["-ing 與 -ed 形容詞","-ing vs -ed adjectives","-ing 形と -ed 形の形容詞"],"s":["-ing 描述「造成感覺的事物」，-ed 描述「人的感覺」。","-ing describes what causes the feeling; -ed describes the person who feels it.","-ing は感情の原因、-ed は感じている人の気持ちを表す。"],"rows":[{"f":"boring / bored","u":["boring：事物很無聊；bored：人覺得無聊","boring = the thing; bored = how you feel","boring は物事、bored は人の気持ち"],"e":"The movie was boring, so I was bored.","et":["電影很無聊，所以我覺得無聊。","","映画が退屈で、私は退屈した。"]},{"f":"exciting / excited","u":["exciting：令人興奮的；excited：感到興奮的","exciting = causes excitement; excited = feels it","exciting は人をわくわくさせる、excited はわくわくしている"],"e":"The game was exciting and the fans were excited.","et":["比賽很刺激，球迷很興奮。","","試合は面白く、ファンは興奮していた。"]},{"f":"interesting / interested","u":["interesting：有趣的；interested：有興趣的","interesting = the thing; interested = the person","interesting は物事、interested は人"],"e":"I'm interested in this interesting book.","et":["我對這本有趣的書感興趣。","","私はこの面白い本に興味があります。"]}],"q":[{"s":"The lesson was very ___.","o":["interested","interesting"],"a":1,"w":["課程是引起興趣的事物，用 -ing。","The lesson causes interest, so use -ing.","授業は興味を起こさせる側なので -ing。"]},{"s":"I'm ___ in history.","o":["interested","interesting"],"a":0,"w":["表示人的感覺，用 -ed。","It describes a person's feeling: -ed.","人の気持ちなので -ed。"]},{"s":"She felt ___ after the long trip.","o":["tiring","tired","tire"],"a":1,"w":["人的感覺用 tired。","A person's feeling: tired.","人の気持ちは tired。"]}]},{"lv":15,"t":["some 與 any","some vs any","some と any"],"s":["肯定句用 some，否定句和一般疑問句用 any。","Use some in positive sentences; use any in negatives and most questions.","肯定文は some、否定文と一般的な疑問文は any。"],"rows":[{"f":"some","u":["肯定句，表示一些","positive statements: an amount or number","肯定文で「いくらか」"],"e":"I have some money.","et":["我有一些錢。","","お金が少しあります。"]},{"f":"any (not)","u":["否定句：一點也沒有","negatives: none at all","否定文で「まったく〜ない」"],"e":"I don't have any money.","et":["我一點錢都沒有。","","お金は全然ありません。"]},{"f":"any ?","u":["一般疑問句：有沒有","ordinary questions: is there/are there","一般的な疑問文で「ありますか」"],"e":"Do you have any milk?","et":["你有牛奶嗎？","","牛乳はありますか。"]},{"f":"some ?","u":["邀請或請求時用 some","offers and requests use some","勧誘や依頼では some"],"e":"Would you like some tea?","et":["你想喝點茶嗎？","","お茶はいかがですか。"]}],"q":[{"s":"There aren't ___ eggs left.","o":["any","some"],"a":0,"w":["否定句用 any。","Negative sentence: use any.","否定文なので any。"]},{"s":"Would you like ___ coffee?","o":["any","some"],"a":1,"w":["提供東西用 some。","Offering something uses some.","勧めるときは some。"]},{"s":"I didn't buy ___ bread today.","o":["some","any"],"a":1,"w":["否定句用 any。","Negative sentence: use any.","否定文なので any。"]},{"s":"She has ___ friends in Taipei.","o":["any","some"],"a":1,"w":["肯定句用 some。","Positive sentence: use some.","肯定文なので some。"]}]},{"lv":15,"t":["can / could / may（許可與請求）","can / could / may (permission and requests)","can / could / may（許可と依頼）"],"s":["can 最常用；could 更客氣；may 最正式。","can is common; could is more polite; may is the most formal.","can は日常的、could はより丁寧、may は最も改まった言い方。"],"rows":[{"f":"can","u":["能力或隨意的許可","ability or casual permission","能力・くだけた許可"],"e":"Can I sit here?","et":["我可以坐這裡嗎？","","ここに座ってもいいですか。"]},{"f":"could","u":["客氣的請求；過去的一般能力","polite request; general ability in the past","丁寧な依頼・過去の能力"],"e":"Could you help me, please?","et":["可以請你幫我嗎？","","手伝っていただけますか。"]},{"f":"may","u":["正式場合的許可","formal permission","改まった場面の許可"],"e":"May I come in?","et":["我可以進來嗎？","","入ってもよろしいですか。"]},{"f":"could（過去）","u":["過去一般能力用 could","general past ability uses could","過去の一般的な能力は could"],"e":"When I was five, I could swim.","et":["我五歲時就會游泳。","","五歳のとき、泳げました。"]}],"q":[{"s":"___ I borrow your pen, please? (formal)","o":["May","Must","Would"],"a":0,"w":["正式請求許可用 May I。","Use May I for formal permission.","改まった許可は May I。"]},{"s":"When he was young, he ___ run very fast.","o":["can","could","may"],"a":1,"w":["過去的能力用 could。","Past ability: could.","過去の能力は could。"]},{"s":"___ you open the window, please? (polite)","o":["Could","Can't","Must"],"a":0,"w":["客氣的請求用 Could you。","A polite request: Could you.","丁寧な依頼は Could you。"]}]},{"lv":20,"t":["much、many 與 a lot of","much / many / a lot of","much・many・a lot of"],"s":["many 接可數、much 接不可數，肯定句多用 a lot of。","many goes with countable nouns, much with uncountable; a lot of is common in positive sentences.","many は可算、much は不可算。肯定文では a lot of がよく使われる。"],"rows":[{"f":"many","u":["接可數複數名詞（否定、疑問）","with plural countable nouns (negatives, questions)","可算の複数名詞（否定・疑問）"],"e":"We don't have many chairs.","et":["我們沒有很多椅子。","","椅子はあまりありません。"]},{"f":"much","u":["接不可數名詞（否定、疑問）","with uncountable nouns (negatives, questions)","不可算名詞（否定・疑問）"],"e":"How much water do you drink?","et":["你一天喝多少水？","","水をどのくらい飲みますか。"]},{"f":"a lot of","u":["可數、不可數都行，肯定句最自然","works with both; most natural in positive sentences","両方に使え、肯定文で自然"],"e":"She has a lot of friends.","et":["她有很多朋友。","","彼女には友達がたくさんいます。"]},{"f":"too much / too many","u":["太多：依名詞選 much 或 many","too much / too many, chosen by the noun","多すぎる：名詞に合わせて選ぶ"],"e":"I have too much homework.","et":["我的功課太多了。","","宿題が多すぎます。"]}],"q":[{"s":"How ___ water do you drink every day?","o":["much","many"],"a":0,"w":["water 不可數，用 much。","Water is uncountable: much.","water は不可算なので much。"]},{"s":"There aren't ___ chairs in the room.","o":["many","much"],"a":0,"w":["chairs 是可數複數，用 many。","Chairs is plural countable: many.","chairs は可算複数なので many。"]},{"s":"She has ___ friends.","o":["a lot of","much"],"a":0,"w":["肯定句中不用 much，用 a lot of。","Much is not used in positive sentences; use a lot of.","肯定文では much は使わず a lot of。"]},{"s":"We have too ___ homework tonight.","o":["many","much"],"a":1,"w":["homework 不可數，用 much。","Homework is uncountable: much.","homework は不可算なので much。"]}]},{"lv":20,"t":["must / have to / should","must / have to / should","must / have to / should"],"s":["must 是自己認為必須，have to 來自外在規定，should 是建議。","must = your own strong feeling; have to = outside rule; should = advice.","must は自分の強い判断、have to は外部の規則、should は助言。"],"rows":[{"f":"must","u":["說話者自己認為一定要","the speaker feels it is necessary","話し手が必要だと感じる"],"e":"You must see a doctor.","et":["你一定要去看醫生。","","医者に行かなければいけません。"]},{"f":"have to","u":["規定或情況要求","a rule or situation requires it","規則や状況による義務"],"e":"I have to wear a uniform at school.","et":["我在學校必須穿制服。","","学校では制服を着なければなりません。"]},{"f":"should","u":["建議，不是強制","advice, not an order","助言（強制ではない）"],"e":"You should rest more.","et":["你應該多休息。","","もっと休んだほうがいいですよ。"]},{"f":"mustn't / don't have to","u":["mustn't：禁止；don't have to：不必","mustn't = forbidden; don't have to = not necessary","mustn't は禁止、don't have to は不要"],"e":"You mustn't smoke here. You don't have to come.","et":["這裡禁止吸菸。你不必來。","","ここで喫煙してはいけません。来なくてもいいです。"]}],"q":[{"s":"Students ___ wear uniforms at our school. (school rule)","o":["have to","should","may"],"a":0,"w":["學校規定用 have to。","A school rule: have to.","学校の規則なので have to。"]},{"s":"You ___ park here. It is forbidden.","o":["don't have to","mustn't","needn't"],"a":1,"w":["禁止用 mustn't。","Forbidden: mustn't.","禁止は mustn't。"]},{"s":"It's optional; you ___ come.","o":["mustn't","don't have to","must"],"a":1,"w":["可來可不來，用 don't have to。","Not necessary: don't have to.","必要がないので don't have to。"]}]},{"lv":25,"t":["few 與 a few","few vs a few","few と a few"],"s":["a few 是「有一些」（正面），few 是「幾乎沒有」（負面）。","a few = some (positive); few = almost none (negative).","a few は「少しある」（肯定的）、few は「ほとんどない」（否定的）。"],"rows":[{"f":"a few","u":["可數：有一些，語氣正面","countable: some, positive tone","可算：少しある、肯定的"],"e":"I have a few friends here.","et":["我在這裡有幾個朋友。","","ここには友達が何人かいます。"]},{"f":"few","u":["可數：幾乎沒有，語氣負面","countable: hardly any, negative tone","可算：ほとんどない、否定的"],"e":"Few people came to the party.","et":["幾乎沒人來參加派對。","","パーティーに来た人はほとんどいなかった。"]},{"f":"a little","u":["不可數：有一點，語氣正面","uncountable: some, positive tone","不可算：少しある、肯定的"],"e":"There is a little milk left.","et":["還剩一點牛奶。","","牛乳が少し残っています。"]},{"f":"little","u":["不可數：幾乎沒有，語氣負面","uncountable: hardly any, negative tone","不可算：ほとんどない、否定的"],"e":"We have little time.","et":["我們幾乎沒時間了。","","時間がほとんどありません。"]}],"q":[{"s":"I have ___ friends here, so I feel lonely.","o":["few","a few"],"a":0,"w":["感到孤單，表示幾乎沒有朋友，用 few。","Feeling lonely means almost none: few.","寂しいのでほとんどいない、つまり few。"]},{"s":"Let's wait. We still have ___ minutes.","o":["few","a few"],"a":1,"w":["還有幾分鐘（夠用），語氣正面，用 a few。","Still have some minutes, positive: a few.","まだ数分ある、肯定的なので a few。"]},{"s":"There is ___ milk left, so we can make tea.","o":["a little","little"],"a":0,"w":["能泡茶，表示還有一點，用 a little。","We can make tea, so there is some: a little.","紅茶が作れるので a little。"]},{"s":"Very ___ people came; the room was almost empty.","o":["few","a few"],"a":0,"w":["幾乎空無一人，用 few。","Almost empty means hardly anyone: few.","ほぼ空なので few。"]}]},{"lv":25,"t":["too 與 enough","too vs enough","too と enough"],"s":["too 表示「太…而不行」；enough 表示「夠…」。","too = more than is good; enough = as much as needed.","too は「…すぎて」、enough は「十分に」。"],"rows":[{"f":"too + 形容詞","u":["超過所需，通常帶負面結果","more than needed, with a bad result","〜すぎて（悪い結果）"],"e":"This tea is too hot to drink.","et":["這茶太燙了，不能喝。","","このお茶は熱すぎて飲めません。"]},{"f":"形容詞 + enough","u":["夠…（enough 放在形容詞後）","enough goes after the adjective","形容詞の後ろに enough"],"e":"He is tall enough to reach the shelf.","et":["他夠高，拿得到架子。","","彼は棚に届くほど背が高いです。"]},{"f":"enough + 名詞","u":["足夠的…（放在名詞前）","enough goes before a noun","名詞の前に enough"],"e":"We have enough chairs for everyone.","et":["我們的椅子夠每個人坐。","","全員分の椅子が十分あります。"]}],"q":[{"s":"This tea is ___ hot to drink.","o":["too","enough","very"],"a":0,"w":["太燙而不能喝，用 too。","Too hot to drink: too.","熱すぎて飲めないので too。"]},{"s":"He is old ___ to drive.","o":["too","enough","so"],"a":1,"w":["夠大可以開車，enough 放形容詞後。","Old enough, with enough after the adjective.","形容詞の後ろに enough。"]},{"s":"We don't have ___ chairs.","o":["enough","too much","so"],"a":0,"w":["足夠的椅子，enough 放名詞前。","Enough goes before the noun.","名詞の前は enough。"]}]},{"lv":30,"t":["in/on/at（時間）","in / on / at (time)","in・on・at（時間）"],"s":["at 接時刻，on 接日子，in 接月份、年份與季節。","at for clock times, on for days and dates, in for months, years and seasons.","at は時刻、on は曜日・日付、in は月・年・季節。"],"rows":[{"f":"at","u":["時刻、一個時間點","clock times and exact points","時刻やピンポイントの時点"],"e":"The class starts at 9:30.","et":["課在九點半開始。","","授業は9時30分に始まります。"]},{"f":"on","u":["星期、日期、特定的一天","days, dates, a specific day","曜日・日付・特定の日"],"e":"My birthday is on May 5th.","et":["我的生日是五月五日。","","私の誕生日は5月5日です。"]},{"f":"in","u":["月份、年份、季節、一天的時段","months, years, seasons, parts of the day","月・年・季節・一日の時間帯"],"e":"We go skiing in winter.","et":["我們冬天去滑雪。","","私たちは冬にスキーに行きます。"]},{"f":"at night","u":["固定用法：at night，但 in the morning","fixed phrase: at night, but in the morning","決まった形：at night だが in the morning"],"e":"I study in the morning and sleep at night.","et":["我早上讀書、晚上睡覺。","","私は朝勉強して夜寝ます。"]}],"q":[{"s":"The meeting is ___ 3 p.m.","o":["at","on","in"],"a":0,"w":["時刻用 at。","Clock time: at.","時刻なので at。"]},{"s":"She was born ___ 2001.","o":["on","in","at"],"a":1,"w":["年份用 in。","Year: in.","年は in。"]},{"s":"We have a test ___ Monday.","o":["in","at","on"],"a":2,"w":["星期用 on。","Day of the week: on.","曜日は on。"]},{"s":"I usually wake up early ___ the morning.","o":["at","in","on"],"a":1,"w":["一天的時段（morning）用 in。","Part of the day: in the morning.","一日の時間帯は in the morning。"]}]},{"lv":30,"t":["so 與 such","so vs such","so と such"],"s":["so 後面接形容詞或副詞；such 後面接名詞（可帶形容詞）。","so + adjective/adverb; such + noun (with or without an adjective).","so の後ろは形容詞・副詞、such の後ろは名詞。"],"rows":[{"f":"so + 形容詞/副詞","u":["so tired（太累）、so quickly（太快）","so tired, so quickly: before adjectives and adverbs","形容詞・副詞の前に so"],"e":"She is so kind.","et":["她好善良。","","彼女はとても親切です。"]},{"f":"such + a/an + 形容詞 + 名詞","u":["名詞前面用 such，可加形容詞","such goes before a noun, with or without an adjective","名詞（＋形容詞）の前に such"],"e":"It was such a beautiful day.","et":["那是這麼美好的一天。","","とても美しい日でした。"]},{"f":"so much / so many","u":["修飾不可數／可數名詞用 so much／so many","so much / so many before nouns","名詞には so much / so many"],"e":"He has so many friends.","et":["他有好多朋友。","","彼には友達がたくさんいます。"]},{"f":"…so/such … that","u":["結果子句","result clause","結果を表す that 節"],"e":"It was so cold that we stayed home.","et":["天氣太冷，我們留在家裡。","","とても寒かったので家にいました。"]}],"q":[{"s":"It was ___ a beautiful day.","o":["so","such"],"a":1,"w":["後面是 a + 形容詞 + 名詞，用 such。","a + adj + noun follows: such.","a＋形容詞＋名詞なので such。"]},{"s":"She is ___ kind.","o":["so","such"],"a":0,"w":["後面只有形容詞，用 so。","Only an adjective follows: so.","形容詞だけなので so。"]},{"s":"He has ___ many friends.","o":["such","so"],"a":1,"w":["many 前面用 so。","Before many, use so.","many の前は so。"]}]},{"lv":35,"t":["in/on/at（地點）","in / on / at (place)","in・on・at（場所）"],"s":["in 是在範圍裡，on 是在表面上，at 是在某個點或地點。","in = inside an area, on = on a surface, at = at a point or spot.","in は空間の中、on は表面の上、at は一点・地点。"],"rows":[{"f":"in","u":["封閉空間、城市、國家","enclosed spaces, cities, countries","囲まれた空間・都市・国"],"e":"She lives in Taipei.","et":["她住在台北。","","彼女は台北に住んでいます。"]},{"f":"on","u":["表面上；on the bus/train/plane","on a surface; on the bus/train/plane","表面の上；バス・電車・飛行機は on"],"e":"The book is on the table.","et":["書在桌上。","","本はテーブルの上にあります。"]},{"f":"at","u":["某個地點或定點","a particular point or place","特定の地点・場所"],"e":"I'll meet you at the bus stop.","et":["我在公車站等你。","","バス停で会いましょう。"]},{"f":"in a car","u":["小型交通工具用 in：in a car/taxi","small vehicles use in: in a car/taxi","小型の乗り物は in：車・タクシー"],"e":"He is in a taxi.","et":["他在計程車上。","","彼はタクシーに乗っています。"]}],"q":[{"s":"They live ___ Japan.","o":["at","on","in"],"a":2,"w":["國家用 in。","Country: in.","国は in。"]},{"s":"There is a cup ___ the table.","o":["on","in","at"],"a":0,"w":["在表面上用 on。","On a surface: on.","表面の上なので on。"]},{"s":"I'll wait for you ___ the station entrance.","o":["in","at","on"],"a":1,"w":["指定的地點用 at。","A specific spot: at.","特定の地点なので at。"]},{"s":"She is ___ a taxi right now.","o":["in","on","at"],"a":0,"w":["小型交通工具用 in。","Small vehicle: in.","小型の乗り物なので in。"]}]},{"lv":35,"t":["borrow 與 lend","borrow vs lend","borrow と lend"],"s":["borrow 是「借進來」，lend 是「借出去」。","borrow = take; lend = give (temporarily).","borrow は借りる、lend は貸す。"],"rows":[{"f":"borrow","u":["向別人借（from）","take something from someone","人から借りる"],"e":"Can I borrow your pen?","et":["我可以借你的筆嗎？","","ペンを借りてもいいですか。"]},{"f":"lend","u":["借給別人（lend sb sth）","give something to someone","人に貸す"],"e":"Can you lend me your pen?","et":["你可以借我你的筆嗎？","","ペンを貸してくれますか。"]},{"f":"銀行","u":["bank lends；you borrow from the bank","the bank lends; you borrow from the bank","銀行が貸し、あなたが借りる"],"e":"The bank lent him money, so he borrowed from it.","et":["銀行借錢給他，所以他向銀行借了錢。","","銀行が彼にお金を貸し、彼は銀行から借りました。"]}],"q":[{"s":"Could you ___ me ten dollars?","o":["borrow","lend"],"a":1,"w":["你把錢借給我，用 lend。","You give me money: lend.","貸すので lend。"]},{"s":"I ___ this book from the library.","o":["lent","borrowed"],"a":1,"w":["從圖書館借進來，用 borrowed。","Taken from the library: borrowed.","図書館から借りたので borrowed。"]},{"s":"Can I ___ your dictionary?","o":["borrow","lend"],"a":0,"w":["我向你借，用 borrow。","I take it from you: borrow.","借りる側なので borrow。"]}]},{"lv":40,"t":["for 與 since","for vs since","for と since"],"s":["for 接一段時間，since 接起點，常搭配現在完成式。","for + length of time; since + starting point; both usually with the present perfect.","for は期間、since は起点。どちらも現在完了形と使うことが多い。"],"rows":[{"f":"for","u":["for + 一段時間（three years）","for + a length of time (three years)","for + 期間（3年間）"],"e":"She has studied English for three years.","et":["她學英文已經三年了。","","彼女は3年間英語を勉強しています。"]},{"f":"since","u":["since + 起點時間（2019）","since + a starting point (2019)","since + 起点（2019年）"],"e":"I have lived here since 2019.","et":["我從2019年起就住在這裡。","","私は2019年からここに住んでいます。"]},{"f":"since + 子句","u":["since 後面也可接過去式子句","since can take a past-tense clause","since の後ろに過去形の節も置ける"],"e":"We have been friends since we were kids.","et":["我們從小就是朋友。","","私たちは子どもの頃から友達です。"]},{"f":"for + hours","u":["持續到現在的時間長度","a length of time up to now","現在までの時間の長さ"],"e":"He has been waiting for two hours.","et":["他已經等了兩個小時。","","彼は2時間待っています。"]}],"q":[{"s":"I've lived here ___ 2019.","o":["for","since"],"a":1,"w":["2019 是起點，用 since。","2019 is a starting point: since.","2019は起点なので since。"]},{"s":"She has studied English ___ three years.","o":["since","for"],"a":1,"w":["three years 是一段時間，用 for。","Three years is a length of time: for.","three years は期間なので for。"]},{"s":"We've been friends ___ we were kids.","o":["for","since"],"a":1,"w":["後面是起點事件，用 since。","A starting event follows: since.","起点となる出来事なので since。"]},{"s":"He has been waiting ___ two hours.","o":["for","since"],"a":0,"w":["two hours 是時間長度，用 for。","Two hours is a duration: for.","two hours は期間なので for。"]}]},{"lv":40,"t":["when 與 if","when vs if","when と if"],"s":["when 是一定會發生；if 是不確定、可能發生。","when = it will happen; if = it might happen.","when は確実に起こること、if は起こるかわからないこと。"],"rows":[{"f":"when","u":["確定會發生的事","something certain to happen","確実に起こること"],"e":"When I get home, I'll call you.","et":["我到家時會打給你。","","家に着いたら電話します。"]},{"f":"if","u":["不確定的條件","an uncertain condition","不確実な条件"],"e":"If it rains, we'll stay home.","et":["如果下雨，我們就待在家。","","雨が降ったら家にいます。"]},{"f":"時態","u":["兩者的子句都不用 will","neither takes will in its clause","どちらも節の中で will は使わない"],"e":"I'll tell her when she arrives.","et":["她到的時候我會告訴她。","","彼女が着いたら伝えます。"]}],"q":[{"s":"I'll call you ___ I arrive. (I will certainly arrive)","o":["if","when"],"a":1,"w":["一定會到，用 when。","Arrival is certain: when.","確実に着くので when。"]},{"s":"___ it snows tomorrow, we'll cancel the trip.","o":["When","If"],"a":1,"w":["明天會不會下雪不確定，用 If。","Snow is uncertain: If.","雪が降るかわからないので If。"]},{"s":"I'll text you when I ___ home.","o":["will get","get","got"],"a":1,"w":["when 子句用現在式代替未來。","Use the present tense after when.","when 節は現在形を使う。"]}]},{"lv":45,"t":["現在完成式 與 過去式","present perfect vs past simple","現在完了形と過去形"],"s":["有明確過去時間用過去式，與現在有關或沒說時間用現在完成式。","A finished time in the past takes past simple; a link to now or no time given takes present perfect.","過去の明確な時点は過去形、現在とのつながりや時点なしは現在完了形。"],"rows":[{"f":"past simple","u":["已結束的過去時間（yesterday, last year, ago）","finished past time (yesterday, last year, ago)","終わった過去の時点（yesterday, last year, ago）"],"e":"She went to Paris last year.","et":["她去年去了巴黎。","","彼女は昨年パリに行きました。"]},{"f":"have/has + p.p.","u":["有過的經驗（ever, never）","life experience (ever, never)","経験（ever, never）"],"e":"Have you ever eaten sushi?","et":["你吃過壽司嗎？","","寿司を食べたことがありますか。"]},{"f":"have/has + p.p.","u":["剛剛完成、影響現在（just, already, yet）","recently done, relevant now (just, already, yet)","完了して今に影響（just, already, yet）"],"e":"They have just left the house.","et":["他們剛剛離開了家。","","彼らはちょうど家を出たところです。"]},{"f":"past simple","u":["說出具體時間就不能用現在完成式","with a stated time, don't use present perfect","具体的な時を言うなら現在完了は不可"],"e":"I saw him yesterday.","et":["我昨天看到他。","","昨日彼に会いました。"]}],"q":[{"s":"She ___ to Paris last year.","o":["went","has gone"],"a":0,"w":["last year 是過去時間，用過去式。","Last year is finished time: past simple.","last year は過去の時点なので過去形。"]},{"s":"Have you ever ___ sushi?","o":["ate","eaten","eat"],"a":1,"w":["have + 過去分詞，eat 的分詞是 eaten。","have + past participle: eaten.","have + 過去分詞で eaten。"]},{"s":"I ___ him yesterday at the station.","o":["have seen","saw"],"a":1,"w":["yesterday 指明過去時間，用過去式。","Yesterday names the time: past simple.","yesterday があるので過去形。"]},{"s":"They have just ___ the house.","o":["left","leave"],"a":0,"w":["have just + 過去分詞，left。","have just + past participle: left.","have just + 過去分詞で left。"]}]},{"lv":45,"t":["if 與 whether","if vs whether","if と whether"],"s":["if 可表示條件；whether 用於「是否」，在 to 不定詞前只能用 whether。","if = condition; whether = 'or not' questions, and the only choice before to + verb.","if は条件、whether は「かどうか」。to 不定詞の前は whether のみ。"],"rows":[{"f":"if（條件）","u":["如果…（條件）","condition: 'in case'","条件"],"e":"If you study, you'll pass.","et":["如果你用功，就會及格。","","勉強すれば合格します。"]},{"f":"whether（是否）","u":["間接問句，if 也可（口語）","indirect question; if is also possible informally","間接疑問文（口語では if も可）"],"e":"I don't know whether he is home.","et":["我不知道他在不在家。","","彼が家にいるかどうかわかりません。"]},{"f":"whether to","u":["後面接 to 不定詞只能用 whether","only whether before to + verb","to 不定詞の前は whether"],"e":"I can't decide whether to go.","et":["我無法決定要不要去。","","行くかどうか決められません。"]},{"f":"whether or not","u":["不管…與否","whether … or not","〜かどうかにかかわらず"],"e":"We'll go whether or not it rains.","et":["不管下不下雨，我們都去。","","雨でも降らなくても行きます。"]}],"q":[{"s":"I can't decide ___ to accept the offer.","o":["if","whether"],"a":1,"w":["to 不定詞前要用 whether。","Before to + verb, use whether.","to 不定詞の前は whether。"]},{"s":"___ you heat ice, it melts.","o":["Whether","If"],"a":1,"w":["表示條件，用 If。","A condition: If.","条件なので If。"]},{"s":"She asked ___ I wanted tea.","o":["whether","that","what"],"a":0,"w":["表示「是否」，用 whether。","It means 'or not': whether.","「かどうか」なので whether。"]}]},{"lv":50,"t":["will 與 be going to","will vs be going to","will と be going to"],"s":["臨時決定、提議用 will；事先計畫或有跡象用 be going to。","Use will for instant decisions and offers; be going to for plans and visible evidence.","その場の決定・申し出は will、事前の計画や兆候は be going to。"],"rows":[{"f":"will","u":["說話當下的決定","a decision made while speaking","話している時点での決定"],"e":"The phone is ringing. I'll get it.","et":["電話在響，我來接。","","電話が鳴ってる。私が出るよ。"]},{"f":"will","u":["提議、承諾","offers and promises","申し出・約束"],"e":"Don't worry, I'll help you carry it.","et":["別擔心，我來幫你搬。","","心配しないで、運ぶのを手伝うよ。"]},{"f":"be going to","u":["事先已決定的計畫","a plan decided before","前もって決めた計画"],"e":"We are going to visit Grandma tomorrow.","et":["我們明天要去看奶奶。","","明日おばあちゃんに会いに行く予定です。"]},{"f":"be going to","u":["根據眼前跡象的預測","a prediction from present evidence","目の前の兆候に基づく予測"],"e":"Watch out! You are going to fall!","et":["小心！你要跌倒了！","","危ない！転ぶよ！"]}],"q":[{"s":"A: The phone is ringing. B: I ___ get it.","o":["will","am going to"],"a":0,"w":["當場決定接電話，用 will。","A decision made on the spot: will.","その場の決定なので will。"]},{"s":"Don't worry, I ___ help you carry the box.","o":["will","am going to"],"a":0,"w":["主動提議幫忙，用 will。","Offering help: will.","申し出なので will。"]},{"s":"We ___ visit my grandma tomorrow; we've already bought the tickets.","o":["will","are going to"],"a":1,"w":["票都買好了，是已定計畫，用 be going to。","Tickets bought means an existing plan: be going to.","チケットを買済みなので計画、be going to。"]},{"s":"Watch out! You ___ fall!","o":["will","are going to"],"a":1,"w":["看到明顯跡象，用 be going to。","Visible evidence: be going to.","明らかな兆候があるので be going to。"]}]},{"lv":50,"t":["look / see / watch","look / see / watch","look / see / watch"],"s":["see 是看見；look 是有意識地看；watch 是盯著會動的東西。","see = notice; look = turn your eyes on purpose; watch = follow something moving.","see は目に入る、look は意識して見る、watch は動くものをじっと見る。"],"rows":[{"f":"see","u":["自然看到（不一定刻意）","notice with your eyes","自然に目に入る"],"e":"I saw a bird on the roof.","et":["我看到屋頂上有一隻鳥。","","屋根に鳥がいるのが見えました。"]},{"f":"look (at)","u":["把視線轉過去看","direct your eyes at something","視線を向ける"],"e":"Look at the sky!","et":["看天空！","","空を見て！"]},{"f":"watch","u":["看會動或會變的東西","observe something moving or changing","動くものを見る"],"e":"We watched a film last night.","et":["我們昨晚看了一部電影。","","昨夜映画を見ました。"]},{"f":"look + 形容詞","u":["看起來…","seems / appears","〜に見える"],"e":"You look tired.","et":["你看起來很累。","","疲れているように見えます。"]}],"q":[{"s":"Please ___ at the board.","o":["see","look","watch"],"a":1,"w":["把視線轉向黑板，look at。","Turn your eyes to the board: look at.","黒板に目を向けるので look at。"]},{"s":"We ___ a film last night.","o":["watched","looked","looked at"],"a":0,"w":["看電影用 watch。","For films, use watch.","映画は watch。"]},{"s":"I can't ___ without my glasses.","o":["see","watch","look at"],"a":0,"w":["能不能看見，用 see。","Ability to see: see.","見える能力は see。"]}]},{"lv":55,"t":["make 與 do","make vs do","make と do"],"s":["make 是「做出新東西」，do 是「做事、做工作」，很多搭配要硬記。","make creates or produces something; do is for tasks and activities; many are fixed collocations.","make は何かを作り出す、do は作業や行為。多くは決まった組み合わせ。"],"rows":[{"f":"make","u":["做出、製造：make a plan/a cake/a mistake","produce: make a plan/a cake/a mistake","作る：make a plan/a cake/a mistake"],"e":"She made a mistake on the test.","et":["她考試犯了一個錯。","","彼女はテストでミスをしました。"]},{"f":"do","u":["做事：do homework/the dishes/a favor","tasks: do homework/the dishes/a favor","作業：do homework/the dishes/a favor"],"e":"Can you do me a favor?","et":["你可以幫我一個忙嗎？","","お願いを聞いてもらえますか。"]},{"f":"make","u":["make a decision / make money / make noise","make a decision / make money / make noise","make a decision / make money / make noise"],"e":"We need to make a decision today.","et":["我們今天得做出決定。","","今日決断しなければなりません。"]},{"f":"do","u":["do business / do your best / do the laundry","do business / do your best / do the laundry","do business / do your best / do the laundry"],"e":"I do the laundry on Sundays.","et":["我每週日洗衣服。","","日曜日に洗濯をします。"]}],"q":[{"s":"She ___ a mistake on the test.","o":["made","did"],"a":0,"w":["固定搭配 make a mistake。","Fixed phrase: make a mistake.","make a mistake が決まった形。"]},{"s":"Can you ___ me a favor?","o":["make","do"],"a":1,"w":["固定搭配 do a favor。","Fixed phrase: do a favor.","do a favor が決まった形。"]},{"s":"I need to ___ the dishes before I go.","o":["make","do"],"a":1,"w":["do the dishes 是固定說法。","Do the dishes is the fixed phrase.","do the dishes が決まった言い方。"]},{"s":"Let's ___ a plan for the trip.","o":["make","do"],"a":0,"w":["make a plan 是固定搭配。","Make a plan is the fixed phrase.","make a plan が決まった形。"]}]},{"lv":55,"t":["remember / forget + to 或 -ing","remember / forget + to or -ing","remember / forget + to か -ing"],"s":["+to 是「要做的事」，+ -ing 是「做過的事」。","+to = a task still to do; +-ing = something already done.","+to は「これからすること」、+-ing は「したこと」。"],"rows":[{"f":"remember to do","u":["記得要去做（還沒做）","remember a task to do","これからすることを覚えている"],"e":"Remember to lock the door.","et":["記得鎖門。","","ドアに鍵をかけるのを忘れないでね。"]},{"f":"remember doing","u":["記得做過某事（已做）","recall a past event","したことを覚えている"],"e":"I remember locking the door.","et":["我記得我鎖過門了。","","ドアに鍵をかけたのを覚えています。"]},{"f":"forget to do","u":["忘了去做","forget a task","することを忘れる"],"e":"I forgot to buy milk.","et":["我忘了買牛奶。","","牛乳を買うのを忘れました。"]},{"f":"forget doing","u":["忘記做過（多用於否定）","forget a past event","したことを忘れる"],"e":"I'll never forget meeting her.","et":["我永遠不會忘記見到她的那天。","","彼女に会ったことは決して忘れません。"]}],"q":[{"s":"Please remember ___ the milk. (task)","o":["to buy","buying"],"a":0,"w":["還沒做的事，用 to buy。","A task still to do: to buy.","まだしていないので to buy。"]},{"s":"I remember ___ him last year. (memory)","o":["to meet","meeting"],"a":1,"w":["記得過去見過他，用 meeting。","A past memory: meeting.","過去の記憶なので meeting。"]},{"s":"I forgot ___ the door, so it was open.","o":["locking","to lock"],"a":1,"w":["忘了去鎖，用 to lock。","Forgot to do it: to lock.","鍵をかけ忘れたので to lock。"]}]},{"lv":60,"t":["say、tell、speak 與 talk","say / tell / speak / talk","say・tell・speak・talk"],"s":["tell 後面接人，say 接說的內容，speak 指說某種語言，talk 指交談。","tell + person; say + words; speak for languages/formal talk; talk for conversation.","tell は人が続く、say は発言内容、speak は言語、talk は会話。"],"rows":[{"f":"tell","u":["tell + 人 + 內容","tell + person + information","tell + 人 + 内容"],"e":"He told me a secret.","et":["他告訴我一個秘密。","","彼は私に秘密を話しました。"]},{"f":"say","u":["say + 說的話（不直接接人）","say + the words (no direct person)","say + 発言内容（人を直接置かない）"],"e":"She said, \"I'm tired.\"","et":["她說：「我累了。」","","彼女は「疲れた」と言いました。"]},{"f":"speak","u":["說某種語言、正式發言","languages, formal speech","言語・正式な発言"],"e":"She can speak three languages.","et":["她會說三種語言。","","彼女は3か国語を話せます。"]},{"f":"talk","u":["和人交談；talk about","conversations; talk about","会話；talk about"],"e":"We talked about the movie for an hour.","et":["我們聊那部電影聊了一小時。","","私たちはその映画について1時間話しました。"]}],"q":[{"s":"He ___ me a secret yesterday.","o":["said","told","spoke"],"a":1,"w":["後面直接接人 me，用 told。","A person (me) follows directly: told.","直後に人 me が来るので told。"]},{"s":"She can ___ three languages.","o":["speak","say","tell"],"a":0,"w":["說語言用 speak。","Languages: speak.","言語には speak。"]},{"s":"Don't ___ anything to him yet.","o":["say","talk","speak"],"a":0,"w":["說出內容，用 say anything。","Saying words: say.","発言内容なので say。"]},{"s":"We ___ about the movie for an hour.","o":["talked","told","said"],"a":0,"w":["「聊」且接 about，用 talked。","Chatting with about: talked.","会話で about が続くので talked。"]}]},{"lv":60,"t":["although / despite / however","although / despite / however","although / despite / however"],"s":["although 後接子句；despite 後接名詞或 -ing；however 單獨起一句。","although + clause; despite + noun/-ing; however starts a new sentence.","although は節、despite は名詞か -ing、however は文頭の副詞。"],"rows":[{"f":"although","u":["+ 主詞 + 動詞","+ subject + verb","+ 主語＋動詞"],"e":"Although it was raining, we went out.","et":["雖然在下雨，我們還是出門了。","","雨が降っていましたが、私たちは出かけました。"]},{"f":"despite / in spite of","u":["+ 名詞或 -ing","+ noun or -ing","+ 名詞または -ing"],"e":"Despite the rain, we went out.","et":["儘管下雨，我們還是出門了。","","雨にもかかわらず、私たちは出かけました。"]},{"f":"however","u":["連接前後兩句，後面加逗號","links two sentences, followed by a comma","前後の文をつなぐ（後ろにコンマ）"],"e":"It rained. However, we went out.","et":["下雨了。然而我們還是出門了。","","雨が降りました。しかし、私たちは出かけました。"]}],"q":[{"s":"___ the rain, we went out.","o":["Although","Despite","However"],"a":1,"w":["後面是名詞 the rain，用 Despite。","A noun follows: Despite.","名詞が続くので Despite。"]},{"s":"___ he was tired, he kept working.","o":["Although","Despite"],"a":0,"w":["後面是完整子句，用 Although。","A full clause follows: Although.","節が続くので Although。"]},{"s":"I like the coat. ___, it's too expensive.","o":["Although","However","Despite"],"a":1,"w":["獨立成句連接前一句，用 However。","A new sentence: However.","新しい文なので However。"]}]},{"lv":65,"t":["used to 與 be used to","used to vs be used to","used to と be used to"],"s":["used to + 原形 = 過去習慣；be used to + 名詞/V-ing = 習慣了。","used to + verb = past habit; be used to + noun/V-ing = be accustomed to.","used to + 原形は過去の習慣、be used to + 名詞/動名詞は「慣れている」。"],"rows":[{"f":"used to + V","u":["過去常做、現在不做了","a past habit that has stopped","過去の習慣（今はしていない）"],"e":"I used to live in Tokyo.","et":["我以前住在東京。","","以前は東京に住んでいました。"]},{"f":"be used to + V-ing","u":["習慣於、已經適應","be accustomed to","〜に慣れている"],"e":"She is used to getting up early.","et":["她習慣早起。","","彼女は早起きに慣れています。"]},{"f":"get used to","u":["逐漸習慣（過程）","become accustomed (a process)","慣れていく（変化）"],"e":"He got used to the cold weather.","et":["他漸漸習慣了寒冷的天氣。","","彼は寒い天気に慣れました。"]},{"f":"didn't use to","u":["否定與疑問用 use to","negatives and questions use use to","否定・疑問では use to"],"e":"I didn't use to like coffee.","et":["我以前不愛喝咖啡。","","以前はコーヒーが好きではありませんでした。"]}],"q":[{"s":"I ___ live in Tokyo, but now I live in Osaka.","o":["used to","am used to"],"a":0,"w":["過去的狀態，用 used to + 原形。","A past state: used to + verb.","過去の状態なので used to + 原形。"]},{"s":"I'm not ___ driving on the left.","o":["used to","use to"],"a":0,"w":["be used to + V-ing 表示習慣。","be used to + V-ing: accustomed.","be used to + 動名詞で「慣れている」。"]},{"s":"He ___ the cold weather after one year.","o":["got used to","used to","was use to"],"a":0,"w":["漸漸習慣用 got used to。","Gradually adapting: got used to.","徐々に慣れたので got used to。"]},{"s":"We ___ have a dog when I was little.","o":["used to","are used to"],"a":0,"w":["小時候的過去習慣，用 used to + 原形。","A past habit from childhood: used to + verb.","子どもの頃の過去の習慣なので used to。"]}]},{"lv":65,"t":["lie 與 lay","lie vs lay","lie と lay"],"s":["lie（躺）不接受詞；lay（放）要接受詞；lie 的過去式是 lay。","lie (rest) takes no object; lay (put) takes an object; the past of lie is lay.","lie（横たわる）は目的語なし、lay（置く）は目的語あり。lie の過去形は lay。"],"rows":[{"f":"lie, lay, lain","u":["躺（不及物，三態不規則）","to recline (no object)","横たわる（自動詞）"],"e":"I lie on the sofa after lunch.","et":["午餐後我躺在沙發上。","","昼食後、ソファに横になります。"]},{"f":"lay, laid, laid","u":["放置（要接受詞）","to put something down (needs object)","置く（他動詞）"],"e":"She lays the book on the table.","et":["她把書放在桌上。","","彼女は本をテーブルに置きます。"]},{"f":"lie 的過去式","u":["昨天躺著要用 lay","past of lie = lay","lie の過去形は lay"],"e":"Yesterday I lay in bed all day.","et":["昨天我整天躺在床上。","","昨日は一日中ベッドで寝ていました。"]},{"f":"lie, lied, lied","u":["說謊（規則變化）","to tell an untruth (regular)","嘘をつく（規則変化）"],"e":"He lied to me.","et":["他對我說謊。","","彼は私に嘘をつきました。"]}],"q":[{"s":"She ___ the baby on the bed.","o":["laid","lay"],"a":0,"w":["把嬰兒放在床上，有受詞，用 laid。","There is an object: laid.","目的語があるので laid。"]},{"s":"Yesterday I ___ in the sun for an hour.","o":["laid","lay"],"a":1,"w":["沒有受詞，lie 的過去式是 lay。","No object; past of lie is lay.","目的語がなく lie の過去形 lay。"]},{"s":"Don't ___ to me!","o":["lie","lay"],"a":0,"w":["說謊用 lie。","Telling untruths: lie.","嘘をつくのは lie。"]}]},{"lv":70,"t":["affect 與 effect","affect vs effect","affect と effect"],"s":["affect 通常是動詞（影響），effect 通常是名詞（效果、影響）。","affect is usually a verb (to influence); effect is usually a noun (a result).","affect は通常動詞（影響する）、effect は通常名詞（効果・影響）。"],"rows":[{"f":"affect (v.)","u":["動詞：影響某人或某事","verb: to influence someone or something","動詞：〜に影響する"],"e":"The weather will affect our plans.","et":["天氣會影響我們的計畫。","","天気は私たちの計画に影響します。"]},{"f":"effect (n.)","u":["名詞：結果、效果（have an effect on）","noun: a result (have an effect on)","名詞：結果・効果（have an effect on）"],"e":"Sleep has a big effect on mood.","et":["睡眠對心情有很大的影響。","","睡眠は気分に大きな影響があります。"]},{"f":"side effect","u":["固定名詞片語：副作用","fixed noun phrase: side effect","決まった名詞句：副作用"],"e":"The medicine had no side effects.","et":["這藥沒有副作用。","","その薬に副作用はありませんでした。"]},{"f":"effect (v.)","u":["少見：effect change = 促成改變（正式）","rare verb: effect change = bring about (formal)","まれな動詞：effect change = 実現する（硬い表現）"],"e":"The new law effected real change.","et":["新法律帶來了真正的改變。","","新しい法律が本当の変化をもたらしました。"]}],"q":[{"s":"The weather will ___ our plans.","o":["affect","effect"],"a":0,"w":["這裡需要動詞「影響」，用 affect。","A verb meaning influence is needed: affect.","動詞「影響する」が必要なので affect。"]},{"s":"Sleep has a big ___ on mood.","o":["effect","affect"],"a":0,"w":["a big ___ 是名詞，用 effect。","After a big, a noun is needed: effect.","a big の後は名詞なので effect。"]},{"s":"How did the news ___ you?","o":["affect","effect"],"a":0,"w":["動詞，用 affect。","A verb is needed: affect.","動詞なので affect。"]},{"s":"The medicine had no side ___.","o":["effects","affects"],"a":0,"w":["side effects 是固定名詞。","Side effects is the fixed noun.","side effects が決まった名詞。"]}]},{"lv":70,"t":["less 與 fewer","less vs fewer","less と fewer"],"s":["fewer 接可數名詞，less 接不可數名詞。","fewer + countable; less + uncountable.","fewer は可算名詞、less は不可算名詞。"],"rows":[{"f":"fewer + 可數複數","u":["fewer cars, fewer people","fewer cars, fewer people","fewer cars / fewer people"],"e":"There are fewer students this year.","et":["今年學生比較少。","","今年は学生が少ないです。"]},{"f":"less + 不可數","u":["less traffic, less water","less traffic, less water","less traffic / less water"],"e":"I drink less coffee now.","et":["我現在喝比較少咖啡。","","今はコーヒーをあまり飲みません。"]},{"f":"less than + 量","u":["金額、時間、距離視為一個量，用 less than","money, time and distance count as one amount","金額・時間・距離は一つの量として less than"],"e":"It took less than an hour.","et":["花不到一小時。","","1時間もかかりませんでした。"]}],"q":[{"s":"There are ___ students this year.","o":["less","fewer"],"a":1,"w":["students 可數，用 fewer。","Students are countable: fewer.","学生は可算なので fewer。"]},{"s":"I drink ___ coffee now.","o":["less","fewer"],"a":0,"w":["coffee 不可數，用 less。","Coffee is uncountable: less.","コーヒーは不可算なので less。"]},{"s":"It took ___ than an hour.","o":["fewer","less"],"a":1,"w":["時間視為一個量，用 less than。","Time is one amount: less than.","時間は一つの量なので less than。"]}]},{"lv":75,"t":["關係代名詞 who/whom/whose/which/that","relative pronouns: who / whom / whose / which / that","関係代名詞 who・whom・whose・which・that"],"s":["指人用 who/whom，指物用 which，that 兩者皆可，所有格用 whose。","who/whom for people, which for things, that for either, whose for possession.","人は who/whom、物は which、that は両方可、所有は whose。"],"rows":[{"f":"who","u":["指人，當主詞","for people, as subject","人を指し、主語になる"],"e":"The woman who lives next door is a doctor.","et":["住在隔壁的女士是醫生。","","隣に住んでいる女性は医者です。"]},{"f":"whom","u":["指人，當受詞（正式，常接在介系詞後）","for people, as object (formal, after prepositions)","人を指し、目的語（硬い表現、前置詞の後）"],"e":"The girl to whom I spoke was friendly.","et":["我交談的那個女孩很友善。","","私が話しかけた女の子は親切でした。"]},{"f":"whose","u":["所有格：……的","possessive: of whom/which","所有格：〜の"],"e":"The man whose car was stolen called the police.","et":["車被偷的那個男人報了警。","","車を盗まれた男性は警察に通報しました。"]},{"f":"which / that","u":["指物；限定用法 that 也可","for things; that also works in defining clauses","物を指す。限定用法では that も可"],"e":"This is the book that I told you about.","et":["這就是我跟你說過的那本書。","","これが私が話した本です。"]}],"q":[{"s":"The woman ___ lives next door is a doctor.","o":["who","whom","whose"],"a":0,"w":["指人且當主詞，用 who。","A person as subject: who.","人で主語なので who。"]},{"s":"The man ___ car was stolen called the police.","o":["whose","who","which"],"a":0,"w":["「他的車」表所有，用 whose。","Possession (his car): whose.","「彼の車」という所有なので whose。"]},{"s":"This is the book ___ I told you about.","o":["that","who","whose"],"a":0,"w":["指物，用 that（或 which）。","A thing: that (or which).","物なので that（または which）。"]},{"s":"The girl to ___ I spoke was friendly.","o":["whom","who","which"],"a":0,"w":["介系詞 to 後面指人，用 whom。","After the preposition to, for a person: whom.","前置詞 to の後で人を指すので whom。"]}]},{"lv":78,"t":["as 與 like","as vs like","as と like"],"s":["like 是「像」，as 是「作為」或「按照」。","like = similar to; as = in the role of, or in the way that.","like は「〜のような」、as は「〜として」「〜のとおりに」。"],"rows":[{"f":"like + 名詞","u":["像…一樣（比較）","similar to","〜のように（比喩）"],"e":"She sings like a bird.","et":["她唱歌像小鳥一樣。","","彼女は鳥のように歌います。"]},{"f":"as + 名詞","u":["作為…（身分、職責）","in the role of","〜として（役割）"],"e":"He works as a teacher.","et":["他的工作是老師。","","彼は教師として働いています。"]},{"f":"as + 子句","u":["按照…的方式","in the way that","〜のとおりに"],"e":"Do as I say.","et":["照我說的做。","","私の言うとおりにしなさい。"]},{"f":"such as","u":["例如","for example","例えば〜のような"],"e":"I like fruit such as apples and grapes.","et":["我喜歡水果，例如蘋果和葡萄。","","りんごやぶどうのような果物が好きです。"]}],"q":[{"s":"He works ___ a waiter.","o":["as","like"],"a":0,"w":["表示身分，用 as。","His role: as.","役割なので as。"]},{"s":"She swims ___ a fish.","o":["as","like"],"a":1,"w":["比喻像魚，用 like。","A comparison: like.","比喩なので like。"]},{"s":"Do ___ I told you.","o":["like","as"],"a":1,"w":["後面是子句，用 as。","A clause follows: as.","節が続くので as。"]}]},{"lv":80,"t":["第一、第二與第三條件句","first, second and third conditional","第1・第2・第3条件文"],"s":["可能發生用 if+現在式…will；假設現在用 would；過去的假設用 would have+過去分詞。","Real future: if + present, will. Unreal present: would. Unreal past: would have + p.p.","実現しうる未来は if+現在形, will。現在の仮定は would。過去の仮定は would have + 過去分詞。"],"rows":[{"f":"1st","u":["if + 現在式, will + 原形：真實可能","if + present, will + verb: a real possibility","if + 現在形, will + 原形：実現可能"],"e":"If it rains tomorrow, we will stay home.","et":["如果明天下雨，我們就待在家。","","明日雨が降ったら、家にいます。"]},{"f":"2nd","u":["if + 過去式, would + 原形：與現在事實相反","if + past, would + verb: contrary to present fact","if + 過去形, would + 原形：現在の事実と反対"],"e":"If I were rich, I would travel the world.","et":["如果我有錢，我就環遊世界。","","もし私が金持ちなら、世界中を旅するのに。"]},{"f":"3rd","u":["if + 過去完成式, would have + p.p.：與過去事實相反","if + past perfect, would have + p.p.: contrary to past fact","if + 過去完了, would have + 過去分詞：過去の事実と反対"],"e":"If she had studied harder, she would have passed.","et":["要是她更用功，就會及格了。","","もっと勉強していれば、彼女は合格していたでしょう。"]},{"f":"were","u":["第二條件句的 be 動詞常用 were（任何人稱）","in the 2nd conditional, were is used for all persons","第2条件文では be 動詞は全人称で were"],"e":"If I were you, I would apologize.","et":["如果我是你，我會道歉。","","私があなたなら、謝ります。"]}],"q":[{"s":"If it rains tomorrow, we ___ at home.","o":["will stay","would stay","would have stayed"],"a":0,"w":["if 後是現在式，用 will + 原形。","If + present: will + verb.","if + 現在形なので will + 原形。"]},{"s":"If I were rich, I ___ travel the world.","o":["would","will","would have"],"a":0,"w":["與現在事實相反，用 would。","Contrary to present fact: would.","現在の事実に反するので would。"]},{"s":"If she had studied harder, she ___ the exam.","o":["would have passed","will pass","would passed"],"a":0,"w":["過去的假設，用 would have + 過去分詞。","An unreal past: would have + p.p.","過去の仮定なので would have + 過去分詞。"]},{"s":"If I ___ you, I would apologize.","o":["were","am","will be"],"a":0,"w":["假設用法，be 動詞用 were。","Hypothetical: use were.","仮定なので were。"]}]},{"lv":85,"t":["主動語態 與 被動語態","active vs passive","能動態と受動態"],"s":["重點在動作的對象或不需說明是誰做時用被動：be + 過去分詞。","Use the passive when the receiver matters or the doer is unknown: be + past participle.","動作の対象が重要、または行為者が不明・不要なときは受動態：be + 過去分詞。"],"rows":[{"f":"active","u":["主詞做動作：S + V + O","the subject does the action: S + V + O","主語が行為をする：S + V + O"],"e":"The storm broke the window.","et":["暴風雨打破了窗戶。","","嵐が窓を割りました。"]},{"f":"passive","u":["be + p.p.；做的人用 by 帶出（可省略）","be + p.p.; the doer after by (optional)","be + 過去分詞。行為者は by（省略可）"],"e":"The window was broken by the storm.","et":["窗戶被暴風雨打破了。","","窓は嵐によって割られました。"]},{"f":"passive (general)","u":["不知道或不重要是誰做的","the doer is unknown or unimportant","行為者が不明・重要でない"],"e":"English is spoken in many countries.","et":["許多國家都說英語。","","英語は多くの国で話されています。"]},{"f":"passive (future)","u":["will be + p.p.","will be + p.p.","will be + 過去分詞"],"e":"The report will be finished by Friday.","et":["報告會在週五前完成。","","報告書は金曜日までに仕上げられます。"]}],"q":[{"s":"The window ___ by the storm last night.","o":["was broken","broke","was breaking"],"a":0,"w":["窗戶是被打破的，用被動 was broken。","The window received the action: passive was broken.","窓は壊された側なので受動態 was broken。"]},{"s":"English ___ in many countries.","o":["is spoken","speaks","is speaking"],"a":0,"w":["英語被人使用，用被動 is spoken。","English is spoken by people: passive.","英語は話される側なので受動態。"]},{"s":"The report ___ by Friday.","o":["will be finished","will finish","finishes"],"a":0,"w":["報告是被完成的，用 will be finished。","The report is finished by someone: will be finished.","報告書は仕上げられる側なので will be finished。"]},{"s":"The bridge ___ in 1990.","o":["was built","built","has built"],"a":0,"w":["橋是被建造的，且有明確年份，用 was built。","The bridge was built (passive), with a stated year.","橋は建てられる側で年も明確なので was built。"]}]},{"lv":85,"t":["否定副詞開頭的倒裝","inversion after negative adverbs","否定の副詞で始まる倒置"],"s":["never、hardly、not only 等放句首時，助動詞要移到主詞前。","With never, hardly, not only at the start, the auxiliary comes before the subject.","never, hardly, not only などが文頭に来ると、助動詞が主語の前に出る。"],"rows":[{"f":"正常語序","u":["主詞在助動詞前","subject before the auxiliary","主語が助動詞の前"],"e":"I have never seen such a view.","et":["我從沒見過這樣的景色。","","こんな景色は見たことがありません。"]},{"f":"Never + 助動詞 + 主詞","u":["強調語氣","for emphasis","強調"],"e":"Never have I seen such a view.","et":["我從未見過這樣的景色。","","こんな景色は一度も見たことがない。"]},{"f":"Not only … but also","u":["Not only + 助動詞 + 主詞","Not only + auxiliary + subject","Not only + 助動詞＋主語"],"e":"Not only did he win, but he also broke the record.","et":["他不但贏了，還破了紀錄。","","彼は勝っただけでなく、記録も破った。"]},{"f":"Hardly … when","u":["Hardly + had + 主詞 + 過去分詞","Hardly + had + subject + participle","Hardly + had + 主語＋過去分詞"],"e":"Hardly had I sat down when the phone rang.","et":["我才剛坐下，電話就響了。","","座ったとたんに電話が鳴った。"]}],"q":[{"s":"Never ___ such a beautiful place.","o":["I have seen","have I seen"],"a":1,"w":["Never 放句首，助動詞在前。","Never first: auxiliary before subject.","Never が文頭なので助動詞が先。"]},{"s":"Not only ___ late, but he also forgot the book.","o":["he was","was he"],"a":1,"w":["Not only 放句首，要倒裝。","Not only first: invert.","Not only が文頭なので倒置。"]},{"s":"Hardly ___ the house when it began to rain.","o":["had she left","she had left"],"a":0,"w":["Hardly 放句首，had 在主詞前。","Hardly first: had before subject.","Hardly が文頭なので had が先。"]}]}];LC.en=[{"d":3,"title":["紅色的球","A red ball","赤いボール"],"text":"I have a red ball. It is big. I play with it in the park.","q":[{"q":"What color is the ball?","o":["Blue","Red","Green","Yellow"],"a":1,"w":["紅色。","It is red.","赤です。"]},{"q":"Where does the speaker play?","o":["At school","At home","In the car","In the park"],"a":3,"w":["在公園。","In the park.","公園で。"]}]},{"d":5,"title":["我的早餐","My breakfast","私の朝食"],"text":"I eat breakfast at seven. I have an egg and a glass of milk.","q":[{"q":"What time does the speaker eat breakfast?","o":["Six","Seven","Eight","Nine"],"a":1,"w":["他七點吃早餐。","He eats at seven.","7時に食べます。"]},{"q":"What does the speaker drink?","o":["Tea","Juice","Milk","Water"],"a":2,"w":["他喝牛奶。","He drinks milk.","牛乳を飲みます。"]}]},{"d":5,"title":["我的生日","My birthday","私の誕生日"],"text":"Today is my birthday. I am ten years old. My mother made a chocolate cake.","q":[{"q":"How old is the speaker?","o":["Eight","Nine","Ten","Eleven"],"a":2,"w":["十歲。","Ten.","10歳。"]},{"q":"What kind of cake is it?","o":["Chocolate","Strawberry","Vanilla","Cheese"],"a":0,"w":["巧克力蛋糕。","Chocolate.","チョコレート。"]}]},{"d":7,"title":["我的貓","My cat","私の猫"],"text":"I have a small cat. Her name is Momo. She is white, and she likes to sleep on my bed.","q":[{"q":"What color is the cat?","o":["Black","White","Brown","Gray"],"a":1,"w":["貓是白色的。","The cat is white.","白い猫です。"]},{"q":"Where does the cat like to sleep?","o":["On the sofa","On the floor","On the bed","In a box"],"a":2,"w":["喜歡睡在床上。","On the bed.","ベッドで寝ます。"]}]},{"d":8,"title":["在公車站","At the bus stop","バス停で"],"text":"Excuse me, does this bus go to the hospital? Yes, it does. Take number twelve. It comes every ten minutes.","q":[{"q":"Where does the person want to go?","o":["The school","The airport","The park","The hospital"],"a":3,"w":["去醫院。","The hospital.","病院。"]},{"q":"Which bus should the person take?","o":["Number two","Number twelve","Number ten","Number twenty"],"a":1,"w":["十二號。","Number twelve.","12番。"]}]},{"d":9,"title":["去市場","Going to the market","市場へ行く"],"text":"Today is Saturday. I go to the market with my mother. We buy five apples and two bananas.","q":[{"q":"Who goes to the market with the speaker?","o":["Father","Mother","A friend","Sister"],"a":1,"w":["和媽媽去。","With mother.","母と行きます。"]},{"q":"How many apples do they buy?","o":["Two","Three","Five","Ten"],"a":2,"w":["買五顆蘋果。","Five apples.","りんごは5つ。"]}]},{"d":10,"title":["冰淇淋","Ice cream","アイスクリーム"],"text":"It is very hot today. My sister buys two ice creams. One is for her and one is for me. Mine is orange.","q":[{"q":"Why does the sister buy ice cream?","o":["It is hot","It is cold","It is her birthday","She is hungry for lunch"],"a":0,"w":["天氣很熱。","The weather is hot.","暑いから。"]},{"q":"What flavor is the speaker's ice cream?","o":["Chocolate","Lemon","Orange","Mint"],"a":2,"w":["橘子口味。","Orange.","オレンジ。"]}]},{"d":12,"title":["天氣預報","Weather report","天気予報"],"text":"Tomorrow will be cold and rainy in the morning. In the afternoon, it will stop raining, but it will still be cloudy. Please take an umbrella.","q":[{"q":"What will the weather be like in the afternoon?","o":["Sunny and hot","Rainy","Cloudy but dry","Snowy"],"a":2,"w":["下午不下雨但多雲。","Cloudy, no rain.","午後は曇りで雨はやみます。"]},{"q":"What does the speaker suggest?","o":["Wear a hat","Take an umbrella","Stay home","Buy a coat"],"a":1,"w":["建議帶傘。","Take an umbrella.","傘を持って行く。"]}]},{"d":13,"title":["課表","Class schedule","時間割"],"text":"On Monday I have math and music. On Tuesday I have art and English. I like Tuesday best because I love painting.","q":[{"q":"What classes are on Tuesday?","o":["Math and music","Art and English","Art and math","Music and English"],"a":1,"w":["美術和英文。","Art and English.","美術と英語。"]},{"q":"Why does the speaker like Tuesday?","o":["Likes math","Has no homework","Plays football","Likes painting"],"a":3,"w":["喜歡畫畫。","Loves painting.","絵が好き。"]}]},{"d":14,"title":["新同學","A new classmate","新しいクラスメート"],"text":"We have a new classmate today. His name is Tom, and he comes from Canada. He is twelve years old and he loves soccer.","q":[{"q":"Where is Tom from?","o":["America","Canada","England","Australia"],"a":1,"w":["湯姆來自加拿大。","From Canada.","カナダ出身。"]},{"q":"What does Tom love?","o":["Soccer","Music","Swimming","Drawing"],"a":0,"w":["他喜歡足球。","Soccer.","サッカー好き。"]}]},{"d":15,"title":["遺失的雨傘","The lost umbrella","なくしたかさ"],"text":"Hello, I left my blue umbrella on the train this morning. It has a wooden handle. I was on the eight fifteen train from the city. Please call me if you find it.","q":[{"q":"Where did the caller lose the umbrella?","o":["In a taxi","At a cafe","On a train","In a shop"],"a":2,"w":["在火車上。","On the train.","電車の中。"]},{"q":"What is special about the umbrella?","o":["Wooden handle","It is very small","It is red","It has a long chain"],"a":0,"w":["木製握把。","A wooden handle.","木の持ち手。"]}]},{"d":16,"title":["車站廣播","Station announcement","駅のアナウンス"],"text":"Attention, please. The train to Boston will leave from platform four at ten twenty. It is not leaving from platform two today.","q":[{"q":"Which platform does the train to Boston leave from?","o":["Platform two","Platform three","Platform four","Platform five"],"a":2,"w":["四號月台。","Platform four.","4番線です。"]},{"q":"What time does it leave?","o":["10:02","10:12","10:20","10:40"],"a":2,"w":["十點二十分。","Ten twenty.","10時20分。"]}]},{"d":18,"title":["預約剪髮","Haircut appointment","美容院の予約"],"text":"Hi, I'd like to make an appointment for a haircut on Saturday morning. Ten o'clock is full, but we have nine thirty. That's fine. My name is Anna Lee.","q":[{"q":"When is the appointment?","o":["Saturday at ten","Sunday at nine","Friday at nine thirty","Saturday at nine thirty"],"a":3,"w":["週六九點半。","Saturday, nine thirty.","土曜9時半。"]},{"q":"Why not ten o'clock?","o":["The shop is closed","It is full","It is too late","The caller is busy"],"a":1,"w":["十點客滿。","Ten is full.","10時は満席。"]}]},{"d":19,"title":["週末計畫","Weekend plans","週末の予定"],"text":"This weekend I want to visit my grandparents. They live in a small village near the sea. We will have lunch together, and then we will walk on the beach.","q":[{"q":"Where do the grandparents live?","o":["In a big city","Near the sea","In the mountains","Abroad"],"a":1,"w":["住在海邊小村。","Near the sea.","海の近く。"]},{"q":"What will they do after lunch?","o":["Watch TV","Go shopping","Walk on the beach","Take a nap"],"a":2,"w":["午餐後去海邊散步。","Walk on the beach.","浜辺を散歩。"]}]},{"d":20,"title":["公園野餐","Picnic in the park","公園でピクニック"],"text":"We're going to have a picnic in the park on Sunday if the weather is nice. Tom will bring sandwiches and Mia will bring fruit. Please remember to bring a blanket and some water.","q":[{"q":"When is the picnic?","o":["On Sunday","On Friday","On Saturday","On Monday"],"a":0,"w":["星期天。","On Sunday.","日曜日。"]},{"q":"What should everyone bring?","o":["Sandwiches","Fruit and games","A blanket and water","Umbrellas"],"a":2,"w":["毯子和水。","A blanket and water.","敷物と水。"]}]},{"d":21,"title":["餐廳訂位","Booking a table","レストランの予約"],"text":"Hello, I would like to book a table for four people on Friday at seven in the evening. Our name is Green. One of us can't eat fish, so please tell the chef.","q":[{"q":"How many people will come?","o":["Two","Three","Four","Six"],"a":2,"w":["四個人。","Four people.","4名です。"]},{"q":"What is the special request?","o":["No fish","No meat","A window seat","A birthday cake"],"a":0,"w":["有人不能吃魚。","One can't eat fish.","魚が食べられない人がいる。"]}]},{"d":23,"title":["遺失的錢包","The lost wallet","なくした財布"],"text":"I lost my wallet on the bus yesterday. It is brown and has a photo of my dog inside. I called the bus company this morning, and they said they would check.","q":[{"q":"Where did the speaker lose the wallet?","o":["At school","In a shop","On the bus","In a park"],"a":2,"w":["在公車上弄丟。","On the bus.","バスの中。"]},{"q":"What is inside the wallet?","o":["A key","A photo of a dog","A ticket","A letter"],"a":1,"w":["裡面有狗的照片。","A photo of his dog.","犬の写真。"]}]},{"d":23,"title":["生日派對邀請","Party invitation","パーティーの招待"],"text":"Hi Jenny, it's Carlos. I'm having a small party at my house next Friday at seven in the evening. We'll have pizza and play some board games. Let me know if you can come. You can bring a friend if you like.","q":[{"q":"What will they do at the party?","o":["Watch a film","Eat pizza and play games","Go dancing","Cook dinner together"],"a":1,"w":["吃披薩玩桌遊。","Eat pizza, play games.","ピザとゲーム。"]},{"q":"What can Jenny do?","o":["Bring a cake","Come early to cook","Stay overnight","Bring a friend"],"a":3,"w":["可以帶朋友。","Bring a friend.","友達を連れて来る。"]}]},{"d":25,"title":["在藥局","At the pharmacy","薬局で"],"text":"Good afternoon. Take one tablet for your cough after each meal, three times a day. Don't take more than that. If you still feel sick after five days, please see a doctor. And drink lots of warm water.","q":[{"q":"How often should the tablet be taken?","o":["Once a week","Only at night","After each meal","Every two hours"],"a":2,"w":["每餐後吃。","After each meal.","毎食後。"]},{"q":"When should the patient see a doctor?","o":["After five days of feeling sick","Right now","After one day","After a month"],"a":0,"w":["五天仍不適。","After five days.","5日たっても悪いとき。"]}]},{"d":26,"title":["搬家","Moving house","引っ越し"],"text":"We moved to a new apartment last month. It is smaller than our old house, but it is closer to my office. Now I can walk to work in fifteen minutes instead of driving for an hour.","q":[{"q":"Why does the speaker like the new place?","o":["It is bigger","It is cheaper","It is near the office","It has a garden"],"a":2,"w":["離辦公室近。","It is close to the office.","職場に近い。"]},{"q":"How long is the walk to work?","o":["Five minutes","Fifteen minutes","Thirty minutes","One hour"],"a":1,"w":["走路十五分鐘。","Fifteen minutes.","徒歩15分。"]}]},{"d":28,"title":["電話留言","A phone message","電話のメッセージ"],"text":"Hi Anna, this is Mark. I can't come to the meeting at two o'clock because my car broke down. Could we meet at four instead? Please call me back before noon.","q":[{"q":"Why can't Mark come at two?","o":["He is sick","His car broke down","He is busy at work","He missed the train"],"a":1,"w":["車子壞了。","His car broke down.","車が故障。"]},{"q":"When should Anna call back?","o":["Before noon","At two","At four","Tomorrow"],"a":0,"w":["中午前回電。","Before noon.","正午までに。"]}]},{"d":28,"title":["買火車票","Buying a train ticket","電車の切符"],"text":"Next, please. I'd like a ticket to Greenfield for tomorrow morning. A single or a return? A return, please. That's twenty-four dollars. The train leaves at eight forty from platform three.","q":[{"q":"What kind of ticket does the customer buy?","o":["A single ticket","A weekly pass","A child ticket","A return ticket"],"a":3,"w":["來回票。","A return ticket.","往復切符。"]},{"q":"Where does the train leave from?","o":["Platform two","Platform three","Platform eight","Platform four"],"a":1,"w":["三號月台。","Platform three.","3番線。"]}]},{"d":30,"title":["健身房新會員","Joining the gym","ジムの入会"],"text":"If you join the gym this month, you will get two free classes. The gym is open from six in the morning until ten at night, except on Sundays, when it closes at six in the evening.","q":[{"q":"What do new members get this month?","o":["A free shirt","Two free classes","Half price","A water bottle"],"a":1,"w":["兩堂免費課程。","Two free classes.","無料クラス2回。"]},{"q":"When does the gym close on Sundays?","o":["At ten at night","At six in the evening","At noon","It is closed"],"a":1,"w":["週日晚上六點關。","Six in the evening.","日曜は午後6時。"]}]},{"d":30,"title":["煮義大利麵","Cooking pasta","パスタを作る"],"text":"To cook pasta, first boil a big pot of water. Add a little salt. Put the pasta in and cook it for ten minutes. Meanwhile, warm the tomato sauce in a pan. Drain the pasta and mix it with the sauce.","q":[{"q":"How long should the pasta cook?","o":["Ten minutes","Five minutes","Twenty minutes","One hour"],"a":0,"w":["煮十分鐘。","Ten minutes.","10分。"]},{"q":"What should you do while the pasta cooks?","o":["Wash the pot","Cut onions","Warm the sauce","Bake bread"],"a":2,"w":["加熱醬汁。","Warm the sauce.","ソースを温める。"]}]},{"d":33,"title":["旅行延誤","A delayed trip","旅行の遅れ"],"text":"Our flight to Rome was delayed by three hours because of a storm. While we were waiting at the airport, we had dinner and played cards. We finally arrived at the hotel after midnight.","q":[{"q":"Why was the flight delayed?","o":["Technical problem","A storm","Strike","Too many passengers"],"a":1,"w":["因為暴風雨。","Because of a storm.","嵐のため。"]},{"q":"What did they do while waiting?","o":["Slept","Went shopping","Had dinner and played cards","Read books"],"a":2,"w":["吃晚餐、玩牌。","Had dinner and played cards.","夕食とトランプ。"]}]},{"d":33,"title":["飯店入住","Hotel check-in","ホテルのチェックイン"],"text":"Welcome to the Lakeside Hotel. You are in room four-oh-six on the fourth floor. Breakfast is served from six thirty to ten in the restaurant downstairs. The wifi password is on the card. If you need anything, just dial zero.","q":[{"q":"What time does breakfast end?","o":["Six thirty","Ten o'clock","Nine","Eleven"],"a":1,"w":["十點結束。","At ten.","10時まで。"]},{"q":"What should guests do if they need help?","o":["Go downstairs","Send a message","Ask a taxi driver","Dial zero"],"a":3,"w":["撥零。","Dial zero.","0番に電話。"]}]},{"d":35,"title":["圖書館公告","Library notice","図書館のお知らせ"],"text":"The city library will be closed next Monday for cleaning. Books that are due on that day can be returned on Tuesday without a fine. The reading room on the second floor will stay open.","q":[{"q":"Why will the library close?","o":["A holiday","Repairs","Cleaning","A meeting"],"a":2,"w":["因為打掃。","For cleaning.","清掃のため。"]},{"q":"What stays open?","o":["The reading room","The cafe","The whole library","The children's area"],"a":0,"w":["二樓閱覽室開放。","The reading room.","閲覧室。"]}]},{"d":35,"title":["園藝社","Garden club","ガーデニングクラブ"],"text":"Our garden club meets every second Saturday of the month. This month we're planting tomatoes and beans. Beginners are very welcome, and we have extra gloves to lend. After the work, we share a simple lunch made from vegetables we grew ourselves.","q":[{"q":"How often does the club meet?","o":["Every Saturday","Every day","Once a month","Twice a year"],"a":2,"w":["每月一次。","Once a month.","月に一回。"]},{"q":"What happens after the work?","o":["They share lunch","They sell plants","They go home","They hold a contest"],"a":0,"w":["一起吃午餐。","They share lunch.","昼食を食べる。"]}]},{"d":37,"title":["換工作","Changing jobs","転職"],"text":"After five years at a bank, Laura decided to become a teacher. Her salary will be lower, but she says she wants a job that makes her feel useful. Her friends were surprised, yet they supported her.","q":[{"q":"What was Laura's old job?","o":["Teacher","Bank worker","Nurse","Writer"],"a":1,"w":["她原本在銀行工作。","She worked at a bank.","銀行員。"]},{"q":"Why is she changing?","o":["Higher pay","Moving abroad","To feel useful","Her boss was rude"],"a":2,"w":["想要有意義的工作。","She wants to feel useful.","役に立ちたい。"]}]},{"d":38,"title":["網購配送","Online delivery","ネット通販の配達"],"text":"Hello, this is a message from QuickPost. We tried to deliver your parcel at two o'clock, but nobody was home. We left a card in your mailbox. You can pick the parcel up at our office until Friday, or call us to choose a new delivery time.","q":[{"q":"Why was the parcel not delivered?","o":["The address was wrong","It was too heavy","The shop was closed","Nobody was home"],"a":3,"w":["沒人在家。","Nobody was home.","誰もいなかった。"]},{"q":"Until when can it be picked up?","o":["Tomorrow","Friday","Sunday","Next month"],"a":1,"w":["到星期五。","Until Friday.","金曜まで。"]}]},{"d":40,"title":["咖啡店老闆","The cafe owner","カフェの店主"],"text":"Mr. Lee opened his cafe ten years ago with just three tables. Today it has twenty, and customers often wait outside. He says the secret is not the coffee, but remembering every customer's name.","q":[{"q":"How many tables did the cafe have at first?","o":["Three","Ten","Twenty","Thirty"],"a":0,"w":["一開始三張桌子。","Three.","最初は3卓。"]},{"q":"What does Mr. Lee say is the secret?","o":["Cheap prices","Good coffee","Remembering names","A nice location"],"a":2,"w":["記住客人名字。","Remembering names.","名前を覚えること。"]}]},{"d":40,"title":["學吉他","Learning guitar","ギターを習う"],"text":"I started learning guitar three months ago. At first my fingers hurt a lot, and the chords sounded terrible. Now I practice twenty minutes every evening. Last week I played a whole song for my family, and my little brother even sang along.","q":[{"q":"How long has the speaker played guitar?","o":["Three months","One year","Three weeks","Two days"],"a":0,"w":["三個月。","Three months.","3か月。"]},{"q":"What happened last week?","o":["Bought a new guitar","Joined a band","Played a song for family","Broke a string"],"a":2,"w":["為家人彈了一首歌。","Played for family.","家族に演奏。"]}]},{"d":42,"title":["地鐵罷工","The subway strike","地下鉄のストライキ"],"text":"Subway workers will go on strike on Thursday, so only one train in three will run. The company advises passengers to travel before seven or after nine, and to use buses whenever possible.","q":[{"q":"How many trains will run on Thursday?","o":["All of them","Two in three","One in three","None"],"a":2,"w":["三班只有一班。","One in three.","3本に1本。"]},{"q":"When does the company advise travelling?","o":["Between seven and nine","Before seven or after nine","Only at night","At noon"],"a":1,"w":["七點前或九點後。","Before seven or after nine.","7時前か9時以降。"]}]},{"d":43,"title":["步道封閉","Trail closure","登山道の閉鎖"],"text":"Attention hikers. The north trail to Eagle Peak will be closed from Monday for two weeks because of landslide damage. Walkers can use the lower river path instead, which takes about forty minutes longer. Please check the notice board at the entrance for updates.","q":[{"q":"Why is the north trail closed?","o":["Heavy snow","Landslide damage","A race","A fire"],"a":1,"w":["山崩受損。","Landslide damage.","土砂崩れ。"]},{"q":"What is the alternative route like?","o":["Much shorter","Closed too","Only for cyclists","About forty minutes longer"],"a":3,"w":["多四十分鐘。","Forty minutes longer.","40分長い。"]}]},{"d":44,"title":["科學展覽","The science fair","科学フェア"],"text":"At the science fair, Jenny showed a small robot that waters plants. It checks the soil every hour and only gives water when the soil is dry. The judges liked it because it saves water, but one of them worried it was too expensive.","q":[{"q":"When does the robot give water?","o":["Every hour","When the soil is dry","At night","When asked"],"a":1,"w":["土壤乾時才澆水。","When the soil is dry.","土が乾いたとき。"]},{"q":"What was one judge's concern?","o":["It was noisy","It was too big","It was too expensive","It broke easily"],"a":2,"w":["太貴了。","Too expensive.","値段が高い。"]}]},{"d":45,"title":["資源回收計畫","Recycling program","リサイクル計画"],"text":"The city is starting a new recycling program next month. Every home will get two bins: a blue one for paper and plastic, and a green one for glass and cans. Food scraps will no longer be collected with the regular rubbish. Instead, you can take them to a free compost point near the market.","q":[{"q":"What goes in the green bin?","o":["Paper","Food scraps","Glass and cans","Plastic bags"],"a":2,"w":["玻璃和罐子。","Glass and cans.","ガラスと缶。"]},{"q":"Where can people take food scraps?","o":["A compost point near the market","To the blue bin","To the post office","To the school"],"a":0,"w":["市場附近堆肥點。","A compost point.","堆肥所。"]}]},{"d":47,"title":["退貨","Returning an item","返品"],"text":"I bought this jacket last week, but the zipper is broken. I have the receipt here. I would prefer a new one in the same size, but if you don't have it, I'll accept a refund.","q":[{"q":"What is wrong with the jacket?","o":["Wrong size","Broken zipper","A stain","Wrong color"],"a":1,"w":["拉鍊壞了。","The zipper is broken.","ファスナーが壊れている。"]},{"q":"What would the customer prefer?","o":["A refund","A discount","A new jacket","A coupon"],"a":2,"w":["想換一件新的。","A new one.","新しいもの。"]}]},{"d":48,"title":["牙醫提醒","Dentist reminder","歯医者の連絡"],"text":"Good morning, this is Dr. Harper's dental office calling for Mr. Evans. This is a reminder about your cleaning appointment tomorrow at three fifteen. If you can't come, please call us by noon today, otherwise there will be a small cancellation fee. Please arrive ten minutes early to fill in a form.","q":[{"q":"What is the appointment for?","o":["A tooth removal","A new filling","A photo","A cleaning"],"a":3,"w":["洗牙。","A cleaning.","クリーニング。"]},{"q":"What happens if he cancels after noon today?","o":["Nothing","A small fee","He must pay in full","He is banned"],"a":1,"w":["要付小額取消費。","A small fee.","少額の手数料。"]}]},{"d":49,"title":["颱風過後","After the typhoon","台風のあと"],"text":"The typhoon passed through the island overnight. By morning, many roads were covered with branches, and about ten thousand homes had no electricity. Workers expect to restore power by tomorrow evening.","q":[{"q":"How many homes lost electricity?","o":["About one thousand","About ten thousand","About a hundred thousand","None"],"a":1,"w":["約一萬戶。","About ten thousand.","約1万世帯。"]},{"q":"When will power be restored?","o":["This noon","Tomorrow evening","Next week","In an hour"],"a":1,"w":["預計明晚。","Tomorrow evening.","明日の夕方。"]}]},{"d":50,"title":["社區慶典","Neighborhood festival","町内のお祭り"],"text":"This weekend our neighborhood festival returns to Maple Street. There will be live music from noon, a children's art corner, and more than thirty food stalls. Because parking is limited, organizers ask visitors to walk or take the number nine bus. The festival ends with fireworks at nine o'clock, if the weather allows.","q":[{"q":"How are visitors asked to travel?","o":["Walk or take bus nine","Drive","Ride bicycles only","Take a taxi"],"a":0,"w":["走路或搭九號公車。","Walk or take bus nine.","徒歩かバス。"]},{"q":"What happens at nine o'clock?","o":["Live music","Art class","Fireworks","Food sale"],"a":2,"w":["放煙火。","Fireworks.","花火。"]}]},{"d":51,"title":["實習面試","An internship interview","インターンの面接"],"text":"The interviewer asked me why I wanted to work for a small company rather than a famous one. I explained that I would have more responsibility there. She nodded, but she said the pay would be modest, and asked if that was acceptable.","q":[{"q":"What did the speaker say about small companies?","o":["They pay more","More responsibility","Shorter hours","Better location"],"a":1,"w":["責任較多。","More responsibility.","責任が大きい。"]},{"q":"What did the interviewer warn about?","o":["Long hours","Modest pay","A long commute","Strict rules"],"a":1,"w":["薪水普通。","Modest pay.","給料は控えめ。"]}]},{"d":53,"title":["就業博覽會","Job fair","就職フェア"],"text":"Thank you all for coming to the spring job fair. More than fifty companies are here today, from small cafes to large engineering firms. Please wear your name tag at all times. A free workshop on writing a good resume starts at eleven in room B, and it's a good idea to bring several copies of your own resume to hand out.","q":[{"q":"What starts at eleven?","o":["A job interview","A resume workshop","Lunch","A concert"],"a":1,"w":["履歷表工作坊。","A resume workshop.","履歴書講座。"]},{"q":"What are visitors advised to bring?","o":["Their own lunch","A laptop","A reference book","Copies of their resume"],"a":3,"w":["多份履歷。","Copies of their resume.","履歴書のコピー。"]}]},{"d":54,"title":["城市自行車","City bikes","シティバイク"],"text":"The city launched a bike-sharing program last spring. Riders unlock a bike with a phone and pay by the minute. So far, about forty percent of trips have been under ten minutes, and officials say that suggests people use bikes mostly for short errands rather than leisure.","q":[{"q":"How do riders pay?","o":["By the day","By the minute","A yearly fee","Cash at stations"],"a":1,"w":["按分鐘付費。","By the minute.","分単位。"]},{"q":"What do officials conclude?","o":["Bikes are for short errands","Bikes are too expensive","People prefer cars","Trips are too long"],"a":0,"w":["多用於短程跑腿。","Mostly short errands.","短い用事に使う。"]}]},{"d":55,"title":["節約用水","Saving water","節水"],"text":"Water is something we often take for granted. A ten-minute shower can use as much as a hundred liters, and a dripping tap wastes thousands of liters a year. Simple habits help: turn off the tap while brushing your teeth, fix leaks quickly, and run the washing machine only when it's full.","q":[{"q":"How much water can a ten-minute shower use?","o":["Ten liters","A thousand liters","About a hundred liters","Two liters"],"a":2,"w":["約一百公升。","About a hundred liters.","約100リットル。"]},{"q":"Which habit is suggested?","o":["Run the washing machine only when full","Take longer showers","Water plants at noon","Leave taps running"],"a":0,"w":["洗衣機裝滿才洗。","Only when full.","満杯のときだけ。"]}]},{"d":56,"title":["延期的音樂會","The postponed concert","延期されたコンサート"],"text":"The concert originally planned for June has been postponed until September because the singer injured her voice. Tickets remain valid, but anyone who cannot attend on the new date can request a refund within thirty days.","q":[{"q":"Why was the concert postponed?","o":["Bad weather","Low ticket sales","The singer's voice injury","Venue problem"],"a":2,"w":["歌手聲帶受傷。","The singer injured her voice.","歌手が喉を痛めた。"]},{"q":"How long do people have to ask for a refund?","o":["Seven days","Fourteen days","Thirty days","Sixty days"],"a":2,"w":["三十天內。","Thirty days.","30日以内。"]}]},{"d":58,"title":["在地農夫","A local farmer","地元の農家"],"text":"Carlos grows tomatoes on a hillside farm. This summer was unusually dry, so his harvest was a third smaller than last year. Instead of raising prices, he decided to sell smaller boxes, hoping customers wouldn't notice the difference too much.","q":[{"q":"How much smaller was the harvest?","o":["Half","A third","A quarter","Double"],"a":1,"w":["少了三分之一。","A third smaller.","3分の1減。"]},{"q":"What did Carlos do instead of raising prices?","o":["Sold smaller boxes","Closed the farm","Imported tomatoes","Gave discounts"],"a":0,"w":["賣較小的盒子。","Smaller boxes.","箱を小さくした。"]}]},{"d":58,"title":["機場安檢","Airport security","空港の保安検査"],"text":"Passengers on flight two-one-four to Boston, please have your boarding pass and passport ready. Remove laptops and liquids from your bags and place them in the gray trays. Liquids must be in containers of one hundred milliliters or less. Please also take off your belts and jackets, and walk through the scanner one at a time.","q":[{"q":"What should be placed in the gray trays?","o":["Shoes only","Passports","Large suitcases","Laptops and liquids"],"a":3,"w":["筆電和液體。","Laptops and liquids.","パソコンと液体。"]},{"q":"How big can liquid containers be?","o":["One liter","One hundred milliliters or less","Any size","Fifty liters"],"a":1,"w":["100毫升以下。","100 ml or less.","100ml以下。"]}]},{"d":60,"title":["麵包店的早晨","Morning at a bakery","パン屋の朝"],"text":"I get up at four every morning to work at my family's bakery. By five, the first loaves are in the oven and the whole street smells of warm bread. We open at six, and the first customers are usually workers on their way to the factory. My favorite part is watching the sunrise through the window while the bread is baking.","q":[{"q":"When do they open the shop?","o":["At six","At four","At five","At eight"],"a":0,"w":["六點開店。","At six.","6時。"]},{"q":"What does the speaker like most?","o":["Counting money","Selling cakes","Watching the sunrise","Talking to workers"],"a":2,"w":["看日出。","Watching the sunrise.","日の出を見ること。"]}]},{"d":61,"title":["語言交換","Language exchange","言語交換"],"text":"Every Wednesday, a group meets at a bookstore to practice languages. They spend the first half hour speaking English, then switch to Spanish. A newcomer said she was nervous at first, but the members were so patient that she relaxed quickly.","q":[{"q":"When does the group meet?","o":["Mondays","Wednesdays","Fridays","Sundays"],"a":1,"w":["每週三。","Every Wednesday.","毎週水曜。"]},{"q":"How did the newcomer feel at first?","o":["Bored","Angry","Nervous","Confident"],"a":2,"w":["一開始緊張。","Nervous.","緊張した。"]}]},{"d":63,"title":["房租上漲","Rising rent","家賃の上昇"],"text":"Rents in the downtown area have risen by almost twenty percent in two years, while salaries have grown by only five. As a result, many young workers are moving to the suburbs, even though commuting takes them nearly two hours each day.","q":[{"q":"By how much have salaries grown?","o":["Five percent","Ten percent","Twenty percent","Not at all"],"a":0,"w":["薪資只漲5%。","Five percent.","5%。"]},{"q":"Why do workers move to the suburbs?","o":["Better schools","Rents downtown are too high","Quiet","New jobs there"],"a":1,"w":["市區房租太高。","Rents are too high.","家賃が高すぎる。"]}]},{"d":63,"title":["動物收容所志工","Shelter volunteer","保護施設のボランティア"],"text":"Last summer I started volunteering at an animal shelter on weekends. I walk the dogs, clean the cages, and sometimes help families choose a pet. It's tiring, but it's rewarding. Last month a shy old dog that nobody wanted was finally adopted by a retired couple, and I felt incredibly proud.","q":[{"q":"What does the speaker do at the shelter?","o":["Treats sick animals","Walks dogs and cleans cages","Sells food","Drives the animals home"],"a":1,"w":["遛狗清籠子。","Walks dogs, cleans cages.","犬の散歩と掃除。"]},{"q":"Who adopted the shy dog?","o":["A young student","A farmer","A teacher","A retired couple"],"a":3,"w":["一對退休夫妻。","A retired couple.","退職した夫婦。"]}]},{"d":65,"title":["博物館導覽","Museum tour","博物館ツアー"],"text":"Welcome to the museum. Please note that the east wing is under renovation, so the paintings usually displayed there have been moved to the main hall. Photography is permitted, though flash is prohibited. Our guided tour begins in ten minutes at the front desk.","q":[{"q":"Where are the paintings now?","o":["East wing","Main hall","Basement","Front desk"],"a":1,"w":["移到主廳。","The main hall.","メインホール。"]},{"q":"What is not allowed?","o":["Photography","Talking","Using flash","Bringing bags"],"a":2,"w":["不能用閃光燈。","Flash.","フラッシュ。"]}]},{"d":65,"title":["攝影興趣","A photography hobby","写真の趣味"],"text":"My interest in photography began when my grandfather gave me his old film camera. Film is expensive, so I had to think carefully before pressing the button. That habit changed how I see things. Even now that I use a digital camera, I try to take fewer pictures and wait for the right light, usually early in the morning.","q":[{"q":"What did the speaker's grandfather give?","o":["A digital camera","A book","An old film camera","A tripod"],"a":2,"w":["舊底片相機。","An old film camera.","古いフィルムカメラ。"]},{"q":"What habit does the speaker still keep?","o":["Taking fewer pictures","Using flash","Editing every photo","Shooting at night"],"a":0,"w":["少拍幾張。","Taking fewer pictures.","撮る枚数を減らす。"]}]},{"d":68,"title":["遠距工作","Working remotely","リモートワーク"],"text":"Since her company allowed remote work, Priya has saved nearly three hours a day. However, she admits she misses casual conversations with colleagues, and she sometimes finds it hard to stop working in the evening because her laptop is always within reach.","q":[{"q":"What does Priya miss?","o":["Her commute","Casual chats with colleagues","Her old salary","Her office chair"],"a":1,"w":["想念和同事閒聊。","Casual conversations.","同僚との雑談。"]},{"q":"Why does she work late?","o":["Her boss demands it","Laptop is always nearby","Deadlines","She loves her work"],"a":1,"w":["電腦就在手邊。","The laptop is within reach.","パソコンが手元にある。"]}]},{"d":68,"title":["出國留學","Studying abroad","海外留学"],"text":"Studying abroad was the hardest and best decision I've ever made. In the first month I was so homesick that I almost went back. Everything, from ordering coffee to understanding lectures, felt like a puzzle. Gradually, I made friends, and by the end of the year I was dreaming in the local language. I would recommend the experience to anyone with a little courage.","q":[{"q":"How did the speaker feel in the first month?","o":["Bored","Very confident","Angry","Homesick"],"a":3,"w":["很想家。","Homesick.","ホームシック。"]},{"q":"What happened by the end of the year?","o":["Went home","Dreamed in the local language","Changed schools","Lost all friends"],"a":1,"w":["夢裡說當地語言。","Dreaming in the language.","現地の言葉で夢を見た。"]}]},{"d":70,"title":["退休演說","A retirement speech","退職のスピーチ"],"text":"After thirty-two years as a firefighter, Captain Reyes announced his retirement. He said that the hardest part was not the danger but the waiting between emergencies. What he will miss most, he added, is the trust between colleagues who depend on each other for their lives.","q":[{"q":"How long was he a firefighter?","o":["Twenty-three years","Thirty years","Thirty-two years","Forty years"],"a":2,"w":["三十二年。","Thirty-two years.","32年。"]},{"q":"What was the hardest part of the job?","o":["The danger","The waiting","The pay","The long hours"],"a":1,"w":["最難的是等待。","The waiting.","待つこと。"]}]},{"d":70,"title":["噪音投訴","Noise complaint","騒音の苦情"],"text":"Hello, I live in apartment five, right below yours. I know you've just moved in, so I wanted to say welcome first. The thing is, the sound of your furniture being dragged late at night is keeping my baby awake. Could you perhaps keep it quieter after ten? I'd really appreciate it, and I'm happy to help you carry things in the daytime.","q":[{"q":"Why is the speaker calling?","o":["To ask for less noise at night","To borrow furniture","To invite a neighbor","To sell an apartment"],"a":0,"w":["請求晚上小聲。","Ask for less noise.","夜静かにしてほしい。"]},{"q":"What does the speaker offer?","o":["A free dinner","A new baby bed","Help carrying things in the daytime","To move out"],"a":2,"w":["白天幫忙搬。","Help in the daytime.","昼に手伝う。"]}]},{"d":72,"title":["電動車補助","Electric car subsidies","電気自動車の補助金"],"text":"The government plans to reduce subsidies for electric cars next year. Supporters of the cut argue that the market is mature enough to stand on its own, whereas critics warn that sales may fall sharply, particularly among lower-income families who rely on the discount.","q":[{"q":"What will happen to the subsidies?","o":["They will increase","They will be reduced","They will end tomorrow","No change"],"a":1,"w":["補助將減少。","They will be reduced.","減らされる。"]},{"q":"Who might be hurt most, according to critics?","o":["Car makers","Lower-income families","Wealthy buyers","Dealers"],"a":1,"w":["低收入家庭。","Lower-income families.","低所得世帯。"]}]},{"d":73,"title":["馬拉松訓練","Marathon training","マラソンの練習"],"text":"I decided to run my first marathon last year. My coach said that the biggest mistake beginners make is increasing the distance too quickly. So I followed a sixteen-week plan, with one long run each weekend and two rest days a week. On race day, I finished in just under five hours, and I cried at the finish line, mostly from happiness.","q":[{"q":"What mistake do beginners often make?","o":["Running too slowly","Increasing distance too fast","Eating too much","Sleeping too long"],"a":1,"w":["距離增加太快。","Increasing distance too fast.","急に距離を増やす。"]},{"q":"How long was the training plan?","o":["Six weeks","Sixty days","One year","Sixteen weeks"],"a":3,"w":["十六週。","Sixteen weeks.","16週間。"]}]},{"d":75,"title":["考古發現","An archaeological find","考古学的発見"],"text":"Archaeologists working near the river have uncovered a collection of clay tablets that appear to be around three thousand years old. Although the writing has not been fully translated, preliminary findings suggest that the tablets record grain deliveries rather than religious texts, as many had initially hoped.","q":[{"q":"What do the tablets seem to record?","o":["Religious stories","Grain deliveries","Wars","Poems"],"a":1,"w":["穀物運送紀錄。","Grain deliveries.","穀物の配送。"]},{"q":"How old are the tablets?","o":["About 300 years","About 1,000 years","About 3,000 years","About 30,000 years"],"a":2,"w":["約三千年。","About 3,000 years.","約3000年。"]}]},{"d":75,"title":["食物浪費","Food waste","食品ロス"],"text":"Experts say that about a third of all food produced in the world is never eaten. At home, much of the waste comes from buying too much and forgetting what's in the fridge. Planning meals for the week, storing vegetables properly, and using leftovers in soups can cut your waste and save money. Some supermarkets now also sell slightly bruised fruit at a discount rather than throwing it away.","q":[{"q":"How much food is never eaten?","o":["About half","About a tenth","About a third","Almost none"],"a":2,"w":["約三分之一。","About a third.","約3分の1。"]},{"q":"What do some supermarkets do?","o":["Sell bruised fruit cheaply","Throw fruit away","Give food to schools","Stop selling vegetables"],"a":0,"w":["折扣賣瑕疵水果。","Sell bruised fruit at a discount.","傷んだ果物を安く売る。"]}]},{"d":77,"title":["睡眠研究","A sleep study","睡眠の研究"],"text":"A recent study followed eight hundred students for a year. Those who slept less than six hours a night scored, on average, ten percent lower on exams. Interestingly, sleeping late on weekends did not make up for the loss, which surprised the researchers, who had expected otherwise.","q":[{"q":"How much lower did short sleepers score?","o":["Two percent","Five percent","Ten percent","Twenty percent"],"a":2,"w":["低10%。","Ten percent lower.","10%低い。"]},{"q":"What surprised the researchers?","o":["Weekend sleep didn't help","Students slept too much","Scores were equal","Teachers slept less"],"a":0,"w":["週末補眠沒用。","Weekend sleep did not compensate.","週末の寝だめは効果なし。"]}]},{"d":78,"title":["橋梁工程","Bridge construction","橋の工事"],"text":"Residents are advised that construction of the new bridge over the Merrow River will begin on the fifth of March. For the first six months, the old bridge will remain open to pedestrians and cyclists, but cars will be diverted through the northern route. The council expects the project to take about two years, and says the delays are likely to be longest during the morning rush hour.","q":[{"q":"Who can use the old bridge for the first six months?","o":["Only cars","Nobody","Trucks only","Pedestrians and cyclists"],"a":3,"w":["行人和單車。","Pedestrians and cyclists.","歩行者と自転車。"]},{"q":"How long will the project take?","o":["Six months","About two years","One month","Ten years"],"a":1,"w":["約兩年。","About two years.","約2年。"]}]},{"d":79,"title":["城市規劃會議","A planning meeting","都市計画会議"],"text":"At last night's council meeting, residents objected to a proposal to turn the old factory into apartments. While they accepted that housing was needed, they feared that traffic would worsen. The mayor promised that a traffic study would be completed before any final decision was made.","q":[{"q":"What did residents fear?","o":["Higher taxes","Worse traffic","Noise from the factory","Crime"],"a":1,"w":["擔心交通更糟。","Worse traffic.","渋滞の悪化。"]},{"q":"What did the mayor promise?","o":["Cancel the plan","A traffic study first","Build a park","More parking"],"a":1,"w":["先做交通研究。","A traffic study before a decision.","交通調査を先に実施。"]}]},{"d":80,"title":["珊瑚礁","Coral reefs","サンゴ礁"],"text":"Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. They are extremely sensitive to temperature; when the water becomes too warm, corals expel the tiny algae that give them color and food, a process called bleaching. Scientists are now experimenting with breeding heat-resistant corals, but they stress that cutting carbon emissions remains essential.","q":[{"q":"What is bleaching?","o":["Corals losing their algae","Corals growing fast","Water turning cold","Fish eating coral"],"a":0,"w":["珊瑚失去藻類。","Corals expelling algae.","藻を失うこと。"]},{"q":"What do scientists stress?","o":["Building more boats","Stopping all fishing","Cutting carbon emissions","Moving reefs"],"a":2,"w":["減少碳排放。","Cutting emissions.","排出削減。"]}]},{"d":82,"title":["小說家訪談","Interview with a novelist","小説家へのインタビュー"],"text":"Asked about her writing routine, the novelist said she begins at five every morning, long before her family wakes. She rarely revises as she goes; instead, she finishes an entire draft before returning to the start, a method she says prevents her from becoming discouraged by early imperfections.","q":[{"q":"When does she start writing?","o":["At five in the morning","At noon","At midnight","After dinner"],"a":0,"w":["每天早上五點。","At five.","朝5時。"]},{"q":"Why does she finish a full draft first?","o":["To meet deadlines","To avoid discouragement","Her editor insists","To save paper"],"a":1,"w":["避免因早期瑕疵氣餒。","To avoid discouragement.","落胆を避けるため。"]}]},{"d":83,"title":["產品發表會議","Product launch meeting","新商品の会議"],"text":"Thanks for joining the call, everyone. As you know, we're launching the new fitness app in October. Marketing has finished the video, but the engineering team found a problem with the sign-up page on older phones. We agreed to fix that first, then run a test with five hundred volunteers in September. If the test goes well, we'll keep the launch date. If not, we may have to delay by two weeks.","q":[{"q":"What problem did the engineers find?","o":["A broken video","Sign-up page failing on older phones","A missing logo","A price mistake"],"a":1,"w":["舊手機註冊頁有問題。","Sign-up fails on old phones.","古いスマホで登録ページ不具合。"]},{"q":"When will the test with volunteers happen?","o":["In October","Next week","In December","In September"],"a":3,"w":["九月。","In September.","9月。"]}]},{"d":84,"title":["央行決策","Central bank decision","中央銀行の決定"],"text":"The central bank held interest rates steady on Tuesday, citing uncertainty over global trade. Its governor acknowledged that inflation had eased, yet cautioned that the improvement could prove temporary if energy prices rebound. Markets, which had anticipated a cut, reacted with mild disappointment.","q":[{"q":"What did the central bank do?","o":["Raised rates","Cut rates","Kept rates unchanged","Closed markets"],"a":2,"w":["利率維持不變。","Held rates steady.","据え置いた。"]},{"q":"How did markets react?","o":["Celebrated","Mild disappointment","Panic","Ignored it"],"a":1,"w":["略感失望。","Mild disappointment.","やや失望。"]}]},{"d":85,"title":["語言消失","Vanishing languages","消えゆく言語"],"text":"Linguists estimate that one language disappears every few weeks, usually when the youngest generation stops speaking it at home. Paradoxically, technology may offer a remedy: speakers are recording dictionaries and stories online, preserving what might otherwise vanish within a single lifetime.","q":[{"q":"When do languages typically die out?","o":["When governments ban them","When young people stop speaking them at home","When books are lost","When towns grow"],"a":1,"w":["年輕世代在家不說時。","When the young stop speaking at home.","若者が家で話さなくなる。"]},{"q":"How might technology help?","o":["Translating automatically","Recording dictionaries and stories","Replacing teachers","Banning English"],"a":1,"w":["錄製字典與故事。","Recording dictionaries and stories.","辞書や物語を記録。"]}]},{"d":85,"title":["都市養蜂","Urban beekeeping","都会の養蜂"],"text":"Beekeeping in cities has become surprisingly popular. Rooftop hives are common in many large cities, and honey from city bees is often more varied in flavor because the insects feed on gardens, parks, and street trees. However, ecologists warn that too many hives can leave wild pollinators short of food. They suggest planting more flowers rather than simply adding more hives.","q":[{"q":"Why can city honey taste more varied?","o":["It is mixed with sugar","It is stored longer","Bees feed on many kinds of plants","It is made in factories"],"a":2,"w":["蜜蜂採多種植物。","Bees feed on varied plants.","色々な植物から。"]},{"q":"What do ecologists recommend?","o":["Planting more flowers","Adding more hives","Banning honey","Using insecticides"],"a":0,"w":["多種花。","Plant more flowers.","花を増やす。"]}]},{"d":88,"title":["報稅講座","Tax seminar","確定申告の講座"],"text":"Good evening and welcome to tonight's seminar on filing your annual tax return. The deadline is the thirty-first of May, and the most common mistake is leaving it until the last week, when the online system is often slow. Gather your income statements, receipts for deductible expenses, and last year's return before you begin. If your situation is simple, you can usually finish in under an hour. For anything more complicated, such as rental income, I strongly suggest consulting an accountant.","q":[{"q":"What is the most common mistake?","o":["Filing too early","Using paper forms","Forgetting a pen","Waiting until the last week"],"a":3,"w":["拖到最後一週。","Leaving it to the last week.","最後の週まで待つ。"]},{"q":"Who should be consulted for rental income?","o":["A lawyer","An accountant","A neighbor","A bank clerk"],"a":1,"w":["會計師。","An accountant.","会計士。"]}]},{"d":90,"title":["記憶與學習","Memory and learning","記憶と学習"],"text":"Research on memory suggests that cramming the night before an exam is one of the least effective ways to learn. In contrast, spreading study sessions over several days, and testing yourself rather than simply rereading, makes information last far longer. Sleep also plays a crucial role: during deep sleep the brain appears to replay and consolidate what we studied. Ironically, students who sacrifice sleep to study more often perform worse than those who rest.","q":[{"q":"What is described as one of the least effective methods?","o":["Cramming the night before","Self-testing","Spreading study out","Getting enough sleep"],"a":0,"w":["考前一晚猛背。","Cramming.","一夜漬け。"]},{"q":"What is the role of deep sleep?","o":["It erases memories","It makes you hungry","The brain consolidates learning","It has no effect"],"a":2,"w":["大腦鞏固所學。","Brain consolidates learning.","脳が整理して定着。"]}]}];SCN.en=[{"d":3,"t":["在超市結帳","Paying at the supermarket","スーパーで会計"],"lines":[{"sp":"A","x":"Hello. Did you find everything?","zh":"哈囉，您都找到要買的東西了嗎？","ja":"こんにちは。お探しのものは全部ありましたか？"},{"sp":"B","x":"Yes, thank you.","zh":"有，謝謝。","ja":"はい、ありがとうございます。"},{"sp":"A","x":"That is twelve dollars.","zh":"一共十二元。","ja":"12ドルです。"},{"sp":"B","x":"Can I pay by card?","zh":"我可以刷卡嗎？","ja":"カードで払えますか？"},{"sp":"A","x":"Yes, of course. Do you need a bag?","zh":"當然可以。您需要袋子嗎？","ja":"はい、もちろん。袋は必要ですか？"},{"sp":"B","x":"No, I have my own bag.","zh":"不用，我有自己的袋子。","ja":"いいえ、自分のバッグがあります。"},{"sp":"A","x":"Great. Here is your receipt.","zh":"太好了。這是您的收據。","ja":"いいですね。レシートをどうぞ。"}],"k":[{"p":"Can I pay by card?","zh":"我可以刷卡嗎？","ja":"カードで払えますか？","en":"Ask if a card is accepted."},{"p":"Do you need a bag?","zh":"您需要袋子嗎？","ja":"袋は必要ですか？","en":"A cashier asks this at checkout."},{"p":"Here is your receipt.","zh":"這是您的收據。","ja":"レシートをどうぞ。","en":"Said when handing over a receipt."}],"q":[{"q":"How much does the man pay?","o":["Ten dollars","Twelve dollars","Twenty dollars"],"a":1,"w":["他要付十二元。","He pays twelve dollars.","12ドル払います。"]},{"q":"How does the man pay?","o":["By card","With cash","With a phone"],"a":0,"w":["他問能不能刷卡。","He asks to pay by card.","カードで払うか聞いています。"]},{"q":"You do not need a bag. What do you say?","o":["I have my own bag.","Where is the bag?","I lost my bag."],"a":0,"w":["可說 I have my own bag。","Say 'I have my own bag.'","I have my own bag. と言います。"]}]},{"d":4,"t":["在公車站問路線","Asking about the bus","バス停で路線を聞く"],"lines":[{"sp":"A","x":"Excuse me. Does this bus go to the museum?","zh":"不好意思，這班公車會到博物館嗎？","ja":"すみません。このバスは美術館に行きますか？"},{"sp":"B","x":"No, you need the number twelve.","zh":"不會，你要搭十二號。","ja":"いいえ、12番に乗る必要があります。"},{"sp":"A","x":"Where can I catch it?","zh":"我可以在哪裡搭？","ja":"どこで乗れますか？"},{"sp":"B","x":"Across the street.","zh":"在對面。","ja":"通りの向かい側です。"},{"sp":"A","x":"How long does it take?","zh":"要多久？","ja":"どのくらいかかりますか？"},{"sp":"B","x":"About fifteen minutes.","zh":"大約十五分鐘。","ja":"15分くらいです。"},{"sp":"A","x":"Thank you so much.","zh":"非常謝謝你。","ja":"本当にありがとうございます。"}],"k":[{"p":"Does this bus go to ...?","zh":"這班公車會到……嗎？","ja":"このバスは…に行きますか？","en":"Check the bus destination."},{"p":"Where can I catch it?","zh":"我可以在哪裡搭？","ja":"どこで乗れますか？","en":"Ask where to board."},{"p":"How long does it take?","zh":"要多久？","ja":"どのくらいかかりますか？","en":"Ask about travel time."}],"q":[{"q":"Which bus goes to the museum?","o":["Number two","Number twelve","Number twenty"],"a":1,"w":["要搭十二號。","Number twelve goes there.","12番です。"]},{"q":"Where is the right bus stop?","o":["Across the street","Behind the museum","Next to the bank"],"a":0,"w":["在對面。","It is across the street.","向かい側です。"]},{"q":"You want to know the travel time. What do you ask?","o":["How long does it take?","How old is it?","How far is your home?"],"a":0,"w":["問時間用 How long does it take?","Use 'How long does it take?'","所要時間は How long does it take? です。"]}]},{"d":5,"t":["自我介紹","Introducing yourself","自己紹介"],"lines":[{"sp":"A","x":"Hi! My name is Tom.","zh":"嗨！我叫湯姆。","ja":"こんにちは！トムです。"},{"sp":"B","x":"Hello, Tom. I am Anna.","zh":"哈囉，湯姆。我是安娜。","ja":"こんにちは、トム。私はアンナです。"},{"sp":"A","x":"Nice to meet you.","zh":"很高興認識你。","ja":"はじめまして。"},{"sp":"B","x":"Nice to meet you, too. Where are you from?","zh":"我也很高興認識你。你來自哪裡？","ja":"こちらこそ。出身はどこですか？"},{"sp":"A","x":"I am from Canada. And you?","zh":"我來自加拿大。你呢？","ja":"カナダ出身です。あなたは？"},{"sp":"B","x":"I am from Spain.","zh":"我來自西班牙。","ja":"スペイン出身です。"}],"k":[{"p":"Nice to meet you.","zh":"很高興認識你。","ja":"はじめまして。","en":"Say it when you meet someone new."},{"p":"Where are you from?","zh":"你來自哪裡？","ja":"どこの出身ですか？","en":"Ask about someone's country or city."},{"p":"My name is ...","zh":"我的名字是……","ja":"私の名前は…です。","en":"Tell people your name."}],"q":[{"q":"Where is Anna from?","o":["Canada","Spain","Italy"],"a":1,"w":["安娜說她來自西班牙。","Anna says she is from Spain.","アンナはスペイン出身と言っています。"]},{"q":"You meet a new classmate. What do you say?","o":["Goodbye.","I am hungry.","Nice to meet you."],"a":2,"w":["第一次見面要說 Nice to meet you。","Use 'Nice to meet you' on a first meeting.","初対面では Nice to meet you と言います。"]},{"q":"You want to know someone's country. What do you ask?","o":["Where are you from?","What time is it?","How much is it?"],"a":0,"w":["問出身地用 Where are you from?","Use 'Where are you from?' to ask about origin.","出身を聞くときは Where are you from? です。"]}]},{"d":6,"t":["在郵局寄包裹","Sending a parcel","郵便局で荷物を送る"],"lines":[{"sp":"A","x":"Hi. I would like to send this parcel to Japan.","zh":"嗨，我想把這個包裹寄到日本。","ja":"こんにちは。この荷物を日本に送りたいです。"},{"sp":"B","x":"Sure. Let me weigh it.","zh":"好的，我來秤一下重量。","ja":"はい。重さを量りますね。"},{"sp":"A","x":"How much is it?","zh":"要多少錢？","ja":"いくらですか？"},{"sp":"B","x":"By air it is thirty dollars. By sea it is fifteen.","zh":"空運三十元，海運十五元。","ja":"航空便は30ドル、船便は15ドルです。"},{"sp":"A","x":"How long does the cheaper one take?","zh":"便宜那個要多久？","ja":"安いほうはどのくらいかかりますか？"},{"sp":"B","x":"About a month.","zh":"大約一個月。","ja":"1か月くらいです。"},{"sp":"A","x":"Then I will send it by air, please.","zh":"那我寄空運好了。","ja":"では、航空便でお願いします。"}],"k":[{"p":"I would like to send ...","zh":"我想寄……","ja":"…を送りたいです。","en":"A polite way to state what you want."},{"p":"By air or by sea?","zh":"空運還是海運？","ja":"航空便ですか、船便ですか？","en":"Choose how a parcel travels."},{"p":"How long does it take?","zh":"要多久？","ja":"どのくらいかかりますか？","en":"Ask about delivery time."}],"q":[{"q":"What does the woman want to send?","o":["A letter","A parcel","A card"],"a":1,"w":["她要寄包裹。","She wants to send a parcel.","荷物を送りたいのです。"]},{"q":"How much is sending by sea?","o":["Fifteen dollars","Thirty dollars","Fifty dollars"],"a":0,"w":["海運十五元。","Sea mail is fifteen dollars.","船便は15ドルです。"]},{"q":"Which does she choose?","o":["By sea","By air","She does not send it"],"a":1,"w":["她選空運。","She chooses air mail.","航空便を選びます。"]}]},{"d":7,"t":["在咖啡店點餐","Ordering at a cafe","カフェで注文"],"lines":[{"sp":"A","x":"Hello. Can I help you?","zh":"你好，需要點什麼嗎？","ja":"いらっしゃいませ。ご注文は？"},{"sp":"B","x":"Yes, I would like a coffee, please.","zh":"好的，我想要一杯咖啡。","ja":"はい、コーヒーを一つお願いします。"},{"sp":"A","x":"Hot or cold?","zh":"要熱的還是冰的？","ja":"ホットですか、アイスですか？"},{"sp":"B","x":"Hot, please. How much is it?","zh":"熱的。多少錢？","ja":"ホットでお願いします。いくらですか？"},{"sp":"A","x":"It is three dollars.","zh":"三塊美金。","ja":"3ドルです。"},{"sp":"B","x":"Here you are. Thank you!","zh":"給你。謝謝！","ja":"どうぞ。ありがとう！"}],"k":[{"p":"I would like ..., please.","zh":"我想要……，麻煩你。","ja":"…をお願いします。","en":"A polite way to order."},{"p":"How much is it?","zh":"這個多少錢？","ja":"いくらですか？","en":"Ask the price."},{"p":"Here you are.","zh":"給你。","ja":"どうぞ。","en":"Say it when you hand something over."}],"q":[{"q":"What does the customer order?","o":["A cold tea","A hot coffee","A hot tea"],"a":1,"w":["她點熱咖啡。","She orders a hot coffee.","ホットコーヒーを注文しています。"]},{"q":"How much is the drink?","o":["Two dollars","Three dollars","Five dollars"],"a":1,"w":["店員說三塊。","The clerk says three dollars.","店員は3ドルと言っています。"]},{"q":"You want to ask the price. What do you say?","o":["How much is it?","How are you?","Where is it?"],"a":0,"w":["問價錢用 How much is it?","Use 'How much is it?' for price.","値段は How much is it? です。"]}]},{"d":8,"t":["在餐廳訂位","Booking a table by phone","レストランの予約"],"lines":[{"sp":"A","x":"Good evening, Maple Garden. How can I help you?","zh":"晚安，這裡是楓園餐廳，有什麼能為您服務的嗎？","ja":"こんばんは、メープルガーデンです。ご用件は何でしょうか？"},{"sp":"B","x":"I would like to book a table for four on Saturday.","zh":"我想訂星期六四個人的位子。","ja":"土曜日に4名で予約したいのですが。"},{"sp":"A","x":"What time would you like?","zh":"您想訂幾點？","ja":"何時がよろしいですか？"},{"sp":"B","x":"Seven o'clock, if possible.","zh":"可以的話，七點。","ja":"できれば7時で。"},{"sp":"A","x":"I am sorry, we are full at seven. Would half past seven work?","zh":"抱歉，七點客滿了。七點半可以嗎？","ja":"申し訳ありません、7時は満席です。7時半はいかがですか？"},{"sp":"B","x":"That works for us.","zh":"這樣可以。","ja":"それで大丈夫です。"},{"sp":"A","x":"Could I have your name, please?","zh":"請問您的大名？","ja":"お名前をお願いします。"}],"k":[{"p":"I would like to book a table for ...","zh":"我想訂……人的位子。","ja":"…名で予約したいのですが。","en":"Start a reservation."},{"p":"Would ... work?","zh":"……可以嗎？","ja":"…はいかがですか？","en":"Offer a different option."},{"p":"That works for us.","zh":"這樣我們可以。","ja":"それで大丈夫です。","en":"Accept a suggestion."}],"q":[{"q":"How many people is the table for?","o":["Two","Four","Six"],"a":1,"w":["訂四個人的位子。","The table is for four.","4名です。"]},{"q":"Why can't they have seven o'clock?","o":["The restaurant is full","It is closed","The man is late"],"a":0,"w":["七點客滿。","The restaurant is full at seven.","7時は満席です。"]},{"q":"Which time do they agree on?","o":["Six thirty","Seven","Seven thirty"],"a":2,"w":["同意七點半。","They agree on half past seven.","7時半に決めました。"]}]},{"d":9,"t":["問路","Asking for directions","道を尋ねる"],"lines":[{"sp":"A","x":"Excuse me. Where is the station?","zh":"不好意思，車站在哪裡？","ja":"すみません。駅はどこですか？"},{"sp":"B","x":"Go straight on this street.","zh":"沿著這條街直走。","ja":"この道をまっすぐ行ってください。"},{"sp":"A","x":"Then?","zh":"然後呢？","ja":"それから？"},{"sp":"B","x":"Turn left at the bank.","zh":"在銀行那裡左轉。","ja":"銀行を左に曲がってください。"},{"sp":"A","x":"Is it far?","zh":"遠嗎？","ja":"遠いですか？"},{"sp":"B","x":"No, it is five minutes on foot.","zh":"不遠，走路五分鐘。","ja":"いいえ、歩いて5分です。"},{"sp":"A","x":"Thank you very much.","zh":"非常謝謝你。","ja":"どうもありがとうございます。"}],"k":[{"p":"Excuse me.","zh":"不好意思。","ja":"すみません。","en":"Use it to get someone's attention."},{"p":"Turn left at ...","zh":"在……左轉","ja":"…を左に曲がる","en":"Tell where to turn."},{"p":"on foot","zh":"步行","ja":"徒歩で","en":"By walking."}],"q":[{"q":"Where should A turn left?","o":["At the bank","At the station","At the school"],"a":0,"w":["在銀行左轉。","Turn left at the bank.","銀行で左に曲がります。"]},{"q":"How long does it take on foot?","o":["Fifteen minutes","Five minutes","One hour"],"a":1,"w":["走路五分鐘。","It is five minutes on foot.","歩いて5分です。"]},{"q":"You want to ask a stranger for help. What do you start with?","o":["See you.","Excuse me.","Good night."],"a":1,"w":["先說 Excuse me 引起注意。","Start with 'Excuse me.'","まず Excuse me. と声をかけます。"]}]},{"d":10,"t":["在藥局買藥","Buying medicine at a pharmacy","薬局で薬を買う"],"lines":[{"sp":"A","x":"Hi. Can I help you?","zh":"嗨，需要幫忙嗎？","ja":"こんにちは。お困りですか？"},{"sp":"B","x":"Yes, I have a bad headache. What do you recommend?","zh":"是的，我頭很痛。你推薦什麼？","ja":"はい、頭がひどく痛いです。何がおすすめですか？"},{"sp":"A","x":"These tablets work well. Do you have any allergies?","zh":"這些藥片很有效。你有任何過敏嗎？","ja":"この錠剤がよく効きます。アレルギーはありますか？"},{"sp":"B","x":"No, I don't.","zh":"沒有。","ja":"いいえ、ありません。"},{"sp":"A","x":"Take one tablet every six hours with water.","zh":"每六小時配水吃一顆。","ja":"6時間ごとに水で1錠飲んでください。"},{"sp":"B","x":"How many can I take a day?","zh":"一天最多可以吃幾顆？","ja":"1日に何錠まで飲めますか？"},{"sp":"A","x":"No more than four. If it doesn't help, see a doctor.","zh":"不能超過四顆。如果沒有效，請去看醫生。","ja":"4錠までです。効かなければ医者に診てもらってください。"}],"k":[{"p":"What do you recommend?","zh":"你推薦什麼？","ja":"何がおすすめですか？","en":"Ask for advice."},{"p":"Do you have any allergies?","zh":"你有任何過敏嗎？","ja":"アレルギーはありますか？","en":"A common safety question."},{"p":"No more than four a day.","zh":"一天不能超過四顆。","ja":"1日4錠までです。","en":"Give a maximum amount."}],"q":[{"q":"What is wrong with the man?","o":["A headache","A cough","A sore leg"],"a":0,"w":["他頭痛。","He has a headache.","頭痛です。"]},{"q":"How often can he take a tablet?","o":["Every hour","Every six hours","Once a week"],"a":1,"w":["每六小時一顆。","One tablet every six hours.","6時間ごとに1錠です。"]},{"q":"What should he do if the pills do not help?","o":["Take more","Wait a month","See a doctor"],"a":2,"w":["沒效就看醫生。","He should see a doctor.","医者に診てもらいます。"]}]},{"d":12,"t":["在商店買衣服","Buying clothes","服を買う"],"lines":[{"sp":"A","x":"Can I try this shirt on?","zh":"我可以試穿這件襯衫嗎？","ja":"このシャツを試着してもいいですか？"},{"sp":"B","x":"Sure. The fitting room is over there.","zh":"當然，試衣間在那邊。","ja":"もちろん。試着室はあちらです。"},{"sp":"A","x":"It is a little small. Do you have a bigger size?","zh":"有點小。有大一點的尺寸嗎？","ja":"少し小さいです。もっと大きいサイズはありますか？"},{"sp":"B","x":"Let me check. Yes, here is a large.","zh":"我看看。有，這是大號。","ja":"確認します。はい、Lサイズです。"},{"sp":"A","x":"This one fits well. I'll take it.","zh":"這件很合身，我要買。","ja":"これはぴったりです。これにします。"},{"sp":"B","x":"Great. Cash or card?","zh":"好的。付現還是刷卡？","ja":"ありがとうございます。現金ですか、カードですか？"}],"k":[{"p":"try ... on","zh":"試穿","ja":"試着する","en":"Wear clothes to see if they fit."},{"p":"Do you have a bigger size?","zh":"有大一點的尺寸嗎？","ja":"もっと大きいサイズはありますか？","en":"Ask for a different size."},{"p":"I'll take it.","zh":"我要買這個。","ja":"これにします。","en":"Decide to buy something."}],"q":[{"q":"Why does A ask for a bigger size?","o":["The shirt is too small","The shirt is too expensive","The shirt is dirty"],"a":0,"w":["A 說有點小。","A says it is a little small.","少し小さいと言っています。"]},{"q":"You like the shirt and want to buy it. What do you say?","o":["I'll take it.","I'll try it on.","It is over there."],"a":0,"w":["決定購買用 I'll take it。","'I'll take it' means you will buy it.","買うと決めたときは I'll take it. です。"]},{"q":"What does B ask at the end?","o":["Which size?","Cash or card?","Which color?"],"a":1,"w":["B 問付現還是刷卡。","B asks about payment.","支払い方法を聞いています。"]}]},{"d":12,"t":["在圖書館借書","Borrowing from a library","図書館で本を借りる"],"lines":[{"sp":"A","x":"Hello. I would like to borrow these three books.","zh":"你好，我想借這三本書。","ja":"こんにちは。この3冊を借りたいです。"},{"sp":"B","x":"May I see your library card?","zh":"可以看一下你的借書證嗎？","ja":"図書館カードを見せていただけますか？"},{"sp":"A","x":"I'm afraid I forgot it. Can I use my phone number?","zh":"恐怕我忘了帶。可以用我的電話號碼嗎？","ja":"すみません、忘れてしまいました。電話番号でもいいですか？"},{"sp":"B","x":"Yes, that's fine. You can keep them for three weeks.","zh":"可以的。你可以借三個星期。","ja":"はい、大丈夫です。3週間借りられます。"},{"sp":"A","x":"Can I renew them online?","zh":"我可以在網路上續借嗎？","ja":"オンラインで延長できますか？"},{"sp":"B","x":"Yes, once, if nobody else has reserved them.","zh":"可以，一次，如果沒有別人預約的話。","ja":"はい、1回だけ、他に予約がなければ。"},{"sp":"A","x":"Great. Thanks for your help.","zh":"太好了，謝謝你的協助。","ja":"よかった。ありがとうございます。"}],"k":[{"p":"I would like to borrow ...","zh":"我想借……","ja":"…を借りたいです。","en":"Ask to borrow something."},{"p":"Can I renew them online?","zh":"我可以在網路上續借嗎？","ja":"オンラインで延長できますか？","en":"Ask about extending a loan."},{"p":"I'm afraid I forgot it.","zh":"恐怕我忘了帶。","ja":"すみません、忘れてしまいました。","en":"A polite way to admit a mistake."}],"q":[{"q":"How many books does the woman borrow?","o":["Two","Three","Four"],"a":1,"w":["她借三本。","She borrows three books.","3冊です。"]},{"q":"What did she forget?","o":["Her library card","Her phone","Her books"],"a":0,"w":["她忘了借書證。","She forgot her library card.","カードを忘れました。"]},{"q":"How long can she keep the books?","o":["One week","Two weeks","Three weeks"],"a":2,"w":["可借三個星期。","Three weeks.","3週間です。"]}]},{"d":14,"t":["剪頭髮","Getting a haircut","美容院でカット"],"lines":[{"sp":"A","x":"Hi, do you have an appointment?","zh":"嗨，你有預約嗎？","ja":"こんにちは、ご予約はありますか？"},{"sp":"B","x":"Yes, at two o'clock. My name is Lee.","zh":"有，兩點。我姓李。","ja":"はい、2時です。リーです。"},{"sp":"A","x":"Great. What would you like today?","zh":"好的，你今天想怎麼剪？","ja":"わかりました。今日はどうしますか？"},{"sp":"B","x":"Just a trim, please. About two centimeters off.","zh":"只要修一下就好，剪掉大約兩公分。","ja":"毛先をそろえるだけで。2センチくらい切ってください。"},{"sp":"A","x":"Do you want to keep the bangs?","zh":"瀏海要留著嗎？","ja":"前髪は残しますか？"},{"sp":"B","x":"Yes, but a little shorter.","zh":"要，但稍微短一點。","ja":"はい、でも少し短めに。"},{"sp":"A","x":"Okay. How does it look?","zh":"好的，你覺得怎麼樣？","ja":"はい。いかがですか？"},{"sp":"B","x":"It looks perfect. Thank you!","zh":"看起來很完美，謝謝！","ja":"完璧です。ありがとう！"}],"k":[{"p":"Just a trim, please.","zh":"只要修一下就好。","ja":"毛先をそろえるだけでお願いします。","en":"Ask for a small cut."},{"p":"a little shorter","zh":"稍微短一點","ja":"少し短めに","en":"Ask for slightly less length."},{"p":"It looks perfect.","zh":"看起來很完美。","ja":"完璧です。","en":"Show you are happy with the result."}],"q":[{"q":"What does the customer want?","o":["A trim","A new color","A perm"],"a":0,"w":["她只要修一下。","She wants a trim.","毛先をそろえたいのです。"]},{"q":"What about the bangs?","o":["Cut them off","Keep them, a bit shorter","Make them longer"],"a":1,"w":["留著但短一點。","Keep them but shorter.","少し短くして残します。"]},{"q":"The haircut is great. What do you say?","o":["It looks perfect.","It is too short.","I want it again."],"a":0,"w":["滿意就說 It looks perfect。","Say 'It looks perfect.'","It looks perfect. と言います。"]}]},{"d":15,"t":["看醫生","Visiting a doctor","病院に行く"],"lines":[{"sp":"A","x":"What seems to be the problem?","zh":"哪裡不舒服？","ja":"どうされましたか？"},{"sp":"B","x":"I have a sore throat and a headache.","zh":"我喉嚨痛，還頭痛。","ja":"喉が痛くて頭痛もします。"},{"sp":"A","x":"How long have you felt this way?","zh":"這樣多久了？","ja":"いつからですか？"},{"sp":"B","x":"Since yesterday morning. I also have a fever.","zh":"從昨天早上開始。我也發燒了。","ja":"昨日の朝からです。熱もあります。"},{"sp":"A","x":"Let me check your temperature. You should stay home and rest.","zh":"我量一下體溫。你應該待在家休息。","ja":"熱を測りましょう。家で休んだほうがいいですよ。"},{"sp":"B","x":"Do I need to take any medicine?","zh":"我需要吃藥嗎？","ja":"薬を飲む必要はありますか？"},{"sp":"A","x":"Yes, take this twice a day after meals.","zh":"要，這個一天吃兩次，飯後吃。","ja":"はい、これを1日2回、食後に飲んでください。"}],"k":[{"p":"I have a sore throat.","zh":"我喉嚨痛。","ja":"喉が痛いです。","en":"Say what hurts."},{"p":"You should stay home and rest.","zh":"你應該待在家休息。","ja":"家で休んだほうがいい。","en":"Give simple advice."},{"p":"twice a day","zh":"一天兩次","ja":"1日2回","en":"Two times each day."}],"q":[{"q":"How long has the patient felt sick?","o":["Since yesterday morning","For a month","Since last year"],"a":0,"w":["病人從昨天早上開始。","Since yesterday morning.","昨日の朝からです。"]},{"q":"The doctor asks 'What seems to be the problem?' What do you say?","o":["I am fine, thanks, and you?","I have a sore throat.","It is two dollars."],"a":1,"w":["要說出症狀。","Describe your symptom.","症状を答えます。"]},{"q":"How often should the patient take the medicine?","o":["Once a week","Twice a day","Every hour"],"a":1,"w":["一天兩次，飯後。","Twice a day after meals.","1日2回、食後です。"]}]},{"d":16,"t":["飯店入住","Checking in at a hotel","ホテルのチェックイン"],"lines":[{"sp":"A","x":"Welcome. Do you have a reservation?","zh":"歡迎光臨。您有訂房嗎？","ja":"いらっしゃいませ。ご予約はありますか？"},{"sp":"B","x":"Yes, under the name Garcia for two nights.","zh":"有，用加西亞的名字，住兩晚。","ja":"はい、ガルシアの名前で2泊です。"},{"sp":"A","x":"Let me check. A double room with a city view, correct?","zh":"我查一下。是可看到市景的雙人房，對嗎？","ja":"確認します。市街が見えるダブルルームですね？"},{"sp":"B","x":"Yes. What time is breakfast?","zh":"對。早餐是幾點？","ja":"はい。朝食は何時ですか？"},{"sp":"A","x":"From seven to ten on the second floor.","zh":"從七點到十點，在二樓。","ja":"2階で7時から10時までです。"},{"sp":"B","x":"And is there Wi-Fi in the room?","zh":"房間有無線網路嗎？","ja":"部屋でWi-Fiは使えますか？"},{"sp":"A","x":"Yes. The password is on your key card holder.","zh":"有。密碼在您的房卡套上。","ja":"はい。パスワードはカードキーのケースに書いてあります。"}],"k":[{"p":"I have a reservation under ...","zh":"我用……的名字訂了房。","ja":"…の名前で予約しています。","en":"Say this at check-in."},{"p":"What time is breakfast?","zh":"早餐是幾點？","ja":"朝食は何時ですか？","en":"Ask about meal times."},{"p":"Is there Wi-Fi in the room?","zh":"房間有無線網路嗎？","ja":"部屋でWi-Fiは使えますか？","en":"Ask about internet."}],"q":[{"q":"How long is the guest staying?","o":["One night","Two nights","Three nights"],"a":1,"w":["住兩晚。","Two nights.","2泊です。"]},{"q":"Where is breakfast?","o":["On the first floor","On the second floor","In the room"],"a":1,"w":["在二樓。","On the second floor.","2階です。"]},{"q":"Where is the Wi-Fi password?","o":["On the key card holder","On the TV","At the front desk only"],"a":0,"w":["在房卡套上。","On the key card holder.","カードキーのケースにあります。"]}]},{"d":18,"t":["訂旅館房間","Booking a hotel room","ホテルの予約"],"lines":[{"sp":"A","x":"Good afternoon. I'd like to book a room for two nights.","zh":"午安，我想訂兩晚的房間。","ja":"こんにちは。2泊で部屋を予約したいのですが。"},{"sp":"B","x":"Certainly. For which dates?","zh":"沒問題。哪幾天呢？","ja":"かしこまりました。日程は？"},{"sp":"A","x":"From June 5th to June 7th. Is there a room available?","zh":"六月五日到七日。還有空房嗎？","ja":"6月5日から7日までです。空室はありますか？"},{"sp":"B","x":"Yes. A double room is 120 dollars per night.","zh":"有，雙人房一晚 120 美元。","ja":"はい。ダブルルームは1泊120ドルです。"},{"sp":"A","x":"Does that include breakfast?","zh":"含早餐嗎？","ja":"朝食は含まれていますか？"},{"sp":"B","x":"Yes, breakfast is served from seven to ten.","zh":"含，早餐供應時間是七點到十點。","ja":"はい、朝食は7時から10時までです。"},{"sp":"A","x":"Great. I'll book it.","zh":"太好了，我訂這間。","ja":"いいですね。それで予約します。"}],"k":[{"p":"I'd like to book a room.","zh":"我想訂房。","ja":"部屋を予約したいです。","en":"A polite way to reserve."},{"p":"Is there a room available?","zh":"有空房嗎？","ja":"空室はありますか？","en":"Ask if a room is free."},{"p":"Does that include breakfast?","zh":"含早餐嗎？","ja":"朝食込みですか？","en":"Ask what the price covers."}],"q":[{"q":"How many nights does A want to stay?","o":["One","Two","Five"],"a":1,"w":["六月五日到七日是兩晚。","June 5th to 7th is two nights.","5日から7日で2泊です。"]},{"q":"You want to know if breakfast is in the price. What do you say?","o":["Does that include breakfast?","Where is the breakfast?","I'd like to book a room."],"a":0,"w":["問價格是否含早餐。","Ask if the price includes it.","価格に含まれるか聞きます。"]},{"q":"When is breakfast served?","o":["From six to eight","From seven to ten","From ten to twelve"],"a":1,"w":["七點到十點。","From seven to ten.","7時から10時です。"]}]},{"d":18,"t":["遺失行李","Reporting lost luggage","手荷物が見つからない"],"lines":[{"sp":"A","x":"Excuse me. My suitcase didn't come out on the belt.","zh":"不好意思，我的行李箱沒有從輸送帶出來。","ja":"すみません。スーツケースがベルトコンベアに出てきませんでした。"},{"sp":"B","x":"I'm sorry about that. What does it look like?","zh":"很抱歉。它長什麼樣子？","ja":"申し訳ありません。どんなスーツケースですか？"},{"sp":"A","x":"It is large and red, with a yellow tag.","zh":"它很大、紅色，有黃色的吊牌。","ja":"大きくて赤く、黄色いタグが付いています。"},{"sp":"B","x":"Which flight were you on?","zh":"你搭的是哪個航班？","ja":"どの便にお乗りでしたか？"},{"sp":"A","x":"Flight 208 from Seattle.","zh":"從西雅圖來的208航班。","ja":"シアトルからの208便です。"},{"sp":"B","x":"Please fill out this form. We will call you when we find it.","zh":"請填寫這張表格。找到之後我們會打電話給你。","ja":"この用紙に記入してください。見つかったらお電話します。"},{"sp":"A","x":"How long will it take?","zh":"要多久？","ja":"どのくらいかかりますか？"},{"sp":"B","x":"Usually within two days. We will deliver it to your hotel.","zh":"通常兩天內，我們會送到你的飯店。","ja":"たいてい2日以内です。ホテルまでお届けします。"}],"k":[{"p":"didn't come out on the belt","zh":"沒有從輸送帶出來","ja":"ベルトコンベアに出てこなかった","en":"Explain that luggage is missing."},{"p":"Please fill out this form.","zh":"請填寫這張表格。","ja":"この用紙に記入してください。","en":"A common instruction."},{"p":"We will deliver it to your hotel.","zh":"我們會送到你的飯店。","ja":"ホテルまでお届けします。","en":"Promise to send something to a place."}],"q":[{"q":"What is missing?","o":["A suitcase","A passport","A phone"],"a":0,"w":["行李箱不見了。","Her suitcase is missing.","スーツケースがありません。"]},{"q":"What color is it?","o":["Blue","Red","Black"],"a":1,"w":["紅色。","It is red.","赤です。"]},{"q":"Where will they deliver it?","o":["To the airport","To her home","To her hotel"],"a":2,"w":["送到飯店。","To her hotel.","ホテルに届けます。"]}]},{"d":20,"t":["報修手機","At a phone repair shop","スマホの修理店"],"lines":[{"sp":"A","x":"Hi. My screen cracked when I dropped my phone.","zh":"嗨，我的手機掉到地上，螢幕裂了。","ja":"こんにちは。スマホを落として画面が割れました。"},{"sp":"B","x":"Let me take a look. Does the touch still work?","zh":"我看一下。觸控還可以用嗎？","ja":"見てみますね。タッチはまだ使えますか？"},{"sp":"A","x":"Yes, but the lower part is hard to use.","zh":"可以，但下半部不太好用。","ja":"はい、でも下のほうが使いにくいです。"},{"sp":"B","x":"We can replace the screen. It costs eighty dollars.","zh":"我們可以換螢幕，費用是八十元。","ja":"画面を交換できます。80ドルです。"},{"sp":"A","x":"How long will it take?","zh":"要多久？","ja":"どのくらいかかりますか？"},{"sp":"B","x":"About an hour. You can wait or come back later.","zh":"大約一小時。你可以在這等或晚點再來。","ja":"1時間くらいです。待っていても、後で戻ってもいいですよ。"},{"sp":"A","x":"I'll come back in an hour. Will my data be safe?","zh":"我一小時後回來。我的資料會沒事嗎？","ja":"1時間後に戻ります。データは無事ですか？"},{"sp":"B","x":"Yes, we don't touch your files.","zh":"會的，我們不會動你的檔案。","ja":"はい、ファイルには触れません。"}],"k":[{"p":"My screen cracked.","zh":"我的螢幕裂了。","ja":"画面が割れました。","en":"Describe broken screens."},{"p":"Does it still work?","zh":"它還能用嗎？","ja":"まだ使えますか？","en":"Ask if a thing functions."},{"p":"I'll come back in an hour.","zh":"我一小時後回來。","ja":"1時間後に戻ります。","en":"Say when you will return."}],"q":[{"q":"What is wrong with the phone?","o":["It has no battery","The screen is cracked","It is wet"],"a":1,"w":["螢幕裂了。","The screen is cracked.","画面が割れています。"]},{"q":"How much is the repair?","o":["Eighty dollars","Eight dollars","Eight hundred dollars"],"a":0,"w":["八十元。","Eighty dollars.","80ドルです。"]},{"q":"What will the customer do?","o":["Wait a week","Come back in an hour","Buy a new phone"],"a":1,"w":["一小時後回來。","Come back in an hour.","1時間後に戻ります。"]}]},{"d":21,"t":["向主管請假","Asking your boss for a day off","上司に休みを頼む"],"lines":[{"sp":"A","x":"Do you have a minute? I'd like to ask for a day off next Friday.","zh":"你有空嗎？我想請下週五休假一天。","ja":"少しいいですか？来週の金曜日に休みをいただきたいのですが。"},{"sp":"B","x":"Sure. Is anything wrong?","zh":"可以。有什麼事嗎？","ja":"いいですよ。何かありましたか？"},{"sp":"A","x":"My sister is getting married that day.","zh":"那天我姊姊結婚。","ja":"その日、姉が結婚するんです。"},{"sp":"B","x":"Congratulations to her! But we have a big meeting on Thursday.","zh":"恭喜她！不過週四我們有個大會議。","ja":"おめでとう！でも木曜日に大事な会議があります。"},{"sp":"A","x":"I'll finish my report before the meeting, so you don't have to worry.","zh":"我會在會議前把報告做完，你不用擔心。","ja":"会議の前に報告書を終わらせるので、ご心配なく。"},{"sp":"B","x":"All right. Please fill out the leave form.","zh":"好吧。請填一下請假單。","ja":"わかりました。休暇届を記入してください。"},{"sp":"A","x":"Thank you. I really appreciate it.","zh":"謝謝，真的很感謝。","ja":"ありがとうございます。本当に助かります。"}],"k":[{"p":"ask for a day off","zh":"請一天假","ja":"休みをもらう","en":"Request time away from work."},{"p":"Do you have a minute?","zh":"你有空嗎？","ja":"少しお時間ありますか？","en":"A polite way to start a short talk."},{"p":"I really appreciate it.","zh":"真的很感謝。","ja":"本当に感謝します。","en":"A strong thank you."}],"q":[{"q":"Why does A want a day off?","o":["A sister's wedding","A holiday trip","A doctor visit"],"a":0,"w":["因為姊姊結婚。","Because of the sister's wedding.","姉の結婚式のためです。"]},{"q":"What does A promise?","o":["To skip the meeting","To finish the report first","To work on Friday"],"a":1,"w":["會議前先完成報告。","Finish the report before the meeting.","会議前に報告書を終えると約束。"]},{"q":"You want to talk to your boss briefly. What do you say first?","o":["Do you have a minute?","Give me the form.","What a surprise!"],"a":0,"w":["禮貌地開啟談話。","A polite opener.","丁寧な切り出しです。"]}]},{"d":22,"t":["向鄰居借東西","Asking a neighbor for help","隣人にお願いする"],"lines":[{"sp":"A","x":"Hi, Mr. Brown. Sorry to bother you.","zh":"嗨，布朗先生。抱歉打擾您。","ja":"こんにちは、ブラウンさん。お邪魔してすみません。"},{"sp":"B","x":"Not at all. What's up?","zh":"一點也不會。有什麼事嗎？","ja":"いえいえ。どうしましたか？"},{"sp":"A","x":"Could I borrow your ladder? I need to change a light bulb.","zh":"我可以跟您借梯子嗎？我要換燈泡。","ja":"はしごをお借りできますか？電球を替えたいんです。"},{"sp":"B","x":"Sure. It's in the garage. Do you need a hand?","zh":"當然，在車庫裡。需要幫忙嗎？","ja":"もちろん。ガレージにありますよ。手伝いましょうか？"},{"sp":"A","x":"No, I can manage. I'll bring it back this afternoon.","zh":"不用，我自己可以。我今天下午會還。","ja":"いえ、大丈夫です。午後に返します。"},{"sp":"B","x":"No rush. Take your time.","zh":"不急，慢慢來。","ja":"急がなくていいですよ。ゆっくりどうぞ。"},{"sp":"A","x":"Thank you. I owe you one.","zh":"謝謝您，我欠您一個人情。","ja":"ありがとうございます。借りができましたね。"}],"k":[{"p":"Sorry to bother you.","zh":"抱歉打擾你。","ja":"お邪魔してすみません。","en":"Say this before asking for help."},{"p":"Could I borrow ...?","zh":"我可以借……嗎？","ja":"…をお借りできますか？","en":"Ask to borrow politely."},{"p":"I owe you one.","zh":"我欠你一個人情。","ja":"借りができました。","en":"Thank someone who helped."}],"q":[{"q":"What does the woman want to borrow?","o":["A ladder","A car","A bike"],"a":0,"w":["她要借梯子。","A ladder.","はしごです。"]},{"q":"Why does she need it?","o":["To paint","To change a light bulb","To clean a window"],"a":1,"w":["要換燈泡。","To change a light bulb.","電球を替えるためです。"]},{"q":"When will she return it?","o":["This afternoon","Tomorrow","Next week"],"a":0,"w":["今天下午還。","This afternoon.","今日の午後です。"]}]},{"d":24,"t":["餐廳點餐與特殊需求","Ordering with special requests","レストランで特別な注文"],"lines":[{"sp":"A","x":"Are you ready to order?","zh":"準備好點餐了嗎？","ja":"ご注文はお決まりですか？"},{"sp":"B","x":"Yes. I'll have the grilled salmon, please. I'm allergic to nuts, so could you make sure there aren't any?","zh":"好。我要烤鮭魚。我對堅果過敏，可以確認裡面沒有嗎？","ja":"はい。焼き鮭をお願いします。ナッツアレルギーなので、入っていないか確認してもらえますか？"},{"sp":"A","x":"No problem. The sauce has no nuts. Would you like a side dish?","zh":"沒問題，醬汁沒有堅果。要加配菜嗎？","ja":"大丈夫です。ソースにナッツは入っていません。付け合わせはいかがですか？"},{"sp":"B","x":"What do you recommend?","zh":"你推薦什麼？","ja":"おすすめは何ですか？"},{"sp":"A","x":"The steamed vegetables go well with fish.","zh":"清蒸蔬菜很適合搭配魚。","ja":"蒸し野菜は魚によく合います。"},{"sp":"B","x":"Sounds good. Could I get some water as well?","zh":"聽起來不錯。我也可以要水嗎？","ja":"いいですね。お水もいただけますか？"},{"sp":"A","x":"Of course. I'll bring it right away.","zh":"當然，馬上為您送來。","ja":"もちろんです。すぐお持ちします。"}],"k":[{"p":"I'm allergic to ...","zh":"我對……過敏","ja":"…のアレルギーがあります","en":"Tell the staff about an allergy."},{"p":"What do you recommend?","zh":"你推薦什麼？","ja":"おすすめは何ですか？","en":"Ask for a suggestion."},{"p":"go well with","zh":"很搭配","ja":"…とよく合う","en":"Taste good together."}],"q":[{"q":"What is B allergic to?","o":["Fish","Nuts","Vegetables"],"a":1,"w":["B 對堅果過敏。","B is allergic to nuts.","ナッツアレルギーです。"]},{"q":"You can't decide what to eat. What do you ask the waiter?","o":["What do you recommend?","What is your name?","Is it far?"],"a":0,"w":["請服務生推薦。","Ask for a suggestion.","おすすめを尋ねます。"]},{"q":"What goes well with fish, according to A?","o":["Steamed vegetables","Nuts","Cold soup"],"a":0,"w":["A 說蒸蔬菜。","A says steamed vegetables.","蒸し野菜と言っています。"]}]},{"d":24,"t":["開銀行帳戶","Opening a bank account","銀行口座を開く"],"lines":[{"sp":"A","x":"Good morning. I would like to open a savings account.","zh":"早安，我想開一個儲蓄帳戶。","ja":"おはようございます。普通預金口座を開きたいのですが。"},{"sp":"B","x":"Certainly. Do you have some photo ID?","zh":"當然可以。您有帶附照片的身分證件嗎？","ja":"かしこまりました。顔写真付きの身分証明書はお持ちですか？"},{"sp":"A","x":"Yes, here is my passport.","zh":"有，這是我的護照。","ja":"はい、パスポートです。"},{"sp":"B","x":"Thank you. We also need proof of your address, like a bill.","zh":"謝謝。我們還需要地址證明，例如帳單。","ja":"ありがとうございます。住所を確認できるもの、たとえば請求書も必要です。"},{"sp":"A","x":"I have an electricity bill. Is there a monthly fee?","zh":"我有電費帳單。有月費嗎？","ja":"電気料金の請求書があります。月額手数料はありますか？"},{"sp":"B","x":"No fee if you keep at least five hundred dollars in the account.","zh":"帳戶裡至少放五百元就免月費。","ja":"口座に500ドル以上あれば無料です。"},{"sp":"A","x":"That's fine. Can I get a debit card too?","zh":"可以。我也可以拿到金融卡嗎？","ja":"大丈夫です。デビットカードももらえますか？"},{"sp":"B","x":"Yes. It will arrive by mail in a week.","zh":"可以，一個星期內會寄到。","ja":"はい。1週間で郵送されます。"}],"k":[{"p":"I would like to open ...","zh":"我想開……","ja":"…を開きたいのですが。","en":"State what you want to start."},{"p":"proof of address","zh":"地址證明","ja":"住所の証明","en":"A document that shows where you live."},{"p":"Is there a monthly fee?","zh":"有月費嗎？","ja":"月額手数料はありますか？","en":"Ask about regular costs."}],"q":[{"q":"What kind of account does she open?","o":["Savings","Business","Student loan"],"a":0,"w":["儲蓄帳戶。","A savings account.","普通預金です。"]},{"q":"What is proof of address?","o":["A bill","A photo","A card"],"a":0,"w":["例如電費帳單。","For example, a bill.","請求書などです。"]},{"q":"How do you avoid the fee?","o":["Keep $500 in the account","Pay each month","Use a passport"],"a":0,"w":["帳戶至少放五百元。","Keep at least $500.","500ドル以上入れておきます。"]}]},{"d":26,"t":["跟室友討論家事","Chores with a roommate","ルームメイトと家事の相談"],"lines":[{"sp":"A","x":"Hey, can we talk about the chores?","zh":"嘿，我們可以談談家事嗎？","ja":"ねえ、家事について話せる？"},{"sp":"B","x":"Sure. Is something wrong?","zh":"當然。有什麼不對勁嗎？","ja":"もちろん。何かあった？"},{"sp":"A","x":"The dishes have been piling up all week.","zh":"碗盤已經堆了一整個星期。","ja":"お皿が一週間ずっとたまってるんだ。"},{"sp":"B","x":"You're right. I've been really busy, sorry.","zh":"你說得對。我最近真的很忙，抱歉。","ja":"その通りだね。最近すごく忙しくて、ごめん。"},{"sp":"A","x":"How about making a schedule? I cook, you wash up.","zh":"我們排個表怎麼樣？我煮飯，你洗碗。","ja":"当番表を作らない？僕が料理して、君が洗う。"},{"sp":"B","x":"Good idea. And I'll take out the trash on Mondays.","zh":"好主意。而且我星期一負責倒垃圾。","ja":"いい考え。それに月曜日は僕がゴミを出すよ。"},{"sp":"A","x":"Perfect. Let's try it for a month.","zh":"太好了，我們試一個月吧。","ja":"完璧。1か月やってみよう。"}],"k":[{"p":"Can we talk about ...?","zh":"我們可以談談……嗎？","ja":"…について話せる？","en":"Start a serious conversation."},{"p":"How about making a schedule?","zh":"我們排個表怎麼樣？","ja":"当番表を作らない？","en":"Suggest a plan."},{"p":"Let's try it for a month.","zh":"我們試一個月吧。","ja":"1か月やってみよう。","en":"Agree on a trial period."}],"q":[{"q":"What is the problem?","o":["Dirty dishes","Loud music","A broken door"],"a":0,"w":["碗盤堆太久。","The dishes pile up.","お皿がたまっています。"]},{"q":"What will the woman do?","o":["Cook","Wash up","Buy food"],"a":0,"w":["說話的人煮飯。","The speaker cooks.","話している人が料理します。"]},{"q":"When does B take out the trash?","o":["On Mondays","Every day","On Fridays"],"a":0,"w":["星期一。","On Mondays.","月曜日です。"]}]},{"d":27,"t":["電話預約","Making an appointment by phone","電話で予約する"],"lines":[{"sp":"A","x":"Dr. Lee's office. How can I help you?","zh":"李醫師診所，請問有什麼可以幫您？","ja":"リー先生の診療所です。ご用件は？"},{"sp":"B","x":"I'd like to make an appointment for a check-up.","zh":"我想預約健康檢查。","ja":"健康診断の予約をしたいのですが。"},{"sp":"A","x":"Let me see. Would Tuesday at 10 a.m. work for you?","zh":"我看看。週二早上十點可以嗎？","ja":"確認しますね。火曜日の午前10時はいかがですか？"},{"sp":"B","x":"I'm afraid I have a class then. Is there anything in the afternoon?","zh":"恐怕那時我有課。下午有時段嗎？","ja":"その時間は授業があって難しいです。午後は空いていますか？"},{"sp":"A","x":"How about 3:30 the same day?","zh":"同一天的三點半如何？","ja":"同じ日の3時半はどうですか？"},{"sp":"B","x":"That works. Could you spell your office name for the form?","zh":"可以。能請你拼一下診所名稱好填表嗎？","ja":"大丈夫です。書類のために診療所の名前を綴っていただけますか？"},{"sp":"A","x":"Sure. And could I have your name and phone number?","zh":"好的。可以給我您的姓名與電話嗎？","ja":"もちろん。お名前とお電話番号をお願いします。"}],"k":[{"p":"make an appointment","zh":"預約","ja":"予約をとる","en":"Arrange a time to see someone."},{"p":"Would ... work for you?","zh":"……你方便嗎？","ja":"…はご都合いかがですか？","en":"Check if a time is OK."},{"p":"I'm afraid I ...","zh":"恐怕我……","ja":"あいにく…","en":"A polite way to say no."}],"q":[{"q":"Why can't B come on Tuesday at 10?","o":["B has a class","B is on vacation","B is sick"],"a":0,"w":["B 那時有課。","B has a class then.","授業があるからです。"]},{"q":"A time doesn't work for you. How do you say it politely?","o":["No way.","I'm afraid I have a class then.","That is wrong."],"a":1,"w":["用 I'm afraid 委婉拒絕。","'I'm afraid' softens a no.","I'm afraid で丁寧に断ります。"]},{"q":"What time do they agree on?","o":["10 a.m.","3:30 p.m.","3 a.m."],"a":1,"w":["下午三點半。","3:30 in the afternoon.","午後3時半です。"]}]},{"d":28,"t":["小組報告分工","Planning a group project","グループ課題の分担"],"lines":[{"sp":"A","x":"Okay, our presentation is due next Friday. Let's divide the work.","zh":"好，我們的報告下週五要交。來分工吧。","ja":"さて、発表は来週の金曜日が期限だね。分担を決めよう。"},{"sp":"B","x":"I can research the background and write the introduction.","zh":"我可以查背景資料並寫前言。","ja":"私は背景を調べて、導入を書けるよ。"},{"sp":"A","x":"Great. I'll make the slides. Sam, what about you?","zh":"太好了。我來做投影片。山姆，你呢？","ja":"いいね。僕はスライドを作る。サム、君は？"},{"sp":"C","x":"I'm good with numbers, so I'll do the survey results.","zh":"我擅長數字，所以我來做問卷結果。","ja":"数字が得意だから、アンケート結果を担当するよ。"},{"sp":"B","x":"When should we finish our parts?","zh":"我們各自的部分什麼時候完成？","ja":"それぞれ、いつまでに終わらせる？"},{"sp":"A","x":"How about Tuesday? Then we can practice on Wednesday.","zh":"星期二怎麼樣？這樣星期三就能練習。","ja":"火曜日はどう？そうすれば水曜日に練習できる。"},{"sp":"C","x":"Works for me. Let's make a group chat.","zh":"我可以。我們建個群組吧。","ja":"いいよ。グループチャットを作ろう。"}],"k":[{"p":"Let's divide the work.","zh":"我們來分工吧。","ja":"分担を決めよう。","en":"Start sharing tasks."},{"p":"I'll take care of ...","zh":"我來負責……","ja":"…は私が担当します。","en":"Take responsibility for a task."},{"p":"When should we finish?","zh":"我們什麼時候完成？","ja":"いつまでに終わらせる？","en":"Ask about a deadline."}],"q":[{"q":"When is the presentation due?","o":["Next Friday","Tomorrow","Next Monday"],"a":0,"w":["下週五。","Next Friday.","来週の金曜日です。"]},{"q":"Who makes the slides?","o":["A","B","C"],"a":0,"w":["A 做投影片。","Speaker A makes them.","Aが作ります。"]},{"q":"When will they practice?","o":["Tuesday","Wednesday","Friday"],"a":1,"w":["星期三練習。","On Wednesday.","水曜日です。"]}]},{"d":30,"t":["退換商品","Returning an item","商品の返品"],"lines":[{"sp":"A","x":"Hi, I bought this jacket last week, but it doesn't fit. Can I return it?","zh":"嗨，我上週買了這件外套，但不合身。可以退嗎？","ja":"こんにちは。先週このジャケットを買ったのですが、サイズが合いません。返品できますか？"},{"sp":"B","x":"Do you have the receipt with you?","zh":"您有帶收據嗎？","ja":"レシートはお持ちですか？"},{"sp":"A","x":"Yes, here it is.","zh":"有，在這裡。","ja":"はい、こちらです。"},{"sp":"B","x":"Thanks. You can get a full refund within 14 days, as long as the tags are still on.","zh":"謝謝。只要吊牌還在，14 天內可全額退款。","ja":"ありがとうございます。タグが付いていれば、14日以内は全額返金できます。"},{"sp":"A","x":"I'd rather exchange it for a bigger one, if you have it.","zh":"如果有的話，我寧願換大一點的。","ja":"もしあれば、大きいサイズに交換したいです。"},{"sp":"B","x":"Let me check the stock. Yes, we have one in medium.","zh":"我查一下庫存。有，我們有一件 M 號。","ja":"在庫を確認します。はい、Mサイズが一着あります。"},{"sp":"A","x":"Perfect. Thanks for your help.","zh":"太好了，謝謝你幫忙。","ja":"完璧です。ありがとうございました。"}],"k":[{"p":"full refund","zh":"全額退款","ja":"全額返金","en":"Get all your money back."},{"p":"as long as ...","zh":"只要……","ja":"…である限り","en":"If a condition is true."},{"p":"I'd rather ...","zh":"我寧願……","ja":"むしろ…したい","en":"Say what you prefer."}],"q":[{"q":"When can you get a full refund?","o":["Within 14 days with tags on","Only on weekends","After a month"],"a":0,"w":["14 天內且吊牌在。","Within 14 days, tags on.","14日以内でタグ付きなら可能。"]},{"q":"You prefer swapping to refunding. What do you say?","o":["I'd rather exchange it.","I never bought it.","Keep the money."],"a":0,"w":["表達偏好用 I'd rather。","'I'd rather' shows preference.","希望は I'd rather で言います。"]},{"q":"What does A choose in the end?","o":["A refund","An exchange","Nothing"],"a":1,"w":["A 選擇換貨。","A chooses an exchange.","交換を選びます。"]}]},{"d":30,"t":["海關申報","Going through customs","税関を通る"],"lines":[{"sp":"A","x":"Good afternoon. May I see your passport?","zh":"午安，我可以看看您的護照嗎？","ja":"こんにちは。パスポートを拝見できますか？"},{"sp":"B","x":"Here you are.","zh":"在這裡。","ja":"どうぞ。"},{"sp":"A","x":"What is the purpose of your visit?","zh":"您來訪的目的是什麼？","ja":"訪問の目的は何ですか？"},{"sp":"B","x":"I'm here on vacation. I'll stay for ten days.","zh":"我來度假，會待十天。","ja":"観光です。10日間滞在します。"},{"sp":"A","x":"Do you have anything to declare?","zh":"您有任何需要申報的物品嗎？","ja":"申告するものはありますか？"},{"sp":"B","x":"No, just personal items and some chocolate as gifts.","zh":"沒有，只有個人物品和一些當伴手禮的巧克力。","ja":"いいえ、身の回りの物と、お土産のチョコレートだけです。"},{"sp":"A","x":"That's fine. Please open this bag for a quick check.","zh":"沒問題。請打開這個袋子讓我們快速檢查。","ja":"結構です。簡単な検査のため、このバッグを開けてください。"},{"sp":"B","x":"Of course. Here you go.","zh":"當然，請看。","ja":"もちろんです。どうぞ。"}],"k":[{"p":"What is the purpose of your visit?","zh":"您來訪的目的是什麼？","ja":"訪問の目的は何ですか？","en":"A standard question at the border."},{"p":"Do you have anything to declare?","zh":"您有需要申報的物品嗎？","ja":"申告するものはありますか？","en":"Asks about taxable or restricted goods."},{"p":"I'll stay for ten days.","zh":"我會待十天。","ja":"10日間滞在します。","en":"Say how long you will stay."}],"q":[{"q":"Why is the man visiting?","o":["For work","On vacation","To study"],"a":1,"w":["他來度假。","He is on vacation.","観光です。"]},{"q":"How long will he stay?","o":["Ten days","Two weeks","One month"],"a":0,"w":["十天。","Ten days.","10日間です。"]},{"q":"What does he have as gifts?","o":["Chocolate","Tea","Books"],"a":0,"w":["巧克力。","Chocolate.","チョコレートです。"]}]},{"d":32,"t":["遲到道歉與解釋","Explaining why you were late","遅刻の理由を説明する"],"lines":[{"sp":"A","x":"Sorry I'm late. I got stuck in traffic.","zh":"抱歉我遲到了，我塞在車陣裡。","ja":"遅れてすみません。渋滞にはまってしまって。"},{"sp":"B","x":"No problem. We just started.","zh":"沒關係，我們才剛開始。","ja":"大丈夫です。始めたばかりですよ。"},{"sp":"A","x":"There was an accident on the highway, and nothing moved for forty minutes.","zh":"高速公路上出了事故，四十分鐘都動不了。","ja":"高速道路で事故があって、40分間まったく動きませんでした。"},{"sp":"B","x":"That sounds frustrating. Do you want some coffee?","zh":"聽起來真讓人沮喪。要喝點咖啡嗎？","ja":"それは大変でしたね。コーヒーはいかがですか？"},{"sp":"A","x":"Yes, please. I'll try to leave earlier next time.","zh":"好，麻煩你。下次我會試著早點出門。","ja":"はい、お願いします。次はもっと早く出ますね。"},{"sp":"B","x":"Don't worry about it. Let me catch you up on what you missed.","zh":"別擔心。我來跟你說說你錯過的部分。","ja":"気にしないで。聞き逃したところを説明しますね。"},{"sp":"A","x":"Thanks. I really appreciate it.","zh":"謝謝，我真的很感激。","ja":"ありがとう。本当に助かります。"}],"k":[{"p":"I got stuck in traffic.","zh":"我塞在車陣裡。","ja":"渋滞にはまってしまいました。","en":"Give a reason for being late."},{"p":"Let me catch you up.","zh":"我來跟你說說進度。","ja":"これまでの内容を説明しますね。","en":"Update someone on what they missed."},{"p":"I really appreciate it.","zh":"我真的很感激。","ja":"本当に助かります。","en":"Show strong thanks."}],"q":[{"q":"Why was the woman late?","o":["Traffic","She was sick","She lost her keys"],"a":0,"w":["因為塞車。","She was stuck in traffic.","渋滞のためです。"]},{"q":"How long did the cars not move?","o":["Four minutes","Forty minutes","Four hours"],"a":1,"w":["四十分鐘。","Forty minutes.","40分です。"]},{"q":"What does B offer?","o":["A ride","Coffee","A new job"],"a":1,"w":["B 請她喝咖啡。","Coffee.","コーヒーです。"]}]},{"d":33,"t":["向鄰居抱怨噪音","Complaining about noise","騒音の苦情"],"lines":[{"sp":"A","x":"Hi, sorry to bother you. I'm your neighbor from downstairs.","zh":"嗨，抱歉打擾。我是住樓下的鄰居。","ja":"こんにちは、お邪魔してすみません。下の階の者です。"},{"sp":"B","x":"Oh, hello. Is something wrong?","zh":"噢，你好。有什麼問題嗎？","ja":"あ、こんにちは。何かありましたか？"},{"sp":"A","x":"Well, the music has been quite loud lately, especially after midnight.","zh":"嗯，最近音樂聲滿大的，尤其是午夜過後。","ja":"最近、特に夜中の音楽がかなり大きいんです。"},{"sp":"B","x":"I'm so sorry. I had no idea it was that loud.","zh":"真的很抱歉，我不知道有那麼大聲。","ja":"本当にすみません。そんなにうるさいとは思いませんでした。"},{"sp":"A","x":"It's hard for me to sleep. Could you keep it down at night?","zh":"我很難睡。晚上可以小聲一點嗎？","ja":"眠れなくて困っています。夜は音を小さくしてもらえますか？"},{"sp":"B","x":"Of course. I'll use headphones from now on.","zh":"當然。我之後會戴耳機。","ja":"もちろん。これからはヘッドホンを使います。"},{"sp":"A","x":"I appreciate that. Thanks for understanding.","zh":"感謝你，謝謝你的體諒。","ja":"助かります。わかってくれてありがとう。"}],"k":[{"p":"Sorry to bother you.","zh":"抱歉打擾你。","ja":"お邪魔してすみません。","en":"Say it before a request or complaint."},{"p":"keep it down","zh":"小聲一點","ja":"音を小さくする","en":"Be quieter."},{"p":"from now on","zh":"從現在起","ja":"これからは","en":"Starting now and later."}],"q":[{"q":"What is the problem?","o":["Loud music at night","A broken door","A lost key"],"a":0,"w":["半夜音樂太大聲。","Loud music late at night.","夜中の大音量です。"]},{"q":"You want your neighbor to be quieter. Which is the politest?","o":["Shut up!","Could you keep it down at night?","Stop being rude."],"a":1,"w":["用 Could you 禮貌請求。","'Could you' is polite.","Could you で丁寧に頼みます。"]},{"q":"What will B do?","o":["Move out","Use headphones","Buy a speaker"],"a":1,"w":["B 會戴耳機。","B will use headphones.","ヘッドホンを使います。"]}]},{"d":35,"t":["預約看牙醫","Visiting the dentist","歯医者に行く"],"lines":[{"sp":"A","x":"Good morning. What brings you in today?","zh":"早安，您今天來是什麼狀況？","ja":"おはようございます。今日はどうされましたか？"},{"sp":"B","x":"I've had a toothache for three days. It hurts when I drink something cold.","zh":"我牙痛三天了，喝冷的東西就會痛。","ja":"3日前から歯が痛いんです。冷たいものを飲むとしみます。"},{"sp":"A","x":"Which tooth is it? Please open wide.","zh":"是哪顆牙？請把嘴巴張大。","ja":"どの歯ですか？大きく口を開けてください。"},{"sp":"B","x":"The one at the back, on the left.","zh":"左邊最裡面那顆。","ja":"左の一番奥の歯です。"},{"sp":"A","x":"I see a small cavity. I can fill it today.","zh":"我看到一個小蛀洞，今天就可以補。","ja":"小さな虫歯がありますね。今日詰められます。"},{"sp":"B","x":"Will it hurt?","zh":"會痛嗎？","ja":"痛いですか？"},{"sp":"A","x":"I'll give you a numbing shot, so you won't feel much.","zh":"我會幫您打麻醉，所以不會有太多感覺。","ja":"麻酔をするので、あまり感じませんよ。"},{"sp":"B","x":"Okay. Please go ahead.","zh":"好的，請開始吧。","ja":"わかりました。お願いします。"}],"k":[{"p":"What brings you in today?","zh":"您今天來是什麼狀況？","ja":"今日はどうされましたか？","en":"A doctor's way to ask the problem."},{"p":"It hurts when I ...","zh":"我……的時候會痛。","ja":"…すると痛いです。","en":"Describe when pain happens."},{"p":"Please go ahead.","zh":"請開始吧。","ja":"お願いします。","en":"Give permission to start."}],"q":[{"q":"How long has the man had the toothache?","o":["One day","Three days","One week"],"a":1,"w":["三天。","Three days.","3日です。"]},{"q":"What does the dentist find?","o":["A cavity","A broken tooth","Nothing"],"a":0,"w":["一個蛀洞。","A small cavity.","小さな虫歯です。"]},{"q":"Why will it not hurt much?","o":["A numbing shot","He is brave","It is very quick"],"a":0,"w":["因為打了麻醉。","A numbing shot.","麻酔をするからです。"]}]},{"d":36,"t":["討論週末計畫","Making weekend plans","週末の計画"],"lines":[{"sp":"A","x":"Are you up to anything this weekend?","zh":"這週末你有什麼計畫嗎？","ja":"今週末は何か予定ある？"},{"sp":"B","x":"Not really. I was thinking of going hiking if the weather's nice.","zh":"沒什麼。如果天氣好，我想去健行。","ja":"特にないよ。天気が良ければハイキングに行こうと思ってた。"},{"sp":"A","x":"That sounds fun. Mind if I tag along?","zh":"聽起來很好玩。我可以跟你一起去嗎？","ja":"楽しそう。ついて行ってもいい？"},{"sp":"B","x":"Not at all! The more, the merrier.","zh":"當然好！人越多越熱鬧。","ja":"もちろん！多いほど楽しいよ。"},{"sp":"A","x":"What time should we meet?","zh":"我們幾點碰面？","ja":"何時に待ち合わせる？"},{"sp":"B","x":"Let's say eight o'clock, so we can beat the crowds.","zh":"八點吧，這樣就能避開人潮。","ja":"人混みを避けるために8時にしよう。"},{"sp":"A","x":"Eight it is. I'll bring some snacks.","zh":"就八點。我會帶些零食。","ja":"8時で決まり。お菓子を持っていくね。"}],"k":[{"p":"Are you up to anything?","zh":"你有什麼安排嗎？","ja":"何か予定ある？","en":"Ask about someone's plans."},{"p":"tag along","zh":"跟著去","ja":"一緒について行く","en":"Go with someone."},{"p":"The more, the merrier.","zh":"人越多越開心。","ja":"多いほど楽しい。","en":"More people make it more fun."}],"q":[{"q":"What is B planning to do?","o":["Go hiking","Study at home","Go shopping"],"a":0,"w":["B 想去健行。","B wants to go hiking.","ハイキングです。"]},{"q":"A friend is going somewhere fun. How do you ask to join?","o":["Mind if I tag along?","Where are you going to?","I refuse."],"a":0,"w":["問能否跟著去。","Ask politely to join.","同行を頼む表現です。"]},{"q":"Why do they meet at eight?","o":["To avoid the crowds","To eat breakfast","To catch a movie"],"a":0,"w":["為了避開人潮。","To beat the crowds.","混雑を避けるためです。"]}]},{"d":38,"t":["要求換座位","Asking for a different seat","席の変更をお願いする"],"lines":[{"sp":"A","x":"Excuse me. Would it be possible to change my seat?","zh":"不好意思，有可能換個座位嗎？","ja":"すみません。席を変えていただくことは可能ですか？"},{"sp":"B","x":"Is there a problem with your current seat?","zh":"您現在的座位有什麼問題嗎？","ja":"今のお席に何か問題がありますか？"},{"sp":"A","x":"I'm sitting next to the restroom, and it's quite noisy.","zh":"我坐在洗手間旁邊，滿吵的。","ja":"トイレの隣で、かなりうるさいんです。"},{"sp":"B","x":"Let me check. We're nearly full, but there's an aisle seat in row twenty.","zh":"我來查查。我們幾乎客滿，但二十排有個靠走道的位子。","ja":"確認しますね。ほぼ満席ですが、20列に通路側の席が空いています。"},{"sp":"A","x":"That would be perfect. I prefer the aisle anyway.","zh":"那太好了，反正我比較喜歡走道。","ja":"それは助かります。もともと通路側が好きなんです。"},{"sp":"B","x":"Here's your new boarding pass. Sorry for the inconvenience.","zh":"這是您的新登機證，造成不便很抱歉。","ja":"新しい搭乗券です。ご不便をおかけしました。"},{"sp":"A","x":"Not at all. Thanks for your help.","zh":"沒關係，謝謝您的協助。","ja":"とんでもないです。ありがとうございました。"}],"k":[{"p":"Would it be possible to ...?","zh":"有可能……嗎？","ja":"…は可能ですか？","en":"A very polite request."},{"p":"Sorry for the inconvenience.","zh":"造成不便很抱歉。","ja":"ご不便をおかけしました。","en":"A standard service apology."},{"p":"I prefer the aisle.","zh":"我比較喜歡走道。","ja":"通路側が好きです。","en":"State your preference."}],"q":[{"q":"Why does the woman want to move?","o":["Her seat is noisy","She wants a window","Her seat is broken"],"a":0,"w":["座位旁邊很吵。","Her seat is next to the noisy restroom.","トイレの隣でうるさいからです。"]},{"q":"What seat does she get?","o":["A middle seat","An aisle seat in row 20","A first-class seat"],"a":1,"w":["二十排走道位。","An aisle seat in row twenty.","20列の通路側です。"]},{"q":"What does B give her?","o":["A new boarding pass","A free meal","A refund"],"a":0,"w":["新登機證。","A new boarding pass.","新しい搭乗券です。"]}]},{"d":39,"t":["工作面試","A job interview","就職面接"],"lines":[{"sp":"A","x":"Thank you for coming in. Could you tell me a little about yourself?","zh":"謝謝你前來。可以簡單介紹一下自己嗎？","ja":"お越しいただきありがとうございます。簡単に自己紹介をお願いします。"},{"sp":"B","x":"Certainly. I graduated in marketing two years ago, and I've been working at a small agency since then.","zh":"當然。我兩年前主修行銷畢業，之後一直在一家小公司工作。","ja":"はい。2年前にマーケティングを専攻して卒業し、以来小さな代理店で働いています。"},{"sp":"A","x":"Why are you interested in this position?","zh":"你為什麼對這個職位有興趣？","ja":"なぜこの職に興味をお持ちですか？"},{"sp":"B","x":"I'm looking for a chance to take on more responsibility, and your company is known for its creative campaigns.","zh":"我想找機會承擔更多責任，而貴公司以創意企劃聞名。","ja":"より多くの責任を担える機会を探していて、御社は創造的なキャンペーンで知られています。"},{"sp":"A","x":"What would you say is your greatest strength?","zh":"你認為自己最大的優點是什麼？","ja":"あなたの一番の強みは何ですか？"},{"sp":"B","x":"I'm good at working under pressure and meeting deadlines.","zh":"我擅長在壓力下工作並準時完成。","ja":"プレッシャーの中で働き、締め切りを守ることが得意です。"},{"sp":"A","x":"Great. We'll be in touch within a week.","zh":"很好。我們會在一週內與你聯絡。","ja":"結構です。1週間以内にご連絡します。"}],"k":[{"p":"tell me a little about yourself","zh":"簡單介紹你自己","ja":"自己紹介をお願いします","en":"A common interview opener."},{"p":"take on more responsibility","zh":"承擔更多責任","ja":"より多くの責任を担う","en":"Accept bigger duties."},{"p":"We'll be in touch.","zh":"我們會再聯絡你。","ja":"ご連絡します。","en":"We will contact you later."}],"q":[{"q":"Why does B want this job?","o":["For more responsibility","For a shorter commute","For a longer holiday"],"a":0,"w":["想承擔更多責任。","To take on more responsibility.","責任を増やしたいからです。"]},{"q":"The interviewer asks about your strength. What is the best answer?","o":["I'm good at meeting deadlines.","I don't know.","I am always late."],"a":0,"w":["回答要正面具體。","Give a positive, clear answer.","前向きで具体的に答えます。"]},{"q":"What does 'We'll be in touch' mean?","o":["They will contact B later","B must call them now","B got the job today"],"a":0,"w":["之後會聯絡你。","They will contact you.","後で連絡するという意味です。"]}]},{"d":40,"t":["詢問延誤的包裹","Tracking a late delivery","配達遅延の問い合わせ"],"lines":[{"sp":"A","x":"Hello, customer service. How can I help?","zh":"您好，這裡是客服，有什麼能為您服務？","ja":"お電話ありがとうございます、カスタマーサービスです。ご用件は何でしょうか？"},{"sp":"B","x":"I ordered a desk lamp ten days ago, but it still hasn't arrived.","zh":"我十天前訂了一盞檯燈，但還沒送到。","ja":"10日前にデスクライトを注文したのですが、まだ届いていません。"},{"sp":"A","x":"I'm sorry about that. Could you give me your order number?","zh":"很抱歉。可以給我您的訂單編號嗎？","ja":"申し訳ありません。注文番号を教えていただけますか？"},{"sp":"B","x":"It's 58213.","zh":"是58213。","ja":"58213です。"},{"sp":"A","x":"Let me look into it. It seems the package was held at a local depot because of bad weather.","zh":"我來查一下。似乎包裹因為天氣不好，被留在當地的配送站。","ja":"確認いたします。悪天候のため、荷物が地域の配送センターで止まっているようです。"},{"sp":"B","x":"When will it be delivered?","zh":"什麼時候會送到？","ja":"いつ配達されますか？"},{"sp":"A","x":"It should arrive by Thursday. If not, we'll send a replacement at no cost.","zh":"星期四前應該會到。如果沒到，我們會免費補寄一個。","ja":"木曜日までには届くはずです。届かなければ、無料で代替品をお送りします。"},{"sp":"B","x":"That sounds fair. Thank you.","zh":"這樣很合理，謝謝。","ja":"それなら安心です。ありがとうございます。"}],"k":[{"p":"It still hasn't arrived.","zh":"它還沒送到。","ja":"まだ届いていません。","en":"Say that something is late."},{"p":"Let me look into it.","zh":"我來查一下。","ja":"確認いたします。","en":"Promise to investigate."},{"p":"at no cost","zh":"免費","ja":"無料で","en":"Without paying."}],"q":[{"q":"What did the man order?","o":["A desk lamp","A chair","A phone"],"a":0,"w":["他訂了檯燈。","A desk lamp.","デスクライトです。"]},{"q":"Why is the package late?","o":["Bad weather","A wrong address","It was lost"],"a":0,"w":["天氣不好。","Bad weather.","悪天候です。"]},{"q":"What happens if it does not come by Thursday?","o":["A free replacement","Nothing","He pays more"],"a":0,"w":["免費補寄。","A free replacement.","無料の代替品です。"]}]},{"d":42,"t":["對機票延誤的抱怨","Complaining about a delayed flight","フライト遅延の苦情"],"lines":[{"sp":"A","x":"Excuse me, our flight has been delayed for three hours now. Could you tell us what's going on?","zh":"不好意思，我們的班機已延誤三小時了。可以告訴我們發生什麼事嗎？","ja":"すみません、フライトがもう3時間遅れています。何が起きているのか教えてもらえますか？"},{"sp":"B","x":"I apologize for the inconvenience. There was a technical problem with the aircraft.","zh":"造成不便我很抱歉。飛機出了技術問題。","ja":"ご不便をおかけして申し訳ありません。機体に技術的な問題がありました。"},{"sp":"A","x":"I have a connecting flight in Tokyo. Will I still make it?","zh":"我在東京有轉機。我還趕得上嗎？","ja":"東京で乗り継ぎがあります。間に合いますか？"},{"sp":"B","x":"Unfortunately, you'll miss it. But we can rebook you on the next flight free of charge.","zh":"很遺憾，您會趕不上。但我們可以免費幫您改搭下一班。","ja":"残念ながら間に合いません。ただ、無料で次の便に振り替えられます。"},{"sp":"A","x":"That's a relief. Is there any compensation for the wait?","zh":"那就鬆口氣了。等待有任何補償嗎？","ja":"それは助かります。待たされた分の補償はありますか？"},{"sp":"B","x":"We'll give you a meal voucher, and a hotel if you have to stay overnight.","zh":"我們會給您餐券，若需過夜也會提供旅館。","ja":"食事券をお渡しし、宿泊が必要なら宿もご用意します。"},{"sp":"A","x":"Thank you. I appreciate you handling this so quickly.","zh":"謝謝，感謝你這麼快處理。","ja":"ありがとうございます。迅速に対応していただき助かります。"}],"k":[{"p":"I apologize for the inconvenience.","zh":"造成不便我很抱歉。","ja":"ご不便をおかけして申し訳ありません。","en":"A formal apology."},{"p":"free of charge","zh":"免費","ja":"無料で","en":"Without paying."},{"p":"Will I still make it?","zh":"我還趕得上嗎？","ja":"間に合いますか？","en":"Ask if you can arrive in time."}],"q":[{"q":"Why was the flight delayed?","o":["A technical problem","Bad weather","A strike"],"a":0,"w":["飛機技術問題。","A technical problem.","機体の技術的問題です。"]},{"q":"You worry about a connection. What do you ask?","o":["Will I still make it?","Where is the toilet?","Can I see the pilot?"],"a":0,"w":["問是否趕得上轉機。","Ask if you can catch it.","間に合うか聞きます。"]},{"q":"What is offered if A must stay overnight?","o":["A hotel","A taxi home","Nothing"],"a":0,"w":["提供旅館。","A hotel.","宿泊先が提供されます。"]}]},{"d":42,"t":["退租與押金","Moving out and the deposit","退去と敷金"],"lines":[{"sp":"A","x":"Hello, Ms. Lin. I'm calling about moving out at the end of the month.","zh":"林小姐您好，我打來是想談月底搬走的事。","ja":"リンさん、こんにちは。月末の退去についてお電話しました。"},{"sp":"B","x":"Thanks for letting me know. Did you give written notice?","zh":"謝謝你告知。你有提交書面通知嗎？","ja":"連絡ありがとうございます。書面で通知は出しましたか？"},{"sp":"A","x":"Yes, I emailed it thirty days ago.","zh":"有，我三十天前用電子郵件寄了。","ja":"はい、30日前にメールで送りました。"},{"sp":"B","x":"Good. I'll inspect the apartment on the thirtieth.","zh":"好。我會在三十號檢查房子。","ja":"よかった。30日に部屋を点検します。"},{"sp":"A","x":"Will I get my deposit back?","zh":"我的押金拿得回來嗎？","ja":"敷金は返ってきますか？"},{"sp":"B","x":"If there's no damage beyond normal wear, yes, within two weeks.","zh":"如果除了正常使用磨損外沒有損壞，就會，兩週內退還。","ja":"通常の使用による傷み以外に破損がなければ、2週間以内に返金します。"},{"sp":"A","x":"There's a small mark on the wall. Is that a problem?","zh":"牆上有個小痕跡，這有問題嗎？","ja":"壁に小さな汚れがあります。問題ですか？"},{"sp":"B","x":"That's fine. Just clean it up before I come.","zh":"沒關係，我來之前清一下就好。","ja":"大丈夫です。来る前に拭いておいてください。"}],"k":[{"p":"I'm calling about ...","zh":"我打來是想談……","ja":"…についてお電話しました。","en":"Start a phone call with a reason."},{"p":"Will I get my deposit back?","zh":"我拿得回押金嗎？","ja":"敷金は返ってきますか？","en":"Ask about a refundable payment."},{"p":"normal wear","zh":"正常磨損","ja":"通常の使用による傷み","en":"Damage from regular use."}],"q":[{"q":"When will B inspect the apartment?","o":["On the thirtieth","Tomorrow","In two weeks"],"a":0,"w":["三十號。","On the thirtieth.","30日です。"]},{"q":"When will the deposit return?","o":["Within two weeks","In one year","Immediately"],"a":0,"w":["兩週內。","Within two weeks.","2週間以内です。"]},{"q":"What should A do about the wall mark?","o":["Clean it","Paint it","Ignore it forever"],"a":0,"w":["清乾淨。","Clean it up.","拭いておきます。"]}]},{"d":45,"t":["與同事討論專案進度","Discussing project progress","プロジェクトの進捗"],"lines":[{"sp":"A","x":"How's the report coming along? The deadline is on Friday.","zh":"報告進行得如何？截止日是週五。","ja":"レポートの進み具合はどう？締め切りは金曜日だよ。"},{"sp":"B","x":"I'm about halfway through. The data analysis took longer than I expected.","zh":"我做到一半了。資料分析比我預期花更久。","ja":"半分くらいかな。データ分析が思ったより時間がかかった。"},{"sp":"A","x":"Do you need a hand with the charts?","zh":"圖表需要我幫忙嗎？","ja":"グラフ、手伝おうか？"},{"sp":"B","x":"That would be great. I'm running behind schedule.","zh":"那太好了。我進度落後了。","ja":"助かる。予定より遅れてて。"},{"sp":"A","x":"No problem. Just send me the raw data by noon.","zh":"沒問題。中午前把原始資料寄給我就好。","ja":"いいよ。昼までに生データを送って。"},{"sp":"B","x":"Will do. I owe you one.","zh":"沒問題。我欠你一次人情。","ja":"了解。借りができたね。"},{"sp":"A","x":"Don't mention it. We're in this together.","zh":"別客氣。我們是同一條船。","ja":"気にしないで。みんなで頑張ろう。"}],"k":[{"p":"Do you need a hand?","zh":"需要幫忙嗎？","ja":"手伝おうか？","en":"Offer help."},{"p":"run behind schedule","zh":"進度落後","ja":"予定より遅れる","en":"Be late with a plan."},{"p":"I owe you one.","zh":"我欠你一次。","ja":"借りができたね。","en":"Thank someone and promise a favor back."}],"q":[{"q":"Why is B behind schedule?","o":["Data analysis took longer","B was on vacation","The printer broke"],"a":0,"w":["資料分析太久。","Analysis took longer.","分析に時間がかかったから。"]},{"q":"A friend helps you. How do you show thanks and promise a favor?","o":["I owe you one.","I'll see you later.","That's too bad."],"a":0,"w":["I owe you one 表示欠人情。","'I owe you one' promises a favor back.","借りを返す約束の表現です。"]},{"q":"What does A want B to send?","o":["The raw data","The final report","A lunch order"],"a":0,"w":["原始資料。","The raw data.","生データです。"]}]},{"d":46,"t":["健身房的客訴","Complaining about a gym membership","ジムの会費について苦情"],"lines":[{"sp":"A","x":"Hi, I have a problem with my bill. I was charged twice this month.","zh":"嗨，我的帳單有問題，這個月被扣了兩次。","ja":"こんにちは、請求に問題があります。今月、2回請求されました。"},{"sp":"B","x":"I'm sorry to hear that. Could I have your member number?","zh":"很遺憾聽到這件事。可以給我您的會員號碼嗎？","ja":"申し訳ありません。会員番号を教えていただけますか？"},{"sp":"A","x":"It's 4471. I also cancelled my membership last month.","zh":"是4471。我上個月也已經取消會員了。","ja":"4471です。先月、退会手続きもしました。"},{"sp":"B","x":"I see. It looks like the cancellation wasn't processed.","zh":"我看到了，似乎取消手續沒有處理到。","ja":"なるほど。退会が処理されていなかったようです。"},{"sp":"A","x":"I have the confirmation email here. I'd like a refund for both charges.","zh":"我這裡有確認信。我希望兩筆費用都退款。","ja":"確認メールがここにあります。2回分とも返金してほしいです。"},{"sp":"B","x":"I'll refund the second charge right away. For the first, I need my manager's approval.","zh":"第二筆我馬上退。第一筆需要經理核准。","ja":"2回目はすぐに返金します。1回目は店長の承認が必要です。"},{"sp":"A","x":"How long will that take?","zh":"那要多久？","ja":"どのくらいかかりますか？"},{"sp":"B","x":"Three working days. I'll email you as soon as it's done.","zh":"三個工作天。一處理好我就寄信給您。","ja":"3営業日です。完了したらすぐにメールします。"}],"k":[{"p":"I was charged twice.","zh":"我被扣了兩次款。","ja":"2回請求されました。","en":"Report a billing mistake."},{"p":"I'd like a refund.","zh":"我想要退款。","ja":"返金してほしいです。","en":"Ask for money back."},{"p":"as soon as it's done","zh":"一處理好就……","ja":"完了したらすぐに","en":"Promise quick follow-up."}],"q":[{"q":"What is the problem?","o":["A double charge","A broken machine","A rude trainer"],"a":0,"w":["被扣款兩次。","She was charged twice.","二重請求です。"]},{"q":"Why was she still charged?","o":["Her cancellation was not processed","She forgot to pay","She joined twice"],"a":0,"w":["取消手續沒處理。","The cancellation wasn't processed.","退会が処理されていませんでした。"]},{"q":"How long for the manager's approval?","o":["Three working days","One hour","One month"],"a":0,"w":["三個工作天。","Three working days.","3営業日です。"]}]},{"d":48,"t":["租房看房","Viewing an apartment","物件の内見"],"lines":[{"sp":"A","x":"Come on in. As you can see, the living room gets plenty of natural light.","zh":"請進。如您所見，客廳採光很充足。","ja":"どうぞ。ご覧の通り、リビングは自然光がたっぷり入ります。"},{"sp":"B","x":"It's lovely. What's the monthly rent, utilities included?","zh":"好漂亮。月租多少，含水電嗎？","ja":"素敵ですね。家賃は月いくらで、光熱費は込みですか？"},{"sp":"A","x":"It's 900 a month, and utilities are on top of that.","zh":"月租 900，水電另計。","ja":"月900で、光熱費は別です。"},{"sp":"B","x":"I see. Is the place pet-friendly? I have a small cat.","zh":"了解。這裡可以養寵物嗎？我有一隻小貓。","ja":"なるほど。ペット可ですか？小さい猫がいるんです。"},{"sp":"A","x":"Cats are fine, but there's an extra deposit of 200.","zh":"貓可以，但要多付 200 的押金。","ja":"猫は大丈夫ですが、敷金が200追加になります。"},{"sp":"B","x":"That seems reasonable. What's the lease term?","zh":"這樣合理。租期多長？","ja":"妥当ですね。契約期間はどのくらいですか？"},{"sp":"A","x":"One year, with the option to renew. Shall I send you the contract?","zh":"一年，可以續約。要我把合約寄給您嗎？","ja":"1年で、更新も可能です。契約書を送りましょうか？"}],"k":[{"p":"utilities included","zh":"含水電瓦斯","ja":"光熱費込み","en":"Water and power are in the price."},{"p":"on top of that","zh":"除此之外","ja":"それに加えて","en":"In addition."},{"p":"lease term","zh":"租期","ja":"契約期間","en":"How long the rental lasts."}],"q":[{"q":"What extra cost does B have because of the cat?","o":["A 200 deposit","A higher rent","Nothing"],"a":0,"w":["要多付 200 押金。","An extra 200 deposit.","敷金200追加です。"]},{"q":"You want to know the rental length. What do you ask?","o":["What's the lease term?","What's your cat's name?","Where's the kitchen?"],"a":0,"w":["問租期。","Ask about the lease term.","契約期間を聞きます。"]},{"q":"Are utilities included in the rent?","o":["No, they cost extra","Yes, all of them","Only water"],"a":0,"w":["水電另計。","They are on top of the rent.","別料金です。"]}]},{"d":50,"t":["請求加薪","Asking for a raise","昇給をお願いする"],"lines":[{"sp":"A","x":"Thanks for meeting with me. I'd like to discuss my salary.","zh":"謝謝您撥時間給我。我想談談我的薪資。","ja":"お時間をいただきありがとうございます。給与についてお話ししたいです。"},{"sp":"B","x":"Of course. What would you like to talk about?","zh":"當然。你想談什麼？","ja":"もちろん。どんなお話ですか？"},{"sp":"A","x":"Over the past year I've taken on the new client accounts and trained two juniors.","zh":"過去一年我接下了新客戶的案子，也訓練了兩位新人。","ja":"この1年、新規顧客を担当し、後輩2人の指導もしてきました。"},{"sp":"B","x":"Yes, your work has been excellent.","zh":"是的，你的表現非常優秀。","ja":"ええ、あなたの仕事は素晴らしいです。"},{"sp":"A","x":"Given that, I'd like to request a ten percent raise.","zh":"基於這些，我想要求加薪百分之十。","ja":"それを踏まえて、10パーセントの昇給をお願いしたいです。"},{"sp":"B","x":"That's a bit higher than our usual range. Would you consider seven percent?","zh":"這比我們一般的範圍高一些。你能考慮百分之七嗎？","ja":"通常の範囲より少し高いですね。7パーセントではいかがですか？"},{"sp":"A","x":"I'd be open to that, along with a review again in six months.","zh":"我可以接受，不過希望六個月後再檢討一次。","ja":"それなら検討できます。ただし6か月後に再度見直していただければ。"},{"sp":"B","x":"That sounds reasonable. Let me confirm with HR and get back to you.","zh":"聽起來合理。我跟人資確認後再回覆你。","ja":"妥当ですね。人事に確認して、改めてご連絡します。"}],"k":[{"p":"I'd like to request a raise.","zh":"我想要求加薪。","ja":"昇給をお願いしたいです。","en":"Formally ask for more pay."},{"p":"Given that, ...","zh":"基於這點，……","ja":"それを踏まえて、…","en":"Link a reason to a request."},{"p":"get back to you","zh":"再回覆你","ja":"改めてご連絡します","en":"Promise to reply later."}],"q":[{"q":"What does A ask for first?","o":["Ten percent","Seven percent","Fifty percent"],"a":0,"w":["先要百分之十。","Ten percent.","10パーセントです。"]},{"q":"What does B offer?","o":["Seven percent","No raise","Twelve percent"],"a":0,"w":["提議百分之七。","Seven percent.","7パーセントです。"]},{"q":"What else does A want?","o":["A review in six months","A new office","More vacation"],"a":0,"w":["六個月後再檢討。","A review in six months.","6か月後の見直しです。"]}]},{"d":51,"t":["在會議中提出不同意見","Disagreeing politely in a meeting","会議で丁寧に反対する"],"lines":[{"sp":"A","x":"I think we should launch the product next month to stay ahead of our competitors.","zh":"我認為應該下個月推出產品，以保持領先競爭對手。","ja":"競合に先んじるため、来月発売すべきだと思います。"},{"sp":"B","x":"I see where you're coming from, but I'm not sure we're ready.","zh":"我明白你的出發點，但我不確定我們準備好了。","ja":"お考えはわかりますが、準備が整っているかは疑問です。"},{"sp":"A","x":"What makes you say that?","zh":"為什麼這麼說？","ja":"どうしてそう思うのですか？"},{"sp":"B","x":"Our testing team found several bugs, and rushing could hurt our reputation.","zh":"測試團隊發現好幾個錯誤，倉促上市可能傷害我們的名聲。","ja":"テストチームがいくつか不具合を見つけており、急ぐと評判を損なう恐れがあります。"},{"sp":"A","x":"That's a fair point. Still, delaying might cost us market share.","zh":"你說得有道理。不過，延後可能讓我們失去市占率。","ja":"もっともな指摘です。ただ、遅らせるとシェアを失うかもしれません。"},{"sp":"B","x":"How about a compromise? We could release a limited version first.","zh":"折衷一下如何？我們可以先推出限量版本。","ja":"折衷案はどうでしょう？まず限定版を出すのです。"},{"sp":"A","x":"That could work. Let's look into it and report back on Monday.","zh":"這可能行得通。我們研究看看，週一再回報。","ja":"それは良さそうです。検討して月曜に報告しましょう。"}],"k":[{"p":"I see where you're coming from, but ...","zh":"我理解你的想法，但……","ja":"お考えはわかりますが…","en":"Accept the idea, then disagree gently."},{"p":"That's a fair point.","zh":"你說得有道理。","ja":"もっともな意見です。","en":"Agree that the point is reasonable."},{"p":"How about a compromise?","zh":"折衷一下如何？","ja":"折衷案はどうですか？","en":"Suggest a middle solution."}],"q":[{"q":"Why does B hesitate to launch next month?","o":["Bugs were found","The price is too high","Customers dislike it"],"a":0,"w":["測試發現錯誤。","The team found bugs.","不具合が見つかったためです。"]},{"q":"You disagree but want to stay polite. Which is best?","o":["I see where you're coming from, but I'm not sure.","You're totally wrong.","That's a stupid idea."],"a":0,"w":["先肯定再提出疑慮。","Acknowledge first, then disagree.","まず理解を示します。"]},{"q":"What compromise does B suggest?","o":["Release a limited version first","Cancel the project","Hire more staff"],"a":0,"w":["先推限量版本。","A limited release first.","限定版を先に出します。"]}]},{"d":52,"t":["面試後的跟進信","Following up after an interview","面接後のフォローアップ"],"lines":[{"sp":"A","x":"Hello, Ms. Chen. This is David Wu. We met last Tuesday about the marketing role.","zh":"陳小姐您好，我是吳大衛。我們上週二談過行銷職位。","ja":"チェンさん、こんにちは。ウー・デイビッドです。先週の火曜日にマーケティング職の面接でお会いしました。"},{"sp":"B","x":"Of course, David. How are you?","zh":"當然記得，大衛。你好嗎？","ja":"もちろん覚えています、デイビッドさん。お元気ですか？"},{"sp":"A","x":"Very well, thank you. I wanted to thank you again for your time and see if there's any update.","zh":"很好，謝謝。我想再次感謝您的時間，也想請問是否有任何進展。","ja":"元気です、ありがとうございます。改めてお時間へのお礼と、その後の進捗をうかがいたくてお電話しました。"},{"sp":"B","x":"We're still interviewing a few candidates. We should decide by the end of next week.","zh":"我們還在面試幾位候選人，預計下週末前決定。","ja":"まだ数名の候補者を面接中です。来週末までには決める予定です。"},{"sp":"A","x":"That's good to know. Is there anything else I can provide to help your decision?","zh":"了解。有什麼我能提供、幫助您做決定的嗎？","ja":"わかりました。判断の助けになるものを、他にお出しできますか？"},{"sp":"B","x":"Perhaps a few samples of your recent campaigns.","zh":"也許可以提供幾份你最近的活動企劃作品。","ja":"最近のキャンペーンの実績をいくつかいただけますか。"},{"sp":"A","x":"Certainly. I'll email them to you this afternoon.","zh":"沒問題，我今天下午就用電子郵件寄給您。","ja":"承知しました。今日の午後にメールでお送りします。"},{"sp":"B","x":"Wonderful. We'll be in touch soon.","zh":"太好了，我們很快會聯絡你。","ja":"ありがとうございます。近いうちにご連絡します。"}],"k":[{"p":"I wanted to see if there's any update.","zh":"我想請問是否有任何進展。","ja":"進捗があるかうかがいたくて。","en":"Politely ask for news."},{"p":"We'll be in touch.","zh":"我們會聯絡你。","ja":"ご連絡します。","en":"Promise to contact later."},{"p":"Is there anything else I can provide?","zh":"還有什麼我能提供的嗎？","ja":"他にお出しできるものはありますか？","en":"Offer more help or documents."}],"q":[{"q":"Why does David call?","o":["To ask for an update","To quit","To ask for a raise"],"a":0,"w":["詢問進展。","To ask for an update.","進捗を聞くためです。"]},{"q":"When will they decide?","o":["By the end of next week","Today","Next year"],"a":0,"w":["下週末前。","By the end of next week.","来週末までです。"]},{"q":"What will David send?","o":["Campaign samples","A photo","A bill"],"a":0,"w":["活動企劃作品。","Campaign samples.","キャンペーンの実績です。"]}]},{"d":54,"t":["談論時事新聞","Discussing a news story","ニュースについて話す"],"lines":[{"sp":"A","x":"Did you catch the news about the new remote-work law?","zh":"你有看到新的遠距工作法案的新聞嗎？","ja":"リモートワークの新しい法律のニュース見た？"},{"sp":"B","x":"I did. Apparently, companies will have to let employees work from home two days a week.","zh":"有。聽說公司必須讓員工每週在家工作兩天。","ja":"見たよ。会社は週2日の在宅勤務を認めなきゃいけないらしい。"},{"sp":"A","x":"Do you think that's realistic for smaller businesses?","zh":"你覺得這對小企業來說實際嗎？","ja":"小さい会社には現実的だと思う？"},{"sp":"B","x":"It's a mixed bag. Some will benefit from lower office costs, but others will struggle to manage teams.","zh":"好壞參半。有些會因辦公成本降低受益，有些則難以管理團隊。","ja":"一長一短だね。オフィス費用が減って得する所もあれば、チーム管理に苦労する所もある。"},{"sp":"A","x":"True. Personally, I think it's a step in the right direction.","zh":"沒錯。我個人認為這是個正確的方向。","ja":"確かに。個人的には正しい方向への一歩だと思う。"},{"sp":"B","x":"I'd agree, as long as it doesn't hurt productivity.","zh":"我同意，只要不影響生產力。","ja":"生産性が落ちない限り、賛成だな。"},{"sp":"A","x":"We'll just have to wait and see how it plays out.","zh":"我們只能靜觀其變了。","ja":"どうなるか、様子を見るしかないね。"}],"k":[{"p":"Did you catch the news about ...?","zh":"你有看到……的新聞嗎？","ja":"…のニュース見た？","en":"Ask if someone saw the story."},{"p":"It's a mixed bag.","zh":"好壞參半。","ja":"一長一短だ。","en":"It has good and bad parts."},{"p":"wait and see","zh":"靜觀其變","ja":"様子を見る","en":"Delay judgement until later."}],"q":[{"q":"What will the law require?","o":["Two remote days a week","A four-day week","Higher wages"],"a":0,"w":["每週兩天遠距。","Two days a week at home.","週2日の在宅です。"]},{"q":"Someone asks your opinion and you see both sides. What do you say?","o":["It's a mixed bag.","It's perfect.","I have no mouth."],"a":0,"w":["It's a mixed bag 表示優缺點並存。","It means good and bad.","良い点も悪い点もあるという意味。"]},{"q":"What does A think about the law?","o":["A step in the right direction","A total disaster","Pointless"],"a":0,"w":["A 認為方向正確。","A calls it a step in the right direction.","正しい方向への一歩と言っています。"]}]},{"d":55,"t":["解釋專案延遲","Explaining a project delay","プロジェクト遅延の説明"],"lines":[{"sp":"A","x":"I need to let you know that the launch will be delayed by two weeks.","zh":"我得告訴您，上線時間會延後兩週。","ja":"ローンチが2週間遅れることをお伝えしなければなりません。"},{"sp":"B","x":"That's unexpected. What happened?","zh":"這很出乎意料。發生了什麼事？","ja":"それは予想外ですね。何があったのですか？"},{"sp":"A","x":"During testing, we found a security issue that must be fixed first.","zh":"測試期間我們發現一個必須先修復的安全問題。","ja":"テスト中に、先に修正すべきセキュリティ上の問題が見つかりました。"},{"sp":"B","x":"I see. Is the team on top of it?","zh":"了解。團隊有掌握狀況嗎？","ja":"なるほど。チームは対応していますか？"},{"sp":"A","x":"Yes, two engineers are working on it full time, and we'll update you daily.","zh":"有，兩位工程師全職處理，我們每天都會向您更新進度。","ja":"はい、エンジニア2名が専任で対応しており、毎日進捗をお知らせします。"},{"sp":"B","x":"Fair enough. Safety matters more than speed.","zh":"有道理。安全比速度更重要。","ja":"もっともです。速さより安全が大切ですから。"},{"sp":"A","x":"Thank you for understanding. I'll send a revised timeline by tomorrow.","zh":"謝謝您的諒解。我明天前會寄出修訂後的時程。","ja":"ご理解ありがとうございます。明日までに修正版のスケジュールを送ります。"}],"k":[{"p":"I need to let you know that ...","zh":"我得告訴您……","ja":"…をお伝えしなければなりません。","en":"Introduce news, often bad news."},{"p":"on top of it","zh":"掌握住狀況","ja":"対応している","en":"In control of a situation."},{"p":"Fair enough.","zh":"有道理。","ja":"もっともです。","en":"Accept an explanation."}],"q":[{"q":"How long is the delay?","o":["Two weeks","Two days","Two months"],"a":0,"w":["延後兩週。","Two weeks.","2週間です。"]},{"q":"What caused it?","o":["A security issue","A lost client","A holiday"],"a":0,"w":["安全問題。","A security issue.","セキュリティの問題です。"]},{"q":"When will A send the new timeline?","o":["By tomorrow","Next month","Today at noon"],"a":0,"w":["明天前。","By tomorrow.","明日までです。"]}]},{"d":57,"t":["向客戶道歉並補救","Apologizing to a client","顧客への謝罪"],"lines":[{"sp":"A","x":"I'm calling about the shipment that was supposed to arrive yesterday. It still hasn't shown up.","zh":"我打來是為了昨天應該到的貨，到現在還沒到。","ja":"昨日届くはずだった荷物の件でお電話しました。まだ届いていません。"},{"sp":"B","x":"I sincerely apologize. That was our oversight, and I take full responsibility.","zh":"我誠摯道歉。那是我們的疏失，我負全責。","ja":"心よりお詫び申し上げます。当方の不手際で、全責任を負います。"},{"sp":"A","x":"This is a major problem. We have a launch event tomorrow.","zh":"這問題很嚴重。我們明天有發表活動。","ja":"これは大問題です。明日発表イベントがあるんです。"},{"sp":"B","x":"I understand how frustrating this must be. I'll arrange for an express delivery this afternoon at no extra cost.","zh":"我明白您一定很沮喪。我會安排今天下午快遞送達，不額外收費。","ja":"さぞお困りのことと存じます。本日午後に速達で、追加料金なしで手配いたします。"},{"sp":"A","x":"Can you guarantee it will arrive by tonight?","zh":"你能保證今晚前到嗎？","ja":"今夜までに届くと保証できますか？"},{"sp":"B","x":"I can't promise, but I'll track it personally and keep you posted every hour.","zh":"我無法保證，但我會親自追蹤，每小時向您報告。","ja":"お約束はできませんが、私が追跡し、1時間ごとにご連絡します。"},{"sp":"A","x":"Fine. I'll hold you to that.","zh":"好吧。我會記得你說的話。","ja":"わかりました。その言葉を信じますよ。"}],"k":[{"p":"I take full responsibility.","zh":"我負全責。","ja":"全責任を負います。","en":"Admit the mistake is yours."},{"p":"at no extra cost","zh":"不額外收費","ja":"追加料金なしで","en":"Free of added charges."},{"p":"keep you posted","zh":"隨時向你報告","ja":"随時連絡する","en":"Give updates."}],"q":[{"q":"What does B offer?","o":["Free express delivery","A discount next year","A refund only"],"a":0,"w":["免費快遞。","Free express delivery.","無料の速達です。"]},{"q":"You made a mistake at work and a client is upset. Which is best?","o":["I sincerely apologize and I take full responsibility.","It's not my problem.","Calm down."],"a":0,"w":["誠懇道歉並負責。","Apologize and own it.","謝罪し責任を認めます。"]},{"q":"What does 'keep you posted' mean?","o":["Give you updates","Send you mail","Ignore you"],"a":0,"w":["隨時更新資訊。","To give updates.","最新情報を伝えること。"]}]},{"d":60,"t":["談判薪資","Negotiating a salary","給与交渉"],"lines":[{"sp":"A","x":"We'd like to offer you the position at 55,000 a year.","zh":"我們想以年薪 55,000 錄用您。","ja":"年収5万5千で採用したいと考えています。"},{"sp":"B","x":"Thank you, I'm delighted. However, based on my experience and the market rate, I was hoping for something closer to 62,000.","zh":"謝謝，我很高興。不過依我的經驗和市場行情，我期望接近 62,000。","ja":"ありがとうございます、光栄です。ただ、経験と相場を考えると、6万2千に近い額を希望していました。"},{"sp":"A","x":"That's a bit above our budget. What makes you feel that figure is justified?","zh":"那稍微超出我們預算。您為何認為這個數字合理？","ja":"予算を少し超えています。その金額が妥当だと思う理由は？"},{"sp":"B","x":"I've led two projects that brought in over a million in revenue, which I believe adds real value.","zh":"我領導過兩個帶來百萬以上營收的專案，我相信這帶來實質價值。","ja":"100万を超える収益を上げたプロジェクトを2件率いており、確かな価値があると考えます。"},{"sp":"A","x":"That's impressive. I can't go that high, but I could meet you halfway at 58,500.","zh":"很亮眼。我無法給到那麼高，但可以折衷到 58,500。","ja":"素晴らしい実績ですね。そこまでは出せませんが、58,500で歩み寄れます。"},{"sp":"B","x":"Could we also discuss extra vacation days to make up the difference?","zh":"我們能否也談談增加休假天數來彌補差額？","ja":"差額の代わりに休暇日数の追加も相談できますか？"},{"sp":"A","x":"Let me run it by my manager and get back to you tomorrow.","zh":"我跟主管確認一下，明天回覆您。","ja":"上司に確認して、明日お返事します。"}],"k":[{"p":"I was hoping for something closer to ...","zh":"我期望的比較接近……","ja":"…に近い額を希望していました","en":"Politely state what you want."},{"p":"meet you halfway","zh":"各退一步、折衷","ja":"歩み寄る","en":"Compromise."},{"p":"run it by","zh":"向……確認","ja":"…に相談する","en":"Ask someone for approval."}],"q":[{"q":"What does A offer as a compromise?","o":["58,500","62,000","55,000"],"a":0,"w":["折衷是 58,500。","The halfway offer is 58,500.","歩み寄り額は58,500です。"]},{"q":"You want more pay but stay polite. What do you say?","o":["I was hoping for something closer to 62,000.","Give me more.","That is an insult."],"a":0,"w":["委婉表達期望。","State hopes politely.","丁寧に希望を伝えます。"]},{"q":"What does B ask for in addition?","o":["More vacation days","A company car","A shorter contract"],"a":0,"w":["增加休假。","Extra vacation days.","休暇の追加です。"]}]},{"d":60,"t":["在電視節目上解釋論點","Defending an opinion on a talk show","番組で意見を述べる"],"lines":[{"sp":"A","x":"You said remote work harms creativity. Why do you think so?","zh":"你說遠距工作會損害創意。你為什麼這麼認為？","ja":"リモートワークは創造性を損なうと言いましたね。なぜそう思うのですか？"},{"sp":"B","x":"In my experience, the best ideas come from unplanned conversations.","zh":"依我的經驗，最好的點子來自無預期的對話。","ja":"私の経験では、最高のアイデアは予定外の会話から生まれます。"},{"sp":"A","x":"But many companies report higher productivity at home.","zh":"但許多公司回報在家的生產力更高。","ja":"でも、多くの企業が在宅のほうが生産性が高いと報告しています。"},{"sp":"B","x":"Productivity and creativity aren't the same thing. One is about output, the other about originality.","zh":"生產力和創意不是同一回事，一個關乎產出，另一個關乎原創性。","ja":"生産性と創造性は別物です。一方は成果の量、もう一方は独創性の話です。"},{"sp":"A","x":"Fair point. Still, couldn't video calls replace those chats?","zh":"有道理。但視訊會議不能取代那些閒聊嗎？","ja":"一理ありますね。それでも、ビデオ通話でその雑談は代わりになりませんか？"},{"sp":"B","x":"To some extent, but they're scheduled, so the spontaneity is lost.","zh":"在某種程度上可以，但視訊是排定的，所以自發性就消失了。","ja":"ある程度は。でも予定されたものなので、自然さが失われます。"},{"sp":"A","x":"So what's your solution?","zh":"那你的解決方法是什麼？","ja":"では、あなたの解決策は？"},{"sp":"B","x":"A hybrid model: a few days together, the rest wherever people work best.","zh":"混合模式：幾天聚在一起，其餘時間在最適合自己的地方工作。","ja":"ハイブリッド型です。数日は集まり、残りは各自が最も働きやすい場所で。"}],"k":[{"p":"In my experience, ...","zh":"依我的經驗，……","ja":"私の経験では、…","en":"Support a claim with personal experience."},{"p":"Fair point.","zh":"有道理。","ja":"一理ありますね。","en":"Acknowledge a good argument."},{"p":"To some extent","zh":"在某種程度上","ja":"ある程度は","en":"Partly agree."}],"q":[{"q":"What does B believe about creativity?","o":["It comes from unplanned talks","It needs silence","It is just luck"],"a":0,"w":["來自無預期的對話。","Unplanned conversations.","予定外の会話から生まれます。"]},{"q":"What is the difference B points out?","o":["Productivity vs. creativity","Home vs. office rent","Salary vs. bonus"],"a":0,"w":["生產力與創意不同。","Productivity and creativity differ.","生産性と創造性の違いです。"]},{"q":"What solution does B suggest?","o":["A hybrid model","Everyone at home","Everyone in the office"],"a":0,"w":["混合模式。","A hybrid model.","ハイブリッド型です。"]}]},{"d":63,"t":["辯論：該不該禁用手機","Debate: phones in schools","討論：学校でのスマホ禁止"],"lines":[{"sp":"A","x":"I firmly believe phones should be banned in classrooms. They're a constant distraction.","zh":"我堅信教室應禁用手機。它們是持續的干擾。","ja":"教室ではスマホを禁止すべきだと強く信じます。常に気を散らすからです。"},{"sp":"B","x":"I take your point, but a blanket ban seems excessive. Phones can also be valuable learning tools.","zh":"我了解你的看法，但全面禁止似乎過頭。手機也可以是寶貴的學習工具。","ja":"ご指摘はわかりますが、全面禁止は行き過ぎでは。スマホは貴重な学習ツールにもなります。"},{"sp":"A","x":"In theory, yes. In practice, most students use them for social media.","zh":"理論上是。實際上，多數學生拿來滑社群媒體。","ja":"理屈ではそうですが、実際は大半の生徒がSNSに使っています。"},{"sp":"B","x":"Then the solution is to teach responsible use rather than to prohibit it outright.","zh":"那解決之道應是教導負責任的使用，而非直接禁止。","ja":"それなら、頭ごなしに禁じるより責任ある使い方を教えるべきです。"},{"sp":"A","x":"Studies show that test scores improve when phones are out of sight.","zh":"研究顯示手機不在視線內時，成績會進步。","ja":"スマホが目に入らないと成績が上がるという研究があります。"},{"sp":"B","x":"Fair enough, but correlation doesn't necessarily imply causation.","zh":"有道理，但相關不一定代表因果。","ja":"なるほど、ただ相関が必ずしも因果を意味するとは限りません。"},{"sp":"A","x":"We may have to agree to disagree on this one.","zh":"這件事我們也許只能各持己見了。","ja":"この件は、意見が分かれたままにするしかなさそうですね。"}],"k":[{"p":"I take your point, but ...","zh":"我了解你的觀點，但……","ja":"ご指摘はわかりますが…","en":"Accept a point before disagreeing."},{"p":"rather than","zh":"而不是","ja":"…ではなく","en":"Instead of."},{"p":"agree to disagree","zh":"同意彼此意見不同","ja":"意見の相違を認め合う","en":"Accept you will not agree."}],"q":[{"q":"What is B's main argument?","o":["Teach responsible use instead of banning","Phones should be free for all","Ban phones everywhere"],"a":0,"w":["B 主張教導負責任使用。","Teach responsible use.","責任ある使い方を教えることです。"]},{"q":"Someone has a good point but you still disagree. What do you say?","o":["I take your point, but a ban seems excessive.","Nobody cares.","You can't be serious!"],"a":0,"w":["先承認再反駁。","Concede then counter.","認めてから反論します。"]},{"q":"What does B say about the studies?","o":["Correlation doesn't imply causation","They are all fake","They prove everything"],"a":0,"w":["相關不等於因果。","Correlation is not causation.","相関は因果ではないと指摘。"]}]},{"d":65,"t":["向主管提出異議","Pushing back on a deadline","納期に異議を唱える"],"lines":[{"sp":"A","x":"I've reviewed the plan, and I have some concerns about the timeline.","zh":"我看過計畫了，對時程有些疑慮。","ja":"計画を確認しましたが、スケジュールにいくつか懸念があります。"},{"sp":"B","x":"What specifically worries you?","zh":"你具體擔心什麼？","ja":"具体的に何が心配ですか？"},{"sp":"A","x":"We're scheduled to ship in three weeks, but the testing phase alone needs four.","zh":"我們排定三週後出貨，但光測試階段就要四週。","ja":"3週間後の出荷予定ですが、テスト段階だけで4週間必要です。"},{"sp":"B","x":"The client is expecting it on that date. Could the team work overtime?","zh":"客戶期待那天交貨。團隊能加班嗎？","ja":"顧客はその日を期待しています。チームは残業できませんか？"},{"sp":"A","x":"Overtime would only mask the problem. Quality will suffer, and we'll likely face more fixes later.","zh":"加班只會掩蓋問題，品質會受影響，之後可能還要修更多。","ja":"残業は問題を隠すだけです。品質が落ち、後でさらに修正が必要になるでしょう。"},{"sp":"B","x":"What do you propose, then?","zh":"那你的提議是什麼？","ja":"では、何を提案しますか？"},{"sp":"A","x":"Deliver the core features on time and release the rest in a second phase.","zh":"準時交付核心功能，其餘在第二階段釋出。","ja":"主要機能は期限どおりに納品し、残りは第2段階でリリースします。"},{"sp":"B","x":"That's a compromise I can take to the client. Put it in writing for me.","zh":"那是我能向客戶提出的折衷方案。請幫我寫成書面。","ja":"顧客に持っていける妥協案ですね。書面にまとめてください。"}],"k":[{"p":"I have some concerns about ...","zh":"我對……有些疑慮。","ja":"…にいくつか懸念があります。","en":"Politely raise a worry."},{"p":"Overtime would only mask the problem.","zh":"加班只會掩蓋問題。","ja":"残業は問題を隠すだけです。","en":"Argue that a quick fix does not solve it."},{"p":"in a second phase","zh":"在第二階段","ja":"第2段階で","en":"Split a project into stages."}],"q":[{"q":"How long does testing need?","o":["Four weeks","Three weeks","Two weeks"],"a":0,"w":["測試要四週。","Four weeks.","4週間です。"]},{"q":"Why does A refuse overtime?","o":["It hides the problem","It costs nothing","Nobody is available"],"a":0,"w":["只會掩蓋問題。","It would only mask the problem.","問題を隠すだけだからです。"]},{"q":"What does A propose?","o":["Core features first","Cancel the project","Hire ten people"],"a":0,"w":["先交付核心功能。","Deliver core features first.","主要機能を先に納品します。"]}]},{"d":66,"t":["在國外適應文化差異","Culture shock abroad","異文化への戸惑い"],"lines":[{"sp":"A","x":"How are you settling in since you moved here?","zh":"搬來這裡之後適應得如何？","ja":"こっちに引っ越してから、慣れてきた？"},{"sp":"B","x":"It's been quite an adjustment, to be honest. People here are so direct; it threw me off at first.","zh":"老實說得花不少力氣適應。這裡的人好直接，一開始讓我不知所措。","ja":"正直、かなり慣れが必要だったよ。ここの人は率直で、最初は面食らった。"},{"sp":"A","x":"Ha, that's a common reaction. Directness isn't meant to be rude here.","zh":"哈，這是常見反應。在這裡直率並不是要無禮。","ja":"はは、よくある反応だね。ここでは率直さは失礼のつもりじゃないんだ。"},{"sp":"B","x":"I'm starting to realize that. Back home, we tend to read between the lines.","zh":"我開始明白了。在老家，我們傾向聽話外之音。","ja":"だんだんわかってきた。故郷では行間を読む傾向があるから。"},{"sp":"A","x":"That can lead to misunderstandings, can't it?","zh":"那可能造成誤會，對吧？","ja":"それだと誤解も生まれやすいよね？"},{"sp":"B","x":"It certainly can. Last week I turned down an invitation by mistake because I misread the tone.","zh":"確實會。上週我因為誤解語氣，錯誤地婉拒了一場邀請。","ja":"確かに。先週、口調を読み違えて誘いを誤って断ってしまった。"},{"sp":"A","x":"Don't be too hard on yourself. You'll get the hang of it.","zh":"別對自己太嚴苛。你會抓到訣竅的。","ja":"自分を責めすぎないで。そのうちコツがつかめるよ。"}],"k":[{"p":"settle in","zh":"安頓、適應","ja":"新しい環境に慣れる","en":"Get used to a new place."},{"p":"read between the lines","zh":"聽出弦外之音","ja":"行間を読む","en":"Understand hidden meaning."},{"p":"get the hang of it","zh":"抓到訣竅","ja":"コツをつかむ","en":"Learn how to do it."}],"q":[{"q":"What surprised B at first?","o":["People being very direct","The food","The weather"],"a":0,"w":["人們很直接。","How direct people were.","率直さに驚きました。"]},{"q":"Your friend feels bad about mistakes in a new country. What do you say?","o":["You'll get the hang of it.","You'll never learn.","That is your problem."],"a":0,"w":["安慰對方會學會。","Reassure them.","励ます言葉です。"]},{"q":"What does 'read between the lines' mean?","o":["Understand the unspoken meaning","Read very quickly","Write between lines"],"a":0,"w":["理解言外之意。","Understand hidden meaning.","言外の意味を理解すること。"]}]},{"d":69,"t":["委婉拒絕邀約","Politely declining an invitation","誘いを丁寧に断る"],"lines":[{"sp":"A","x":"We're having a few people over on Saturday. Would you care to join us?","zh":"週六我們邀幾個人來家裡。你想一起來嗎？","ja":"土曜日に何人か集まるんだ。よかったら来ない？"},{"sp":"B","x":"That's very kind of you to ask. Unfortunately, I've already committed to something that day.","zh":"謝謝你邀請，真的很貼心。不巧那天我已經有安排了。","ja":"誘ってくれてありがとう。あいにくその日はもう予定が入っているんだ。"},{"sp":"A","x":"That's a shame. Is it something you can't get out of?","zh":"真可惜。那是你推不掉的事嗎？","ja":"残念。どうしても外せない用事？"},{"sp":"B","x":"I'm afraid so. It's my cousin's engagement party, and I'd feel terrible letting her down.","zh":"恐怕是。那是我表妹的訂婚派對，讓她失望我會很過意不去。","ja":"残念ながらそう。いとこの婚約パーティーで、がっかりさせたら申し訳なくて。"},{"sp":"A","x":"Of course, family comes first. Maybe another time?","zh":"當然，家人優先。改天吧？","ja":"もちろん、家族が一番だよ。また今度ね？"},{"sp":"B","x":"I'd love that. Let me take a rain check, and I'll host the next one.","zh":"我很樂意。這次先欠著，下次換我主辦。","ja":"ぜひ。今回は次の機会にさせて。次は私が主催するよ。"},{"sp":"A","x":"Deal. Enjoy the party!","zh":"一言為定。祝你派對愉快！","ja":"決まり。パーティー楽しんでね！"}],"k":[{"p":"That's very kind of you to ask.","zh":"謝謝你邀請。","ja":"誘ってくれてありがとう。","en":"Thank them before declining."},{"p":"let someone down","zh":"讓某人失望","ja":"人をがっかりさせる","en":"Disappoint someone."},{"p":"take a rain check","zh":"改天再約","ja":"またの機会にする","en":"Postpone an invitation."}],"q":[{"q":"Why can't B come?","o":["A cousin's engagement party","Work","A holiday trip"],"a":0,"w":["表妹的訂婚派對。","Cousin's engagement party.","いとこの婚約パーティーです。"]},{"q":"You can't go but want to meet another time. What do you say?","o":["Let me take a rain check.","Never invite me again.","I hate parties."],"a":0,"w":["表示改天再約。","Postpone politely.","別の機会を提案します。"]},{"q":"What does B promise?","o":["To host the next one","To bring a gift","To call every day"],"a":0,"w":["下次由 B 主辦。","B will host next time.","次回は主催します。"]}]},{"d":70,"t":["調解鄰里糾紛","Resolving a neighborhood dispute","近所のトラブルを解決する"],"lines":[{"sp":"A","x":"Thanks for coming. I'd like us to find a solution to the issue with the shared fence.","zh":"謝謝你來。我希望我們能找到共用圍籬問題的解決方法。","ja":"来てくれてありがとう。共有のフェンスの件で解決策を見つけたいです。"},{"sp":"B","x":"Honestly, I feel your tree has been damaging it for years.","zh":"老實說，我覺得你的樹多年來一直在破壞它。","ja":"正直、お宅の木が何年もフェンスを傷めていると感じています。"},{"sp":"A","x":"I understand your frustration. I didn't realize the roots had spread that far.","zh":"我理解你的不滿。我沒發現樹根竟然蔓延得那麼遠。","ja":"お気持ちはわかります。根がそこまで広がっているとは気づきませんでした。"},{"sp":"B","x":"The repair will cost about six hundred dollars.","zh":"修理大約要六百元。","ja":"修理には600ドルほどかかります。"},{"sp":"A","x":"It seems fair that I cover most of it, but it's an old fence, so perhaps we could split the cost sixty-forty.","zh":"我負擔大部分似乎合理，不過這是舊圍籬，或許我們可以六四分攤。","ja":"私が大半を負担するのが妥当だと思いますが、古いフェンスなので、6対4で分担してはどうでしょう。"},{"sp":"B","x":"I can live with that, as long as the roots are trimmed first.","zh":"只要先修剪樹根，我可以接受。","ja":"先に根を切ってもらえるなら、それで構いません。"},{"sp":"A","x":"Agreed. I'll hire a gardener this week.","zh":"同意。我這週就請園丁。","ja":"同意します。今週、庭師を手配します。"},{"sp":"B","x":"Then let's shake on it.","zh":"那我們握手成交吧。","ja":"では、握手で決まりですね。"}],"k":[{"p":"I understand your frustration.","zh":"我理解你的不滿。","ja":"お気持ちはわかります。","en":"Show empathy during a dispute."},{"p":"split the cost","zh":"分攤費用","ja":"費用を分担する","en":"Share a payment."},{"p":"as long as ...","zh":"只要……","ja":"…さえすれば","en":"Introduce a condition."}],"q":[{"q":"What is the dispute about?","o":["A shared fence","A noisy dog","Parking"],"a":0,"w":["共用圍籬。","A shared fence.","共有のフェンスです。"]},{"q":"How do they split the cost?","o":["Sixty-forty","Fifty-fifty","A pays nothing"],"a":0,"w":["六四分攤。","Sixty-forty.","6対4です。"]},{"q":"What does B require first?","o":["Trimming the roots","An apology letter","A new fence"],"a":0,"w":["先修剪樹根。","Trim the roots first.","先に根を切ることです。"]}]},{"d":72,"t":["向老闆報告壞消息","Delivering bad news","悪い知らせを伝える"],"lines":[{"sp":"A","x":"Have you got a moment? I'm afraid I have some unwelcome news about the Henderson account.","zh":"你有空嗎？恐怕我有些不好的消息，關於 Henderson 這個客戶。","ja":"少しいいですか？ヘンダーソンの件で、残念なお知らせがあります。"},{"sp":"B","x":"Go on. I'd rather hear it straight.","zh":"說吧。我寧願直接聽。","ja":"言ってください。率直に聞きたいです。"},{"sp":"A","x":"They've decided to take their business elsewhere once the contract expires.","zh":"他們決定合約到期後把生意轉往別處。","ja":"契約が切れたら、他社に乗り換えることにしたそうです。"},{"sp":"B","x":"That's a real blow. Do we know what tipped the scales?","zh":"這是重大打擊。知道是什麼讓他們下決定的嗎？","ja":"痛手ですね。決め手は何だったかわかりますか？"},{"sp":"A","x":"They cited our slow response times, which, frankly, is a fair criticism.","zh":"他們提到我們回應太慢，坦白說這批評很中肯。","ja":"対応の遅さを挙げていました。正直、もっともな指摘です。"},{"sp":"B","x":"Then let's not dwell on it. What can we do to prevent this from happening again?","zh":"那就別沉溺其中。我們能做什麼避免再發生？","ja":"では、くよくよしないでおきましょう。再発を防ぐには何ができますか？"},{"sp":"A","x":"I've drafted a plan to speed up our turnaround. I'll walk you through it.","zh":"我擬了個加快處理速度的計畫。我來向您說明。","ja":"対応を早める計画案を作りました。ご説明します。"}],"k":[{"p":"I'm afraid I have some unwelcome news.","zh":"恐怕我有些壞消息。","ja":"残念なお知らせがあります。","en":"Soften bad news at the start."},{"p":"That's a real blow.","zh":"這是重大打擊。","ja":"それは痛手だ。","en":"It is a big setback."},{"p":"tip the scales","zh":"成為決定因素","ja":"決め手となる","en":"Be the deciding factor."}],"q":[{"q":"Why is the client leaving?","o":["Slow response times","High prices","A better product"],"a":0,"w":["回應太慢。","Slow responses.","対応が遅いためです。"]},{"q":"You must tell your boss bad news. Which opener is best?","o":["I'm afraid I have some unwelcome news.","Guess what? We failed!","You won't like this, ha-ha."],"a":0,"w":["委婉且專業。","Soft but professional.","丁寧で配慮があります。"]},{"q":"What does A bring to the table?","o":["A plan to speed things up","An excuse","A resignation letter"],"a":0,"w":["一份加速計畫。","A plan to be faster.","迅速化の計画です。"]}]},{"d":75,"t":["在學術會議提問","Asking a question at a conference","学会で質問する"],"lines":[{"sp":"A","x":"Thank you for a fascinating presentation. If I may, I'd like to probe one of your assumptions.","zh":"感謝這場精彩的報告。容我針對您的一項假設提問。","ja":"興味深い発表をありがとうございます。差し支えなければ、前提の一つについてお尋ねしたいです。"},{"sp":"B","x":"Please, go ahead.","zh":"請說。","ja":"どうぞ。"},{"sp":"A","x":"Your model assumes a stable labor market. How would your conclusions hold up if that assumption were relaxed?","zh":"您的模型假設勞動市場穩定。若放寬此假設，結論還站得住腳嗎？","ja":"モデルは安定した労働市場を前提としています。その前提を緩めた場合、結論は成り立ちますか？"},{"sp":"B","x":"That's a pertinent question. Admittedly, the results would be less clear-cut.","zh":"這問題很切中要點。老實說，結果就不會那麼明確。","ja":"的を射た質問です。確かに、結果はそれほど明確ではなくなるでしょう。"},{"sp":"A","x":"So the findings may be somewhat context-dependent?","zh":"所以研究結果可能多少取決於情境？","ja":"つまり、結果はある程度状況に左右されるということですか？"},{"sp":"B","x":"To a degree, yes. That said, the core trend persists across the three datasets I examined.","zh":"某種程度上是。不過，核心趨勢在我檢視的三組資料中都持續存在。","ja":"ある程度は。ただ、私が調べた3つのデータセットで中心的な傾向は変わりません。"},{"sp":"A","x":"That's reassuring. I look forward to reading the full paper.","zh":"這令人安心。期待讀到完整論文。","ja":"安心しました。論文全文を読むのを楽しみにしています。"}],"k":[{"p":"If I may, I'd like to ...","zh":"容我……","ja":"差し支えなければ…","en":"A formal way to ask permission."},{"p":"That's a pertinent question.","zh":"這是切中要點的問題。","ja":"的を射た質問です。","en":"The question is highly relevant."},{"p":"To a degree","zh":"在某種程度上","ja":"ある程度は","en":"Partly."}],"q":[{"q":"What does A question?","o":["The assumption of a stable labor market","The size of the dataset","The title"],"a":0,"w":["質疑穩定勞動市場假設。","The stable-market assumption.","安定した労働市場の前提です。"]},{"q":"You want to ask a formal, challenging question. How do you start?","o":["If I may, I'd like to probe one of your assumptions.","Hey, you're wrong.","I don't get it at all."],"a":0,"w":["正式且禮貌。","Formal and polite.","丁寧な切り出しです。"]},{"q":"How does B respond?","o":["The results would be less clear-cut, but the core trend persists","The model is perfect","B has no answer"],"a":0,"w":["B 坦承結果較不明確但核心趨勢仍在。","B admits limits but defends the trend.","限界を認めつつ傾向を主張。"]}]},{"d":75,"t":["委婉地批評設計","Giving critical feedback on a design","デザインへの批評"],"lines":[{"sp":"A","x":"Thanks for sharing the draft. There's real potential here.","zh":"謝謝你分享草稿。這裡面有真正的潛力。","ja":"草案を共有してくれてありがとう。本当に可能性を感じます。"},{"sp":"B","x":"I'm glad to hear that. Do you have any suggestions?","zh":"很高興聽到這話。你有什麼建議嗎？","ja":"それはうれしいです。何か提案はありますか？"},{"sp":"A","x":"The color palette is striking, but the text is hard to read against the dark background.","zh":"配色很吸睛，但文字在深色背景上很難閱讀。","ja":"配色は印象的ですが、暗い背景だと文字が読みにくいです。"},{"sp":"B","x":"I hadn't noticed that. Is it the font size or the contrast?","zh":"我沒注意到這點。是字體大小還是對比的問題？","ja":"気づきませんでした。フォントサイズですか、それともコントラストですか？"},{"sp":"A","x":"Mainly the contrast. A lighter shade for the body text would help considerably.","zh":"主要是對比。內文改用較淺的色調會大有幫助。","ja":"主にコントラストです。本文を明るい色にすればかなり改善します。"},{"sp":"B","x":"That's a fair criticism. Anything else?","zh":"這是中肯的批評。還有別的嗎？","ja":"もっともな指摘です。他にはありますか？"},{"sp":"A","x":"The layout feels crowded. Perhaps cutting one section would give the rest room to breathe.","zh":"版面感覺太擁擠。也許刪掉一個區塊，能讓其他部分有喘息空間。","ja":"レイアウトが詰まって見えます。1つセクションを減らせば、残りに余裕が生まれるかもしれません。"},{"sp":"B","x":"I'll rework it and send you a new version on Friday.","zh":"我會重新修改，星期五寄給你新版本。","ja":"作り直して、金曜日に新しい版を送ります。"}],"k":[{"p":"There's real potential here.","zh":"這裡有真正的潛力。","ja":"本当に可能性を感じます。","en":"Begin feedback with a positive."},{"p":"It's hard to read against ...","zh":"在……上很難閱讀。","ja":"…だと読みにくいです。","en":"Point out a readability problem."},{"p":"That's a fair criticism.","zh":"這是中肯的批評。","ja":"もっともな指摘です。","en":"Accept feedback gracefully."}],"q":[{"q":"What does A praise first?","o":["The color palette","The font","The title"],"a":0,"w":["配色很吸睛。","The color palette.","配色です。"]},{"q":"What is the main problem with the text?","o":["Low contrast","Spelling errors","It is too long"],"a":0,"w":["對比不足。","Low contrast.","コントラストが低いことです。"]},{"q":"When will B send a new version?","o":["On Friday","Tomorrow","Next month"],"a":0,"w":["星期五。","On Friday.","金曜日です。"]}]},{"d":78,"t":["調解團隊衝突","Mediating a team conflict","チームの対立を仲裁"],"lines":[{"sp":"A","x":"I wanted to sit down with you both because tensions seem to have been running high lately.","zh":"我想找你們兩位坐下來談，因為最近氣氛似乎很緊繃。","ja":"最近ぴりぴりしているようなので、お二人と話したいと思いました。"},{"sp":"B","x":"Frankly, I feel my contributions are being overlooked whenever Mark takes the lead.","zh":"坦白說，每當馬克主導時，我覺得我的貢獻被忽略了。","ja":"率直に言うと、マークが主導するたびに、私の貢献が見過ごされていると感じます。"},{"sp":"C","x":"That's news to me. I never intended to sideline anyone.","zh":"我第一次聽說。我從沒打算排擠任何人。","ja":"初耳です。誰かを脇に追いやるつもりはありませんでした。"},{"sp":"A","x":"Let's try to separate intent from impact. Mark, how might your approach have come across?","zh":"我們試著區分意圖與影響。馬克，你的做法可能給人什麼感受？","ja":"意図と影響を分けて考えましょう。マーク、あなたのやり方はどう受け取られたでしょう？"},{"sp":"C","x":"I suppose I do tend to push ahead without checking in. I can see how that might feel dismissive.","zh":"我想我確實常不先徵詢就向前推進。我明白那可能讓人覺得被輕視。","ja":"確かに、確認せずに進めがちです。軽んじられたと感じさせたかもしれません。"},{"sp":"B","x":"I appreciate you acknowledging that. I'm not looking to assign blame; I just want a seat at the table.","zh":"感謝你承認這點。我不是要追究責任，只是想要有發言權。","ja":"認めてくれてありがとう。責めたいのではなく、議論に加わりたいだけです。"},{"sp":"A","x":"Then let's agree on a process where everyone weighs in before decisions are made.","zh":"那我們就約定一個流程：決策前每個人都先表達意見。","ja":"では、決定前に全員が意見を出すプロセスで合意しましょう。"}],"k":[{"p":"separate intent from impact","zh":"區分意圖與影響","ja":"意図と影響を分けて考える","en":"What you meant vs. how it felt."},{"p":"I'm not looking to assign blame.","zh":"我不是要追究責任。","ja":"責めたいわけではありません。","en":"I don't want to accuse anyone."},{"p":"weigh in","zh":"表達意見","ja":"意見を述べる","en":"Share an opinion."}],"q":[{"q":"What is B's complaint?","o":["Contributions are being overlooked","Too much work","Low salary"],"a":0,"w":["貢獻被忽略。","Contributions overlooked.","貢献が見過ごされていること。"]},{"q":"You mediate and want to calm blame. Which sentence helps?","o":["Let's separate intent from impact.","Whose fault is this?","Stop talking."],"a":0,"w":["把意圖和影響分開看。","Shifts focus away from blame.","非難から焦点をそらします。"]},{"q":"What process do they agree on?","o":["Everyone weighs in before decisions","Only the leader decides","No more meetings"],"a":0,"w":["決策前人人表達意見。","Everyone gives input first.","全員が先に意見を出します。"]}]},{"d":80,"t":["商業談判：延長付款期限","Business negotiation: payment terms","商談：支払い期限の交渉"],"lines":[{"sp":"A","x":"Thanks for making time. I'll cut to the chase: we're hoping to extend our payment terms from thirty to sixty days.","zh":"謝謝您撥冗。我直說吧：我們希望把付款期限從三十天延到六十天。","ja":"お時間をいただきありがとうございます。単刀直入に、支払い期限を30日から60日に延ばしたいのです。"},{"sp":"B","x":"That's a significant ask. Our margins are already thin, so I'd need something in return.","zh":"這要求不小。我們利潤本來就薄，所以我需要一些回報。","ja":"かなり大きなご要望ですね。うちは利幅が薄いので、見返りが必要です。"},{"sp":"A","x":"We'd be willing to commit to a larger annual volume, provided the terms are adjusted.","zh":"我們願意承諾更大的年採購量，前提是條件要調整。","ja":"条件が調整されるなら、年間の取引量を増やすことをお約束できます。"},{"sp":"B","x":"How much larger are we talking about?","zh":"大概要增加多少？","ja":"どのくらい増やす話ですか？"},{"sp":"A","x":"Roughly twenty percent over last year, with a firm purchase order up front.","zh":"比去年多約兩成，並預先下確定訂單。","ja":"昨年比でおよそ2割増、確定発注を先にお出しします。"},{"sp":"B","x":"That does change the picture. I could stretch to forty-five days, but no further.","zh":"這確實改變了局面。我可以放寬到四十五天，不能再多了。","ja":"それなら話が変わります。45日までは延ばせますが、それ以上は無理です。"},{"sp":"A","x":"Forty-five works in principle. Let me take that back to my team, and we'll formalize it in writing.","zh":"四十五天原則上可以。我帶回團隊討論，之後書面確認。","ja":"45日なら原則問題ありません。チームに持ち帰り、書面で正式にまとめます。"}],"k":[{"p":"cut to the chase","zh":"直接講重點","ja":"単刀直入に言う","en":"Get straight to the point."},{"p":"provided (that) ...","zh":"只要……的前提","ja":"…という条件で","en":"Only if."},{"p":"in principle","zh":"原則上","ja":"原則として","en":"Generally agreed, details pending."}],"q":[{"q":"What does A offer in return?","o":["A larger annual volume","A cash prepayment","A longer logo"],"a":0,"w":["承諾更大採購量。","A bigger annual order.","取引量の増加です。"]},{"q":"You want to get to the point in a meeting. What do you say?","o":["I'll cut to the chase.","I'll beat around the bush.","I'll sleep on it."],"a":0,"w":["直接說重點。","Say it directly.","単刀直入という意味です。"]},{"q":"What does B finally offer?","o":["Forty-five days","Sixty days","Thirty days"],"a":0,"w":["四十五天。","Forty-five days.","45日です。"]}]},{"d":80,"t":["商業合約談判","Negotiating contract terms","契約条件の交渉"],"lines":[{"sp":"A","x":"We're pleased to move forward, but the exclusivity clause is a sticking point for us.","zh":"我們很樂意推進，但獨家條款對我們來說是個癥結。","ja":"前向きに進めたいのですが、独占条項が私たちには障害になっています。"},{"sp":"B","x":"It protects our investment. We can't commit resources if you work with a competitor.","zh":"它保護我們的投資。如果你們與競爭對手合作，我們就無法投入資源。","ja":"当社の投資を守るものです。競合と組まれるなら、リソースは割けません。"},{"sp":"A","x":"We understand that. Would a twelve-month exclusivity period be acceptable instead of three years?","zh":"我們理解。獨家期改為十二個月而非三年，可以接受嗎？","ja":"その点は理解しています。3年ではなく12か月の独占期間ならいかがでしょうか。"},{"sp":"B","x":"Twelve months is too short for us to recoup the cost. Could we meet at two years?","zh":"十二個月太短，我們無法回收成本。我們可以折衷為兩年嗎？","ja":"12か月ではコストを回収できません。2年で折り合えませんか？"},{"sp":"A","x":"Two years might work if we add a performance clause allowing us to exit if targets aren't met.","zh":"如果加入績效條款，讓我們在目標未達成時可以退出，兩年或許可行。","ja":"目標が未達の場合に離脱できる成果条項を加えるなら、2年でも成立するかもしれません。"},{"sp":"B","x":"That's a reasonable safeguard. I'd need to run it past our legal team.","zh":"那是合理的保障。我需要請法務團隊過目。","ja":"妥当な保護策です。法務チームに確認する必要があります。"},{"sp":"A","x":"Naturally. Shall we reconvene on Thursday with revised wording?","zh":"當然。我們星期四帶著修訂文字再開會，如何？","ja":"もちろんです。木曜日に修正文案を持ってもう一度集まりませんか？"},{"sp":"B","x":"Thursday works. I'll have my team draft it by Wednesday.","zh":"星期四可以。我會請團隊星期三前擬好。","ja":"木曜日で大丈夫です。水曜日までにチームに作成させます。"}],"k":[{"p":"a sticking point","zh":"癥結、爭議點","ja":"障害となる点","en":"A main issue that blocks agreement."},{"p":"meet at ...","zh":"折衷為……","ja":"…で折り合う","en":"Find a middle position."},{"p":"run it past ...","zh":"請……過目","ja":"…に確認する","en":"Check something with someone."}],"q":[{"q":"What is the sticking point?","o":["The exclusivity clause","The price","The delivery date"],"a":0,"w":["獨家條款。","The exclusivity clause.","独占条項です。"]},{"q":"What do they compromise on?","o":["Two years","Three years","Twelve months"],"a":0,"w":["折衷為兩年。","Two years.","2年です。"]},{"q":"What will they do on Thursday?","o":["Meet again with new wording","Sign a deal","Cancel everything"],"a":0,"w":["帶修訂文字再開會。","Meet again with revised wording.","修正文案で再会合します。"]}]},{"d":83,"t":["危機公關發言","Handling a PR crisis","広報の危機対応"],"lines":[{"sp":"A","x":"The press is already circling. We need to get ahead of this before it snowballs.","zh":"媒體已經在盯著了。我們得在事態擴大前搶先處理。","ja":"報道陣はすでに嗅ぎつけています。雪だるま式に広がる前に先手を打たないと。"},{"sp":"B","x":"Agreed. My instinct is to issue a statement acknowledging the lapse without admitting legal liability.","zh":"同意。我的直覺是發表聲明承認疏失，但不承認法律責任。","ja":"同感です。法的責任は認めず、過失は認める声明を出すのが妥当だと思います。"},{"sp":"A","x":"Walking that line is tricky. If it reads as evasive, we'll be accused of stonewalling.","zh":"拿捏那條線很棘手。若讀起來像迴避，我們會被指責推託。","ja":"その線引きは難しいですね。逃げているように読めれば、はぐらかしだと非難されます。"},{"sp":"B","x":"Then let's lead with empathy and outline concrete steps we're taking to make it right.","zh":"那就先表達同理，並說明我們正採取的具體補救措施。","ja":"では、まず共感を示し、改善のために取る具体策を示しましょう。"},{"sp":"A","x":"Should the CEO front it, or would that escalate matters unnecessarily?","zh":"該由執行長出面，還是那樣會不必要地升高事態？","ja":"CEOが前面に出るべきでしょうか、それとも不必要に大事にしてしまうでしょうか？"},{"sp":"B","x":"Given the severity, I'd say it's warranted. A faceless apology rarely lands well.","zh":"考慮到嚴重程度，我認為有必要。沒有面孔的道歉很少奏效。","ja":"深刻さを考えれば、必要だと思います。顔の見えない謝罪はまず響きません。"},{"sp":"A","x":"All right. Draft it by noon, and I'll loop in legal for a final once-over.","zh":"好。中午前擬好，我會找法務做最後審閱。","ja":"わかりました。正午までに草案を作ってください。法務に最終確認を頼みます。"}],"k":[{"p":"get ahead of ...","zh":"搶在……之前","ja":"先手を打つ","en":"Act before something grows."},{"p":"snowball","zh":"滾雪球般擴大","ja":"雪だるま式に拡大する","en":"Grow quickly out of control."},{"p":"loop in","zh":"讓……加入知情","ja":"…を巻き込む／共有する","en":"Include someone in the discussion."}],"q":[{"q":"What is the main risk of a vague statement?","o":["Being accused of stonewalling","Losing the logo","Higher taxes"],"a":0,"w":["被指責推託。","Accused of stonewalling.","はぐらかしと批判されます。"]},{"q":"You want to act before a problem grows. What do you say?","o":["We need to get ahead of this.","We should wait forever.","It will vanish."],"a":0,"w":["表示搶先處理。","Act early.","先手を打つ表現。"]},{"q":"Who will review the draft at the end?","o":["Legal","The press","The CEO's family"],"a":0,"w":["法務。","Legal.","法務部です。"]}]},{"d":85,"t":["哲學式討論：科技與隱私","A nuanced talk on tech and privacy","テクノロジーとプライバシーの考察"],"lines":[{"sp":"A","x":"I'd argue that privacy is becoming a luxury good, accessible only to those who can afford to opt out.","zh":"我認為隱私正變成奢侈品，只有負擔得起退出的人才享有。","ja":"プライバシーは贅沢品になりつつあり、離脱できる余裕のある人だけのものだと思います。"},{"sp":"B","x":"That's a compelling framing, though I'm not entirely convinced. Most people trade privacy for convenience quite willingly.","zh":"這個觀點很有說服力，但我並未完全被說服。多數人很樂意以隱私換便利。","ja":"説得力のある捉え方ですが、完全には納得できません。大半の人は喜んで利便性と引き換えにしています。"},{"sp":"A","x":"Willingly, or because the alternative is practically unthinkable? Consent under duress is hardly consent.","zh":"是真心情願，還是因為其他選擇幾乎不可想像？受迫的同意幾乎不算同意。","ja":"自発的にでしょうか、それとも他の選択肢が考えられないからでしょうか。強いられた同意は同意とは言えません。"},{"sp":"B","x":"Touché. Yet I'd caution against painting users as helpless; many do make informed choices.","zh":"說得好。不過我要提醒，別把使用者描繪成無助的人；很多人是做出知情選擇的。","ja":"一本取られました。ただ、利用者を無力と決めつけるのは慎むべきで、情報に基づいて選ぶ人も多いです。"},{"sp":"A","x":"Perhaps, but the burden of understanding dense terms of service is hardly evenly distributed.","zh":"或許，但要看懂冗長服務條款的負擔並不平均分配。","ja":"かもしれませんが、難解な利用規約を理解する負担は決して均等ではありません。"},{"sp":"B","x":"Which is precisely why regulation matters, rather than leaving it to individual vigilance.","zh":"這正是監管重要的原因，而非全交給個人警覺。","ja":"だからこそ、個人の警戒に任せず規制が重要なのです。"},{"sp":"A","x":"On that, we're in full agreement.","zh":"這一點上，我們完全同意。","ja":"その点では、完全に一致しています。"}],"k":[{"p":"I'd argue that ...","zh":"我認為……（主張）","ja":"…だと主張したい","en":"Introduce your argument."},{"p":"I'm not entirely convinced.","zh":"我並未完全被說服。","ja":"完全には納得していません。","en":"Express mild doubt."},{"p":"Touché.","zh":"說得好（你贏了這點）。","ja":"一本取られた。","en":"Admit a good counterpoint."}],"q":[{"q":"What is A's main claim?","o":["Privacy is becoming a luxury","Privacy is already perfect","Tech is useless"],"a":0,"w":["隱私成了奢侈品。","Privacy as a luxury good.","プライバシーは贅沢品。"]},{"q":"Your opponent makes a clever point. How do you concede lightly?","o":["Touché.","Be quiet.","Who cares?"],"a":0,"w":["Touché 表示承認對方這點。","Admit a good point.","相手の指摘を認めます。"]},{"q":"What do both agree on at the end?","o":["Regulation matters","Nobody reads terms","Phones are bad"],"a":0,"w":["監管很重要。","Regulation matters.","規制が重要という点。"]}]},{"d":85,"t":["學術研討會的回應","Responding to criticism of your research","研究への批判に答える"],"lines":[{"sp":"A","x":"Your findings are intriguing, but I'm skeptical about the sample size. Forty participants hardly seems representative.","zh":"你的研究發現很有趣，但我對樣本數持懷疑態度。四十位參與者似乎很難具代表性。","ja":"発見は興味深いのですが、サンプル数には懐疑的です。40人ではほとんど代表的とは言えないでしょう。"},{"sp":"B","x":"That's a legitimate concern, and I'd be the first to acknowledge it as a limitation.","zh":"這是合理的疑慮，我會是第一個承認它是限制的人。","ja":"もっともな懸念で、私自身まっ先にそれを限界として認めます。"},{"sp":"A","x":"Then how can you justify the broader claims in your conclusion?","zh":"那你如何為結論中較廣泛的主張辯護？","ja":"では、結論の広い主張をどう正当化するのですか？"},{"sp":"B","x":"I'd argue the claims are tentative. The effect size was large, which suggests the pattern is worth pursuing, not that it's settled.","zh":"我會說這些主張是暫時性的。效果量很大，顯示這個模式值得追蹤，而非已成定論。","ja":"主張は暫定的だと考えます。効果量が大きかったので、確定ではなく、追究する価値のある傾向だと示唆しています。"},{"sp":"A","x":"Fair enough, but wasn't the control group recruited differently?","zh":"有道理，但對照組的招募方式不是不同嗎？","ja":"なるほど。ただ、対照群は募集方法が違ったのではありませんか？"},{"sp":"B","x":"Yes, and that could introduce bias. We've flagged it in the paper and are replicating the study with random assignment.","zh":"是的，這可能造成偏誤。我們已在論文中標註，並正以隨機分派重複這項研究。","ja":"はい、それが偏りを生む可能性があります。論文で指摘しており、無作為割り付けで追試を行っています。"},{"sp":"A","x":"I appreciate the candor. I'd be eager to see the replication.","zh":"我欣賞你的坦率。我很期待看到重複研究的結果。","ja":"率直さに感謝します。追試の結果をぜひ見たいです。"},{"sp":"B","x":"I'll send you the preprint as soon as it's available.","zh":"一有預印本我就寄給你。","ja":"プレプリントができ次第お送りします。"}],"k":[{"p":"That's a legitimate concern.","zh":"這是合理的疑慮。","ja":"もっともな懸念です。","en":"Admit that a criticism is valid."},{"p":"I'd argue that ...","zh":"我會主張……","ja":"…だと考えます。","en":"Introduce your position."},{"p":"I appreciate the candor.","zh":"我欣賞你的坦率。","ja":"率直さに感謝します。","en":"Praise honesty."}],"q":[{"q":"What is A skeptical about?","o":["The sample size","The title","The funding"],"a":0,"w":["樣本數。","The sample size.","サンプル数です。"]},{"q":"How does B describe the claims?","o":["Tentative","Final","Wrong"],"a":0,"w":["暫時性的。","Tentative.","暫定的です。"]},{"q":"What is B doing about the bias?","o":["Replicating with random assignment","Hiding it","Deleting the control group"],"a":0,"w":["以隨機分派重複研究。","Replicating with random assignment.","無作為割り付けで追試しています。"]}]},{"d":88,"t":["婉轉的批評與回饋","Giving diplomatic, candid feedback","角の立たない率直なフィードバック"],"lines":[{"sp":"A","x":"Thanks for sending the draft. I'll be candid: the argument is sound, but the structure undercuts it.","zh":"謝謝寄來草稿。我坦白說：論點站得住腳，但結構削弱了它。","ja":"草稿をありがとう。率直に言うと、論旨はしっかりしているが、構成がそれを損なっている。"},{"sp":"B","x":"I appreciate you not sugarcoating it. Where do you think it falls short?","zh":"感謝你沒有粉飾。你覺得哪裡不足？","ja":"オブラートに包まないでくれてありがとう。どこが足りないと思う？"},{"sp":"A","x":"The key finding is buried on page six. Readers may lose the thread long before they reach it.","zh":"關鍵發現被埋在第六頁。讀者可能在讀到之前就失去脈絡了。","ja":"重要な発見が6ページ目に埋もれている。そこに至る前に読者は筋を見失いかねない。"},{"sp":"B","x":"That's fair. I was reluctant to lead with it for fear of seeming presumptuous.","zh":"有道理。我怕顯得冒昧，所以不太願意放在開頭。","ja":"その通り。出しゃばりに見えるのを恐れて、冒頭に置くのをためらっていた。"},{"sp":"A","x":"I'd err on the side of boldness. Your data can bear the weight, so there's no need to hedge.","zh":"我寧可大膽一點。你的資料撐得起來，不需要含糊其辭。","ja":"私なら大胆な方に倒す。データは十分裏付けになるから、ぼかす必要はない。"},{"sp":"B","x":"Point taken. Would it help if I reworked the introduction around that finding?","zh":"明白了。若我以那項發現重寫引言，會有幫助嗎？","ja":"なるほど。その発見を軸に導入を書き直したら良くなるかな？"},{"sp":"A","x":"Absolutely. Send it back once you've done that, and I'll gladly take another look.","zh":"當然。改好後寄回給我，我很樂意再看一次。","ja":"もちろん。直したら送り返して。喜んでもう一度見るよ。"}],"k":[{"p":"I'll be candid.","zh":"我就坦白說了。","ja":"率直に言うと。","en":"Introduce honest feedback."},{"p":"sugarcoat","zh":"粉飾、美化","ja":"オブラートに包む","en":"Make something sound nicer than it is."},{"p":"err on the side of ...","zh":"寧可偏向……","ja":"…の方に倒す","en":"Choose the safer extreme."}],"q":[{"q":"What is the main weakness of the draft?","o":["The key finding is buried","The data is false","It is too short"],"a":0,"w":["關鍵發現被埋沒。","The key finding is buried.","重要な発見が埋もれています。"]},{"q":"You must give honest feedback to a colleague. Which opener fits best?","o":["I'll be candid: the argument is sound, but the structure undercuts it.","This is garbage.","Whatever, it's fine."],"a":0,"w":["坦率但不傷人。","Honest yet constructive.","率直だが建設的です。"]},{"q":"What does 'sugarcoating' mean in this context?","o":["Softening the truth","Adding sugar to tea","Cutting sentences"],"a":0,"w":["把事實說得更好聽。","Softening the truth.","事実を甘く言うことです。"]}]}];GL0.en=[["be 動詞：我 am、你／我們／他們 are、他／她／它 is。形式：I am / You are / He is。常見錯誤：✗ I is → ✓ I am。","be is the verb for who/what someone is. I am, you are, he/she/it is, we/they are. Mistake: ✗ I is → ✓ I am.",[["I am a student.","我是學生。","私は学生です。"],["She is happy.","她很開心。","彼女は幸せです。"],["They are my friends.","他們是我的朋友。","彼らは私の友達です。"]],"be 動詞は「誰・何であるか」を表します。I am、you/we/they are、he/she/it is。よくある間違い：✗ I is → ✓ I am。"],["a 用在子音發音開頭的單數名詞前，an 用在母音發音開頭的前面。看「發音」不是看拼字。","Use a before a consonant sound, an before a vowel sound. Judge by sound, not spelling.",[["a book","一本書","本"],["an apple","一顆蘋果","りんご"],["an hour (h 不發音)","一小時","1時間"]],"a は子音の音で始まる語の前、an は母音の音で始まる語の前に付けます。つづりではなく「発音」で決めます。"],["this／that 指單數（近／遠），these／those 指複數（近／遠）。","this/that = one thing (near/far); these/those = more than one (near/far).",[["This is my bag.","這是我的包包。","これは私のかばんです。"],["Those are his shoes.","那些是他的鞋子。","あれは彼の靴です。"],["What is that?","那是什麼？","あれは何ですか。"]],"this/that は1つのもの（近い／遠い）、these/those は複数のもの（近い／遠い）を指します。"],["名詞變複數：一般加 -s（cats），s/x/ch/sh 結尾加 -es（boxes），子音＋y 變 -ies（baby→babies）。","Plural: add -s (cats); after s/x/ch/sh add -es (boxes); consonant + y → -ies (baby → babies).",[["two cats","兩隻貓","猫2匹"],["three boxes","三個箱子","箱3つ"],["five babies","五個嬰兒","赤ちゃん5人"]],"複数形は -s を付けます（cats）。s/x/ch/sh のあとは -es（boxes）、子音＋y は -ies（baby → babies）。"],["my / your / his / her / our / their 放在名詞前，表示「誰的」。不要加冠詞：✗ the my book。","my, your, his, her, our, their go before a noun to show owner. Do not add an article: ✗ the my book.",[["This is my room.","這是我的房間。","これは私の部屋です。"],["Her name is Anna.","她的名字是安娜。","彼女の名前はアンナです。"],["Our teacher is kind.","我們的老師很親切。","私たちの先生は優しいです。"]],"my、your、his、her、our、their は名詞の前に置いて持ち主を表します。冠詞は付けません：✗ the my book。"],["be 動詞問句：把 be 放到句首。You are → Are you…? 回答：Yes, I am. / No, I'm not.","Questions with be: move be to the front. You are → Are you…? Answer: Yes, I am. / No, I'm not.",[["Are you a teacher?","你是老師嗎？","あなたは先生ですか。"],["Is he at home?","他在家嗎？","彼は家にいますか。"],["Yes, I am.","是的，我是。","はい、そうです。"]],"be 動詞の疑問文は be を文頭に出します。You are → Are you…? 答え：Yes, I am. / No, I'm not."],["have 用於 I/you/we/they，has 用於 he/she/it。表示「擁有」。","have for I/you/we/they, has for he/she/it. It shows possession.",[["I have a dog.","我有一隻狗。","私は犬を飼っています。"],["She has two brothers.","她有兩個哥哥／弟弟。","彼女には兄弟が2人います。"],["We have time.","我們有時間。","私たちには時間があります。"]],"所有を表す have。I/you/we/they は have、he/she/it は has を使います。"],["數字 1–100：13–19 結尾 -teen，20、30…結尾 -ty（thirteen / thirty 重音不同），21–99 中間加連字號 twenty-one。","Numbers: 13–19 end in -teen, tens end in -ty (thirteen vs thirty — stress differs). 21–99 use a hyphen: twenty-one.",[["I am twenty-one.","我二十一歲。","私は21歳です。"],["There are fifteen students.","有十五個學生。","生徒が15人います。"],["It costs ninety dollars.","這要九十元。","90ドルです。"]],"数：13〜19 は -teen、10の位は -ty（thirteen と thirty はアクセントが違います）。21〜99 はハイフンでつなぎます：twenty-one。"],["can ＋動詞原形表示「會／能」。否定 cannot（can't）。can 後面不加 to、不加 -s。✗ She cans swim。","can + base verb = ability. Negative: cannot / can't. No to, no -s after can. ✗ She cans swim.",[["I can swim.","我會游泳。","私は泳げます。"],["She can't drive.","她不會開車。","彼女は運転できません。"],["Can you help me?","你能幫我嗎？","手伝ってくれますか。"]],"can＋動詞の原形で「できる」。否定は cannot / can't。to も -s も付けません。✗ She cans swim。"],["There is ＋單數／不可數，There are ＋複數，表示「有…（存在）」。have 是「擁有」，there is 是「某處存在」。","There is + singular/uncountable, There are + plural, to say something exists. have = own; there is = exists.",[["There is a cat on the sofa.","沙發上有一隻貓。","ソファの上に猫がいます。"],["There are two books on the desk.","桌上有兩本書。","机の上に本が2冊あります。"],["Is there a bank near here?","這附近有銀行嗎？","この近くに銀行はありますか。"]],"There is＋単数/不可算、There are＋複数で「〜がある」と存在を表します。have は所有、there is は存在です。"],["現在簡單式：說習慣或事實，I/you/we/they 用動詞原形。","Present simple: habits and facts. With I/you/we/they use the base verb.",[["I play tennis on Sundays.","我星期天打網球。","私は日曜日にテニスをします。"],["They live in Taipei.","他們住在台北。","彼らは台北に住んでいます。"],["We eat breakfast at seven.","我們七點吃早餐。","私たちは7時に朝食を食べます。"]],"現在形は習慣や事実を表します。I/you/we/they には動詞の原形を使います。"],["he/she/it 的動詞要加 -s（plays），s/x/ch/sh 結尾加 -es（watches），子音＋y 變 -ies（studies）。","With he/she/it add -s (plays); after s/x/ch/sh add -es (watches); consonant + y → -ies (studies).",[["He plays the guitar.","他彈吉他。","彼はギターを弾きます。"],["She watches TV every night.","她每天晚上看電視。","彼女は毎晩テレビを見ます。"],["My brother studies hard.","我弟弟很用功。","弟は一生懸命勉強します。"]],"he/she/it のときは -s を付けます（plays）。s/x/ch/sh のあとは -es（watches）、子音＋y は -ies（studies）。"],["疑問句：Do ＋ I/you/we/they ＋原形？Does ＋ he/she/it ＋原形？注意 does 後動詞不加 -s。","Questions: Do + I/you/we/they + base verb? Does + he/she/it + base verb? No -s on the verb after does.",[["Do you like coffee?","你喜歡咖啡嗎？","コーヒーは好きですか。"],["Does she work here?","她在這裡工作嗎？","彼女はここで働いていますか。"],["Where do you live?","你住在哪裡？","どこに住んでいますか。"]],"疑問文：Do＋I/you/we/they＋原形？ Does＋he/she/it＋原形？ does のあとの動詞に -s は付きません。"],["否定：don't（do not）＋原形，he/she/it 用 doesn't ＋原形。✗ He doesn't likes → ✓ He doesn't like。","Negative: don't + base verb; he/she/it uses doesn't + base verb. ✗ He doesn't likes → ✓ He doesn't like.",[["I don't like milk.","我不喜歡牛奶。","私は牛乳が好きではありません。"],["He doesn't eat meat.","他不吃肉。","彼は肉を食べません。"],["We don't have a car.","我們沒有車。","私たちは車を持っていません。"]],"否定文：don't＋原形。he/she/it は doesn't＋原形。✗ He doesn't likes → ✓ He doesn't like。"],["形容詞放在名詞前面，而且不分單複數：a big house, two big houses。✗ a house big。","An adjective goes before the noun and never changes for plural: a big house, two big houses. ✗ a house big.",[["a red car","一輛紅色的車","赤い車"],["two small dogs","兩隻小狗","小さい犬2匹"],["It is a beautiful day.","今天是美好的一天。","いい天気です。"]],"形容詞は名詞の前に置き、複数でも形は変わりません：a big house, two big houses。✗ a house big。"],["in（在…裡面）、on（在…上面）、under（在…下面）。also: next to（旁邊）、behind（後面）。","in = inside, on = on top of a surface, under = below. Also: next to, behind.",[["The keys are in the bag.","鑰匙在包包裡。","鍵はかばんの中です。"],["The book is on the table.","書在桌上。","本は机の上にあります。"],["The cat is under the chair.","貓在椅子下面。","猫は椅子の下にいます。"]],"in＝中に、on＝表面の上に、under＝下に。ほかに next to（隣）、behind（後ろ）。"],["what（什麼）、where（哪裡）、who（誰）放在句首，後面接疑問句語序。","what, where and who start the question, then use question word order.",[["What is your name?","你叫什麼名字？","お名前は何ですか。"],["Where do you work?","你在哪裡工作？","どこで働いていますか。"],["Who is that man?","那個男人是誰？","あの男の人は誰ですか。"]],"what、where、who を文頭に置き、そのあとは疑問文の語順にします。"],["命令句：直接用動詞原形開頭，不加主詞。否定：Don't ＋原形。加 please 較禮貌。","Imperatives: start with the base verb, no subject. Negative: Don't + verb. Add please to be polite.",[["Open the door, please.","請開門。","ドアを開けてください。"],["Don't run here.","不要在這裡跑。","ここで走らないで。"],["Sit down.","請坐。","座ってください。"]],"命令文は主語なしで動詞の原形から始めます。否定は Don't＋動詞。please を付けると丁寧です。"],["like ＋動詞-ing：喜歡做某事。同類：love, enjoy, hate。✗ I like swim → ✓ I like swimming。","like + verb-ing = enjoy doing something. Same with love, enjoy, hate. ✗ I like swim → ✓ I like swimming.",[["I like reading.","我喜歡閱讀。","私は読書が好きです。"],["She loves dancing.","她很愛跳舞。","彼女は踊るのが大好きです。"],["They don't like cooking.","他們不喜歡做菜。","彼らは料理が好きではありません。"]],"like＋動詞の -ing で「〜するのが好き」。love、enjoy、hate も同じです。✗ I like swim → ✓ I like swimming。"],["問時間：What time is it? 回答：It's ＋時間。整點 o'clock；半點 half past；past（過）／to（差）。","Ask: What time is it? Answer: It's + time. o'clock, half past, quarter past, quarter to.",[["It's three o'clock.","現在三點整。","3時です。"],["It's half past six.","現在六點半。","6時半です。"],["It's a quarter to eight.","現在差一刻八點（七點四十五）。","8時15分前です。"]],"時刻のたずね方：What time is it? 答え：It's＋時刻。o'clock、half past、quarter past、quarter to。"],["現在進行式：am/is/are ＋動詞-ing，說「現在正在做」。-e 結尾去 e 加 -ing（make→making）；短母音＋子音要重複子音（run→running）。","Present continuous: am/is/are + verb-ing for what is happening now. Drop final -e (make → making); double the consonant after a short vowel (run → running).",[["I am cooking now.","我現在正在煮飯。","私は今料理をしています。"],["She is running.","她正在跑步。","彼女は走っています。"],["They are not sleeping.","他們沒有在睡覺。","彼らは寝ていません。"]],"現在進行形：am/is/are＋動詞の -ing で「今〜している」。語尾の -e は消し（make → making）、短母音＋子音は子音を重ねます（run → running）。"],["現在簡單式說習慣和事實，現在進行式說「此刻正在」。不用進行式的字：know, like, want, love。✗ I am knowing。","Present simple = habits and facts; present continuous = happening now. Some verbs are rarely continuous: know, like, want, love. ✗ I am knowing.",[["I walk to school every day.","我每天走路上學。","私は毎日歩いて学校へ行きます。"],["I am walking to school now.","我現在正走路去學校。","私は今学校へ歩いています。"],["I know the answer.","我知道答案。","私は答えを知っています。"]],"現在形＝習慣・事実、現在進行形＝今していること。know、like、want、love などは進行形にしにくい動詞です。✗ I am knowing。"],["頻率副詞：always（總是）> usually > often > sometimes > never（從不）。放在一般動詞前、be 動詞後。","Frequency adverbs: always > usually > often > sometimes > never. Put them before a main verb and after be.",[["I always drink tea.","我總是喝茶。","私はいつも紅茶を飲みます。"],["He is never late.","他從不遲到。","彼は決して遅れません。"],["We sometimes eat out.","我們有時候外食。","私たちは時々外食します。"]],"頻度の副詞：always > usually > often > sometimes > never。一般動詞の前、be 動詞のあとに置きます。"],["some 用在肯定句，any 用在否定句和疑問句。邀請或請求時疑問句也可用 some（Would you like some tea?）。","some in positive sentences; any in negatives and questions. In offers/requests questions can use some (Would you like some tea?).",[["I have some friends here.","我在這裡有一些朋友。","ここに友達が何人かいます。"],["I don't have any money.","我一點錢也沒有。","お金が全然ありません。"],["Do you have any questions?","你有任何問題嗎？","質問はありますか。"]],"some は肯定文、any は否定文と疑問文で使います。申し出や依頼の疑問文では some も使えます（Would you like some tea?）。"],["可數名詞可以加 a/an 和複數（an apple, two apples）；不可數名詞沒有複數（water, rice, advice）。不可數：✗ an advice → ✓ a piece of advice。","Countable nouns take a/an and plural (an apple, two apples); uncountable nouns have no plural (water, rice, advice). ✗ an advice → ✓ a piece of advice.",[["I need some water.","我需要一些水。","水が必要です。"],["She gave me good advice.","她給我很好的建議。","彼女はいいアドバイスをくれました。"],["We bought three apples.","我們買了三顆蘋果。","りんごを3つ買いました。"]],"可算名詞は a/an や複数形を取ります（an apple, two apples）。不可算名詞に複数形はありません（water, rice, advice）。✗ an advice → ✓ a piece of advice。"],["how many ＋可數複數；how much ＋不可數（也用來問價錢）。","how many + countable plural; how much + uncountable (also for prices).",[["How many books do you have?","你有幾本書？","本は何冊持っていますか。"],["How much milk do we need?","我們需要多少牛奶？","牛乳はどれくらい必要ですか。"],["How much is this?","這個多少錢？","これはいくらですか。"]],"how many＋可算名詞の複数、how much＋不可算名詞（値段にも使います）。"],["代名詞受格：me, you, him, her, it, us, them，放在動詞或介系詞後面。✗ Give I the book → ✓ Give me the book。","Object pronouns: me, you, him, her, it, us, them — after a verb or preposition. ✗ Give I the book → ✓ Give me the book.",[["Call me tonight.","今晚打給我。","今夜電話してください。"],["I like them.","我喜歡他們。","私は彼らが好きです。"],["She is talking to him.","她正在和他說話。","彼女は彼と話しています。"]],"目的格の代名詞：me, you, him, her, it, us, them。動詞や前置詞のあとに置きます。✗ Give I the book → ✓ Give me the book。"],["所有格 's：名字後面加 's 表示「…的」。複數字尾有 s 只加撇號：the students' room。","Possessive 's: add 's to a name for \"of\". If the plural already ends in s, add only an apostrophe: the students' room.",[["This is Tom's bike.","這是湯姆的腳踏車。","これはトムの自転車です。"],["my sister's room","我姊姊的房間","姉の部屋"],["the teachers' office","老師們的辦公室","先生たちの事務室"]],"所有を表す 's：名前に 's を付けて「〜の」。複数形がすでに s で終わるときはアポストロフィだけ：the students' room。"],["was／were 是 be 的過去式：I/he/she/it was；you/we/they were。否定 wasn't／weren't；問句把 was/were 放前面。","was/were is the past of be: I/he/she/it was; you/we/they were. Negatives wasn't/weren't; questions put was/were first.",[["I was tired yesterday.","我昨天很累。","昨日は疲れていました。"],["They were at the park.","他們那時在公園。","彼らは公園にいました。"],["Was she at home?","她那時在家嗎？","彼女は家にいましたか。"]],"was/were は be の過去形：I/he/she/it は was、you/we/they は were。否定は wasn't/weren't、疑問文は was/were を文頭に。"],["過去簡單式（規則）：動詞加 -ed（played），-e 結尾只加 -d（liked），子音＋y 變 -ied（studied）。","Past simple (regular): add -ed (played); only -d after -e (liked); consonant + y → -ied (studied).",[["I played soccer yesterday.","我昨天踢足球。","昨日サッカーをしました。"],["She studied English last night.","她昨晚念英文。","彼女は昨夜英語を勉強しました。"],["We watched a movie.","我們看了一部電影。","私たちは映画を見ました。"]],"規則動詞の過去形：-ed を付けます（played）。-e で終わる語は -d だけ（liked）、子音＋y は -ied（studied）。"],["不規則動詞的過去式要背：go→went, have→had, see→saw, eat→ate, buy→bought。不規則動詞不加 -ed：✗ goed。","Irregular past forms must be memorized: go → went, have → had, see → saw, eat → ate, buy → bought. No -ed: ✗ goed.",[["I went to Tokyo last year.","我去年去了東京。","去年東京へ行きました。"],["She bought a new phone.","她買了一支新手機。","彼女は新しい携帯を買いました。"],["We ate dinner at home.","我們在家吃晚餐。","私たちは家で夕食を食べました。"]],"不規則動詞の過去形は覚える必要があります：go → went, have → had, see → saw, eat → ate, buy → bought。-ed は付けません：✗ goed。"],["過去式問句用 Did ＋原形：Did you go? 否定 didn't ＋原形。did 後面動詞回到原形：✗ Did you went。","Past questions: Did + base verb. Negative: didn't + base verb. After did the verb goes back to base: ✗ Did you went.",[["Did you see him?","你看到他了嗎？","彼に会いましたか。"],["I didn't go to school.","我沒有去學校。","学校へ行きませんでした。"],["What did she say?","她說了什麼？","彼女は何と言いましたか。"]],"過去の疑問文：Did＋原形。否定：didn't＋原形。did のあとは動詞が原形に戻ります：✗ Did you went。"],["at＋鐘點（at 5 o'clock），on＋星期／日期（on Monday, on May 5），in＋月份／年／季節／早晚（in July, in 2024, in the morning）。","at + clock time (at 5 o'clock), on + days/dates (on Monday), in + months/years/seasons/parts of day (in July, in the morning).",[["The class starts at nine.","課九點開始。","授業は9時に始まります。"],["My birthday is on May 5.","我的生日是五月五日。","私の誕生日は5月5日です。"],["I was born in 2005.","我出生於 2005 年。","私は2005年に生まれました。"]],"at＋時刻（at 5 o'clock）、on＋曜日・日付（on Monday）、in＋月・年・季節・時間帯（in July, in the morning）。"],["be going to ＋原形：已經打算好的計畫或看得到的徵兆。am/is/are going to。","be going to + base verb: plans already decided, or something you can see coming.",[["I'm going to visit my aunt.","我打算去拜訪阿姨。","おばを訪ねるつもりです。"],["She is going to study abroad.","她打算出國念書。","彼女は留学するつもりです。"],["Look at the clouds! It's going to rain.","看那些雲！要下雨了。","雲を見て！雨が降りそうです。"]],"be going to＋原形：すでに決めた予定や、見えている兆しがあることを表します。"],["would like ＋名詞／to＋動詞：禮貌地說「我想要」。比 want 禮貌，點餐、請求常用。","would like + noun / to + verb: a polite way to say \"I want\". Common when ordering or asking.",[["I'd like a coffee, please.","我想要一杯咖啡。","コーヒーをお願いします。"],["Would you like some tea?","你要不要喝點茶？","お茶はいかがですか。"],["She would like to come.","她想要來。","彼女は来たいそうです。"]],"would like＋名詞/to＋動詞：「〜がほしい」の丁寧な言い方。注文やお願いでよく使います。"],["比較級：短形容詞加 -er（taller），長形容詞用 more（more expensive），後面接 than。✗ more taller。不規則：good→better。","Comparatives: short adjectives add -er (taller), long ones use more (more expensive), then than. ✗ more taller. Irregular: good → better.",[["He is taller than me.","他比我高。","彼は私より背が高いです。"],["This bag is more expensive than that one.","這個包比那個貴。","このかばんはあれより高いです。"],["My phone is better than yours.","我的手機比你的好。","私の携帯はあなたのより良いです。"]],"比較級：短い形容詞は -er（taller）、長い形容詞は more（more expensive）、あとに than。✗ more taller。不規則：good → better。"],["最高級：短形容詞 the ＋ -est（the tallest），長形容詞 the most ＋形容詞。要加 the。不規則：good→best。","Superlatives: the + -est for short adjectives (the tallest), the most + adjective for long ones. Always use the. Irregular: good → best.",[["She is the tallest in the class.","她是班上最高的。","彼女はクラスで一番背が高いです。"],["This is the most interesting book.","這是最有趣的書。","これは一番面白い本です。"],["It's the best day ever.","這是最棒的一天。","今までで最高の日です。"]],"最上級：短い形容詞は the＋-est（the tallest）、長い形容詞は the most＋形容詞。必ず the を付けます。不規則：good → best。"],["too ＋形容詞：太…（不好）。形容詞＋enough：夠…。enough 放在形容詞後面：✗ enough tall。","too + adjective = more than needed (negative). adjective + enough = as much as needed. enough goes after the adjective: ✗ enough tall.",[["It's too hot today.","今天太熱了。","今日は暑すぎます。"],["He is old enough to drive.","他夠大可以開車了。","彼は運転できる年齢です。"],["The coffee isn't hot enough.","咖啡不夠熱。","コーヒーは十分熱くありません。"]],"too＋形容詞＝必要以上に（否定的）。形容詞＋enough＝十分に。enough は形容詞のあとに置きます：✗ enough tall。"],["must＝一定要（自己或說話者的判斷）；have to＝必須（外在規定）。否定不同：mustn't＝禁止，don't have to＝不必。","must = strong obligation (the speaker's view); have to = rule from outside. Negatives differ: mustn't = forbidden; don't have to = not necessary.",[["You must wear a seat belt.","你一定要繫安全帶。","シートベルトを締めなければなりません。"],["I have to get up early.","我必須早起。","早く起きなければなりません。"],["You don't have to come.","你不必來。","来なくてもいいです。"]],"must＝強い義務（話し手の考え）、have to＝外からの決まり。否定は違います：mustn't＝禁止、don't have to＝必要ない。"],["should ＋原形：建議（應該）。否定 shouldn't。不加 to。常用 I think you should…。","should + base verb: advice. Negative shouldn't. No to. Common: I think you should…",[["You should see a doctor.","你應該去看醫生。","医者に診てもらったほうがいいです。"],["You shouldn't eat so much.","你不該吃那麼多。","そんなに食べないほうがいいです。"],["I think you should rest.","我覺得你應該休息。","休んだほうがいいと思います。"]],"should＋原形：助言。否定は shouldn't。to は付けません。I think you should… がよく使われます。"],["will ＋原形：臨時決定、提議、預測。I'll help you.（臨時提議）；It will be sunny tomorrow.（預測）。否定 won't。","will + base verb: spur-of-the-moment decisions, offers, predictions. I'll help you. It will be sunny tomorrow. Negative: won't.",[["I'll carry your bag.","我來幫你提包包。","かばんを持ちますよ。"],["It will rain tomorrow.","明天會下雨。","明日は雨が降るでしょう。"],["She won't be late.","她不會遲到。","彼女は遅れないでしょう。"]],"will＋原形：その場の決定、申し出、予測。I'll help you. It will be sunny tomorrow. 否定は won't。"],["will＝說話當下才決定／提議；be going to＝事前已有計畫或有徵兆。例：電話響了 → I'll answer it.；已買好機票 → I'm going to fly to Rome.","will = decide now / offer; be going to = plan made earlier or visible sign. Phone rings → I'll answer it. Tickets bought → I'm going to fly to Rome.",[["I'll have the soup.","我要點湯。","スープにします。"],["We're going to move next month.","我們下個月要搬家。","来月引っ越す予定です。"],["I'll call you later.","我晚點打給你。","後で電話します。"]],"will＝今決める・申し出、be going to＝前から決めていた計画や目に見える兆し。電話が鳴る → I'll answer it。チケットを買った → I'm going to fly to Rome。"],["過去進行式：was/were ＋動詞-ing，說「過去某時正在做」。常用來描述背景或被打斷的動作。","Past continuous: was/were + verb-ing for what was in progress at a past time. Often background, or an action that got interrupted.",[["I was sleeping at ten.","十點時我正在睡覺。","10時には寝ていました。"],["They were playing football.","他們那時在踢足球。","彼らはサッカーをしていました。"],["What were you doing?","你那時在做什麼？","何をしていましたか。"]],"過去進行形：was/were＋動詞の -ing で、過去のある時点に進行中だったことを表します。背景や、途中で中断された動作によく使います。"],["when／while 連接兩件事。while ＋進行式（長動作），when ＋簡單式（短動作／打斷）。I was cooking when she called.","when / while join two events. while + continuous (long action), when + simple (short action / interruption). I was cooking when she called.",[["I was cooking when she called.","她打來時我正在煮飯。","彼女が電話してきた時、料理をしていました。"],["While he was driving, it began to rain.","他開車時下起雨來。","運転中に雨が降り出しました。"],["When I arrived, they left.","我到的時候，他們離開了。","私が着いた時、彼らは出ました。"]],"when / while は2つの出来事をつなぎます。while＋進行形（長い動作）、when＋単純形（短い動作・中断）。I was cooking when she called。"],["現在完成式：have/has ＋過去分詞，連結過去與現在（結果、經驗、持續）。過去分詞：規則 -ed，不規則要背（go→gone, see→seen）。","Present perfect: have/has + past participle, linking past and now (result, experience, duration). Regular -ed; irregular must be learned (go → gone, see → seen).",[["I have lost my keys.","我把鑰匙弄丟了（現在還沒找到）。","鍵をなくしてしまいました。"],["She has finished her homework.","她已經寫完功課了。","彼女は宿題を終えました。"],["We have lived here for ten years.","我們住在這裡十年了。","私たちはここに10年住んでいます。"]],"現在完了：have/has＋過去分詞で、過去と今をつなぎます（結果・経験・継続）。規則動詞は -ed、不規則動詞は覚えます（go → gone, see → seen）。"],["ever（曾經，用在問句）、never（從來沒有）搭配現在完成式談經驗。Have you ever…? / I have never…","ever (in questions) and never go with present perfect for life experience. Have you ever…? / I have never…",[["Have you ever been to Japan?","你去過日本嗎？","日本へ行ったことがありますか。"],["I have never eaten sushi.","我從來沒吃過壽司。","寿司を食べたことがありません。"],["She has never seen snow.","她從沒看過雪。","彼女は雪を見たことがありません。"]],"ever（疑問文）と never は、現在完了で人生の経験を表すときに使います。Have you ever…? / I have never…"],["for＋一段時間（for two years），since＋起點（since 2020）。搭配現在完成式，表示持續到現在。","for + length of time (for two years), since + starting point (since 2020). Used with present perfect for something lasting until now.",[["I have known her for five years.","我認識她五年了。","彼女とは5年の知り合いです。"],["He has lived here since 2019.","他從 2019 年起住在這裡。","彼は2019年からここに住んでいます。"],["We have waited for an hour.","我們等了一個小時。","1時間待っています。"]],"for＋期間（for two years）、since＋起点（since 2020）。現在完了と使って、今まで続くことを表します。"],["just（剛剛）、already（已經）、yet（還；用在否定與疑問句尾）。搭配現在完成式。","just = a moment ago, already = earlier than expected, yet = until now (negatives and questions, at the end). Used with present perfect.",[["I have just finished.","我剛剛做完。","ちょうど終わったところです。"],["She has already left.","她已經離開了。","彼女はもう出発しました。"],["Have you eaten yet?","你吃了嗎？","もう食べましたか。"]],"just＝ちょうど今、already＝思ったより早く、yet＝今まで（否定文・疑問文、文末）。現在完了と使います。"],["有明確過去時間（yesterday, in 2010, last week）用過去簡單式；沒說時間、談現在的關聯用現在完成式。✗ I have seen him yesterday。","With a finished time (yesterday, in 2010, last week) use past simple; with no time and a link to now use present perfect. ✗ I have seen him yesterday.",[["I saw him yesterday.","我昨天見到他。","昨日彼に会いました。"],["I have seen him before.","我以前見過他。","以前彼に会ったことがあります。"],["Did you go there last week?","你上週去了那裡嗎？","先週そこへ行きましたか。"]],"終わった時を表す語（yesterday, in 2010, last week）があるときは過去形、時の指定がなく今とつながるときは現在完了を使います。✗ I have seen him yesterday。"],["第一條件句：If ＋現在簡單式, will ＋原形。說「很有可能發生」的情況。if 子句不用 will。","First conditional: If + present simple, will + base verb, for likely situations. No will in the if-clause.",[["If it rains, I'll stay home.","如果下雨，我就待在家。","雨が降ったら、家にいます。"],["If you study, you will pass.","如果你念書，就會通過。","勉強すれば、合格します。"],["What will you do if he doesn't come?","如果他不來你會怎麼辦？","彼が来なかったらどうしますか。"]],"第1条件文：If＋現在形、will＋原形。実現しそうな状況に使います。if 節の中に will は入れません。"],["want to ＋原形；enjoy ＋動詞-ing。不能混用：✗ I enjoy to swim。同類：decide to, hope to / finish -ing, mind -ing。","want to + base verb; enjoy + verb-ing. Do not mix: ✗ I enjoy to swim. Similar: decide to, hope to / finish -ing, mind -ing.",[["I want to travel.","我想要旅行。","旅行したいです。"],["She enjoys singing.","她喜歡唱歌。","彼女は歌うのが好きです。"],["They decided to leave.","他們決定離開。","彼らは出発することに決めました。"]],"want to＋原形、enjoy＋動詞の -ing。混ぜてはいけません：✗ I enjoy to swim。ほかに decide to、hope to ／ finish -ing、mind -ing。"],["used to ＋原形：過去的習慣或狀態，現在已經不是了。否定 didn't use to。","used to + base verb: a past habit or state that is no longer true. Negative: didn't use to.",[["I used to live in Taipei.","我以前住在台北。","以前は台北に住んでいました。"],["She used to smoke.","她以前抽菸。","彼女は昔たばこを吸っていました。"],["Did you use to play piano?","你以前彈鋼琴嗎？","昔ピアノを弾いていましたか。"]],"used to＋原形：今はもうない過去の習慣や状態。否定は didn't use to。"],["副詞修飾動詞：形容詞＋-ly（quick→quickly, careful→carefully）。例外：good→well, fast→fast, hard→hard。✗ She sings good。","Adverbs describe verbs: adjective + -ly (quick → quickly). Exceptions: good → well, fast → fast, hard → hard. ✗ She sings good.",[["He drives carefully.","他開車很小心。","彼は慎重に運転します。"],["She speaks English well.","她英文說得好。","彼女は英語が上手です。"],["Please speak slowly.","請說慢一點。","ゆっくり話してください。"]],"副詞は動詞を説明します。形容詞＋-ly（quick → quickly）。例外：good → well、fast → fast、hard → hard。✗ She sings good。"],["關係子句：who（人）、which（物）、that（人或物）接在名詞後面補充說明。the man who lives next door","Relative clauses: who (people), which (things), that (either) follow the noun to add information. the man who lives next door",[["The woman who called is my aunt.","打電話來的女士是我阿姨。","電話してきた女性は私のおばです。"],["This is the book which I bought.","這是我買的書。","これは私が買った本です。"],["I know a boy that speaks five languages.","我認識一個會說五種語言的男孩。","5か国語を話す少年を知っています。"]],"関係詞節：who（人）、which（物）、that（どちらも）を名詞のあとに置いて情報を足します。the man who lives next door"],["a few＋可數複數（有一些），a little＋不可數（有一點），a lot of＋兩者（很多）。few / little 不加 a 變成「幾乎沒有」。","a few + countable plural, a little + uncountable, a lot of + both. Without a, few/little = hardly any.",[["I have a few friends.","我有幾個朋友。","友達が何人かいます。"],["There is a little milk.","還有一點牛奶。","牛乳が少しあります。"],["They have a lot of money.","他們有很多錢。","彼らはお金をたくさん持っています。"]],"a few＋可算名詞の複数、a little＋不可算名詞、a lot of＋両方。a がない few/little は「ほとんどない」の意味です。"],["might / may ＋原形：可能（不太確定）。might 比 may 更不確定。may 也能用在禮貌請求：May I come in?","might / may + base verb: possibility (not sure). might is less certain than may. may also for polite requests: May I come in?",[["It might rain later.","待會可能會下雨。","後で雨が降るかもしれません。"],["She may be at home.","她可能在家。","彼女は家にいるかもしれません。"],["May I sit here?","我可以坐這裡嗎？","ここに座ってもいいですか。"]],"might / may＋原形：可能性（確信がない）。might は may より確信が弱いです。may は丁寧な依頼にも使います：May I come in?"],["片語動詞＝動詞＋副詞／介系詞，意思常和單字不同：get up（起床）、turn on（打開）、look for（找）。有些可以拆開：turn the light on / turn on the light。代名詞必須拆開：turn it on。","Phrasal verbs = verb + particle with a new meaning: get up, turn on, look for. Some can split: turn the light on / turn on the light. A pronoun must go in the middle: turn it on.",[["I get up at six.","我六點起床。","私は6時に起きます。"],["Please turn off the light.","請把燈關掉。","電気を消してください。"],["I'm looking for my keys.","我在找我的鑰匙。","鍵を探しています。"]],"句動詞＝動詞＋副詞で新しい意味になります：get up, turn on, look for。分けられるものもあります：turn the light on / turn on the light。代名詞は必ず間に入れます：turn it on。"],["附加問句：肯定句後接否定問句，否定句後接肯定問句，用來確認。It's cold, isn't it? / You don't like it, do you?","Question tags: positive sentence + negative tag, negative sentence + positive tag, to check. It's cold, isn't it? / You don't like it, do you?",[["It's a nice day, isn't it?","天氣很好，對吧？","いい天気ですね。"],["You can swim, can't you?","你會游泳，對吧？","泳げますよね。"],["She doesn't know, does she?","她不知道，對吧？","彼女は知らないんですよね。"]],"付加疑問文：肯定文には否定の付加、否定文には肯定の付加で確認します。It's cold, isn't it? / You don't like it, do you?"],["so＋形容詞／副詞（so tired），such (a/an)＋（形容詞）＋名詞（such a long day）。so…that / such…that 表示「太…以至於」。","so + adjective/adverb (so tired); such (a/an) + (adjective) + noun (such a long day). so…that / such…that both mean \"so … that\" (a result follows).",[["I'm so tired.","我好累。","とても疲れています。"],["It was such a long day.","那真是漫長的一天。","とても長い一日でした。"],["The movie was so good that I saw it twice.","那部電影太好看，我看了兩次。","映画がとても良くて2回見ました。"]],"so＋形容詞/副詞（so tired）、such (a/an)＋(形容詞)＋名詞（such a long day）。so…that / such…that＝とても〜なので…。"],["反身代名詞：myself, yourself, himself, herself, itself, ourselves, themselves。主詞和受詞是同一個人時用。by myself＝獨自。","Reflexive pronouns: myself, yourself, himself, herself, itself, ourselves, themselves. Use when subject and object are the same person. by myself = alone.",[["I cut myself.","我割到自己了。","自分を切ってしまいました。"],["She looked at herself in the mirror.","她看著鏡子裡的自己。","彼女は鏡で自分を見ました。"],["He did it by himself.","他自己一個人做的。","彼は一人でやりました。"]],"再帰代名詞：myself, yourself, himself, herself, itself, ourselves, themselves。主語と目的語が同じ人のときに使います。by myself＝一人で。"],["現在完成進行式：have/has been + 動詞-ing，強調「從過去一直做到現在」的持續動作，常搭 for / since。I have been waiting for an hour.","Present perfect continuous: have/has been + verb-ing, for an action that started in the past and is still going (or just stopped). Often with for / since.",[["I have been studying English for two years.","我已經學了兩年英文。","私は2年間英語を勉強しています。"],["It has been raining since morning.","從早上就一直在下雨。","朝からずっと雨が降っています。"],["She is tired because she has been running.","她很累，因為她一直在跑步。","彼女はずっと走っていたので疲れています。"]],"現在完了進行形：have/has been＋動詞の -ing。過去に始まって今も続いている（または今終わったばかりの）動作を強調します。for / since とよく使います。"],["過去完成式：had + 過去分詞，表示「在過去某個時間點之前就已經發生」的事，先發生的用 had done。","Past perfect: had + past participle, for something that happened before another past moment. The earlier event gets had done.",[["When I arrived, the film had already started.","我到的時候，電影已經開始了。","着いたとき、映画はもう始まっていました。"],["She had never seen snow before that trip.","在那趟旅行之前她從沒看過雪。","彼女はその旅行の前に雪を見たことがありませんでした。"],["He was sad because he had lost his phone.","他很難過，因為他弄丟了手機。","彼は携帯をなくしたので悲しんでいました。"]],"過去完了：had＋過去分詞。過去のある時点より前に起こったことを表します。先に起きた方を had done にします。"],["第二類條件句：If + 過去式，would + 原形，假設現在或未來「不太可能／不是事實」的事。if 子句裡 be 一律用 were。","Second conditional: If + past simple, would + base verb, for unreal or unlikely present/future situations. Use were for all subjects after if.",[["If I had more time, I would learn the piano.","如果我有更多時間，我就會學鋼琴。","もっと時間があれば、ピアノを習うのに。"],["If I were you, I would call her.","如果我是你，我會打給她。","もし私があなたなら、彼女に電話します。"],["What would you do if you won the lottery?","如果你中了樂透，你會做什麼？","宝くじに当たったら、どうしますか。"]],"第2条件文：If＋過去形、would＋原形。現在や未来の「実際にはありえない・起こりそうにない」仮定です。if のあとの be は主語に関係なく were を使います。"],["被動語態（簡單式）：be + 過去分詞。重點是「事情」而不是「誰做的」；要說做事的人用 by。is made = 現在，was built = 過去。","Passive (simple): be + past participle. Focus on the thing, not who did it; add by + agent if needed. is made = present, was built = past.",[["This bridge was built in 1990.","這座橋是 1990 年蓋的。","この橋は1990年に建てられました。"],["English is spoken in many countries.","很多國家使用英語。","英語は多くの国で話されています。"],["The window was broken by a ball.","窗戶被球打破了。","窓はボールで割られました。"]],"受動態（単純形）：be＋過去分詞。「誰が」より「何が」に注目します。行為者は by で示します。is made＝現在、was built＝過去。"],["被動語態（完成式與助動詞）：has/have been + 過去分詞（已經被…），can/must/will be + 過去分詞（能被／必須被／將被…）。","Passive with perfect and modals: has/have been + past participle; can/must/will be + past participle.",[["The report has been finished.","報告已經完成了。","報告書はもう仕上がっています。"],["The door must be locked at night.","門晚上必須上鎖。","ドアは夜、鍵をかけなければなりません。"],["The results will be announced tomorrow.","結果明天會公布。","結果は明日発表されます。"]],"受動態（完了形と助動詞）：has/have been＋過去分詞、can/must/will be＋過去分詞。"],["間接引述：轉述別人的話時，時態通常往過去退一格（am → was、will → would、can → could），人稱和時間詞也要換（today → that day）。","Reported speech: when you report someone's words, the tense usually moves back (am → was, will → would, can → could); pronouns and time words change (today → that day).",[["\"I am tired,\" he said. → He said (that) he was tired.","他說他很累。","彼は疲れていると言いました。"],["\"I will call you,\" she said. → She said she would call me.","她說她會打給我。","彼女は私に電話すると言いました。"],["\"I can swim.\" → He said he could swim.","他說他會游泳。","彼は泳げると言いました。"]],"間接話法：人の言葉を伝えるとき、時制は一つ過去に下げます（am → was, will → would, can → could）。人称や時の表現も変わります（today → that day）。"],["間接問句：轉述疑問句時用「肯定句語序」，不要倒裝，也不用 do/does/did。Yes/No 問句用 if / whether。","Reported questions: use statement word order, no do/does/did, no question mark. Yes/no questions take if / whether.",[["She asked me where I lived.","她問我住在哪裡。","彼女は私にどこに住んでいるのか尋ねました。"],["He asked if I was ready.","他問我準備好了沒。","彼は私に準備はできたかと聞きました。"],["She asked what I wanted.","她問我想要什麼。","彼女は私に何が欲しいのか尋ねました。"]],"間接疑問文：statement の語順にし、do/does/did は使いません。Yes/No の疑問は if / whether を使います。"],["非限定關係子句：用逗號隔開，只是「補充資訊」，拿掉也不影響句意；不能用 that，人用 who，物用 which。","Non-defining relative clauses: set off by commas, adding extra information (the sentence still works without it). Cannot use that: who for people, which for things.",[["My brother, who lives in Tokyo, is a doctor.","我住在東京的哥哥是醫生。","東京に住んでいる私の兄は医者です。"],["The book, which I bought yesterday, is great.","我昨天買的那本書很棒。","昨日買った本はとても面白いです。"],["Paris, which is the capital of France, is beautiful.","法國首都巴黎很美。","フランスの首都であるパリは美しいです。"]],"非制限用法の関係詞節：コンマで区切り、補足情報を加えます（なくても文は成立します）。that は使えません。人は who、物は which。"],["wish + 過去式：表示對「現在」的遺憾或不可能的願望，用過去式，be 用 were。I wish I had a car. = 其實我沒有車。","wish + past simple: regret or an unreal wish about the present. Use the past form (were for be). I wish I had a car = I don't have one.",[["I wish I were taller.","我真希望自己再高一點。","もっと背が高ければいいのに。"],["She wishes she lived near the sea.","她希望自己住在海邊。","彼女は海の近くに住んでいたらいいのにと思っています。"],["I wish I knew the answer.","我真希望我知道答案。","答えが分かればいいのに。"]],"wish＋過去形：現在に対する後悔や、ありえない願いを表します。過去形を使い、be は were。I wish I had a car.＝実際は持っていません。"],["推測：must be = 一定是（很有把握），can't be = 不可能是，might/could be = 可能是。用在現在的推論。","Deduction: must be = surely, can't be = surely not, might / could be = possibly. For conclusions about the present.",[["He must be at home; the lights are on.","他一定在家，燈是亮的。","彼は家にいるはずです。電気がついています。"],["That can't be true!","那不可能是真的！","そんなはずはありません！"],["She might be late.","她可能會遲到。","彼女は遅れるかもしれません。"]],"推量：must be＝きっと〜だ、can't be＝〜のはずがない、might/could be＝〜かもしれない。現在についての推測に使います。"],["be used to / get used to + 名詞或動詞-ing：習慣了某件事（be used to＝已經習慣；get used to＝漸漸習慣）。不要和 used to + 原形（過去的習慣）搞混。","be used to / get used to + noun or verb-ing: be familiar with (be used to) / become familiar with (get used to). Not the same as used to + base verb.",[["I am used to getting up early.","我已經習慣早起了。","私は早起きに慣れています。"],["She is getting used to the cold weather.","她漸漸習慣寒冷的天氣。","彼女は寒い天気に慣れてきています。"],["It takes time to get used to a new job.","適應新工作需要時間。","新しい仕事に慣れるには時間がかかります。"]],"be used to / get used to＋名詞または -ing：慣れていること（be used to＝慣れている、get used to＝慣れてくる）。used to＋原形（過去の習慣）とは別物です。"],["使役動詞：make + 人 + 原形（強迫），let + 人 + 原形（允許），have + 人 + 原形（請某人做）。這三個後面都不加 to。","Causatives: make + person + base verb (force), let + person + base verb (allow), have + person + base verb (ask someone to). No to after them.",[["The teacher made us write the essay again.","老師叫我們重寫作文。","先生は私たちに作文を書き直させました。"],["My parents let me stay out late.","我爸媽讓我晚歸。","両親は私が遅くまで外にいるのを許してくれます。"],["I had him fix the car.","我請他修車。","私は彼に車を直してもらいました。"]],"使役動詞：make＋人＋原形（強制）、let＋人＋原形（許可）、have＋人＋原形（してもらう）。どれも to は付けません。"],["ask / tell someone to do：後面接「人 + to + 原形」。否定是 not to。✗ He told me that I go → ✓ He told me to go。","ask / tell someone to + base verb. Negative: not to. Do not use a that-clause for orders or requests.",[["She asked me to open the window.","她請我打開窗戶。","彼女は私に窓を開けるように頼みました。"],["The doctor told him not to eat sugar.","醫生叫他不要吃糖。","医者は彼に砂糖を食べないように言いました。"],["I told them to wait outside.","我叫他們在外面等。","私は彼らに外で待つように言いました。"]],"ask / tell＋人＋to＋原形：「人に〜するよう頼む／言う」。否定は not to。命令や依頼に that 節は使いません。"],["although / despite / in spite of：都表示「雖然…但是」。although + 完整句子；despite / in spite of + 名詞或動詞-ing。不要再加 but。","although / despite / in spite of all mean \"even though\". although + clause; despite / in spite of + noun or verb-ing. Don't add but.",[["Although it was raining, we went out.","雖然在下雨，我們還是出門了。","雨が降っていたが、私たちは出かけました。"],["Despite the rain, we went out.","儘管下雨，我們還是出門了。","雨にもかかわらず、私たちは出かけました。"],["In spite of being tired, he kept working.","儘管很累，他還是繼續工作。","疲れていたにもかかわらず、彼は働き続けました。"]],"although / despite / in spite of：どれも「〜にもかかわらず」。although＋節、despite / in spite of＋名詞または -ing。but は付けません。"],["未來進行式：will be + 動詞-ing，表示「在未來某個時間點正在進行」的動作，或用來禮貌地問對方的計畫。","Future continuous: will be + verb-ing, for an action in progress at a future time, or a polite question about plans.",[["This time tomorrow, I will be flying to Paris.","明天這個時候，我會在飛往巴黎的路上。","明日の今ごろ、私はパリへ飛んでいます。"],["Will you be using the car tonight?","你今晚會用車嗎？","今夜、車を使いますか。"],["At 8 p.m. she will be cooking dinner.","晚上八點她會在做晚餐。","午後8時、彼女は夕食を作っているでしょう。"]],"未来進行形：will be＋動詞の -ing。未来のある時に進行中の動作、または予定を丁寧にたずねるときに使います。"],["so that / in order to：說明「目的」。in order to + 原形（同一個人）；so that + 完整句子（常配 can / will）。否定用 in order not to。","so that / in order to give the purpose. in order to + base verb (same subject); so that + clause (often with can / will).",[["I saved money in order to buy a bike.","我存錢是為了買腳踏車。","自転車を買うためにお金を貯めました。"],["Speak slowly so that everyone can understand.","說慢一點，讓大家都聽得懂。","みんなが分かるようにゆっくり話してください。"],["She left early in order not to miss the train.","她提早出門，以免錯過火車。","電車に乗り遅れないように、彼女は早く出ました。"]],"so that / in order to：目的を表します。in order to＋原形（主語が同じ）、so that＋節（can / will とよく使います）。"],["間接問句（禮貌問法）：Could you tell me…? 後面用肯定句語序，不要倒裝。✗ Could you tell me where is the bank → ✓ …where the bank is。","Indirect questions (polite): Could you tell me…? Then use statement word order. ✗ where is the bank → ✓ where the bank is.",[["Could you tell me where the station is?","可以告訴我車站在哪裡嗎？","駅がどこにあるか教えていただけますか。"],["Do you know what time it starts?","你知道幾點開始嗎？","何時に始まるか知っていますか。"],["I wonder if she is at home.","我不知道她在不在家。","彼女は家にいるのかなと思います。"]],"間接疑問（丁寧な聞き方）：Could you tell me…? のあとは statement の語順。✗ where is the bank → ✓ where the bank is。"],["both / either / neither：both A and B = 兩者都；either A or B = 二選一；neither A nor B = 兩者都不。neither 本身已是否定，不要再加 not。","both A and B = the two together; either A or B = one of two; neither A nor B = not one and not the other. neither is already negative.",[["Both my parents are teachers.","我父母都是老師。","両親はどちらも教師です。"],["You can have either tea or coffee.","你可以喝茶或咖啡。","紅茶かコーヒーのどちらかを選べます。"],["Neither of them knows the answer.","他們兩個都不知道答案。","二人とも答えを知りません。"]],"both A and B＝両方、either A or B＝どちらか一方、neither A nor B＝どちらも〜ない。neither はすでに否定なので not は付けません。"],["whatever / wherever / whoever：加上 -ever 表示「不論什麼／哪裡／誰」，後面接子句。Whatever you choose is fine.","whatever / wherever / whoever = no matter what / where / who. They are followed by a clause.",[["Whatever you decide, I will support you.","不管你決定什麼，我都支持你。","あなたが何を決めても、私は応援します。"],["You can sit wherever you like.","你想坐哪就坐哪。","好きな所に座っていいですよ。"],["Whoever finds the key should call me.","不論誰找到鑰匙，都請打給我。","鍵を見つけた人は誰でも私に電話してください。"]],"whatever / wherever / whoever＝何を／どこで／誰が〜でも。あとに節が続きます。"],["可分離的片語動詞：turn on、pick up、put off 的受詞可放在中間或後面；但受詞是代名詞時一定放中間。✗ turn on it → ✓ turn it on。","Separable phrasal verbs: the object can go in the middle or after (turn the light on / turn on the light). A pronoun must go in the middle: turn it on.",[["Please turn off the TV.","請關掉電視。","テレビを消してください。"],["She picked the kids up from school.","她去學校接孩子。","彼女は学校に子どもを迎えに行きました。"],["I put it off until Monday.","我把它延到週一。","私はそれを月曜日まで延ばしました。"]],"分離できる句動詞：目的語は間にも後ろにも置けます（turn the light on / turn on the light）。代名詞のときは必ず間：turn it on。"],["第三類條件句：If + 過去完成式，would have + 過去分詞，假設「過去已經不可能改變」的事，常表示後悔。","Third conditional: If + past perfect, would have + past participle, for unreal past situations — often regret.",[["If I had studied harder, I would have passed.","如果我當時更用功，就會及格了。","もっと勉強していたら、合格していたのに。"],["If she had left earlier, she wouldn't have missed the bus.","如果她早點出門，就不會錯過公車。","もっと早く出ていたら、彼女はバスに乗り遅れなかったのに。"],["What would you have done if you had been there?","如果你當時在場，你會怎麼做？","もしあなたがそこにいたら、どうしましたか。"]],"第3条件文：If＋過去完了、would have＋過去分詞。過去の「実際には起こらなかった」ことを仮定し、後悔を表すことが多いです。"],["混合條件句：把過去和現在混在一起。If + 過去完成式（過去的原因），would + 原形（現在的結果）。","Mixed conditionals: mix past and present. If + past perfect (past cause), would + base verb (present result).",[["If I had taken that job, I would be rich now.","如果我當時接了那份工作，現在就有錢了。","あの仕事を引き受けていたら、今ごろお金持ちなのに。"],["If he hadn't moved, he would still live here.","如果他沒搬走，現在還會住在這裡。","彼が引っ越していなければ、今もここに住んでいるでしょう。"],["If you had listened, you would know the rules.","如果你當時有聽，現在就會知道規則了。","聞いていたら、今ごろルールを知っているはずです。"]],"混合条件文：過去と現在を混ぜます。If＋過去完了（過去の原因）、would＋原形（現在の結果）。"],["should have / could have + 過去分詞：should have = 當時應該做卻沒做（責備或後悔）；could have = 當時本來可以做（但沒做）；shouldn't have = 不該做卻做了。","should have / could have + past participle: should have = ought to have done but didn't; could have = was able to but didn't; shouldn't have = did something wrong.",[["I should have called you.","我當時應該打給你的。","電話すればよかった。"],["You could have asked for help.","你本來可以請人幫忙的。","助けを求めることもできたのに。"],["We shouldn't have stayed so long.","我們不該待那麼久。","あんなに長居するべきではありませんでした。"]],"should have / could have＋過去分詞：should have＝すべきだったのにしなかった、could have＝できたのにしなかった、shouldn't have＝すべきでなかったのにした。"],["wish / if only + 過去完成式：對「過去」的遺憾。I wish I had studied. = 當時沒讀書。if only 語氣更強烈。","wish / if only + past perfect: regret about the past. I wish I had studied = I didn't. if only is stronger.",[["I wish I had told her the truth.","我真希望當初把實話告訴她。","彼女に本当のことを言えばよかった。"],["If only we had left earlier!","要是我們早點出發就好了！","もっと早く出ていればなあ！"],["He wishes he hadn't said that.","他後悔說了那句話。","彼はあんなことを言わなければよかったと思っています。"]],"wish / if only＋過去完了：過去への後悔。I wish I had studied.＝勉強しなかった。if only の方が強い気持ちです。"],["have / get + 受詞 + 過去分詞：請別人做、或讓某事被做好（自己不動手）。I had my hair cut. = 我去剪頭髮（別人幫我剪）。","have / get + object + past participle: arrange for someone else to do it. I had my hair cut = someone cut it for me.",[["I had my car repaired yesterday.","我昨天把車送去修了。","昨日、車を修理してもらいました。"],["She is getting her house painted.","她正在請人粉刷房子。","彼女は家を塗ってもらっているところです。"],["We need to get the documents checked.","我們需要請人檢查這些文件。","書類をチェックしてもらう必要があります。"]],"have / get＋目的語＋過去分詞：人にしてもらう（自分ではしない）。I had my hair cut.＝髪を切ってもらった。"],["未來完成式：will have + 過去分詞，表示「到未來某個時間點為止，已經完成」。常搭 by + 時間。","Future perfect: will have + past participle, for something finished before a future time. Often with by + time.",[["By 2030, I will have finished my degree.","到 2030 年，我就已經讀完學位了。","2030年までに、私は学位を取り終えているでしょう。"],["She will have left by the time you arrive.","你到的時候她已經離開了。","あなたが着くころには、彼女はもう出発しているでしょう。"],["We will have lived here for ten years next May.","到明年五月，我們就住在這裡十年了。","来年の5月で、ここに住んで10年になります。"]],"未来完了：will have＋過去分詞。未来のある時までに完了していることを表します。by＋時間とよく使います。"],["分詞構句：把兩個動作連在一起時，主詞相同可省略連接詞，動詞改成 -ing（同時／連續）或過去分詞（被動）。","Participle clauses: when the subject is the same, drop the conjunction and use verb-ing (active, at the same time) or a past participle (passive).",[["Walking home, I met an old friend.","走路回家的時候，我遇到一位老朋友。","歩いて帰る途中、古い友達に会いました。"],["Seen from the sky, the city looks small.","從天空看下去，這座城市很小。","空から見ると、その町は小さく見えます。"],["Feeling tired, she went to bed early.","覺得累，她很早就睡了。","疲れたので、彼女は早く寝ました。"]],"分詞構文：主語が同じとき、接続詞を省いて動詞を -ing（能動・同時）や過去分詞（受動）にします。"],["轉述動詞：suggest、deny、admit 後面接 -ing 或 that 子句，不接 to。✗ He suggested to go → ✓ He suggested going。","Reporting verbs: suggest, deny, admit take verb-ing or a that-clause, not to + verb. ✗ He suggested to go → ✓ He suggested going.",[["She suggested going to the beach.","她建議去海邊。","彼女は海に行こうと提案しました。"],["He denied taking the money.","他否認拿了那筆錢。","彼はお金を取ったことを否定しました。"],["They admitted that they were wrong.","他們承認自己錯了。","彼らは自分たちが間違っていたと認めました。"]],"伝達動詞：suggest、deny、admit のあとは -ing か that 節で、to＋動詞は使いません。✗ He suggested to go → ✓ He suggested going。"],["分裂句：It was + 強調的部分 + that…，把想強調的人事物放到前面。","Cleft sentences: It was + emphasised part + that… to put focus on one piece of information.",[["It was Tom who broke the window.","打破窗戶的是湯姆。","窓を割ったのはトムです。"],["It was in Paris that we first met.","我們第一次見面是在巴黎。","私たちが初めて会ったのはパリでした。"],["It is money that he really wants.","他真正想要的是錢。","彼が本当に欲しいのはお金です。"]],"強調構文：It was＋強調する部分＋that…。強調したい人や物を前に出します。"],["強調助動詞：在肯定句裡加 do / does / did 表示「真的」「確實」，後面用原形。語氣要加重念。","Emphatic do / does / did: add it to a positive sentence to mean \"really / certainly\". The main verb stays in base form, and do is stressed.",[["I do like your new haircut!","我真的很喜歡你的新髮型！","新しい髪型、本当に好きですよ！"],["She did call you; maybe you missed it.","她真的有打給你，可能你沒接到。","彼女は確かに電話しましたよ。出られなかっただけでは。"],["He does know the answer.","他確實知道答案。","彼は確かに答えを知っています。"]],"強調の do / does / did：肯定文に加えて「本当に・確かに」の意味にします。動詞は原形のまま、do を強く読みます。"],["倒裝：否定副詞（never, rarely, not only, hardly）放句首時，後面要倒裝成疑問句語序。書面或強調用。","Inversion: after a negative adverb at the start (never, rarely, not only, hardly), use question word order. Formal or emphatic.",[["Never have I seen such a beautiful place.","我從沒見過這麼美的地方。","こんなに美しい場所は見たことがありません。"],["Rarely does he complain.","他很少抱怨。","彼はめったに文句を言いません。"],["Not only did she win, but she also broke the record.","她不但贏了，還打破了紀錄。","彼女は勝っただけでなく、記録も破りました。"]],"倒置：否定の副詞（never, rarely, not only, hardly）を文頭に置くと、疑問文の語順になります。書き言葉や強調に使います。"],["冠詞進階：第一次提到用 a，再次提到用 the；世界上獨一無二的東西用 the（the sun）；一般性的複數或不可數名詞不加冠詞。","Articles, more: a for first mention, the for second; the for unique things (the sun); no article for general plural or uncountable nouns.",[["I saw a dog. The dog was very big.","我看到一隻狗，那隻狗很大。","犬を見ました。その犬はとても大きかったです。"],["The moon is bright tonight.","今晚月亮很亮。","今夜は月が明るいです。"],["Dogs are friendly. / Life is short.","狗很友善。／人生很短。","犬は人懐っこいです。／人生は短いです。"]],"冠詞の発展：初めて出るものは a、2回目は the。唯一のものは the（the sun）。一般的な複数や不可算名詞には冠詞を付けません。"],["make 與 do：make 是「做出、製造」某個成果（make a cake、make a mistake、make a decision）；do 是「做」一件事或工作（do homework、do the dishes、do your best）。","make vs do: make = create or produce a result (make a cake, a mistake, a decision); do = perform an activity or task (do homework, the dishes, your best).",[["She made a cake for his birthday.","她為他的生日做了蛋糕。","彼女は彼の誕生日にケーキを作りました。"],["I have to do my homework first.","我得先寫功課。","先に宿題をしなければなりません。"],["Don't make a mistake. / Do your best.","別犯錯。／盡力就好。","間違えないで。／最善を尽くして。"]],"make と do：make＝作り出す・結果を生む（make a cake, a mistake, a decision）、do＝行う・作業（do homework, the dishes, your best）。"],["連接副詞：however（然而）、therefore（因此）、moreover（此外）放在句首或句中，前後常用分號或句號，後面加逗號。不能像 but 一樣接在逗號後連兩句。","Linking adverbs: however, therefore, moreover. Use them at the start of a sentence (with a comma) or after a semicolon. Don't join two sentences with just a comma.",[["It was cheap. However, it broke quickly.","它很便宜。不過很快就壞了。","安かったです。しかし、すぐに壊れました。"],["He studied hard; therefore, he passed.","他很用功，因此及格了。","彼は一生懸命勉強しました。したがって、合格しました。"],["The plan is simple. Moreover, it is cheap.","這個計畫很簡單，而且便宜。","その計画は簡単です。さらに、安いです。"]],"つなぎの副詞：however（しかし）、therefore（したがって）、moreover（さらに）。文頭（コンマ付き）かセミコロンのあとに置きます。コンマだけで2文をつなげてはいけません。"],["委婉語氣：tend to（往往會）、seem to / appear to（似乎）、probably、may、it could be that，把話說得不那麼絕對，學術與正式寫作很常用。","Hedging: tend to, seem to / appear to, probably, may, it could be that — soften a claim so it is not too absolute. Common in academic and formal writing.",[["Prices tend to rise in summer.","夏天的物價往往會上漲。","夏は物価が上がる傾向があります。"],["She seems to be upset.","她似乎很不開心。","彼女は怒っているようです。"],["This may be the best solution.","這也許是最好的辦法。","これが最良の解決策かもしれません。"]],"ぼかし表現：tend to、seem to / appear to、probably、may、it could be that。主張を断定的にしすぎないようにします。学術的な文章でよく使います。"],["It is said that…：用來說「據說…」「一般認為…」。也可寫成被動：He is said to be rich.","It is said that… = \"people say that…\". Passive version: He is said to be rich.",[["It is said that the old castle is haunted.","據說那座古堡鬧鬼。","その古い城には幽霊が出ると言われています。"],["He is said to be very rich.","據說他非常有錢。","彼はとてもお金持ちだと言われています。"],["It is believed that cats have nine lives.","一般認為貓有九條命。","猫には9つの命があると信じられています。"]],"It is said that…＝「〜と言われている」。受動の形にもできます：He is said to be rich。"],["名詞子句：what + 子句可當名詞用，做主詞或受詞，語序是肯定句。what he said = 他所說的話。","Noun clauses: what + clause can act as a noun (subject or object), with statement word order. what he said = the thing he said.",[["I don't understand what he said.","我不懂他說了什麼。","彼が何を言ったのか分かりません。"],["What she wants is a quiet life.","她想要的是平靜的生活。","彼女が望んでいるのは静かな暮らしです。"],["Tell me what you need.","告訴我你需要什麼。","必要なものを教えてください。"]],"名詞節：what＋節は名詞のように主語や目的語になります。語順は statement です。what he said＝彼が言ったこと。"],["unless / provided that：unless = if…not（除非）；provided (that) / as long as = 只要（條件成立）。unless 後面不再加 not。","unless = if…not; provided (that) / as long as = only if. Don't add not after unless.",[["I won't go unless you come with me.","除非你跟我去，我才不去。","あなたが一緒に来ない限り、私は行きません。"],["You can borrow it provided that you return it.","只要你會還，就可以借。","返してくれるなら、貸してあげます。"],["We'll go as long as it doesn't rain.","只要不下雨我們就去。","雨が降らなければ行きます。"]],"unless＝if…not（〜でない限り）、provided (that) / as long as＝〜という条件で。unless のあとに not は付けません。"],["as if / as though：「好像…一樣」。描述不真實的情況用過去式（be 用 were）；有可能是真的用現在式。","as if / as though = \"in a way that suggests…\". Use the past (were) for unreal situations; present for likely ones.",[["He talks as if he were the boss.","他說話的樣子好像他是老闆。","彼はまるで上司であるかのように話します。"],["It looks as though it will rain.","看起來好像要下雨了。","雨が降りそうな様子です。"],["She acted as if nothing had happened.","她表現得好像什麼事都沒發生。","彼女は何事もなかったかのように振る舞いました。"]],"as if / as though＝「まるで〜のように」。非現実なら過去形（were）、ありそうなことなら現在形を使います。"],["正式與非正式語體：正式用完整形式和較長的字（purchase、request、inform），非正式用縮寫和短字（buy、ask、tell）。寫信與郵件要看對象選擇。","Formal vs informal register: formal uses full forms and longer words (purchase, request, inform); informal uses contractions and short words (buy, ask, tell). Choose by audience.",[["I would like to request some information. (formal) / Can you tell me something? (informal)","我想請教一些資訊。（正式）／可以告訴我一下嗎？（非正式）","情報をお願いしたいのですが。（丁寧）／ちょっと教えてくれる？（カジュアル）"],["We regret to inform you… / Sorry, but…","很遺憾通知您…／抱歉，但是…","残念ながらお知らせします…／ごめん、でも…"],["Dear Sir or Madam, / Hi Tom,","敬啟者，／嗨，湯姆，","拝啓、／やあ、トム、"]],"フォーマルとカジュアル：フォーマルは完全な形と長い語（purchase, request, inform）、カジュアルは短縮形と短い語（buy, ask, tell）。相手に合わせて選びます。"],["進階被動：用被動讓句子更客觀、不提做事的人；常見 It is believed that… / He is thought to be…，也有 get + 過去分詞的口語被動（get fired）。","Advanced passives: used to be objective or hide the agent; It is believed that… / He is thought to be…; and informal get + past participle (get fired).",[["The suspect is believed to have left the country.","據信嫌犯已經離開這個國家。","容疑者は国外に出たと考えられています。"],["She got promoted last month.","她上個月升職了。","彼女は先月昇進しました。"],["The matter is being investigated.","這件事正在調查中。","この件は調査されているところです。"]],"高度な受動態：客観的にしたい、行為者を示したくないときに使います。It is believed that… / He is thought to be…、口語の get＋過去分詞（get fired）もあります。"],["假設語氣（原形動詞）：在 suggest、insist、recommend、demand 後的 that 子句，動詞用原形（不加 -s、不管時態）。I suggest he go. ✗ he goes。","Subjunctive: after suggest, insist, recommend, demand + that, use the base verb (no -s, no tense). I suggest (that) he go. ✗ he goes.",[["I suggest that he see a doctor.","我建議他去看醫生。","彼は医者に診てもらうべきだと思います。"],["She insisted that he be present.","她堅持他必須出席。","彼女は彼が出席するよう主張しました。"],["It is important that everyone be on time.","每個人準時很重要。","全員が時間通りに来ることが大切です。"]],"仮定法現在：suggest、insist、recommend、demand のあとの that 節では動詞は原形（-s も時制も付けません）。I suggest (that) he go。✗ he goes。"],["倒裝條件句：省略 if，把 had / were / should 放到句首。Had I known = If I had known。比較正式。","Inverted conditionals: drop if and put had / were / should first. Had I known = If I had known. More formal.",[["Had I known, I would have helped.","早知道的話，我就會幫忙了。","知っていたら、手伝ったのに。"],["Were I you, I would accept.","如果我是你，我會接受。","私があなたなら、受け入れます。"],["Should you need help, please call me.","如果你需要幫忙，請打給我。","お手伝いが必要でしたら、ご連絡ください。"]],"倒置による条件文：if を省いて had / were / should を文頭に出します。Had I known＝If I had known。よりフォーマルです。"],["省略與替代：避免重複。so do I / neither do I（我也是／我也不），I think so / I hope not，用 do / does 代替整個動詞片語。","Ellipsis and substitution: avoid repetition. so do I / neither do I; I think so / I hope not; do / does can replace a whole verb phrase.",[["\"I like pizza.\" \"So do I.\"","「我喜歡披薩。」「我也是。」","「ピザが好きです。」「私もです。」"],["\"I can't swim.\" \"Neither can I.\"","「我不會游泳。」「我也不會。」","「泳げません。」「私もです。」"],["\"Will it rain?\" \"I hope not.\"","「會下雨嗎？」「希望不會。」","「雨が降るかな。」「降らないといいね。」"]],"省略と代用：繰り返しを避けます。so do I / neither do I、I think so / I hope not、do / does で動詞句全体を置き換えることもあります。"],["話語標記：that said（話雖如此）、on the whole（整體而言）、as a matter of fact（事實上）、by the way（順帶一提），用來連接意見、改變話題。","Discourse markers: that said, on the whole, as a matter of fact, by the way — they link ideas and signal shifts in a conversation or text.",[["The plan is risky. That said, it could work.","這個計畫有風險，話雖如此，也許行得通。","その計画は危険です。とはいえ、うまくいくかもしれません。"],["On the whole, the trip was a success.","整體來說，這趟旅行很成功。","全体として、旅行は成功でした。"],["By the way, have you seen Tom?","對了，你看到湯姆了嗎？","ところで、トムを見ましたか。"]],"談話標識：that said（とはいえ）、on the whole（全体として）、as a matter of fact（実は）、by the way（ところで）。考えをつなぎ、話題の転換を示します。"],["名詞化：把動詞或形容詞變成名詞（decide → decision，fail → failure），讓句子更簡潔、更正式，常見於論文和報導。","Nominalisation: turn verbs or adjectives into nouns (decide → decision, fail → failure) for compact, formal writing.",[["They decided quickly. → Their quick decision surprised us.","他們很快就決定了。→ 他們的快速決定讓我們很驚訝。","彼らはすぐに決めた。→ 彼らの素早い決定に私たちは驚きました。"],["The government failed. → The failure of the government…","政府失敗了。→ 政府的失敗……","政府は失敗した。→ 政府の失敗は……"],["We discussed it. → Our discussion was long.","我們討論了它。→ 我們的討論很長。","私たちはそれを話し合った。→ 私たちの議論は長かった。"]],"名詞化：動詞や形容詞を名詞にして（decide → decision, fail → failure）、簡潔でフォーマルな文にします。"],["in terms of / with regard to：正式的「就…而言」「關於」，用來限定討論的範圍。後面接名詞。","in terms of / with regard to = \"as far as … is concerned\". Formal ways to limit the topic. Followed by a noun.",[["In terms of price, this phone is the best.","就價格而言，這支手機最好。","価格の点では、この携帯が一番です。"],["With regard to your question, I will reply tomorrow.","關於您的問題，我明天回覆。","ご質問の件につきましては、明日お返事します。"],["The two plans are similar in terms of cost.","這兩個計畫在成本上很相似。","二つの計画は費用の面で似ています。"]],"in terms of / with regard to：「〜について言えば」「〜に関して」。話題の範囲を限定するフォーマルな表現で、名詞が続きます。"],["形容詞 + 介系詞：很多形容詞固定搭配某個介系詞，要整組記：keen on、afraid of、good at、interested in、responsible for、similar to。","Adjective + preposition: many adjectives need one fixed preposition — learn them as chunks: keen on, afraid of, good at, interested in, responsible for, similar to.",[["She is keen on painting.","她很熱衷繪畫。","彼女は絵を描くことに熱心です。"],["He is responsible for the project.","他負責這個專案。","彼はそのプロジェクトの責任者です。"],["My idea is similar to yours.","我的想法和你的類似。","私の考えはあなたのと似ています。"]],"形容詞＋前置詞：多くの形容詞は決まった前置詞と一緒に使います。かたまりで覚えましょう：keen on, afraid of, good at, interested in, responsible for, similar to。"],["whereas / while（對比）：連接兩個相反的事實。whereas 較正式，兩個子句之間常有逗號。","whereas / while (contrast): join two opposite facts. whereas is more formal, usually with a comma between the clauses.",[["He loves summer, whereas she prefers winter.","他喜歡夏天，而她比較喜歡冬天。","彼は夏が好きですが、彼女は冬の方が好きです。"],["Tom is tall, while his brother is short.","湯姆很高，而他弟弟很矮。","トムは背が高いのに対して、弟は低いです。"],["Some people like coffee, whereas others prefer tea.","有些人喜歡咖啡，有些人比較喜歡茶。","コーヒーが好きな人もいれば、紅茶の方が好きな人もいます。"]],"whereas / while（対比）：反対の事実を並べます。whereas はよりフォーマルで、節の間にコンマを置きます。"],["日常慣用語：字面意思和真正意思不同，要整句記：break the ice（打破僵局）、a piece of cake（輕而易舉）、hit the books（用功讀書）。","Everyday idioms: the real meaning differs from the words, so learn the whole phrase: break the ice, a piece of cake, hit the books.",[["The test was a piece of cake.","這次考試輕而易舉。","そのテストは朝飯前でした。"],["Let's break the ice with a game.","我們用一個遊戲來打破僵局吧。","ゲームで場をなごませましょう。"],["I need to hit the books tonight.","我今晚得用功讀書了。","今夜は猛勉強しなければなりません。"]],"日常の慣用句：字面と意味が違うので、フレーズ全体で覚えます：break the ice, a piece of cake, hit the books。"],["抽象片語動詞：come up with（想出）、put up with（忍受）、look forward to（期待，後面接 -ing）、run out of（用完）、get along with（和…相處）。","Abstract phrasal verbs: come up with (think of), put up with (tolerate), look forward to (+ -ing), run out of, get along with.",[["She came up with a great idea.","她想出了一個很棒的點子。","彼女はすばらしい考えを思いつきました。"],["I can't put up with the noise.","我受不了這個噪音。","この騒音には我慢できません。"],["We ran out of milk. / I look forward to meeting you.","我們的牛奶用完了。／我期待見到你。","牛乳がなくなりました。／お会いするのを楽しみにしています。"]],"抽象的な句動詞：come up with（思いつく）、put up with（我慢する）、look forward to（＋-ing）、run out of（使い果たす）、get along with（うまくやる）。"],["複合形容詞：用連字號連起來的形容詞，放名詞前，中間的名詞不加 s：a well-known singer、a five-year-old boy、a part-time job。","Compound adjectives: joined with hyphens before a noun, with no plural s in the middle: a well-known singer, a five-year-old boy, a part-time job.",[["He is a well-known writer.","他是一位知名作家。","彼は有名な作家です。"],["She has a five-year-old son.","她有一個五歲的兒子。","彼女には5歳の息子がいます。"],["I'm looking for a part-time job.","我在找兼職工作。","アルバイトを探しています。"]],"複合形容詞：名詞の前でハイフンでつなぎ、中の名詞に複数の s は付けません：a well-known singer, a five-year-old boy, a part-time job。"],["前置強調：把想強調的部分放到句首，打破一般語序，增加文章張力。常見 Only then…、Here comes…、In the corner stood…。","Fronting for emphasis: move the part you want to stress to the start of the sentence. Common: Only then…, Here comes…, In the corner stood…",[["Only then did I realise my mistake.","直到那時我才發現自己的錯誤。","そのときになって初めて、私は自分の間違いに気づきました。"],["Here comes the bus.","公車來了。","バスが来ました。"],["In the corner stood an old piano.","角落裡立著一架舊鋼琴。","隅に古いピアノが立っていました。"]],"強調のための前置き：強調したい部分を文頭に出して、通常の語順を崩します。Only then…、Here comes…、In the corner stood… など。"],["加強語氣副詞：utterly、highly、deeply、absolutely 要搭配特定詞：utterly ridiculous、highly recommended、deeply sorry。不是每個詞都能互換。","Intensifiers: utterly, highly, deeply, absolutely go with certain words: utterly ridiculous, highly recommended, deeply sorry. They are not all interchangeable.",[["The idea is utterly ridiculous.","這個想法荒謬至極。","その考えはまったくばかげています。"],["This book is highly recommended.","這本書強烈推薦。","この本は強くお薦めします。"],["I am deeply grateful for your help.","我深深感謝你的幫助。","ご助力に深く感謝しています。"]],"強意の副詞：utterly、highly、deeply、absolutely は決まった語と使います：utterly ridiculous, highly recommended, deeply sorry。入れ替えはできません。"],["bound to / likely to：bound to = 一定會（很肯定）；likely to = 很可能。兩個後面都接 to + 原形。","bound to / likely to: bound to = certain to happen; likely to = probably will. Both are followed by to + base verb.",[["You are bound to pass if you study.","你只要用功一定會及格。","勉強すれば、きっと合格します。"],["It is likely to rain tomorrow.","明天很可能下雨。","明日は雨が降りそうです。"],["She is bound to be late again.","她一定又會遲到。","彼女はまた遅れるに決まっています。"]],"bound to / likely to：bound to＝きっと〜する、likely to＝おそらく〜する。どちらも to＋原形が続きます。"],["would rather / had better：would rather + 原形 = 寧願（偏好）；had better + 原形 = 最好（否則會有壞結果，語氣較強）。否定是 would rather not、had better not。","would rather + base verb = prefer; had better + base verb = it's wise to (or else). Negatives: would rather not, had better not.",[["I would rather stay at home tonight.","我今晚寧願待在家。","今夜は家にいたいです。"],["You had better see a doctor.","你最好去看醫生。","医者に診てもらった方がいいですよ。"],["We had better not be late.","我們最好不要遲到。","遅れない方がいいです。"]],"would rather / had better：would rather＋原形＝むしろ〜したい（好み）、had better＋原形＝〜した方がいい（しないと困ることになる、強め）。否定は would rather not、had better not。"],["It's time + 過去式：「該…了」，用過去式表示「現在早就該做了」。It's time we left. = 我們該走了。","It's time + past simple: \"it should be happening now\". It's time we left = we should leave now.",[["It's time you went to bed.","你該去睡覺了。","もう寝る時間ですよ。"],["It's high time we started.","我們早就該開始了。","もうとっくに始めるべき時間です。"],["It's time she learned to cook.","她該學會做菜了。","彼女は料理を覚える時期です。"]],"It's time＋過去形：「もう〜する時間だ」。過去形で「もうとっくにそうすべき」を表します。It's time we left.＝もう行く時間です。"],["must have been doing：推測「剛才一定一直在做」某件事（對過去的有把握推論＋進行式）。can't have been doing = 不可能一直在做。","must have been doing: a confident guess about an action that was in progress. can't have been doing = surely wasn't doing.",[["You must have been working all night.","你一定整晚都在工作。","一晩中働いていたに違いありません。"],["He can't have been sleeping; the light was on.","他不可能在睡覺，燈是亮的。","彼は寝ていたはずがありません。電気がついていました。"],["She must have been waiting for hours.","她一定等了好幾個小時了。","彼女は何時間も待っていたに違いありません。"]],"must have been doing：過去に進行中だったことへの確信ある推測。can't have been doing＝〜していたはずがない。"],["I'd argue that…：用來客氣地提出自己的觀點（我認為…）。比 I think 更適合討論與寫作。也可說 It could be argued that…，把論點放在後面的 that 子句。","I'd argue that… introduces your opinion politely. Better than I think in discussion and writing. Also: It could be argued that… followed by a that-clause.",[["I'd argue that education is more important than money.","我認為教育比金錢更重要。","教育はお金よりも大切だと私は考えます。"],["It could be argued that the law is too strict.","可以說這項法律太嚴格了。","その法律は厳しすぎると言えるでしょう。"],["I'd say the plan needs more work.","我覺得這個計畫還需要改進。","この計画はもっと改善が必要だと思います。"]],"I'd argue that…：自分の意見を丁寧に述べる表現。討論や文章では I think より適しています。It could be argued that… も使えます。"],["改寫：用不同的字詞或句型說同一件事，不改變意思。方法：換同義詞、改變語態、改詞性、換句型（although ↔ in spite of）。","Paraphrasing: say the same thing in different words without changing the meaning. Ways: use synonyms, change voice, change word class, change structure (although ↔ in spite of).",[["\"He is too tired to drive.\" → He is so tired that he can't drive.","「他累到不能開車。」→ 他累到沒辦法開車。","「彼は疲れすぎて運転できない。」→ 彼はとても疲れていて運転できません。"],["\"The film was boring.\" → I found the film dull.","「這部電影很無聊。」→ 我覺得這部電影很乏味。","「映画は退屈だった。」→ 私はその映画をつまらないと感じました。"],["\"She started the company.\" → The company was founded by her.","「她創辦了這家公司。」→ 這家公司是她創辦的。","「彼女が会社を始めた。」→ その会社は彼女によって設立されました。"]],"言い換え：意味を変えずに別の言葉や構文で言うこと。方法：同義語、態の変更、品詞の変更、構文の変更（although ↔ in spite of）。"],["新聞標題用語：標題省略冠詞和 be 動詞，用現在式報導過去，用不定詞 to 表示未來。常見短字：slam（嚴厲批評）、bid（嘗試）、probe（調查）。","Headline language: headlines drop articles and be, use the present for past events and to + verb for the future. Short words are common: slam (criticise), bid (attempt), probe (investigation).",[["PM to visit Japan next week","首相下週訪日","首相、来週日本を訪問へ"],["Police probe factory fire","警方調查工廠火災","警察、工場火災を調査"]],"新聞の見出しは冠詞や be 動詞を省き、過去のことでも現在形を使い、未来は to＋動詞で表します。slam（厳しく批判する）、bid（試み）、probe（調査）などの短い語がよく使われます。"],["描述統計數據：rise / fall / increase / drop；程度 slightly / sharply；比例 account for、a third of。引用數字時要寫清楚基準。","Describing statistics: rise / fall / increase / drop; degree: slightly / sharply; proportions: account for, a third of. State what the numbers are measured against.",[["Sales rose sharply by 20% last year.","去年銷售額大幅上升了 20%。","昨年の売上は20％急増しました。"],["Women account for 60% of the students.","女性占學生的 60%。","女性が学生の60％を占めています。"]],"増減：rise / fall / increase / drop、程度：slightly / sharply、割合：account for、a third of。数字は何を基準にしているか明確にします。"],["因果用語：lead to、result in、cause（造成）；result from、be due to（由於）。方向不同：A leads to B ＝ B results from A。","Cause and effect: lead to, result in, cause; result from, be due to. Direction differs: A leads to B = B results from A.",[["Stress can lead to health problems.","壓力可能導致健康問題。","ストレスは健康問題につながる可能性があります。"],["The delay was due to bad weather.","延誤是由於天氣不好。","遅れは悪天候によるものでした。"]],"因果表現：lead to、result in、cause（原因）、result from、be due to（結果）。A leads to B ＝ B results from A のように向きが逆です。"],["問題與解決寫作：結構 situation → problem → solution → evaluation。常用 One problem is…、A possible solution is…、This would…。","Problem–solution writing: situation → problem → solution → evaluation. Useful: One problem is…, A possible solution is…, This would…",[["One problem is traffic congestion.","其中一個問題是交通擁擠。","一つの問題は交通渋滞です。"],["A possible solution is to build more bike lanes.","可能的解決辦法是多建自行車道。","考えられる解決策は、自転車専用道を増やすことです。"]],"状況 → 問題 → 解決策 → 評価の順に書きます。One problem is…、A possible solution is…、This would… が便利です。"],["說服技巧：rhetorical question、三項並列（rule of three）、重複、直接稱呼 you。例：Do we really want…? Faster, cheaper, better.","Persuasive devices: rhetorical questions, the rule of three, repetition, addressing the reader as you. e.g. Do we really want…? Faster, cheaper, better.",[["Do we really want to lose our parks?","我們真的想失去公園嗎？","私たちは本当に公園をなくしたいのでしょうか。"],["It is fast, cheap and reliable.","它又快、又便宜、又可靠。","速くて、安くて、信頼できます。"]],"説得の技法：修辞疑問、3つの並列（rule of three）、繰り返し、読者への呼びかけ（you）。例：Do we really want…? Faster, cheaper, better."],["學術字彙：analyse（分析）、significant（顯著的）、evidence（證據）、approach（方法）、factor（因素）。多為名詞和動詞，正式寫作常用。","Academic words: analyse, significant, evidence, approach, factor. Mostly nouns and verbs used in formal writing.",[["The results are statistically significant.","結果在統計上很顯著。","結果は統計的に有意です。"],["We need to analyse the data carefully.","我們需要仔細分析數據。","データを慎重に分析する必要があります。"]],"学術語彙：analyse（分析する）、significant（有意な）、evidence（証拠）、approach（方法）、factor（要因）。名詞と動詞が多く、フォーマルな文章でよく使います。"],["正式寫作中的被動：用被動句表達客觀，不提「我」。It was found that…、The samples were collected…。避免過長的被動連鎖。","Passive in formal writing: use the passive to sound objective and avoid I. It was found that…, The samples were collected… Avoid long chains of passives.",[["The samples were collected in June.","樣本是六月採集的。","サンプルは6月に採取されました。"],["It was found that most users preferred option B.","發現大多數使用者偏好 B 方案。","ほとんどの利用者がBを好むことが分かりました。"]],"フォーマルな文章では受動態で客観性を出し、「私」を使いません。It was found that…、The samples were collected… など。受動態を長く連ねるのは避けます。"],["學術寫作的委婉語：suggest、indicate、appear to、may、tend to、to some extent。不要把推測寫成事實。","Hedging in academic writing: suggest, indicate, appear to, may, tend to, to some extent. Don't present a guess as a fact.",[["The data suggest that sleep affects memory.","數據顯示睡眠可能影響記憶。","データは、睡眠が記憶に影響することを示唆しています。"],["This appears to be true in most cases.","這在大多數情況下似乎成立。","これはほとんどの場合に当てはまるようです。"]],"学術論文では断定を避けます。suggest、indicate、appear to、may、tend to、to some extent。推測を事実として書かないようにします。"],["admittedly / granted：先承認對方的觀點，再轉向自己的論點。Admittedly, … however, … 讓論證更有說服力。","admittedly / granted: concede a point before turning to your own. Admittedly, … however, … makes an argument more convincing.",[["Admittedly, the plan is expensive; however, it will save money in the long run.","誠然這計畫很貴，但長期會省錢。","確かにこの計画は高価ですが、長い目で見れば節約になります。"],["Granted, he made mistakes, but he learned from them.","的確他犯過錯，但他從中學習。","確かに彼は間違いを犯しましたが、そこから学びました。"]],"admittedly / granted：まず相手の主張を認め、そのあとで自分の主張に移ります。Admittedly, … however, … は論証をより説得力のあるものにします。"],["銜接：this / these + 名詞：用 this problem、these changes 回指前面的內容，讓句子連貫。比單獨用 this 更清楚。","Cohesion: this / these + noun refers back to earlier ideas (this problem, these changes). Clearer than a bare this.",[["Prices have risen. This increase affects everyone.","物價上漲了，這個漲幅影響每個人。","物価が上がりました。この上昇は誰にも影響します。"],["The city built new roads. These changes reduced traffic.","市政府蓋了新路，這些改變減少了交通量。","市は新しい道路を作りました。これらの変化で渋滞が減りました。"]],"this / these＋名詞で前の内容を受けます（this problem、these changes）。this だけより明確で、文章のつながりがよくなります。"],["摘要：用自己的話濃縮原文，保留主旨，刪除例子。常用 The text argues that…、In short…、Overall…","Summarising: condense the original in your own words, keep the main point, drop examples. Useful: The text argues that…, In short…, Overall…",[["The author argues that exercise improves mood.","作者主張運動能改善心情。","筆者は、運動が気分を改善すると主張しています。"],["In short, the plan is cheap but risky.","簡而言之，這個計畫便宜但有風險。","要するに、この計画は安いが危険です。"]],"要約は原文を自分の言葉で凝縮し、主旨を残して例を省きます。The text argues that…、In short…、Overall… などを使います。"],["禮貌的電子郵件：Dear + 姓；開頭 I am writing to…；結尾 I look forward to hearing from you. / Best regards。用 Could you…? 代替直接命令。","Polite emails: Dear + surname; open with I am writing to…; close with I look forward to hearing from you. / Best regards. Use Could you…? instead of commands.",[["I am writing to ask about your opening hours.","我來信是想詢問貴店的營業時間。","営業時間についてお尋ねしたくご連絡しました。"],["Could you send me the details by Friday?","可以請你在週五前寄給我詳細資料嗎？","金曜日までに詳細を送っていただけますか。"]],"丁寧なメール：Dear＋姓、書き出しは I am writing to…、結びは I look forward to hearing from you. / Best regards。命令ではなく Could you…? を使います。"],["客訴與請求：先說事實，再說期望。I am afraid…、Unfortunately…、I would appreciate it if you could… 語氣禮貌但清楚。","Complaints and requests: state the facts, then the expected action. I am afraid…, Unfortunately…, I would appreciate it if you could… Polite but clear.",[["Unfortunately, the item arrived damaged.","很遺憾，商品送到時已經損壞。","残念ながら、商品が破損した状態で届きました。"],["I would appreciate it if you could issue a refund.","若能退款我將不勝感激。","返金していただけると幸いです。"]],"苦情と依頼：まず事実を述べ、次に希望を言います。I am afraid…、Unfortunately…、I would appreciate it if you could… は丁寧ではっきりしています。"],["工作與金錢的慣用語：break the bank（花很多錢）、make ends meet（勉強維持生計）、cut corners（偷工減料）、call it a day（今天到此為止）。","Idioms about work and money: break the bank, make ends meet, cut corners, call it a day.",[["We can't afford to break the bank.","我們不能花太多錢。","大金を使う余裕はありません。"],["It's late. Let's call it a day.","很晚了，今天就到這裡吧。","遅いので、今日はこのへんにしましょう。"]],"仕事とお金の慣用句：break the bank（大金を使う）、make ends meet（やりくりする）、cut corners（手を抜く）、call it a day（今日はここまでにする）。"],["商務片語動詞：follow up（跟進）、carry out（執行）、set up（設立）、look into（調查）、bring forward（提前）。","Business phrasal verbs: follow up, carry out, set up, look into, bring forward.",[["We will look into the problem.","我們會調查這個問題。","この問題を調べます。"],["Could you follow up with the client?","可以請你跟客戶跟進嗎？","顧客にフォローアップしていただけますか。"]],"ビジネスの句動詞：follow up（フォローアップする）、carry out（実行する）、set up（設立する）、look into（調べる）、bring forward（前倒しする）。"],["前綴 un-、mis-、over-：un- = 不／相反（unhappy）；mis- = 錯誤（misunderstand）；over- = 過度（overwork）。","Prefixes un-, mis-, over-: un- = not / opposite (unhappy); mis- = wrongly (misunderstand); over- = too much (overwork).",[["I completely misunderstood the question.","我完全誤解了問題。","私は質問を完全に誤解しました。"],["He tends to overwork.","他常常工作過度。","彼は働きすぎる傾向があります。"]],"接頭辞 un-、mis-、over-：un-＝否定・反対（unhappy）、mis-＝誤り（misunderstand）、over-＝過度（overwork）。"],["後綴 -ity、-ment、-ise：-ity 和 -ment 形成名詞（possibility, development）；-ise 形成動詞（modernise）。","Suffixes -ity, -ment, -ise: -ity and -ment make nouns (possibility, development); -ise makes verbs (modernise).",[["The development of the area is rapid.","這個地區的發展很快。","この地域の発展は急速です。"],["They plan to modernise the factory.","他們計畫讓工廠現代化。","彼らは工場を近代化する計画です。"]],"接尾辞 -ity、-ment、-ise：-ity と -ment は名詞（possibility, development）、-ise は動詞（modernise）を作ります。"],["固定搭配：heavy rain（大雨）、strong coffee（濃咖啡）、make a decision（做決定）。不能亂換：✗ strong rain、✗ do a decision。","Strong collocations: heavy rain, strong coffee, make a decision. They can't be swapped: ✗ strong rain, ✗ do a decision.",[["We had heavy rain all night.","我們整晚都下大雨。","一晩中大雨でした。"],["She made a difficult decision.","她做了一個艱難的決定。","彼女は難しい決断をしました。"]],"決まった組み合わせ：heavy rain（大雨）、strong coffee（濃いコーヒー）、make a decision（決断する）。入れ替えはできません：✗ strong rain、✗ do a decision。"],["委婉語：用柔和的詞代替直接或刺耳的詞：pass away（過世）、let go（解雇）、between jobs（失業中）。要注意場合。","Euphemism: soften harsh or direct words: pass away (die), let go (fire), between jobs (unemployed). Mind the context.",[["His grandfather passed away last year.","他的祖父去年過世了。","彼の祖父は去年亡くなりました。"],["The company had to let 50 people go.","公司不得不裁掉 50 人。","会社は50人を解雇せざるを得ませんでした。"]],"婉曲表現：きつい言葉をやわらかく言い換えます：pass away（亡くなる）、let go（解雇する）、between jobs（失業中）。場面に注意します。"],["語體轉換：把非正式的說法改成正式。get → obtain、ask for → request、about → approximately、a lot of → numerous。","Shifting register: change informal wording into formal. get → obtain, ask for → request, about → approximately, a lot of → numerous.",[["I'd like to request more information.","我想索取更多資料。","詳しい情報をお願いしたいです。"],["Approximately 200 people attended.","大約有 200 人出席。","約200人が出席しました。"]],"カジュアルな言い方をフォーマルに変えます。get → obtain、ask for → request、about → approximately、a lot of → numerous。"],["Not only… but also…：不但…而且…。Not only 放句首時要倒裝：Not only did she win, but…。","Not only… but also…: when Not only starts the sentence, invert: Not only did she win, but…",[["Not only did he apologise, but he also paid for the damage.","他不但道歉，還賠償了損失。","彼は謝っただけでなく、損害の弁償もしました。"],["The film was not only funny but also moving.","這部電影不但好笑，還很感人。","その映画は面白いだけでなく、感動的でした。"]],"Not only… but also…：「〜だけでなく〜も」。Not only を文頭に出すと倒置になります：Not only did she win, but…"],["What I need is…（分裂句）：用 What 開頭的子句強調要點：What I need is a holiday. The thing that…","Pseudo-cleft: a What-clause highlights the key point: What I need is a holiday. The thing that…",[["What I need is a good night's sleep.","我需要的是一夜好眠。","私に必要なのはぐっすり眠ることです。"],["What surprised me was his honesty.","讓我驚訝的是他的誠實。","私を驚かせたのは彼の正直さでした。"]],"What で始まる節で要点を強調します：What I need is a holiday. The thing that… など。"],["Having finished…（分詞構句）：Having + 過去分詞，表示「已經做完…之後」，動作先於主句。","Having finished… (participle clause): Having + past participle shows the action was completed before the main clause.",[["Having finished his homework, he went out.","做完功課後，他出去了。","宿題を終えてから、彼は出かけました。"],["Having lived there for years, she knows the city well.","在那裡住了多年，她很熟悉這座城市。","長年そこに住んでいたので、彼女はその街をよく知っています。"]],"Having＋過去分詞：主節より前に終わった動作を表します。「〜し終えて」。"],["Were it not for…：「要不是…」。倒裝的條件句，等於 If it were not for…。正式用語。","Were it not for…: \"if it were not for…\". An inverted conditional, formal.",[["Were it not for your help, I would have failed.","要不是你幫忙，我就失敗了。","あなたの助けがなければ、私は失敗していたでしょう。"],["Were it not for the rain, we would go out.","要不是下雨，我們就出門了。","雨がなければ、出かけるのに。"]],"Were it not for…＝「〜がなければ」。倒置の条件文で、If it were not for… と同じ意味のフォーマルな表現です。"],["be that as it may：「儘管如此」，承認前面的話，但表示無法改變結論。固定的正式用法，用 subjunctive。","be that as it may: \"even so\", accepting the point but not changing the conclusion. A fixed formal phrase using the subjunctive.",[["Be that as it may, we must finish today.","儘管如此，我們今天必須完成。","それはそうとして、今日中に終えなければなりません。"],["Come what may, I will support you.","無論發生什麼，我都支持你。","何があっても、私はあなたを支持します。"]],"be that as it may＝「それはそうとして」。前の話は認めつつ、結論は変わらないことを表す固定表現で、仮定法が使われています。"],["needn't have / might well：needn't have + 過去分詞 = 其實不必做卻做了；might well = 很可能。","needn't have / might well: needn't have + past participle = did it but it wasn't necessary; might well = quite likely.",[["You needn't have bought flowers.","你其實不必買花的。","花を買う必要はなかったのに。"],["It might well rain tonight.","今晚很可能下雨。","今夜は雨が降るかもしれません。"]],"needn't have＋過去分詞＝実はする必要がなかったのにしてしまった、might well＝十分ありうる。"],["強調與輕描淡寫：強調：absolutely、by far、extremely；輕描淡寫：a bit、rather、not bad。英式幽默常用輕描淡寫（understatement）。","Emphasis and understatement: emphasis: absolutely, by far, extremely; understatement: a bit, rather, not bad. British humour uses understatement a lot.",[["It was by far the best meal I've had.","這是我吃過最棒的一餐。","それは今までで断然最高の食事でした。"],["The exam was a bit difficult.","考試有一點難。","試験は少し難しかったです。"]],"強調：absolutely、by far、extremely、控えめな表現：a bit、rather、not bad。英国式ユーモアでは控えめな言い方（understatement）がよく使われます。"],["諷刺與反諷：反諷 = 說的與意思相反：Great weather! （在下雨時）。要靠語氣和情境判斷，書面較少用。","Irony and sarcasm: saying the opposite of what you mean: Great weather! (in the rain). Tone and context decide; rare in writing.",[["Oh, brilliant! Another delay.","哇，太棒了！又延誤了。","すごい！また遅れですね。"],["That's just what I needed, a flat tyre.","我正好需要這個，爆胎。","ちょうど欲しかったのがパンクですね。"]],"皮肉は、言いたいことと反対のことを言う表現です：Great weather!（雨の中で）。口調や状況で判断し、書き言葉ではあまり使いません。"],["情緒的慣用語：over the moon（欣喜若狂）、down in the dumps（情緒低落）、on edge（緊張不安）、blow off steam（發洩情緒）。","Idioms about emotions: over the moon, down in the dumps, on edge, blow off steam.",[["She was over the moon about the news.","她聽到消息欣喜若狂。","彼女はその知らせに大喜びしました。"],["I need to blow off steam after work.","下班後我需要發洩一下。","仕事のあとはストレスを発散したいです。"]],"感情の慣用句：over the moon（大喜びして）、down in the dumps（落ち込んで）、on edge（ぴりぴりして）、blow off steam（うっぷんを晴らす）。"],["英式與美式英語：拼字：colour/color、centre/center；單字：lift/elevator、flat/apartment、biscuit/cookie。語法也有小差異。","British vs American English: spelling: colour/color, centre/center; words: lift/elevator, flat/apartment, biscuit/cookie. Small grammar differences too.",[["I live in a flat in London.","我住在倫敦的一間公寓。","私はロンドンのフラットに住んでいます。"],["Take the elevator to the third floor.","搭電梯到三樓。","エレベーターで3階に行ってください。"]],"英国英語と米国英語：つづり（colour/color）、単語（lift/elevator、flat/apartment、biscuit/cookie）。文法にも小さな違いがあります。"],["談判用語：先提出立場，再讓步：We could consider…、If you…, we would…。用 conditional 表達條件交換。","Negotiating language: state your position, then make concessions: We could consider…, If you…, we would… Use conditionals for trade-offs.",[["We could consider a discount if you order in bulk.","如果大量訂購，我們可以考慮折扣。","まとめて注文していただければ、割引を検討できます。"],["We would need a longer contract in return.","作為交換，我們需要更長的合約。","その代わり、契約期間を長くしていただく必要があります。"]],"交渉の言葉：まず立場を示し、次に譲歩します：We could consider…、If you…, we would… 条件の交換には条件文を使います。"],["簡報與提案：開場 Today I'd like to…；結構 First, Next, Finally；結尾 Thank you; any questions? 用數字和例子支持論點。","Presenting and pitching: open with Today I'd like to…; structure: First, Next, Finally; close with Thank you; any questions? Support points with numbers and examples.",[["Today I'd like to introduce our new product.","今天我想介紹我們的新產品。","本日は、新製品をご紹介します。"],["First, let me explain the problem we solve.","首先，讓我說明我們要解決的問題。","まず、私たちが解決する問題を説明します。"]],"プレゼンと提案：冒頭 Today I'd like to…、構成 First, Next, Finally、結び Thank you; any questions? 数字や例で主張を裏付けます。"],["開會時禮貌地打斷：Sorry to interrupt, but…、Could I just add…?、May I come in here? 回到議程：Let's get back to the agenda.","Meetings: interrupting politely: Sorry to interrupt, but…, Could I just add…?, May I come in here? Back to the agenda: Let's get back to the agenda.",[["Sorry to interrupt, but could I ask a question?","不好意思打斷，我可以問個問題嗎？","お話し中すみませんが、質問してもよろしいですか。"],["Let's get back to the agenda.","讓我們回到議程。","議題に戻りましょう。"]],"会議で丁寧に割り込む：Sorry to interrupt, but…、Could I just add…?、May I come in here? 議題に戻すには Let's get back to the agenda."],["委婉地給回饋：先肯定再建議：I really liked…; one thing to consider is…。用 could / might 而不是 must，避免 but 緊接批評。","Giving feedback diplomatically: praise first, then suggest: I really liked…; one thing to consider is… Use could / might instead of must.",[["I really liked your ideas. One thing to consider is the timing.","我很喜歡你的想法，要考慮的一點是時間。","アイデアが気に入りました。考えたいのはタイミングです。"],["You might want to add more examples.","你也許可以多加一些例子。","例をもっと加えるといいかもしれません。"]],"遠回しにフィードバックする：まず褒め、次に提案します：I really liked…; one thing to consider is… must ではなく could / might を使います。"],["文化典故：英語常引用文化背景：Achilles' heel（致命弱點）、Pandora's box（潘朵拉的盒子）、a Trojan horse。不懂典故就看不懂語意。","Cultural references: English often alludes to myths and stories: Achilles' heel (weak point), Pandora's box, a Trojan horse. Without the background the meaning is lost.",[["Public speaking is his Achilles' heel.","公開演講是他的致命弱點。","人前で話すことが彼の弱点です。"],["Don't open Pandora's box.","別打開潘朵拉的盒子。","パンドラの箱を開けてはいけません。"]],"文化的な引用：英語は神話や物語を引用します：Achilles' heel（アキレス腱、弱点）、Pandora's box（パンドラの箱）、a Trojan horse（トロイの木馬）。背景を知らないと意味が分かりません。"],["諺語：A friend in need is a friend indeed.（患難見真情）；Actions speak louder than words.（行動勝於言語）；Practice makes perfect.","Proverbs: A friend in need is a friend indeed; Actions speak louder than words; Practice makes perfect.",[["Actions speak louder than words.","行動勝於言語。","行動は言葉よりも雄弁です。"],["Practice makes perfect.","熟能生巧。","習うより慣れよ。"]],"ことわざ：A friend in need is a friend indeed（まさかの友は真の友）、Actions speak louder than words（行動は言葉より雄弁）、Practice makes perfect（習うより慣れよ）。"],["日常隱喻：用具體說明抽象：time is money、a heavy heart、see the light、feel under the weather（不舒服）。","Everyday metaphors: use something concrete for something abstract: time is money, a heavy heart, see the light, feel under the weather.",[["Time is money, so don't waste it.","時間就是金錢，所以別浪費。","時は金なり。無駄にしないでください。"],["I'm feeling a bit under the weather today.","我今天有點不舒服。","今日は少し体調がすぐれません。"]],"日常の比喩：抽象的なことを具体的なものでたとえます：time is money、a heavy heart、see the light、feel under the weather（体調が悪い）。"],["三字片語動詞：put up with（忍受）、look forward to（期待）、get away with（逃過懲罰）、come up with（想出）。不可拆開。","Three-part phrasal verbs: put up with, look forward to, get away with, come up with. Not separable.",[["I can't put up with this noise.","我受不了這個噪音。","この騒音は我慢できません。"],["He got away with the mistake.","他的錯誤沒被追究。","彼はそのミスを咎められずに済みました。"]],"3語の句動詞：put up with（我慢する）、look forward to（楽しみにする）、get away with（罰を逃れる）、come up with（思いつく）。分けられません。"],["動詞 + 名詞搭配：make an effort、take a chance、pay attention、reach a conclusion。動詞要記對：✗ do an effort。","Verb + noun collocations: make an effort, take a chance, pay attention, reach a conclusion. Learn the right verb: ✗ do an effort.",[["Please pay attention to the instructions.","請注意說明。","説明に注意してください。"],["We reached a conclusion after a long debate.","長時間辯論後我們得出了結論。","長い議論の末、結論に達しました。"]],"動詞＋名詞の組み合わせ：make an effort、take a chance、pay attention、reach a conclusion。動詞を正しく覚えます：✗ do an effort。"],["寫作的語氣：語氣指作者的態度：formal / informal、friendly / distant、confident / hesitant。用詞、句長、標點都會影響語氣。","Tone in writing: tone is the writer's attitude: formal / informal, friendly / distant, confident / hesitant. Word choice, sentence length and punctuation all shape it.",[["Thank you so much for your help!","非常感謝你的幫忙！","お手伝い本当にありがとうございます！"],["We acknowledge receipt of your letter.","茲確認收到您的來函。","お手紙を受領いたしました。"]],"文章のトーンは書き手の態度です：フォーマル／カジュアル、親しみ／距離、自信／ためらい。語の選び方、文の長さ、句読点がトーンを決めます。"],["組織論點：主張 → 理由 → 證據 → 反駁 → 結論。每段一個重點，用 First、Moreover、However、In conclusion 連接。","Structuring an argument: claim → reasons → evidence → counter-argument → conclusion. One point per paragraph; link with First, Moreover, However, In conclusion.",[["First, public transport reduces pollution.","首先，大眾運輸能減少污染。","第一に、公共交通は汚染を減らします。"],["However, some people argue it is too expensive.","然而，有些人認為它太貴。","しかし、高すぎると主張する人もいます。"]],"主張 → 理由 → 証拠 → 反論 → 結論の順に組み立てます。1段落に1つの要点を置き、First、Moreover、However、In conclusion でつなぎます。"],["修辭問句：不要答案的問句，用來強調或引起思考：Who wouldn't want a better life? 常見於演講與評論。","Rhetorical questions: questions that need no answer, used for emphasis or to provoke thought: Who wouldn't want a better life? Common in speeches and opinion pieces.",[["Who wouldn't want a better life?","誰不想過更好的生活？","より良い暮らしを望まない人がいるでしょうか。"],["Is this really the best we can do?","這真的是我們能做到的最好嗎？","これが本当に私たちにできる最善でしょうか。"]],"修辞疑問は、答えを求めず、強調や問題提起のために使う疑問文です：Who wouldn't want a better life? 演説や評論でよく使われます。"],["平行結構：把相同的語法形式並列，使句子有節奏：I came, I saw, I conquered。清單要同形：✗ I like swimming, to run and biking。","Parallelism: use the same grammar in a list for rhythm: I came, I saw, I conquered. Keep items in the same form: ✗ I like swimming, to run and biking.",[["She likes reading, writing and painting.","她喜歡閱讀、寫作和繪畫。","彼女は読書、執筆、絵を描くことが好きです。"],["We want to learn, to grow and to share.","我們想要學習、成長與分享。","私たちは学び、成長し、分かち合いたいです。"]],"同じ文法形を並べてリズムを作ります：I came, I saw, I conquered。リストは同じ形にそろえます：✗ I like swimming, to run and biking。"],["名詞化學術風格：用名詞代替動詞，使語氣客觀：We analysed the data → The analysis of the data showed…。資訊密度高，但太多會難讀。","Nominal academic style: replace verbs with nouns for an objective tone: We analysed the data → The analysis of the data showed… Dense, but hard to read if overused.",[["The analysis of the data revealed a clear trend.","數據分析顯示了明顯的趨勢。","データの分析から、明確な傾向が分かりました。"],["The introduction of new rules reduced accidents.","新規定的實施減少了意外。","新しい規則の導入で事故が減りました。"]],"動詞を名詞にして客観的な文体にします：We analysed the data → The analysis of the data showed… 情報量は増えますが、多すぎると読みにくくなります。"],["複雜名詞片語：名詞前後可以加很多修飾：the rapid growth of urban populations in developing countries。核心名詞是 growth。","Complex noun phrases: a noun can have a lot of modifiers before and after: the rapid growth of urban populations in developing countries. The head noun is growth.",[["The rapid growth of cities causes many problems.","城市的快速成長造成許多問題。","都市の急速な成長は多くの問題を引き起こします。"],["The lack of clean water in rural areas is serious.","農村地區缺乏乾淨的水很嚴重。","農村地域の清潔な水の不足は深刻です。"]],"名詞の前後に多くの修飾語を付けられます：the rapid growth of urban populations in developing countries。中心になる名詞は growth です。"],["弱化 vs 強化：弱化 hedging（may、possibly）降低確定度；強化 boosting（clearly、undoubtedly）增加確定度。要依證據強度選擇。","Hedging vs boosting: hedging (may, possibly) lowers certainty; boosting (clearly, undoubtedly) raises it. Choose by the strength of your evidence.",[["This may be due to a lack of sleep.","這可能是睡眠不足所致。","これは睡眠不足が原因かもしれません。"],["The results clearly show a strong link.","結果清楚顯示有強烈關聯。","結果は強い関連をはっきり示しています。"]],"hedging（may、possibly）は確実さを弱め、boosting（clearly、undoubtedly）は強めます。証拠の強さに合わせて選びます。"],["批判性評估：不只描述，還要評價：The study is useful but limited…；用 strength / weakness / limitation 說明優缺點。","Critical evaluation: don't only describe, evaluate: The study is useful but limited… Use strength / weakness / limitation.",[["A strength of the study is its large sample.","這項研究的優點是樣本很大。","この研究の強みはサンプルが大きいことです。"],["However, a limitation is that it ignores age.","然而限制在於它沒考慮年齡。","しかし、年齢を考慮していない点が限界です。"]],"記述だけでなく評価もします：The study is useful but limited… strength / weakness / limitation で長所と短所を述べます。"],["整合多個來源：不要逐一介紹，而是把相同或相反的觀點放在一起：Smith and Lee agree that…, whereas Brown argues…","Synthesising sources: don't list them one by one; group similar or opposing views: Smith and Lee agree that…, whereas Brown argues…",[["Smith and Lee agree that sleep matters, whereas Brown disagrees.","史密斯和李都認為睡眠重要，布朗則不同意。","スミスとリーは睡眠が大切だと考えていますが、ブラウンは反対です。"],["Several studies point to the same conclusion.","好幾項研究都指向同一個結論。","いくつかの研究が同じ結論を示しています。"]],"資料を1つずつ紹介せず、同じ意見や反対意見をまとめます：Smith and Lee agree that…, whereas Brown argues…"],["法律與正式英語：shall（義務）、hereby、pursuant to、notwithstanding。句子長、用詞固定，不可隨意改寫。","Legal and formal English: shall (obligation), hereby, pursuant to, notwithstanding. Long sentences and fixed wording; don't paraphrase freely.",[["The tenant shall pay rent on the first day of each month.","承租人應於每月一日支付租金。","借主は毎月1日に家賃を支払うものとします。"],["Pursuant to Article 5, the contract is void.","依據第五條，該合約無效。","第5条に基づき、その契約は無効です。"]],"法律・フォーマル英語：shall（義務）、hereby、pursuant to、notwithstanding。文が長く、決まった言い回しで、自由に言い換えてはいけません。"],["爭論與辯論的慣用語：play devil's advocate（故意唱反調）、beat around the bush（拐彎抹角）、split hairs（吹毛求疵）、see eye to eye（意見一致）。","Idioms about argument and debate: play devil's advocate, beat around the bush, split hairs, see eye to eye.",[["Let me play devil's advocate for a moment.","讓我暫時唱個反調。","ちょっと反対の立場から言わせてください。"],["We don't always see eye to eye.","我們的意見不總是一致。","私たちはいつも意見が一致するわけではありません。"]],"議論と討論の慣用句：play devil's advocate（あえて反対意見を言う）、beat around the bush（遠回しに言う）、split hairs（細かいことにこだわる）、see eye to eye（意見が合う）。"],["拉丁語與法語借詞：per se（本身）、de facto（事實上的）、status quo（現狀）、vice versa（反之亦然）、a priori。常見於正式文章。","Latin and French phrases: per se, de facto, status quo, vice versa, a priori. Common in formal writing.",[["Money per se does not make people happy.","金錢本身不會使人快樂。","お金それ自体が人を幸せにするわけではありません。"],["He is the de facto leader of the team.","他是團隊事實上的領導者。","彼はチームの事実上のリーダーです。"]],"ラテン語・フランス語由来の表現：per se（それ自体）、de facto（事実上の）、status quo（現状）、vice versa（逆もまた同じ）、a priori。フォーマルな文章でよく見られます。"],["進階搭配：形容詞 + 名詞：stark contrast（鮮明對比）、a fierce debate（激烈爭論）、sheer luck（純屬運氣）。能增加精準度與自然度。","Advanced collocations: adjective + noun: stark contrast, a fierce debate, sheer luck. They add precision and natural sound.",[["There is a stark contrast between the two cities.","這兩座城市形成鮮明對比。","二つの都市には著しい対比があります。"],["It was sheer luck that we found it.","我們找到它純粹是運氣。","それを見つけたのはまったくの幸運でした。"]],"高度なコロケーション：形容詞＋名詞：stark contrast（著しい対比）、a fierce debate（激しい議論）、sheer luck（まったくの幸運）。正確さと自然さが増します。"],["內涵與用字：同義詞語氣不同：slim（苗條，褒）、skinny（太瘦，貶）、thin（中性）。選字要看正面或負面的內涵。","Connotation and word choice: near-synonyms differ: slim (positive), skinny (negative), thin (neutral). Choose by positive or negative connotation.",[["She is slim and elegant.","她苗條優雅。","彼女はほっそりとして上品です。"],["He looks skinny and pale.","他看起來又瘦又蒼白。","彼は痩せこけて青白く見えます。"]],"同義語でも語感が違います：slim（肯定的）、skinny（否定的）、thin（中立）。肯定的か否定的かのニュアンスで言葉を選びます。"],["抽象名詞：freedom、honesty、importance、knowledge。常是不可數；用來談概念。形容詞變名詞：important → importance。","Abstract nouns: freedom, honesty, importance, knowledge. Often uncountable; used to discuss concepts. Adjective → noun: important → importance.",[["Honesty is the best policy.","誠實為上策。","正直は最善の策です。"],["The importance of sleep is often ignored.","睡眠的重要性常被忽視。","睡眠の大切さはよく見過ごされます。"]],"抽象名詞：freedom、honesty、importance、knowledge。不可算が多く、概念を語るときに使います。形容詞を名詞に：important → importance。"],["Should you need…（條件的語氣）：倒裝條件句，比 If you need 更禮貌：Should you need any help, please call.","Should you need… (conditional nuance): an inverted conditional, more polite than If you need: Should you need any help, please call.",[["Should you need any help, please contact me.","如果您需要任何協助，請聯絡我。","お手伝いが必要でしたら、ご連絡ください。"],["Should you change your mind, let us know.","如果您改變主意，請告訴我們。","お考えが変わりましたら、お知らせください。"]],"倒置の条件文で、If you need より丁寧です：Should you need any help, please call."],["風格性倒裝：把副詞片語放句首並倒裝：Rarely had she seen…、Hardly had he arrived when…、Little did they know…","Inversion for style: put an adverbial first and invert: Rarely had she seen…, Hardly had he arrived when…, Little did they know…",[["Little did they know what was coming.","他們完全不知道將發生什麼事。","彼らは何が起こるか全く知りませんでした。"],["Hardly had he arrived when it started to rain.","他一到就下起雨來。","彼が着くやいなや雨が降り出しました。"]],"副詞句を文頭に出して倒置にします：Rarely had she seen…、Hardly had he arrived when…、Little did they know…"],["諷刺文學：用誇張和反諷批評社會或人物：A Modest Proposal。特徵：誇張、反諷、荒謬情境。要看出作者其實不是認真的。","Satire: uses exaggeration and irony to criticise society or people: A Modest Proposal. Features: exaggeration, irony, absurd situations. The author is not being serious.",[["The cartoon exaggerates the politician's promises.","這幅漫畫誇大了政治人物的承諾。","その風刺画は政治家の公約を誇張しています。"],["The writer uses irony to criticise greed.","作者用反諷來批評貪婪。","作者は皮肉で強欲を批判しています。"]],"風刺は誇張や皮肉で社会や人物を批判する手法です：A Modest Proposal。特徴は、誇張、皮肉、ばかげた状況。作者は本気ではありません。"],["精確 vs 含糊：精確：exactly 37%；含糊：about a third、roughly。學術用精確，口語常用含糊。有些含糊詞是刻意的（sort of、kind of）。","Precision vs vagueness: precise: exactly 37%; vague: about a third, roughly. Academic writing is precise; speech is often vague. Some vague words are deliberate (sort of, kind of).",[["Exactly 37% of the students passed.","恰好 37% 的學生通過。","ちょうど37％の学生が合格しました。"],["It costs roughly fifty dollars.","大約要五十美元。","おおよそ50ドルかかります。"]],"正確な表現：exactly 37%、あいまいな表現：about a third、roughly。学術文は正確さを、会話はあいまいさを好みます。意図的にぼかす語もあります（sort of、kind of）。"],["摘要複雜文章：先找每段主旨，把細節和例子刪掉，再用自己的話重組。長度約為原文的三分之一。","Summarising complex texts: find each paragraph's main idea, delete details and examples, then rebuild in your own words. About one third of the original length.",[["The article mainly discusses how cities can cut pollution.","這篇文章主要討論城市如何減少污染。","この記事は、都市が汚染を減らす方法を主に論じています。"],["It then compares three possible solutions.","接著比較三種可能的解決方案。","次に、3つの解決策を比較しています。"]],"複雑な文章を要約するには、まず各段落の主旨を見つけ、細部や例を削り、自分の言葉で組み直します。長さは原文の約3分の1です。"],["正式辯論：結構：立論 → 反駁 → 結辯。用語：I would like to propose that…、The opposition claims… but…、I rest my case。要尊重對手，攻擊論點不攻擊人。","Formal debate: structure: constructive speech → rebuttal → closing. Language: I would like to propose that…, The opposition claims… but…, I rest my case. Respect opponents and attack arguments, not people.",[["I would like to propose that uniforms be banned.","我想提議禁止制服。","制服を禁止することを提案します。"],["The opposition claims it saves money, but the evidence says otherwise.","反方聲稱這樣能省錢，但證據顯示不然。","反対側は節約になると主張しますが、証拠は逆を示しています。"]],"正式なディベート：構成は立論 → 反駁 → 最終弁論。表現：I would like to propose that…、The opposition claims… but…、I rest my case。相手を尊重し、人ではなく論点を攻撃します。"]];RDB.en=[[3,"My Red Hat","I have a red hat. It is new. My mom gave it to me on my birthday. I wear it to school every day. My friend Tom likes my hat. He says it is very nice.",[["What color is the hat?",["Red","Blue","Green","Black"],0,"The first sentence says the hat is red."],["Who gave the hat to the writer?",["Tom","A teacher","Mom","Dad"],2,"Mom gave it on the birthday."],["When does the writer wear the hat?",["Every day to school","Only on Sundays","Only at night","Never"],0,"The text says the hat is worn to school every day."]]],[5,"Sam's Breakfast","Sam gets up at seven o'clock. He eats an egg and drinks a glass of milk. Then he brushes his teeth. At eight o'clock he walks to school with his sister. They like to talk on the way.",[["What does Sam drink?",["Juice","Milk","Tea","Water"],1,"He drinks a glass of milk."],["What does Sam do after breakfast?",["Watches TV","Plays a game","Goes to bed","Brushes his teeth"],3,"Then he brushes his teeth."],["Who walks to school with Sam?",["His mother","His sister","His teacher","His dog"],1,"He walks with his sister."]]],[6,"Pool Rules","The pool is open from 9 am to 5 pm. Children under ten must have an adult with them. Please do not run near the water. Shoes are not allowed on the pool floor. The pool is closed on Mondays.",[["When is the pool closed?",["On Mondays","On Sundays","On Fridays","At night only"],0,"The notice says it is closed on Mondays."],["Who must have an adult with them?",["All children","People with shoes","Children under ten","Children over ten"],2,"Children under ten need an adult."],["What is not allowed on the pool floor?",["Shoes","Towels","Books","Water bottles"],0,"Shoes are not allowed on the pool floor."]]],[6,"Lunch Time","Anna: What do you have for lunch, Tom?\nTom: I have a cheese sandwich and an apple.\nAnna: I have rice and fish.\nTom: Do you want my apple?\nAnna: Yes, please! I do not have any fruit today.",[["What is the talk about?",["Homework","Lunch","A game","The weather"],1,"They talk about what they eat for lunch."],["Why does Anna say yes to the apple?",["She does not like fish","She has no rice","She is not hungry","She has no fruit today"],3,"Anna says she has no fruit today."],["What does Tom have for lunch?",["Rice and fish","Fish and an apple","A cheese sandwich and rice","A cheese sandwich and an apple"],3,"Tom has a cheese sandwich and an apple."]]],[6,"My Cat Milo","I have a small cat. His name is Milo. He is grey and white. Every morning he sits by the window and looks at the birds. In the evening he sleeps on my bed.",[["What colour is Milo?",["Black and white","Brown and grey","All white","Grey and white"],3,"The text says he is grey and white."],["Where does Milo sit in the morning?",["On the bed","By the window","In the garden","Under the table"],1,"He sits by the window."],["Where does Milo sleep in the evening?",["On the bed","By the window","In a box","On the chair"],0,"He sleeps on the writer's bed."]]],[6,"At the Park","Hi Sara,\nI am at the park with my dog. It is sunny and warm. Can you come at 3 o'clock? Please bring a ball for the dog. See you soon!\nBen",[["Where is Ben?",["At the park","At school","At home","At a shop"],0,"He says he is at the park."],["What does Ben ask Sara to bring?",["A ball","A cake","A hat","A book"],0,"He asks for a ball for the dog."],["What time should Sara come?",["At 2 o'clock","At 4 o'clock","At 3 o'clock","At 5 o'clock"],2,"He writes 3 o'clock."]]],[7,"Garage Sale","Big garage sale this Saturday! Come to 12 Pine Street from 8 am to noon. We have books, toys, and warm coats. Everything costs one or two dollars. All the money goes to the school library. Please bring your own bag.",[["Where is the sale?",["At the school","At the library","12 Pine Street","At the park"],2,"The address is 12 Pine Street."],["How much do things cost?",["One or two dollars","Ten dollars","Nothing","Five dollars"],0,"Everything costs one or two dollars."],["What happens to the money?",["The family keeps it","It buys toys for children","It goes to the school library","It goes to a hospital"],2,"The text says the money goes to the school library."]]],[9,"A Lost Dog","Our dog Max is lost. He is small and brown with a white spot on his nose. He ran away from our garden on Tuesday afternoon. He is shy, so please do not shout at him. If you see him, call Anna on 555-0142. She will give a prize.",[["What does Max look like?",["Big and black","Small and white","Brown with a long tail","Small and brown with a white nose spot"],3,"He is small and brown with a white spot on his nose."],["When did Max run away?",["Monday morning","Tuesday afternoon","Saturday night","Tuesday morning"],1,"He ran away on Tuesday afternoon."],["What should people do if they see Max?",["Shout at him","Take him to the garden","Give him a prize","Call Anna"],3,"They should call Anna."]]],[11,"The Weekend Market","Every Sunday there is a market near our house. My father buys fresh fruit there, and I help him carry the bags. My favourite stall sells warm bread. The baker is an old man who always gives me a small piece to try. Last week it rained, so fewer people came, but we still went. We came home wet and happy.",[["Who does the writer go to the market with?",["A friend","His or her father","A teacher","A brother"],1,"My father buys fruit and I help him."],["Why did fewer people come last week?",["It was too hot","The market was closed","It was a holiday","It rained"],3,"The text says it rained, so fewer people came."],["What does the baker give the writer?",["A bag","A small piece of bread to try","Some fruit","A free loaf"],1,"He gives a small piece to try."]]],[13,"Change of Class","Dear parents, from next Monday the art class will move from Room 4 to the music room because the paint is drying in Room 4. The time will stay the same: Wednesdays at 3:30 pm. Students should wear old clothes. If your child is ill, please tell the office before 9 am. Thank you for your help. Mrs Hill, Art Teacher",[["Why is the class moving?",["The teacher is ill","Room 4 is too small","The paint in Room 4 is drying","Music class is cancelled"],2,"The paint is drying in Room 4."],["What changes?",["The room","The day","The time","The teacher"],0,"Only the room changes; the time stays the same."],["What should students wear?",["A uniform","Sports shoes only","Old clothes","New clothes"],2,"Students should wear old clothes."]]],[14,"New Bus Time","From Monday, the school bus will leave at 7:45 instead of 8:00. The bus stop is now in front of the library, not the bank. Students must show their cards. Please be on time.",[["What is different from Monday?",["The bus leaves earlier","The bus leaves later","The bus is free","The school is closed"],0,"7:45 is earlier than 8:00."],["Where is the new bus stop?",["In front of the bank","At the school gate","Next to the park","In front of the library"],3,"The stop is now in front of the library."],["What must students show?",["Their cards","Their books","Their tickets","Their homework"],0,"Students must show their cards."]]],[14,"A New Jacket","Man: Excuse me, how much is this blue jacket?\nWoman: It is thirty dollars.\nMan: Do you have a bigger size?\nWoman: Yes, but only in black.\nMan: Okay, I will take the black one.",[["How much is the blue jacket?",["Twenty dollars","Forty dollars","Thirteen dollars","Thirty dollars"],3,"The woman says thirty dollars."],["Why does the man buy the black jacket?",["It is cheaper","It is the only jacket","It comes in a bigger size","It is a gift"],2,"The bigger size is only in black."],["What does the man ask first?",["The colour of a shirt","The price of a jacket","The time of the shop","The size of a hat"],1,"He asks how much the blue jacket is."]]],[14,"Lina's Bike","Lina wanted a new bike, so she saved money for six months. She washed cars and walked dogs. At last she had enough. She bought a red bike and rode it to school the next day.",[["How did Lina get money?",["By selling her old bike","By cooking for neighbours","By teaching children","By washing cars and walking dogs"],3,"The text names these two jobs."],["How long did Lina save money?",["Six days","Six weeks","Six months","Two years"],2,"She saved money for six months."],["What did Lina do the next day?",["She sold the bike","She washed the bike","She rode her bike to school","She lost the bike"],2,"She rode it to school."]]],[14,"Sorry, I Cannot Come","Dear Mr. Lee,\nI cannot come to class on Thursday because I have a doctor's appointment. I will do the homework at home and bring it on Friday. Thank you.\nMia",[["Why does Mia write this email?",["To ask for a new book","To say thank you for a gift","To say she will miss class","To change her doctor"],2,"She tells the teacher she cannot come."],["Why can Mia not come on Thursday?",["She is on holiday","She has a test","She is at work","She has to see a doctor"],3,"She has a doctor's appointment."],["When will Mia bring the homework?",["On Friday","On Thursday","On Monday","On Wednesday"],0,"She will bring it on Friday."]]],[15,"The Surprise Party","Jo wanted to make a surprise party for her brother Ben. She asked his friends to come at six o'clock and to be very quiet. Her mother made a chocolate cake, and Jo hung colourful paper chains on the walls. When Ben came home from football practice, the lights were off. Then everyone jumped up and shouted, 'Happy birthday!' Ben laughed and said it was the best surprise he had ever had.",[["Why was the house quiet?",["Nobody was home","Ben was sleeping","The friends were angry","It was a surprise"],3,"Jo asked everyone to be quiet for the surprise."],["Who made the cake?",["Jo","Jo's mother","Ben","A friend"],1,"Her mother made the chocolate cake."],["Where had Ben been?",["At school","At a friend's house","At the shops","At football practice"],3,"He came home from football practice."]]],[17,"Learning to Swim","Last summer I could not swim, and I was afraid of deep water. My uncle took me to the lake every weekend. First he held my hands while I kicked my legs. Then I practised floating on my back. After five weeks I swam across the shallow end alone. I was so proud that I jumped in the water again and again. Now I want to learn to dive next year.",[["Who helped the writer learn?",["An uncle","A coach","A brother","A friend"],0,"My uncle took me to the lake."],["How long did it take before swimming alone?",["One day","Two months","Five weeks","One year"],2,"After five weeks I swam alone."],["What does the writer want to do next?",["Learn to dive","Stop swimming","Swim in the sea","Teach others"],0,"Now I want to learn to dive next year."]]],[19,"Reply to a Job Advert","Dear Mr Evans, I am writing about your advert for a part-time shop assistant. I am seventeen and I go to school until four o'clock, but I am free on Saturdays and Sundays. I worked in my aunt's bakery last summer, so I know how to serve customers and use a till. I am friendly and I arrive on time. I would be happy to come for an interview at any time. Yours sincerely, Kim Park",[["What job is Kim asking about?",["A full-time bakery job","A teaching job","A part-time shop job","A summer camp job"],2,"The advert is for a part-time shop assistant."],["When is Kim free?",["At weekends","On weekday mornings","Every evening","Only on Fridays"],0,"Kim is free on Saturdays and Sundays."],["Where did Kim work before?",["In a school","In a bank","In an aunt's bakery","In a restaurant"],2,"Kim worked in the aunt's bakery."]]],[21,"Train Delay Notice","Passengers for the 8:15 train to Westport are told that this service has been delayed by about forty minutes because of a fault with the signals. We are sorry for the trouble. Tickets will be accepted on the 8:45 coach service from the front of the station, which stops at every town on the usual route. If you decide not to travel, you may ask for your money back at the ticket office. Please listen for further announcements.",[["Why is the train late?",["Bad weather","A lack of staff","An accident","A signal fault"],3,"The delay is because of a fault with the signals."],["How can passengers still travel?",["By taxi paid by the company","By coach from the station front","By waiting for the next day","By a different platform"],1,"Tickets are accepted on the 8:45 coach."],["Where can people get a refund?",["On the coach","On the train","Online only","At the ticket office"],3,"They may ask for money back at the ticket office."]]],[22,"How Bees Make Honey","Bees make honey from a sweet liquid called nectar. A worker bee visits many flowers and drinks the nectar. She carries it back to the hive in a special stomach. There, other bees take the nectar and chew it for a short time. Then they put it into small wax rooms and move their wings to dry it. After a few days, the nectar becomes thick, and the bees cover the room with wax. Now it is honey, and it can be kept for a long time.",[["How does a worker bee carry nectar to the hive?",["In a bag on her back","In her wings","In a special stomach","In a wax room"],2,"The text says she carries it in a special stomach."],["Why do bees move their wings?",["To dry the nectar","To call other bees","To keep the hive warm","To find flowers"],0,"They move their wings to dry the nectar."],["What is the text mainly about?",["Why bees like flowers","How bees build a hive","How honey is made","Why honey is sweet"],2,"It explains the steps of making honey."]]],[22,"Hiking Club Trip","Hi everyone,\nThe hiking club will go to Green Hill this Saturday. We will meet at the school gate at 7:30 in the morning. The bus ride takes about one hour. Please bring lunch, water, and a warm jacket because it can be cold at the top. If it rains, we will go next Saturday instead. Please tell me by Thursday if you are coming.\nBest,\nPaul",[["What will happen if it rains?",["The trip will be cancelled","The club will go by train","The trip will be one week later","The club will meet at lunch"],2,"They will go next Saturday instead."],["Why should members bring a warm jacket?",["The bus has no heating","They will swim","The trip is at night","It can be cold at the top"],3,"The text says it can be cold at the top."],["What must members do by Thursday?",["Pay for the bus","Tell Paul if they will come","Buy a new jacket","Meet at the school gate"],1,"Paul asks to be told by Thursday."]]],[22,"Library Opens Late","The city library will now stay open until 9 p.m. on Fridays. Before, it closed at 6 p.m. every day. The library manager said many workers cannot visit during the day, so the new hours should help them. Visitors can borrow books, use computers, or study in the quiet room. The change starts next month. On other days, the opening hours stay the same.",[["Who is the new Friday time mainly for?",["Young children","Visitors from other cities","People who work during the day","Library workers only"],2,"The manager says workers cannot visit in the day."],["When did the library close on Fridays before?",["At 6 p.m.","At 9 p.m.","At 5 p.m.","At noon"],0,"It closed at 6 p.m. every day."],["Which sentence is true?",["The library will close on Fridays","The change has already started","Hours on other days will not change","Computers are not allowed"],2,"The text says other days stay the same."]]],[22,"The Lost Wallet","On the way home, Kenji saw a brown wallet on the street. Inside, there was some money and a student card with a name and a school. Kenji did not take the money. The next morning he went to the school and gave the wallet to a teacher. Later that day, the owner, a boy named Leo, found Kenji and said thank you. He gave Kenji a small cake from his family's shop.",[["How did Kenji know where to take the wallet?",["A friend told him","There was a letter inside","The card showed a school","Leo called him"],2,"The student card had a name and a school."],["What did Leo give Kenji?",["Some money","A student card","A brown wallet","A small cake"],3,"He gave Kenji a cake from his family's shop."],["What kind of person is Kenji?",["Lazy","Shy","Rich","Honest"],3,"He did not take the money and returned the wallet."]]],[23,"The Old Bicycle Shop","At the end of our street there is a small bicycle shop that has been open for more than forty years. The owner, Mr Dale, learned to repair bikes from his father. He never throws anything away, so the walls are covered with old wheels, bells and chains. Customers often say his repairs cost less than those in the big stores, and he spends time explaining what went wrong. Last month he told us he plans to stop work next spring. Many neighbours are sad, and some are writing a letter to thank him.",[["How long has the shop been open?",["More than forty years","Ten years","About twenty years","Since last year"],0,"It has been open for more than forty years."],["Why do customers like Mr Dale?",["He sells new bikes cheaply","He is very young","His repairs are cheap and he explains problems","He opens at night"],2,"His repairs cost less and he explains what went wrong."],["What do some neighbours plan to do?",["Write him a thank-you letter","Buy the shop","Close the street","Learn to repair bikes"],0,"Some are writing a letter to thank him."]]],[25,"Why Cats Purr","Many people think cats purr only when they are happy, but this is not the whole story. Cats also purr when they are frightened, hurt or hungry. Scientists believe the sound may help them feel calm. Some researchers have found that the low vibration of a purr could even help bones heal faster. Kittens begin to purr when they are only a few days old, and the sound tells their mother that they are fine. So the next time your cat purrs, think about what else it could mean before you decide it is just enjoying itself.",[["What is the main idea?",["Cats only purr when happy","Purring has more than one meaning","Kittens cannot purr","Purring is always a warning"],1,"The text says purring is not only about happiness."],["What may purring help with?",["Hearing better","Catching mice","Growing fur","Healing bones"],3,"The vibration could help bones heal faster."],["What does a kitten's purr tell its mother?",["That it is hungry","That it is fine","That it is cold","That it is lost"],1,"The sound tells their mother they are fine."]]],[27,"Choosing a Gym","When Paula decided to get fit, she visited three gyms. The first was cheap but crowded, and she waited twenty minutes for a machine. The second had a pool, but it was far from her flat, so she knew she would stop going. The third cost a little more and was only ten minutes' walk away. It also offered a free first month. Paula joined that one. 'The best gym,' she says, 'is the one you will actually visit.' Three months later she still goes three times a week.",[["Why did Paula reject the first gym?",["It had no pool","It was too far","It was too expensive","It was too crowded"],3,"She waited twenty minutes for a machine."],["Why did she choose the third gym?",["It was the cheapest","It was close and had a free month","It had a pool","Her friend worked there"],1,"It was ten minutes away with a free first month."],["What is Paula's opinion?",["Pools are essential","Cheap gyms are best","Gyms are a waste","The best gym is one you will visit"],3,"She says the best gym is the one you will actually visit."]]],[29,"A Rule for the Office Fridge","Staff are reminded that the fridge in the kitchen is shared by forty people, and it is now very full. From Monday, anything left in it with no name on it will be thrown away every Friday at five o'clock. Please also remove food that has been there for more than a week, as some of it has started to smell. Drinks and small snacks are fine, but large birthday cakes should be eaten on the day if possible. Thank you for helping us keep the kitchen pleasant for everyone. Facilities Team",[["Why was this notice written?",["The fridge is too full","The fridge is broken","The kitchen is closing","Food is too expensive"],0,"The fridge is shared by forty people and is very full."],["What happens to unnamed food?",["It is given to staff","It is kept for a month","It is thrown away on Fridays","It is moved to another fridge"],2,"Anything without a name is thrown away every Friday."],["What should be done with large cakes?",["Eat them on the same day","Keep them for a week","Put names on them","Leave them in the office"],0,"Large cakes should be eaten on the day if possible."]]],[30,"Washing a Wool Sweater","To wash a wool sweater, first read the label. Most wool sweaters should be washed by hand in cool water, because hot water can make them smaller. Use a little soap and gently press the sweater under the water. Do not twist it. Then rinse it and press out the water with a towel. Finally, lay it flat to dry. Hanging it can make it stretch.",[["Why should you use cool water?",["Hot water can make the sweater smaller","Cool water cleans better","Soap works only in cold water","Hot water is expensive"],0,"The text says hot water can make wool smaller."],["What does 'gently' mean here?",["Very quickly","With a lot of soap","For a long time","In a soft, careful way"],3,"Pressing gently means pressing softly."],["What is the last step?",["Hang it on a line","Twist out the water","Rinse it again","Lay the sweater flat to dry"],3,"Finally, lay it flat; hanging makes it stretch."]]],[30,"Uniforms: Yes or No?","I think school uniforms are a good idea. First, students do not need to worry about what to wear every morning, so they save time. Second, uniforms make everyone look equal, so nobody feels bad about having cheaper clothes. Some people say uniforms stop students from showing their personality. However, students can still show who they are through their hobbies and the way they speak.",[["What does the writer think about uniforms?",["They are a good idea","They cost too much","They should be new each year","They are not important"],0,"The first sentence gives this opinion."],["How do uniforms help students with less money?",["They are given free clothes","They can wear what they like","They pay less for school","Nobody feels bad about cheaper clothes"],3,"Everyone looks equal."],["How does the writer answer the personality argument?",["Personality is not important","Students may change their uniform","Teachers can choose for them","Students can show it by hobbies and speech"],3,"The writer says hobbies and speech show who they are."]]],[30,"Booking a Table","Receptionist: Good evening, Palm Garden Restaurant.\nCustomer: Hello, I would like a table for four on Saturday at seven.\nReceptionist: I am sorry, we are full at seven. We have a table at six or at eight-thirty.\nCustomer: Eight-thirty is too late for my grandmother. Six is fine.\nReceptionist: Good. May I have your name?\nCustomer: It is Rivera.",[["Why can the customer not have a table at seven?",["It is too early","The restaurant is closed","The table is too small","The restaurant is full then"],3,"The receptionist says they are full at seven."],["Why does the customer refuse eight-thirty?",["It is too expensive","The food is not ready","It is too late for the grandmother","The customer works then"],2,"The customer says it is too late for grandmother."],["What time does the customer book?",["Seven o'clock","Eight-thirty","Four o'clock","Six o'clock"],3,"The customer says six is fine."]]],[30,"A Rainy Picnic","Maria and her friends planned a picnic by the lake on Sunday. In the morning, dark clouds covered the sky, but they decided to go anyway. Just after they put out the food, it started to rain hard. Everyone ran to a small wooden shelter nearby. They ate sandwiches there and played cards while the rain fell. Maria said it was the best picnic ever, because they laughed so much.",[["Where did the friends eat?",["By the lake in the sun","In a cafe","At Maria's house","In a small wooden shelter"],3,"They ran to a shelter and ate there."],["Why did Maria say it was the best picnic?",["They laughed a lot","The food was new","The weather was perfect","They won the card game"],0,"She said they laughed so much."],["What does 'decided to go anyway' mean?",["They went because it was sunny","They went although the weather looked bad","They did not want to go","They went to a different place"],1,"They knew about the clouds but still went."]]],[31,"The Missed Flight","Daniel arrived at the airport two hours early, yet he still missed his flight. He had been waiting at Gate 12, reading a book, while the departure had been moved to Gate 31 on the other side of the terminal. By the time he noticed the new gate on the screen, the doors were closing. The airline staff were kind but could not let him board. They found him a seat on a flight the next morning and gave him a voucher for a hotel. Daniel now says he will always check the screens every half an hour, however early he arrives.",[["Why did Daniel miss his flight?",["He arrived late","The gate had changed and he did not notice","He lost his ticket","The flight left early"],1,"The departure was moved to Gate 31 and he stayed at Gate 12."],["What did the airline give him?",["A refund and a taxi","A free meal","A seat on the same flight","A seat the next morning and a hotel voucher"],3,"They found a next-morning seat and a hotel voucher."],["What will Daniel do in future?",["Arrive later","Check the screens regularly","Avoid flying","Wait at the gate only"],1,"He will check the screens every half an hour."]]],[33,"A Letter to the Council","I am writing to complain about the lack of street lighting on Orchard Road. Since the old lamps were removed in September, the road has been dark after five o'clock, and many residents, particularly the elderly, no longer feel safe walking home. Last week a cyclist fell over a broken kerb that she could not see. I understand that budgets are limited, but I would ask the council to install new lights before the winter nights become longer. I would be glad to meet an officer and show the worst areas. Yours faithfully, A. Morton",[["What is the writer's problem?",["The road is too noisy","The lamps are too bright","Orchard Road is too dark","The kerb has been repaired"],2,"There is a lack of street lighting."],["What happened to a cyclist?",["She fell over a broken kerb","She was hit by a car","She lost her bike","She was stopped by police"],0,"A cyclist fell over a broken kerb she could not see."],["What does the writer offer to do?",["Pay for lights","Remove the kerb","Meet an officer and show the problem areas","Collect signatures"],2,"The writer would meet an officer to show the worst areas."]]],[35,"The Quiet Library Debate","Some students believe that libraries should be completely silent, while others argue that a little noise is natural. Supporters of silence say that concentration is easily broken, and a single phone call can ruin an hour of work. On the other hand, those who prefer a lively atmosphere point out that students often learn by discussing problems with one another. A few libraries have found a compromise: they provide a silent floor for individual study and a separate room where groups can talk. This arrangement seems to satisfy most users, although it requires more space than many small libraries can offer.",[["What is the compromise?",["Separate silent and talking areas","Closing at night","Banning phones","Charging for entry"],0,"Libraries offer a silent floor and a room for groups."],["Why do some prefer a lively library?",["Silence is boring","They dislike books","Discussing helps learning","Noise is cheaper"],2,"Students often learn by discussing problems."],["What is a problem with the compromise?",["It needs more space","It costs students money","It annoys teachers","It is illegal"],0,"It requires more space than small libraries can offer."]]],[37,"Fixing a Flat Tyre","If you get a flat tyre on a journey, do not panic. First, find a safe, flat place to stop, away from traffic, and switch on your warning lights. Next, take out the spare wheel and tools from the boot. Before lifting the car, loosen the nuts slightly while the wheel is still on the ground; this is far easier than trying afterwards. Then raise the car with the jack until the flat tyre is clear of the ground, remove the nuts completely, and replace the wheel. Tighten the nuts by hand, lower the car, and finish with the wrench. Finally, drive slowly to a garage, as spare wheels are not designed for long distances.",[["What should you do first?",["Take out the jack","Stop in a safe, flat place","Loosen the nuts","Call a garage"],1,"The first step is finding a safe, flat place."],["Why loosen the nuts before lifting the car?",["It saves time","The jack requires it","It stops the engine","It is easier while the wheel is on the ground"],3,"Loosening them on the ground is far easier."],["Why drive slowly to a garage?",["The road is dangerous","Spare wheels are not for long distances","The jack is loose","Garages close early"],1,"Spare wheels are not designed for long distances."]]],[38,"Why Do We Yawn?","Scientists are still not sure why people yawn. One old idea was that yawning brings more oxygen into the body, but experiments have not supported it. A newer idea suggests that yawning helps cool the brain, which works better at a lower temperature. Yawns are also contagious: seeing someone else yawn often makes us do it too. Researchers think this may be linked to empathy, although the connection is not fully proven.",[["What does the passage say about the oxygen idea?",["It has been proved correct","Tests have failed to confirm it","It is the newest theory","It explains why yawns spread"],1,"Experiments have not supported it."],["According to the newer idea, what does yawning do?",["It helps keep the brain cooler","It warms up the body","It makes people sleepy","It sends air to the lungs"],0,"Yawning may cool the brain."],["What does 'contagious' mean here?",["Able to spread from person to person","Hard to control","Very rare","Caused by tiredness"],0,"Seeing a yawn makes others yawn."]]],[38,"A Faulty Purchase","Dear Customer Service,\nI am writing about the headphones I bought from your website on 3 March. They arrived two days late, and the left speaker has never worked properly. I contacted your online chat last week, but the assistant told me only that someone would call me. Nobody has done so. I would like either a replacement pair or a full refund. I have attached my receipt and a short video showing the problem.\nYours sincerely,\nDana Wells",[["What is the main purpose of the email?",["To order new headphones","To praise the delivery service","To ask about the shop's opening hours","To ask for a solution to a problem with a purchase"],3,"The writer wants a replacement or refund."],["What happened after the online chat?",["A new pair was sent","A refund was paid","An assistant visited the writer","The writer received no call"],3,"Nobody has called her."],["What does the writer want the company to do?",["Repair the headphones for free","Send a new pair or return the money","Extend the guarantee","Explain the late delivery"],1,"A replacement pair or a full refund."]]],[38,"Town Plants 500 Trees","A small town on the coast has started a project to plant five hundred trees along its main streets over the next two years. Officials say the trees will give shade in summer, reduce noise from traffic, and make the town more attractive to visitors. Residents can choose to 'adopt' a tree by paying a small fee; in return, a sign with their name will be placed beside it. Some shop owners have complained that the new trees may hide their windows, so planners have promised to talk to each business before planting.",[["What can residents do under the project?",["Choose where the town plants trees","Cut down old trees for free","Take trees home to their gardens","Pay to sponsor a tree and get a name sign"],3,"They adopt a tree for a fee and a sign is placed."],["Why are some shop owners unhappy?",["The fee is too high","Trees could block the view of their shops","Traffic will get louder","Visitors will stay away"],1,"They fear trees may hide their windows."],["What have planners promised?",["To consult businesses before planting","To plant fewer trees","To pay the shop owners","To avoid main streets"],0,"They will talk to each business first."]]],[38,"The Night Market","When Sofia moved to a new city, she felt lonely. Her neighbour suggested visiting the night market on the weekend. At first Sofia only walked past the stalls, too shy to speak. Then an old woman selling dumplings offered her a free taste and asked where she was from. They chatted for twenty minutes, and Sofia left with a bag of dumplings and a promise to return. By the third visit, she knew half the sellers by name.",[["Why did Sofia go to the night market?",["She wanted to buy a gift","She worked there","A seller invited her by phone","A neighbour recommended it"],3,"Her neighbour suggested it."],["What changed between Sofia's first visit and later visits?",["She became more afraid","She started to sell food","She moved to another city","She became more comfortable talking to people"],3,"She was shy at first but later knew sellers."],["What can we guess about Sofia at the end?",["She plans to leave the city","She dislikes dumplings","She is beginning to feel at home","She is still very lonely"],2,"Knowing half the sellers shows she belongs."]]],[39,"The Value of Handwriting","In an age of keyboards and touch screens, many schools have reduced the time spent teaching handwriting. However, several studies suggest that this may be a mistake. In one experiment, students who took notes by hand remembered more of a lecture than those who typed, probably because writing is slower and forces the writer to choose what is important. Handwriting also appears to help young children recognise letters. None of this means that computers have no place in the classroom; rather, it suggests that each method has its own strengths, and that pupils would benefit from learning both.",[["What did the experiment find?",["Typists remembered more","Both groups were equal","Hand-writers remembered more","Nobody remembered much"],2,"Students who wrote by hand remembered more."],["Why might handwriting help memory?",["It is slower and forces choices","It is faster","It is neater","It is quieter"],0,"Writing is slower and forces the writer to choose."],["What is the writer's conclusion?",["Computers should be banned","Handwriting is outdated","Pupils should learn both methods","Typing is harmful"],2,"Each method has strengths and pupils would benefit from both."]]],[41,"A Day in a Lighthouse Museum","The lighthouse at Cape Harlow stopped guiding ships in 1985, when satellite navigation made it unnecessary, and it now operates as a small museum. Visitors climb 147 steps to the lamp room, where a volunteer explains how the great lens, which weighs nearly two tonnes, was turned by a clockwork motor that keepers had to wind every few hours. Downstairs, photographs show keepers' families living in the cottages below, often cut off by storms for weeks. Although the museum charges only a few pounds, it struggles to pay for repairs to the salt-damaged walls, so the staff depend heavily on donations and on the gift shop.",[["Why did the lighthouse stop operating?",["It was damaged by storms","It was too old","Ships stopped coming","Satellite navigation replaced it"],3,"Satellite navigation made it unnecessary."],["What did keepers have to do every few hours?",["Clean the lens","Wind the clockwork motor","Light a fire","Send a signal"],1,"They had to wind the clockwork motor."],["What is the museum's main difficulty?",["Finding volunteers","Attracting children","Keeping ships away","Paying for repairs"],3,"It struggles to pay for repairs."]]],[43,"The Rise of Meal Kits","Meal kits, which deliver pre-measured ingredients and a recipe to your door, have become popular among busy people who want to cook without planning or shopping. Customers say they enjoy trying new dishes and wasting less food. Critics, however, point out that the packaging is often excessive, with small plastic bags inside larger boxes, and that the price per portion is usually higher than buying ingredients in a supermarket. Companies have responded by introducing recyclable materials and cheaper plans, but it remains unclear whether the convenience will outweigh the cost once the novelty fades.",[["What is a benefit customers mention?",["Lower prices","Less food waste","Less cooking time only","Fewer recipes"],1,"Customers enjoy trying new dishes and wasting less food."],["What do critics complain about?",["Poor taste","Late delivery","Too few dishes","Packaging and price"],3,"Critics mention excessive packaging and higher prices."],["What is uncertain?",["Whether they are healthy","Whether people will keep buying them","Whether they are legal","Whether recipes work"],1,"It is unclear whether convenience will outweigh cost."]]],[45,"Remote Learning Reviewed","When schools suddenly moved online, many assumed that pupils would fall badly behind. The evidence is more varied than that. Younger children, who depend on face-to-face guidance, generally did struggle, particularly those without a quiet place to work or a reliable connection. Older students who were already self-disciplined often coped well and some said they preferred the flexibility. What the experience demonstrated, perhaps, was not that online lessons are poor, but that they work best when supported by good equipment, clear structure, and regular contact with teachers. Without those, the inequality between households only widened.",[["What did the evidence show?",["Everyone fell behind","Everyone improved","Results varied by situation","Nothing changed"],2,"The evidence is more varied than assumed."],["Who generally struggled most?",["Younger children without good conditions","Older students","Teachers","University graduates"],0,"Younger children, particularly those without a quiet place or connection, struggled."],["What does the writer conclude about online lessons?",["They are poor","They should replace schools","They work with proper support","They are only for adults"],2,"They work best with equipment, structure and contact."]]],[46,"Sleep and Studying","Many teenagers believe that staying up late to study is a smart way to prepare for exams, but research suggests the opposite. During sleep, the brain sorts the information collected during the day and stores the important parts as long-term memory. When students cut their sleep short, this process is interrupted, and facts they studied for hours may be forgotten within days. Lack of sleep also affects concentration, so tired students make more careless mistakes and take longer to solve problems. Experts do not say that students should stop studying at night entirely; rather, they recommend finishing work earlier and keeping a regular bedtime. A student who sleeps eight hours after a moderate study session will often perform better than one who studied until dawn. Schools in some countries have even started classes later in the morning to give teenagers a better chance of getting enough rest.",[["What does the brain do during sleep, according to the passage?",["It deletes everything learned that day","It stops working to save energy","It practises solving problems","It organises information and keeps the key parts"],3,"The brain sorts information and stores the important parts."],["What do experts recommend?",["Studying only in the morning","Avoiding exams completely","Finishing work earlier and sleeping at regular times","Sleeping during lessons"],2,"They advise earlier finishing and a regular bedtime."],["What can we conclude about a student who studies until dawn?",["He will remember more facts","He will finish exams faster","He will need no sleep later","He may do worse than a well-rested classmate"],3,"The rested student will often perform better."]]],[46,"Moving Offices","Subject: Change of office location\nDear colleagues,\nAs announced in March, our department will move from the third floor of the old building to the new Harbor Tower on 18 June. Moving boxes will be delivered to your desks on 10 June, and each person is responsible for packing personal items. Computers will be transported by the technical team, so please do not unplug them yourselves. On the morning of the move, the old building will be closed, and everyone should work from home. The new office has fewer private rooms, but there is a quiet area on every floor for meetings and phone calls. Parking is limited, so staff are encouraged to use public transport; passes for the underground will be available from reception. If you have any questions, please contact the facilities team.",[["Who will transport the computers?",["Each employee","The facilities team","A delivery company","The technical team"],3,"The technical team will move them."],["What are staff expected to do on the morning of the move?",["Carry boxes to the tower","Unplug their computers","Wait at reception","Work from their homes"],3,"The old building will be closed and staff work from home."],["Why are staff encouraged to use public transport?",["The tower has no entrance","There is little parking at the new site","It is free for everyone","Cars are banned in the city"],1,"Parking is limited."]]],[46,"Should I Buy a New Phone?","Nina: Are you really going to buy that new phone? Yours is only a year old.\nOmar: I know, but the camera on mine is terrible, and the battery barely lasts until lunch.\nNina: Have you tried replacing the battery? It costs much less than a new phone.\nOmar: I hadn't thought of that. How much would it be?\nNina: When mine went flat, the shop charged me about forty dollars and fixed it in an hour.\nOmar: That's tempting. But the camera would still be bad.\nNina: Then wait until the sales in November. The newer models will be cheaper, and you won't have spent your savings on something you might regret.\nOmar: Fair enough. I'll fix the battery now and decide about the camera later.",[["Why does Nina suggest a new battery?",["The camera will improve too","The shop gives free phones","It is much cheaper than a new phone","It takes a whole day"],2,"She says it costs much less."],["Why might Omar still want a new phone?",["His phone is too heavy","The sales have ended","A new battery would not fix the camera","Nina's phone is better"],2,"He says the camera would still be bad."],["What does Omar decide?",["To repair the battery and wait on the camera","To buy a phone at once","To borrow Nina's phone","To give up on phones"],0,"He will fix the battery now and decide later."]]],[46,"The Clockmaker's Apprentice","Every morning, Elena arrived at the clockmaker's shop before anyone else and swept the floor. Her master, a quiet man, rarely spoke to her, and she began to wonder whether she was learning anything at all. One afternoon a customer brought in a watch that had stopped working. The master handed it to Elena and left the room without a word. For two hours she opened the case, cleaned the tiny wheels, and found a hair caught between two gears. When the watch ticked again, she could hardly believe it. The master returned, listened to it, and nodded once. Elena understood that the sweeping had never been the point; he had been watching how patiently she did even the smallest jobs. From that day on, he began to teach her openly.",[["Why did Elena begin to have doubts?",["Her master hardly spoke and she felt she learned little","The shop had no customers","She was paid too little","The tools were broken"],0,"He rarely spoke to her."],["What had stopped the watch?",["A broken spring","A hair stuck between gears","Dust on the case","A missing wheel"],1,"She found a hair caught between two gears."],["What did Elena realise at the end?",["Sweeping was her only job","She should leave the shop","The watch was not valuable","The master had been testing her patience"],3,"He watched how patiently she did small jobs."]]],[47,"The Case for Fixing Things","A generation ago, a broken toaster or radio was usually taken to a repair shop; today it is more likely to be thrown away and replaced. Manufacturers often make products that are difficult to open, and spare parts can cost almost as much as a new item. Campaigners argue that this is wasteful, because producing electronics uses large amounts of energy and rare metals. Volunteer 'repair cafés' have appeared in many towns, where people learn to mend items together, and several countries are now considering laws that would oblige companies to make repairs easier. Sceptics reply that cheap, mass-produced goods are what many families can afford.",[["What is the main topic?",["Buying cheaper radios","Opening new shops","Recycling paper","Repairing instead of replacing"],3,"The text discusses fixing vs. throwing away goods."],["What do repair cafés do?",["Sell new items","Help people mend items together","Ban old products","Pay for repairs"],1,"People learn to mend items together."],["What is the sceptics' point?",["Repairs are illegal","Repair is too easy","Companies are honest","Cheap goods are what families can afford"],3,"They say many families can only afford cheap goods."]]],[49,"Learning from Failure","Entrepreneurs often speak proudly of their failures, as if each collapsed business were a badge of honour. Yet this attitude can be misleading. Failure itself teaches nothing; what matters is whether the person examines what went wrong and changes their behaviour. A founder who blames bad luck will probably repeat the mistake, whereas one who studies the customers' complaints may spot a pattern. Moreover, the ability to take risks depends on having a safety net, such as savings or supportive family, which not everyone enjoys. Celebrating failure without acknowledging this can therefore make success seem more a matter of attitude than of circumstances.",[["What does the writer say failure teaches?",["Nothing unless examined","Always something useful","Only luck","How to avoid risk"],0,"Failure itself teaches nothing; examining it matters."],["Who is likely to repeat a mistake?",["Someone who studies complaints","Someone with savings","Someone who blames bad luck","Someone with a family"],2,"A founder who blames luck will probably repeat the mistake."],["What is the writer's warning?",["Celebrating failure ignores differences in circumstances","Failure is always bad","Risk should be avoided","Families cause failure"],0,"It makes success seem more about attitude than circumstances."]]],[51,"The Village That Lost Its Bus","When the bus service to Marlow Green was cancelled last spring, the operator explained that too few passengers used it to cover costs. For the village's residents, however, the numbers hid a more complicated reality. Most of those who depended on the service were the elderly and teenagers, people who rarely appear in commuter statistics because they travel at off-peak hours. Without the bus, the nearest doctor's surgery became an expensive taxi ride away, and several young people declined jobs in town. The parish council is now working on a community scheme, run by volunteer drivers, although it admits that such arrangements can be difficult to sustain over several years.",[["Why was the service cancelled?",["The village moved","Drivers retired","Too few passengers to cover costs","The road closed"],2,"The operator said too few passengers used it."],["Who relied on the bus most?",["The elderly and teenagers","Commuters","Tourists","Doctors"],0,"Most of those who depended on it were elderly and teenagers."],["What is the council's plan?",["A new bus company","A tax rise","A community scheme with volunteer drivers","A taxi subsidy"],2,"The council is working on a volunteer-driver scheme."]]],[53,"Mapping the Ocean Floor","Although we have detailed maps of Mars, less than a quarter of the ocean floor has been mapped at a comparable resolution. The reason is largely practical: radio waves, which satellites use to survey land, cannot penetrate deep water, so ships must tow sonar equipment slowly across the surface, often for weeks at a stretch. A global project has set itself the ambitious aim of completing the survey by the end of the decade, combining data from research vessels, commercial ships and even autonomous drones. The maps matter not only to scientists but also to those laying cables, predicting tsunamis and protecting fragile habitats, none of which can be done well when the terrain is a mystery.",[["Why is the sea floor hard to map?",["It is too cold","It is too small","Ships are forbidden","Radio waves cannot penetrate deep water"],3,"Radio waves cannot penetrate deep water."],["How is the survey being done?",["By satellite photos","Sonar from ships and drones","By divers","By aircraft"],1,"Data comes from research vessels, commercial ships and drones."],["Who benefits from the maps?",["Only astronomers","Only fishermen","Only tourists","Cable layers and tsunami forecasters among others"],3,"Maps matter for cables, tsunami prediction and habitats."]]],[54,"In Praise of Slow Travel","Modern travellers often try to see as many places as possible in a short time: three cities in five days, a famous monument every morning. I used to travel this way, and I returned home exhausted with hundreds of photographs but few real memories. Then, last year, I spent a whole week in a single mountain village. Without a timetable, I discovered small pleasures that no guidebook had mentioned: a baker who remembered my order by the third day, an unmarked path to a quiet waterfall, a conversation with a farmer about the weather. Critics argue that staying in one place means missing out on the rest of the country. That is true, but nobody can see everything, and rushing past places is not the same as experiencing them. I now believe that depth, not distance, makes a journey worth remembering.",[["What was the result of the writer's old way of travelling?",["Lower costs and more friends","Better photographs","A deep knowledge of each place","Tiredness and few lasting memories"],3,"They came home exhausted with few real memories."],["What do critics of slow travel say?",["Mountain villages are boring","Guidebooks are always wrong","Staying in one place means missing other areas","Travel should be cheaper"],2,"They say you miss the rest of the country."],["How does the writer view the critics' point?",["It is completely false","It is true but not very important","It is the main reason to travel fast","It was never considered"],1,"The writer says 'That is true, but' rushing is not experiencing."]]],[54,"Counting Penguins From Space","Researchers have found a new way to track penguin populations without travelling to the freezing regions where the birds live. Instead of counting animals one by one, they study satellite photographs. Large colonies leave dark-brown stains on the ice from the birds' droppings, and the size of these stains can show roughly how many penguins live there. The method has already helped scientists discover colonies that no one knew about. It also reduces the cost and danger of expeditions, which often require special ships and months of preparation. However, the researchers admit that the technique is not perfect: heavy cloud can block the view, and the stains tell them about the size of a colony but not about the health of individual birds. They plan to combine satellite data with occasional visits to check their estimates.",[["Why is the new method attractive to scientists?",["It counts every bird exactly","It works best in cloudy weather","It lowers the cost and danger of expeditions","It shows how healthy each bird is"],2,"The text says it reduces cost and danger."],["What is one limitation of the method?",["Satellites cannot see ice","Penguins avoid dark stains","Photographs are very expensive","Clouds can hide the colonies from view"],3,"Heavy cloud can block the view."],["What is the passage mainly about?",["How penguins build their colonies","Why penguins live on ice","The dangers of ocean ships","A cheaper way to estimate penguin numbers, with limits"],3,"It describes the method and its strengths and weaknesses."]]],[54,"Garden Rules","Dear tenants,\nFollowing several complaints, I would like to remind you of the rules for the shared garden. The garden may be used until 10 p.m.; after that time, residents should keep noise to a minimum out of respect for neighbours. Barbecues are permitted only on the stone patio, never on the grass, and they must be supervised at all times. Please take your rubbish to the bins at the front of the building rather than leaving it in the garden, where it attracts foxes. Anyone planning a gathering of more than ten guests must inform me at least three days in advance. Failure to follow these rules may result in the garden being closed for a period. Thank you for your cooperation.\nThe Management",[["Where may residents have a barbecue?",["Anywhere in the garden","On the grass if watched","At the front of the building","Only on the stone patio"],3,"Barbecues are allowed only on the patio."],["What must residents do before a large gathering?",["Ask all the neighbours to agree","Pay a small fee","Close the garden themselves","Tell the management at least three days before"],3,"More than ten guests need three days' notice."],["What could happen if the rules are ignored?",["The garden may be closed for a while","Residents must pay a fine","Foxes will be removed","Barbecues will be allowed"],0,"The letter says the garden may be closed."]]],[54,"Why We Put Things Off","Procrastination is often seen as laziness, but psychologists say it has more to do with emotions than with time. When a task makes us feel anxious, bored, or unsure, putting it off gives us a quick sense of relief. The problem is that this relief is temporary: the task remains, and guilt builds up, which makes it even more unpleasant to start. One useful strategy is to make the first step so small that it hardly feels threatening, such as opening a document and writing a single sentence. Once we begin, the discomfort often fades, and continuing is easier than we expected. Another approach is to forgive ourselves for past delays; studies suggest that students who were kind to themselves after procrastinating were less likely to do it again on the next assignment.",[["What do psychologists say is behind procrastination?",["A lack of free time","Poor memory","Uncomfortable feelings about the task","Too much sleep"],2,"It has more to do with emotions than time."],["Why does the relief from delaying cause trouble?",["It makes the task longer","It removes the task completely","It is short and guilt grows afterwards","It makes us more anxious about time"],2,"The relief is temporary and guilt builds up."],["What does the passage suggest about self-criticism after a delay?",["It makes students work harder","It has no effect","It is the best strategy","Being kind to oneself may prevent repeating it"],3,"Kind students procrastinated less next time."]]],[55,"Why Cities Are Getting Hotter","Cities are typically several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Dark roads and roofs absorb sunlight and release it slowly at night, while concrete and brick store heat that trees would otherwise have cooled through evaporation. Air conditioning compounds the problem by pushing warm air outdoors. The consequences are not merely discomfort: hot nights prevent the body from recovering, and heatwaves are particularly dangerous for the elderly. Planners are therefore experimenting with pale reflective paint, rooftop gardens and wider planting of trees, measures which are modest individually but can reduce temperatures noticeably when applied across a whole district.",[["What causes the heat island effect?",["Surfaces storing heat and few cooling trees","Too many lakes","Air pollution only","Cold winds"],0,"Dark surfaces store heat and trees are missing."],["Why are hot nights a problem?",["Streets are crowded","Lights are bright","The body cannot recover","Trains stop"],2,"Hot nights prevent the body from recovering."],["What do planners try?",["Reflective paint, roof gardens and trees","Closing roads","Removing buildings","Banning cars"],0,"They experiment with pale paint, roof gardens and trees."]]],[57,"The Ethics of Zoos","Defenders of zoos argue that they protect endangered species, educate the public and fund research that benefits animals in the wild. Critics counter that confinement, however comfortable, cannot satisfy the needs of animals that roam over great distances, and that the educational value of watching a bored animal pace is doubtful. The strongest case for modern zoos seems to rest on breeding programmes that have saved a handful of species from extinction, yet even here there are complications: animals bred in captivity often lack the skills to survive when released. Perhaps the fairest conclusion is that a zoo's worth depends on what it actually achieves rather than on what it claims.",[["What do critics say about confinement?",["It is cheap","It cannot meet the needs of wide-roaming animals","It is natural","It is illegal"],1,"Confinement cannot satisfy animals that roam over distances."],["What is the strongest argument for zoos?",["Ticket revenue","Entertainment","Free food","Breeding programmes that saved species"],3,"Breeding programmes saved a handful of species."],["What is the writer's conclusion?",["Zoos should close","A zoo should be judged on its achievements","Zoos are perfect","Only big zoos matter"],1,"A zoo's worth depends on what it achieves."]]],[59,"A New Currency for the Town","In the small town of Brinley, shop owners recently introduced a local voucher that can be spent only in participating businesses. The idea is that money which would otherwise leave for large online retailers will instead circulate among neighbours, supporting local jobs. Early results are encouraging: over a hundred traders have joined, and some residents say they now notice shops they had previously ignored. Nevertheless, economists warn that such schemes work only if people believe they will not be left holding worthless paper, and that vouchers may simply shift spending from one local shop to another without creating new wealth. The town's experiment will be tested properly only when the initial enthusiasm has passed.",[["What is the purpose of the voucher?",["Reduce taxes","Attract tourists","Replace banks","Keep money in local businesses"],3,"It aims to keep money circulating among neighbours."],["What is an economists' concern?",["They are too expensive","Vouchers may only move spending around","Nobody likes them","Shops refuse them"],1,"They may shift spending without creating new wealth."],["When will the scheme be properly tested?",["Next week","When banks agree","After an election","After the initial excitement fades"],3,"It will be tested when initial enthusiasm has passed."]]],[61,"The Translator's Dilemma","Translators are often accused of betraying the original, and the old Italian pun linking the two words reflects a genuine tension. A literal rendering preserves the author's vocabulary but may sound clumsy, whereas a free adaptation reads smoothly at the cost of altering nuances. Humour is especially treacherous: a joke built on a pun rarely survives intact, forcing the translator to invent a different joke that serves the same purpose. Experienced practitioners insist that the aim is not to reproduce words but to recreate an effect, which requires a thorough understanding of both cultures. Machine translation has become remarkably capable for routine texts, yet it still stumbles on irony, idiom and the unspoken assumptions that readers of the original take for granted.",[["What is the central tension?",["Faithful words versus natural reading","Speed versus cost","Pay versus status","Old versus new books"],0,"Literal translation is faithful but clumsy; free is smooth but alters nuance."],["Why is humour difficult?",["Jokes are rude","It is untranslatable always","Puns rarely survive translation","Readers dislike it"],2,"A pun-based joke rarely survives intact."],["Where do machines still fail?",["Irony, idiom and assumptions","Simple notices","Numbers","Spelling"],0,"They stumble on irony, idiom and unspoken assumptions."]]],[62,"Cars Out of the Centre","Several European cities have recently banned cars from their centres, and the results have divided opinion. Supporters point out that air quality has improved, streets are quieter, and pedestrians now linger outside cafes that once faced a wall of traffic. Opponents, mainly small shopkeepers, fear that customers who used to drive in will simply shop at out-of-town malls. Yet evidence from the cities concerned is mixed rather than damning: in some, takings fell during the first months and then recovered, while in others they rose almost immediately because walkers tend to visit more shops than drivers do. What seems crucial is not the ban itself but the alternatives that accompany it. Where public transport is frequent and deliveries are still allowed at certain hours, businesses have largely adapted. Where it is not, resentment lingers, and the policy risks being reversed before its benefits become clear.",[["What does 'mixed rather than damning' mean here?",["The results are not clearly bad for business","The results are all very bad","Nobody has studied the cities","The results are the same everywhere"],0,"Some shops recovered and others gained."],["According to the passage, what matters most for businesses?",["The size of the city","The number of cafes","The weather","The measures that come with the ban"],3,"Alternatives such as transport and deliveries decide the outcome."],["Why do opponents oppose the bans?",["They dislike clean air","They want more buses","They fear drivers will shop elsewhere","They own the cafes"],2,"Shopkeepers fear customers will go to out-of-town malls."]]],[62,"Coral and Heat","Coral reefs cover less than one percent of the ocean floor, yet they shelter roughly a quarter of marine species. Corals depend on tiny algae that live inside their tissues, providing food through photosynthesis and giving the coral its colour. When the water becomes unusually warm, the algae are expelled, and the coral turns white, a process called bleaching. A bleached coral is not necessarily dead; if temperatures fall quickly enough, the algae can return and the reef may recover. But repeated or prolonged heat weakens the coral until it starves. Scientists studying damaged reefs have noticed that some corals survive heat waves better than others, and they are now experimenting with breeding these tougher varieties. Such efforts offer hope, but most researchers stress that they are no substitute for reducing the warming that causes the damage in the first place.",[["Why does coral turn white?",["It runs out of oxygen","It grows too quickly","It loses its tissues to fish","The algae inside it are expelled"],3,"Warm water makes the algae leave."],["What decides whether bleached coral can recover?",["How large the reef is","How quickly the water cools down","How many fish live nearby","How much sunlight it gets"],1,"If temperatures fall fast enough, the algae can return."],["What do most researchers think about breeding tougher coral?",["It will solve the problem","It is a waste of money","It is dangerous to fish","It helps but cannot replace tackling warming"],3,"They say it is no substitute for reducing warming."]]],[62,"Comments on the Schedule","Dear Ms. Hartley,\nThank you for sending the draft schedule for the conference. I have gone through it carefully and, overall, I think it is well organised. I do, however, have two concerns. First, the keynote speech is placed immediately after lunch, when attendees are likely to be drowsy, so I would suggest moving it to the morning. Second, only fifteen minutes are allowed between sessions in different buildings, which may not be enough for people who need to cross the campus. If we cannot lengthen the breaks, perhaps we could group the related sessions in the same building. I would be glad to discuss these points by phone at your convenience.\nKind regards,\nJulian Park",[["What is Julian's general opinion of the schedule?",["Completely negative","He has not read it","He wants a new schedule","Mostly positive, with two concerns"],3,"He says it is well organised but has two concerns."],["Why does he want to move the keynote speech?",["People may feel sleepy after lunch","It is too long","The speaker is late","The room is too small"],0,"Attendees are likely to be drowsy after lunch."],["What does he suggest if breaks cannot be longer?",["Cancelling some sessions","Using a bus on campus","Putting related sessions in one building","Ending the day earlier"],2,"He proposes grouping related sessions in the same building."]]],[62,"The Interpreter","Marta had worked as an interpreter for twenty years, and she prided herself on being invisible: her task, she believed, was to carry other people's words across a language gap without leaving fingerprints on them. At a trade negotiation one afternoon, however, a visiting manager made a joke that depended entirely on a pun. Translated literally, it would have sounded rude. Marta hesitated for a second, then replaced the joke with a similar one from her own language. The room laughed, and the talks continued warmly. Afterward, a colleague congratulated her, but Marta felt uneasy. She had, in effect, put words in the manager's mouth. She spent the evening wondering whether faithfulness meant preserving the exact words or the intended effect, and she concluded that no rule could answer that question for every situation.",[["Why did Marta replace the manager's joke?",["She forgot what he said","She wanted to be funny","The room could not hear him","A literal version would have sounded rude"],3,"Translated literally, it would have sounded rude."],["Why did Marta feel uneasy afterwards?",["The talks failed","Her colleague criticised her","She felt she had changed what he said","The manager was angry"],2,"She had put words in the manager's mouth."],["What did Marta conclude?",["No single rule fits every case","Interpreters must translate word by word","Jokes should be avoided","She should stop working"],0,"No rule could answer the question for every situation."]]],[63,"Why Birds Migrate Early","Ornithologists have recently noticed that several species of songbird are arriving at their breeding grounds earlier each spring, in some cases by almost two weeks compared with fifty years ago. While this might sound advantageous, it presents a delicate problem: the insects on which the chicks depend have not necessarily advanced their own timetable by the same margin. If birds hatch before the food supply peaks, the young may starve. Species that travel long distances are most at risk, because they rely on daylight, rather than local temperature, to decide when to depart, and so cannot detect that conditions at their destination have changed. Shorter-distance migrants, by contrast, can adjust more flexibly.",[["What change have researchers seen?",["Birds arrive later","Songbirds arrive earlier","Birds stop migrating","Birds grow larger"],1,"Species are arriving up to two weeks earlier."],["Why is early arrival a risk?",["Nests are cold","Predators increase","Roads are busy","Food insects may not be ready"],3,"Chicks may hatch before the food peaks."],["Why are long-distance migrants most at risk?",["They fly slowly","They rely on daylight, not local temperature","They are older","They are fewer"],1,"They cannot detect changed conditions at their destination."]]],[65,"The Hidden Cost of Free Apps","Applications offered without charge are rarely free in any meaningful sense. Their developers must be paid somehow, and the usual arrangement is that users supply the currency in the form of personal information, which is then used to target advertising with considerable precision. Many people accept this bargain without much thought, assuming that the data collected is trivial. Yet the accumulation of small details, such as locations visited, times of activity and items browsed, can reveal habits that individuals might never willingly disclose. Regulators in several regions have required clearer notices, but long, technical agreements continue to be accepted by millions who have not read them, which suggests that disclosure alone is an inadequate remedy.",[["How are free apps usually funded?",["By government grants","By charging later","Through targeted advertising using user data","By donations"],2,"Users supply personal information used to target advertising."],["Why can small data be revealing?",["Details add up to reveal habits","It is stored forever","It is public","It is always wrong"],0,"Accumulated small details can reveal habits."],["What does the writer imply about disclosure notices?",["They solve the problem","They are illegal","They are not enough by themselves","They are too short"],2,"Millions accept them unread, so disclosure alone is inadequate."]]],[67,"The Lighthouse Keeper's Letter","Dear Margaret, You asked how I fill the long evenings here, and I confess the answer will disappoint you. There is no dramatic routine, merely the lamp to be trimmed, the log to be written and the kettle to be kept hot against the cold that creeps through the stone. Yet I find I no longer mind the solitude as I once did. During the first winter I counted the days until relief; now I notice small things, the way the light changes on the water at dusk, or the gulls' habit of returning to the same ledge. I suspect that if I left, I should miss precisely the silence I once feared. Do write soon; your letters are the only thing that interrupts it. Yours, Thomas",[["What does Thomas say about his routine?",["It is simple and undramatic","It is dangerous","It is exciting","It changes daily"],0,"He describes lamp, log and kettle, no dramatic routine."],["How has his attitude changed?",["He hates it more","He wants a bigger lighthouse","He no longer minds the solitude","He fears storms"],2,"He no longer minds solitude as he once did."],["What does he suspect about leaving?",["He would miss the silence","He would be relieved","He would write less","He would forget Margaret"],0,"He would miss the silence he once feared."]]],[69,"Rethinking the School Day","Early start times, long established for reasons of tradition and transport, are increasingly questioned by sleep researchers. Adolescents' body clocks naturally shift later, making it unreasonable to expect alertness at eight o'clock. Several districts that delayed the opening bell by an hour reported modest gains in attendance and a drop in car accidents involving young drivers. Opponents raise legitimate concerns: parents' working hours, after-school sports and bus schedules would all need adjusting, and some evidence suggests the benefits fade if students simply stay up later. The debate therefore turns less on whether teenagers need more sleep, which few dispute, than on whether schools can reorganise without creating new problems elsewhere.",[["Why do researchers question early starts?",["Teachers are tired","Teenagers' body clocks shift later","Buses are old","Lessons are short"],1,"Adolescents' body clocks naturally shift later."],["What benefit did districts report?",["Higher exam grades for all","Lower costs","Shorter holidays","Better attendance and fewer accidents"],3,"They reported modest gains in attendance and fewer accidents."],["What does the debate really concern?",["Whether teens sleep","Whether schools can reorganise without new problems","Whether lessons matter","Whether buses are needed"],1,"Few dispute that teenagers need sleep; the question is practical reorganisation."]]],[70,"The Paradox of Choice","Walk into any large supermarket and you may find thirty varieties of toothpaste and a similar number of breakfast cereals. Conventional wisdom holds that more choice is always better, since it allows each of us to find exactly what suits us. Yet a number of psychological studies have suggested that an abundance of options can paralyse rather than liberate. In one frequently cited experiment, shoppers offered a small selection of jams were considerably more likely to buy one than those presented with a vast array. The explanation is partly cognitive: comparing many alternatives demands effort, and we fear that whichever we pick, we might have overlooked something superior. Even after deciding, we may feel less satisfied, haunted by the options we rejected. Critics caution against overgeneralising from such findings, noting that later attempts to reproduce them have produced inconsistent results, and that people who know precisely what they want are rarely troubled by variety. A fair conclusion, perhaps, is that choice is valuable up to a point, and that its benefits depend on how well-informed the chooser is and how much time is available.",[["What did the jam experiment appear to show?",["Shoppers prefer larger shops","Shoppers with fewer options bought more often","Jam sells best at low prices","Buyers always choose the first jar"],1,"Those offered a small selection were more likely to buy."],["Why might a wide choice lead to dissatisfaction afterwards?",["The products are of lower quality","Prices rise with variety","Shops hide the best items","The buyer keeps thinking about rejected options"],3,"We may be haunted by options we rejected."],["What is the writer's final position?",["Choice should be reduced everywhere","Choice helps only within limits and depends on circumstances","Critics have proved the studies wrong","More choice is always better"],1,"The conclusion says choice is valuable up to a point."]]],[70,"Hybrid Work Settles In","A survey of mid-sized firms has found that the shift towards hybrid working, once expected to be a temporary measure, is hardening into a permanent arrangement. Most employers now ask staff to attend the office on two or three fixed days, typically in the middle of the week. Managers report that collaboration on complex projects benefits from face-to-face contact, whereas solitary tasks such as writing reports are better done at home. Employees, for their part, value the time saved on commuting, but a significant minority say they feel disconnected from colleagues and overlooked for promotion. Researchers warn that this 'proximity bias', the tendency of managers to favour those they see in person, could widen inequalities between those who come in often and those who do not. Some companies have responded by evaluating staff solely on measurable results rather than on visibility. Whether such policies will succeed is not yet clear, since many were introduced only in recent months.",[["What is happening to hybrid working, according to the survey?",["It is being abandoned by most firms","It remains a short-term experiment","It is spreading only to large firms","It is becoming a lasting arrangement"],3,"The shift is hardening into a permanent arrangement."],["What is 'proximity bias'?",["Managers favouring staff they see in person","Employees living close to the office","Workers preferring to avoid commuting","Teams sitting near each other"],0,"The text defines it as favouring those seen in person."],["What does the passage suggest about judging staff on results alone?",["Its success is uncertain because it is new","It has clearly solved the problem","It has failed in most firms","It is disliked by all managers"],0,"Many policies were introduced only recently."]]],[70,"The Last Ferry","The last ferry of the evening had already pulled away when Tomas realised he had left his bag on board. He stood on the empty pier, watching the lights shrink across the water, and felt the particular dread of someone who has lost something irreplaceable: inside was the only copy of his grandfather's letters. A fisherman mending nets nearby, who had said nothing until then, remarked without looking up that the ferry returned to the island at dawn and that the crew always kept forgotten items in a locked cupboard. Tomas did not sleep. At first light he was on the pier again, pacing, convinced that something must have gone wrong. When the ferry docked, a deckhand recognised him before he could speak and handed over the bag with a small shrug, as though the whole night's anguish had been an overreaction. Perhaps it had. But Tomas noticed that his hands were still trembling as he checked that the letters were intact.",[["Why was Tomas so anxious about the bag?",["It held letters that could not be replaced","It contained a lot of money","It belonged to a stranger","It held his ferry ticket"],0,"It contained the only copy of his grandfather's letters."],["What did the fisherman's remark suggest?",["The bag had been stolen","The ferry would not return","Tomas should search the island","The bag would probably be kept safe"],3,"He said the crew keep forgotten items in a locked cupboard."],["What does the last sentence suggest about Tomas?",["He stayed shaken even after the bag was returned","He was angry with the deckhand","He had not wanted the letters","He felt completely calm"],0,"His hands were still trembling."]]],[70,"How Resistance Develops","Antibiotics have saved countless lives, but their effectiveness is gradually declining. The reason lies in evolution. Within any population of bacteria, a few individuals may happen to carry genetic changes that allow them to survive a particular drug. When a patient takes an antibiotic, the susceptible bacteria die, while the resistant ones survive and multiply, passing on their advantage. Over time, the resistant strain can become dominant. This process is accelerated when antibiotics are used unnecessarily, such as for viral infections like colds, against which they have no effect, or when patients stop treatment early, which may leave the hardiest bacteria alive. Doctors therefore urge people to complete prescribed courses and to avoid demanding antibiotics for minor illnesses. Scientists are also searching for new drugs, but development is slow and costly, and companies have little financial incentive to produce medicines that patients take for only a short time. Consequently, prevention remains at least as important as discovery.",[["Why do resistant bacteria become common?",["They are created by the drug","They survive treatment and then reproduce","They grow only in healthy patients","They are spread by doctors"],1,"Resistant ones survive and multiply."],["Why is the development of new antibiotics slow?",["Scientists have stopped trying","It is expensive and offers little profit","Bacteria are impossible to study","Patients refuse new drugs"],1,"Development is slow and costly with little incentive."],["What does 'dominant' mean in this passage?",["The most common","The most dangerous","The oldest","The smallest"],0,"The resistant strain becomes the main one."]]],[71,"The Economics of Cheap Fashion","Garments that cost less than a sandwich have transformed how people shop, encouraging the purchase of clothes that may be worn only a handful of times. The low prices are made possible by enormous volumes, rapid production cycles and manufacturing in regions where wages are low and environmental rules are loosely enforced. Consumers rarely see the full expense, which is borne instead by workers, rivers polluted by dyes, and landfill sites receiving millions of discarded items each year. Some brands now promote recycled fibres, yet critics suggest that these initiatives are overshadowed by the sheer quantity being produced. Genuine change, they argue, would require a shift in attitude, in which clothes are valued as possessions to be maintained rather than as disposable novelties.",[["What makes clothes so cheap?",["High-quality fabric","Government support","Large volumes, fast production, low wages","Small factories"],2,"Low prices come from volume, speed and low wages."],["Who bears the real cost?",["Workers and the environment","Only shoppers","Only brands","Only governments"],0,"The cost falls on workers, rivers and landfills."],["What do critics say about recycled fibres?",["They are too costly","They work perfectly","They are overshadowed by quantity","They are banned"],2,"Initiatives are overshadowed by the quantity produced."]]],[73,"The Observatory Closure","After ninety years of service, the hilltop observatory at Carrow will close next summer, a decision that has dismayed local astronomers and historians alike. The university that owns it cites rising maintenance costs and the fact that light pollution from the expanding town has largely rendered the telescope obsolete for research. Supporters respond that the building still has considerable educational value; thousands of schoolchildren have viewed the rings of Saturn there, and several have gone on to scientific careers. A campaign to transfer ownership to a charitable trust has gathered signatures, but the trust would need to raise a substantial sum quickly, and the university has so far declined to extend its deadline. The outcome remains uncertain, though few believe a solution will be easy.",[["Why will the observatory close?",["A fire","Lack of students","A new telescope","High costs and light pollution"],3,"The university cites maintenance costs and light pollution."],["What do supporters value?",["Its profits","Its educational role","Its age only","Its location for sale"],1,"They stress its educational value for schoolchildren."],["What is the situation of the campaign?",["It has already succeeded","It has been banned","It has no support","It must raise money quickly but the deadline stands"],3,"The trust needs funds fast and the deadline was not extended."]]],[75,"On Reading Slowly","In an era that prizes speed, there is something almost subversive about reading slowly. Skimming, which most of us do online, serves admirably for locating facts, but it trains the eye to hurry past subtlety, and those who skim habitually report finding sustained arguments increasingly demanding. Slow reading, by contrast, involves pausing over a sentence, returning to a paragraph and allowing an idea to settle before moving on. This is not merely a refined pleasure; evidence suggests it strengthens the capacity to follow complex reasoning and to empathise with perspectives unlike one's own. None of this requires abandoning efficiency altogether. It asks only that we recognise which texts deserve haste and which deserve patience, a distinction that digital habits tend to erase.",[["What is skimming good for?",["Enjoying novels","Locating facts","Learning arguments","Improving empathy"],1,"Skimming serves admirably for locating facts."],["What does slow reading strengthen?",["Typing speed","Memory for numbers","Eyesight","Following complex reasoning"],3,"It strengthens following complex reasoning and empathy."],["What does the writer ask of readers?",["Stop reading online","Judge which texts need haste or patience","Always read slowly","Avoid long books"],1,"We should recognise which texts deserve haste or patience."]]],[77,"The Tenant's Dilemma","Rising rents have placed many young professionals in an uncomfortable bind. Saving for a deposit becomes progressively harder when a large part of one's income is handed to a landlord each month, yet purchasing seems out of reach precisely because of that same difficulty. Landlords, for their part, insist that costs such as taxes, maintenance and borrowing have all risen, and that few are enjoying the windfall that tenants imagine. Policy proposals range from limiting annual increases to building substantially more housing, but each has detractors: controls, some economists warn, discourage investment in new properties, while construction takes years to alleviate present shortages. What remains clear is that without some intervention, the dream of ownership may be postponed indefinitely for an entire generation.",[["Why is saving for a deposit hard?",["Banks refuse loans","Wages have fallen to zero","Rent takes much of one's income","Houses are free"],2,"A large part of income goes to rent."],["What do landlords claim?",["Their own costs have risen","They profit enormously","They want controls","They oppose building"],0,"Landlords say taxes, maintenance and borrowing have risen."],["Why do some economists warn about rent controls?",["They raise taxes","They cause inflation immediately","They may discourage new investment","They end ownership"],2,"Controls discourage investment in new properties."]]],[78,"In Defence of Boredom","Boredom has a poor reputation. Parents dread it, employers punish it, and an entire industry of devices exists to eliminate it. Yet some psychologists argue that the discomfort of having nothing to do performs a valuable function. It signals that our current activity lacks meaning, nudging us to seek something more engaging. Moreover, when the mind is deprived of stimulation, it begins to wander, and this wandering has been associated with creative problem-solving; participants in several studies who first performed a tedious task subsequently generated more inventive ideas than those who had not. The implication is not that we should cultivate tedium for its own sake, but that constant distraction may rob us of the idle intervals in which insight tends to arise. Sceptics reply that the evidence is modest and that boredom can also lead to harmful behaviour, from reckless risk-taking to excessive eating. A balanced view would acknowledge both sides: boredom is neither a virtue nor a mere nuisance, but an uncomfortable signal whose usefulness depends on how we respond to it.",[["What function does boredom serve, according to some psychologists?",["It pushes us to look for more meaningful activity","It makes us work more quickly","It protects us from risks","It helps us rest our minds"],0,"It signals that our activity lacks meaning."],["Why might constant distraction be harmful?",["It makes people eat too much","It reduces the need for sleep","It removes the idle time in which ideas appear","It makes tasks seem tedious"],2,"It may rob us of idle intervals where insight arises."],["What is the writer's overall view?",["Boredom should be encouraged","Boredom is only a nuisance","Boredom's value depends on our response to it","The evidence proves it is useful"],2,"The writer calls it neither a virtue nor a mere nuisance."]]],[78,"A Village Under Pressure","A hillside village that was once known only to hikers has seen visitor numbers triple in two years after photographs of its terraced houses spread across social media. While local businesses have welcomed the extra income, many residents complain that daily life has become difficult. Narrow lanes are clogged with tour buses, rents have risen as owners convert homes into holiday lets, and some families have been priced out of the neighbourhood where they have lived for generations. The council, which depends on tourism taxes to maintain the ancient stonework, finds itself in an awkward position: restricting arrivals could damage the economy, yet unchecked growth threatens the very character that attracts visitors. Officials are considering a daily cap on tour groups and a modest entry fee, the proceeds of which would fund housing support for residents. Critics doubt whether such measures will go far enough, arguing that similar schemes elsewhere merely redistributed the crowds rather than reducing them.",[["What caused the rise in visitors?",["A new railway line","Photographs shared online","A famous festival","Cheaper hotels"],1,"Photos spread across social media."],["Why is the council in an awkward position?",["It needs tourist money but too many visitors harm the village","It wants more hikers but not tourists","It cannot afford to repair the lanes","It is blamed for rising rents"],0,"Restricting arrivals hurts the economy, but growth threatens its character."],["What do critics fear about the new measures?",["They will ruin local business","They will raise rents further","They may move crowds elsewhere instead of cutting them","They are too strict for tour groups"],2,"Similar schemes only redistributed crowds."]]],[78,"The Cartographer","Ilse had spent three decades drawing maps, and she distrusted anyone who claimed that a map could be neutral. Every choice, she would tell her students, was a decision about what mattered: which roads to include, which villages to name, where to place the margin. When the regional authority asked her to update a survey of the northern valleys, she discovered that a hamlet which appeared on the old chart had been quietly abandoned. Only three chimneys remained, half hidden by brambles. Her instructions were to remove it. She hesitated with her pen above the paper, aware that erasing the name would make the place vanish more thoroughly than the weather ever had. In the end she kept it, adding a small symbol to show it was deserted. Her supervisor grumbled that the symbol cluttered the page, but Ilse replied that a map which forgot its dead places was telling only half the truth.",[["What did Ilse believe about maps?",["Maps should show only roads","Maps are always exact","Old maps are better than new ones","Every map reflects choices about what matters"],3,"She said every choice was a decision about what mattered."],["Why did Ilse hesitate to remove the hamlet?",["The authority had not asked her to","Deleting its name would erase it more completely than time had","She had been born there","The hamlet was still lived in"],1,"Erasing the name would make it vanish more thoroughly."],["What does her decision show?",["She disliked her supervisor","She valued completeness over neatness","She wanted to avoid work","She believed the hamlet would return"],1,"She kept it with a symbol despite the clutter."]]],[78,"Why Languages Change","It is tempting to think of a language as a fixed system that careless speakers gradually corrupt. Linguists generally reject this view. Every language that is still spoken is continually changing, and the changes are rarely random: sounds shift in systematic ways, words acquire new meanings, and grammatical patterns that once seemed rigid loosen over generations. Consider how many English speakers now use 'literally' for emphasis rather than to mean 'in a strict sense'. Purists object, yet the word has been used this way for centuries, and the objection overlooks the fact that meanings have always drifted. Contact between communities accelerates change, since speakers borrow vocabulary and sometimes even structures from neighbours. Writing and formal education can slow the process by promoting a standard form, but they cannot halt it. A language that has stopped changing, linguists point out, is generally one that no one speaks anymore.",[["What do linguists think of the idea that speakers 'corrupt' a language?",["They accept it for modern speech","They think only writers cause change","They say change happens only in dead languages","They reject it because change is natural and patterned"],3,"Linguists generally reject this view."],["How does contact between communities affect a language?",["It stops all change","It speeds up change through borrowing","It makes grammar more rigid","It removes old words"],1,"Speakers borrow vocabulary and structures."],["What does the last sentence imply?",["All languages stop changing eventually","Speakers prevent change on purpose","A language without change is probably no longer spoken","Dead languages change quickly"],2,"Unchanging languages are those no one speaks."]]],[79,"The Memory Palace","Competitors in memory championships routinely recall decks of shuffled cards in minutes, a feat that seems to require extraordinary talent. In fact, most rely on an ancient technique, the memory palace, in which the learner imagines walking through a familiar building and deposits vivid images at particular locations. To recall the sequence, one simply retraces the route, collecting each image in turn. The method succeeds because human brains evolved to remember places and striking scenes far more reliably than abstract strings of digits. Remarkably, brain scans of those trained in the method for only a few weeks show changes in how different regions communicate, suggesting that exceptional recall is less a gift than a skill acquired by deliberate and rather imaginative practice.",[["What is a memory palace?",["A building for storing books","A card game","A kind of brain scan","Imagining a familiar route with images placed along it"],3,"Learners place vivid images at locations along a familiar route."],["Why does the technique work?",["It speeds up reading","Brains remember places and vivid scenes well","It stops forgetting entirely","It uses computers"],1,"Brains evolved to remember places and striking scenes."],["What do brain scans suggest?",["Talent is genetic","Cards help memory","Palaces cause damage","Memory skill can be learned"],3,"Changes after weeks of training suggest recall is an acquired skill."]]],[81,"The Last Orchard","Beyond the village of Harrowdene, in a fold of the hills that no road reaches, stands what may be the last orchard of its kind: two hundred trees of varieties that have vanished from every catalogue. Planted by monks nearly four centuries ago, they were nurtured by successive families who understood, without ever quite putting it into words, that the fruit was less a crop than an inheritance. When the final tenant died without heirs, the trees were left untended, and brambles began to creep between the trunks. It was a retired botanist, wandering the area, who recognised that the gnarled apples she tasted that autumn belonged to strains thought extinct. Within months, a group of volunteers had begun pruning, grafting cuttings onto sturdy rootstock and recording each tree's peculiarities in a growing archive. Not everyone approved; neighbours complained of trespassers, and a developer made a persuasive offer for the land. But the botanist argued that once such a diversity of flavours was lost, no money could recover it, and her argument slowly won over sceptics. Today the cuttings travel to nurseries across the country, ensuring that, whatever becomes of the original site, the apples will not disappear.",[["Who originally planted the orchard?",["Monks","A developer","A botanist","The neighbours"],0,"It was planted by monks nearly four centuries ago."],["How was the orchard rediscovered?",["A developer surveyed it","A road was built","A botanist recognised the apples as thought extinct","A family returned"],2,"A retired botanist tasted the apples and recognised the strains."],["What did volunteers do to preserve the trees?",["Grafted cuttings and kept an archive","Cut them down","Sold the land","Fenced them off only"],0,"They pruned, grafted and recorded each tree."]]],[83,"A Defence of Small Talk","Intellectuals have long derided small talk as a tiresome ritual, a means of filling silences with remarks about weather and traffic. Yet this dismissal overlooks the quiet function such exchanges perform. A conversation about the rain is seldom truly about rain; it is a gentle signal that one is willing to acknowledge another person, to be briefly present together without demand or obligation. Sociologists studying commuters, for instance, have found that people who chat with strangers report feeling happier and more connected than they predicted beforehand, even though most expect such encounters to be awkward. The discrepancy suggests that we systematically underestimate others' wish to talk. Moreover, small talk often serves as a bridge: those apprehensive about deep subjects can probe cautiously, discover shared ground and, if circumstances permit, venture further. To scorn the superficial is therefore to forget that intimacy rarely begins with profundity; it begins with a remark about the weather, offered and graciously returned.",[["What do critics think of small talk?",["It is deeply important","It is a science","It is a tiresome ritual","It is rude"],2,"Intellectuals deride it as tiresome."],["What did the commuter research find?",["Chatting made people happier than expected","Chatting was awkward","Strangers refused to talk","Commuters preferred silence"],0,"People who chatted felt happier than they predicted."],["What does the discrepancy suggest?",["Weather is boring","Strangers are unfriendly","We underestimate others' wish to talk","Commuters are shy"],2,"We systematically underestimate others' wish to talk."]]],[85,"The Weight of Archives","Every great archive confronts the same paradox: the more it preserves, the less anyone can find. A medieval monastery might have kept a few dozen charters in a single chest, readily consulted by a patient clerk. A modern national repository, by contrast, accumulates millions of documents annually, and the digital age has made the problem more acute, since emails, spreadsheets and photographs multiply with a facility that paper never enjoyed. Archivists therefore spend much of their time not collecting but deciding what to discard, an activity that is as ethically fraught as it is practically necessary. A seemingly trivial memo may later illuminate a crucial decision, yet no institution can afford to keep everything. Complicating matters further, formats become obsolete: files stored on discs that no machine can read are, in effect, lost. The profession has thus come to regard preservation as a continuous process of migration and selection, rather than a single act of storage, and to accept that the historical record will always be an incomplete, deliberately curated fragment of what once existed.",[["What paradox do archives face?",["They preserve too little","They cost nothing","They are always complete","Preserving more makes finding harder"],3,"The more it preserves, the less anyone can find."],["What do archivists spend much time doing?",["Writing new documents","Deciding what to discard","Reading all items","Building shelves"],1,"They spend time on deciding what to discard."],["Why are digital files at risk?",["They are too heavy","They are too few","They are public","Formats become obsolete"],3,"Files on discs no machine can read are effectively lost."]]],[86,"Intuition and Expertise","We tend to admire experts whose judgements seem instantaneous: the chess master who glances at a board and sees the winning move, the physician who diagnoses a patient from the doorway. Such intuition appears almost mystical, but psychologists regard it as compressed experience: thousands of hours of practice have stored patterns that the expert recognises without conscious deliberation. The catch is that intuition is reliable only in environments that are sufficiently regular and in which feedback is swift and unambiguous. A firefighter learns quickly whether a reading of a burning building was sound; a stock-picker, by contrast, operates in a domain so noisy that confident predictions may owe more to luck than to skill. Consequently, the same person may be authoritative in one field and quite unreliable in another, without being aware of the difference. Feeling certain, in other words, is a poor guide to being right. The prudent course is to ask not whether an expert is confident, but whether the field in which they work affords the kind of feedback from which genuine expertise can be learned.",[["How do psychologists explain expert intuition?",["As stored patterns learned through long practice","As a natural gift from birth","As a form of luck","As a skill of reading faces"],0,"They regard it as compressed experience."],["Why is the stock-picker contrasted with the firefighter?",["He has less education","He works with more money","He receives feedback too quickly","His field is too unpredictable for reliable intuition to form"],3,"His domain is so noisy that predictions owe more to luck."],["What lesson does the writer draw?",["Experts should never be trusted","Confidence should be judged against the nature of the field","Intuition always improves with age","Firefighters are better than physicians"],1,"Ask whether the field affords useful feedback."]]],[86,"Paying for Results on the Farm","For decades, agricultural policy rewarded farmers according to the area they cultivated, an arrangement that encouraged expansion at the expense of hedgerows, wetlands and wild margins. A growing number of governments are now experimenting with payments tied to outcomes instead: a farmer might be paid for measurable improvements in soil health or for the number of nesting birds on the land. Proponents argue that this approach gives growers the freedom to decide how best to achieve environmental goals, rewarding ingenuity rather than mere compliance. Detractors, however, point to the difficulty of measurement. Biodiversity fluctuates with the weather, and a poor year may reflect circumstances beyond a farmer's control, leaving those who have made genuine efforts unfairly penalised. There is also the question of cost: monitoring thousands of farms demands technical staff and equipment that rural budgets rarely accommodate. Early pilot schemes suggest that results hinge on striking a balance, with a modest guaranteed payment providing security and a bonus rewarding demonstrable gains.",[["How did the old policy affect the countryside?",["It paid farmers to plant hedgerows","It encouraged farmers to expand, harming wild habitats","It limited the size of farms","It ended all payments"],1,"Paying by area encouraged expansion at the expense of wild margins."],["Why do critics say measuring results is a problem?",["Farmers refuse to be measured","Birds cannot be counted","Natural changes may make careful farmers look unsuccessful","Soil is impossible to test"],2,"A poor year may reflect circumstances beyond control."],["What do early pilot schemes suggest?",["Outcome payments should be dropped","Only bonuses should be paid","Payments should depend on farm size","A basic payment plus a bonus works best"],3,"A modest guaranteed payment and a bonus strike the balance."]]],[86,"The Inheritance","When her uncle died, Corinne inherited his house, and with it a study crowded with the manuscripts of an unfinished novel. She had expected to feel grief; what she felt instead was something closer to trespass. The pages, annotated in a cramped, impatient hand, revealed a man she scarcely recognised: the uncle she remembered was affable, a little vain, forever recounting the same three anecdotes at dinner. The writer in the manuscripts was merciless, particularly towards himself. In the margins he had scribbled verdicts such as 'false' and 'show-off' beside passages she thought beautiful. She spent weeks deliberating whether to publish the book, torn between his evident dissatisfaction and her conviction that the world should not be denied it. Eventually she resolved the matter by a compromise that satisfied neither impulse entirely: she would let one chapter appear, the one he had left unmarked, and burn nothing.",[["Why did Corinne feel like a trespasser?",["The house had been sold","She was not allowed in the study","The manuscripts were not hers","Reading the pages felt like intruding on his private self"],3,"She saw a side of him she scarcely recognised."],["How did the writer in the manuscripts differ from the uncle she knew?",["He was more boastful","He was harshly self-critical, not genial","He was more cheerful","He was less educated"],1,"The uncle was affable, but the writer was merciless to himself."],["What did Corinne finally decide?",["To publish the whole novel","To publish the unmarked chapter and destroy nothing","To burn all the pages","To keep every page hidden forever"],1,"One chapter would appear and she would burn nothing."]]],[86,"The Economics of Attention","In an economy where much of the content we consume is nominally free, the real currency is attention. Platforms that depend on advertising profit in proportion to the time users spend on them, which gives their designers a powerful incentive to refine features that are hard to put down: endless scrolling, unpredictable rewards, notifications timed to draw us back. No conspiracy is required to explain this; it is the logical result of rewarding engagement above all else. The consequences, however, are subtle. Individually, each interruption seems trivial, but cumulatively they erode our capacity for sustained concentration, which is precisely the faculty required for demanding work and for deep reading. Some argue that responsibility lies with users, who ought to exercise self-discipline. This view is not entirely unreasonable, yet it underestimates the asymmetry involved: a single individual is pitted against teams of specialists whose livelihoods depend on defeating their resolve. Regulation of design practices, rather than exhortation, may therefore prove the more effective remedy.",[["Why do designers build features that are hard to put down?",["Users have asked for them","Laws require them","They want to teach concentration","Their income grows with the time users spend"],3,"Advertising profit rises with time spent."],["What does 'asymmetry' refer to in the passage?",["An unequal contest between one user and teams of experts","A difference between free and paid content","A gap between old and new devices","Two kinds of advertising"],0,"A single individual faces specialists who depend on beating their resolve."],["What does the writer conclude is likely to work better?",["Rules on design rather than calls for self-discipline","Stronger self-discipline","Paid content only","Fewer advertisements for users"],0,"Regulation rather than exhortation may be more effective."]]],[88,"On Expertise and Doubt","We tend to admire confidence in experts, yet the most reliable specialists are often those most fluent in expressing uncertainty. Studies of forecasters reveal a revealing pattern: those who make bold, categorical predictions attract attention but, over time, fare worse than colleagues who qualify their claims, update them promptly and acknowledge the limits of their knowledge. The latter group tends to approach problems as assemblages of probabilities rather than as stories awaiting a decisive ending. Paradoxically, the public frequently interprets such caution as incompetence, preferring the reassurance of a firm assertion even when it proves mistaken. This creates a perverse incentive: experts who wish to be heard may feel compelled to simplify, while those who convey nuance risk being ignored. Some institutions have attempted to counter this by tracking their predictions publicly, rewarding accuracy rather than conviction. Such measures cannot wholly dissolve the preference for certainty, which seems rooted in a deeper human discomfort with ambiguity, but they offer at least a way of rendering good judgement visible, and thus worthy of trust.",[["Which forecasters perform better over time?",["Those who qualify and update claims","Those who make bold predictions","Those who avoid forecasting","Those who are famous"],0,"Cautious, updating forecasters fare better."],["How does the public often view caution?",["As wisdom","As dishonesty","As incompetence","As boredom"],2,"The public interprets caution as incompetence."],["What perverse incentive is described?",["Experts may simplify to be heard","Experts are paid less","Experts avoid media","Experts hide data"],0,"Those wishing to be heard feel compelled to simplify."]]],[90,"The Persistence of Dialect","Predictions that regional speech would be flattened by broadcasting and mass mobility have proved only partially correct. Certain features, such as distinctive vocabulary for local landscapes or domestic objects, have indeed eroded as younger speakers adopt more widely understood terms. Yet other features have not merely survived but spread, the pronunciation of particular vowels, for instance, diffusing outwards from large cities to neighbouring towns in a manner that owes little to television. Linguists attribute this to the fact that language is not simply a tool for conveying information but an instrument of identity: speakers adjust their speech, often unconsciously, to signal affiliation with those whom they admire or to distinguish themselves from those they do not. A teenager may therefore adopt a mannerism precisely because it marks membership of a group, while an older resident clings to a local idiom as an assertion of belonging. In this light, dialects appear less as fossils awaiting extinction than as continually renegotiated expressions of community, which is why their obituaries have so consistently been premature. Whether globalised online culture will finally prove an exception remains an open question, since digital spaces have also generated dialects of their own, with slang that spreads within days among those who share a particular interest, and may fade as swiftly.",[["What happened to local vocabulary?",["It has grown","It has eroded among younger speakers","It never changed","It was recorded in books"],1,"Distinctive vocabulary has eroded as younger speakers adopt wider terms."],["How do some vowel pronunciations spread?",["Through television","Through schools","Through dictionaries","From large cities to nearby towns"],3,"They diffuse outward from large cities, owing little to television."],["Why do speakers adjust their speech?",["To be understood","To signal identity and group membership","To save time","To avoid linguists"],1,"Language is an instrument of identity."]]]];GD.en={"0":["am/are/is by subject","I is a student.","I am a student.","中文只有一個「是」，英文要依主詞選 am/are/is，I 一定配 am。","English has three forms of be; I always takes am, never is.","日本語は「です」だけだが、英語は主語で am/are/is を使い分ける。"],"1":["a + consonant sound / an + vowel sound","She is an university student.","She is a university student.","university 開頭是 /j/ 子音音，所以用 a；看發音不看字母。","University starts with a /j/ sound, so use a. Go by sound, not spelling.","university は /j/ の子音で始まるので a。つづりでなく発音で決める。"],"2":["this/that + singular; these/those + plural","I like this shoes.","I like these shoes.","shoes 是複數，指示詞也要用複數 these/those，數量要一致。","Shoes is plural, so the demonstrative must be plural too: these.","shoes は複数なので指示詞も these。単数形 this とは合わせない。"],"3":["noun + -s / -es / -ies","I have two box.","I have two boxes.","中文名詞沒有複數變化，英文 two 之後名詞要加 -s；x 結尾加 -es。","Chinese nouns do not change, but English nouns after two take -s/-es.","日本語は複数形がないが、英語は two の後の名詞に -s/-es が要る。"],"4":["my/your/his/her + noun (no article)","This is the my room.","This is my room.","所有格已經限定名詞，不能再加 the 或 a。","A possessive already specifies the noun, so do not add the or a.","所有格がすでに名詞を限定するので the や a は付けない。"],"5":["Be + subject + …?","Do you are a teacher?","Are you a teacher?","be 動詞自己倒裝成問句，不需要 do；do 只配一般動詞。","Be moves before the subject by itself; do is only for ordinary verbs.","be 動詞は主語の前に出すだけで do は不要。do は一般動詞用。"],"6":["he/she/it + has; I/you/we/they + have","She have a dog.","She has a dog.","第三人稱單數 she/he/it 要用 has，不是 have。","With he/she/it (third person singular) use has, not have.","he/she/it（三人称単数）には have でなく has を使う。"],"7":["-teen (13–19) vs -ty (20–90)","My sister is fiveteen.","My sister is fifteen.","five→fif、three→thir 是不規則拼法，-teen 前的字根會變。","Five becomes fif- in fifteen; the stems of some numbers change.","five は fifteen では fif- に変わる。数字の語幹は不規則。"],"8":["can + base verb","She can swims.","She can swim.","can 是助動詞，後面一律接原形，不管主詞是誰，不加 -s。","Can is a modal: always use the base verb after it, never -s.","can は助動詞なので、後ろは主語に関係なく動詞の原形。-s は付けない。"],"9":["There is + singular / There are + plural","There is two cats on the sofa.","There are two cats on the sofa.","be 動詞要和後面的名詞單複數一致：two cats 用 are。","Be agrees with the noun after it: two cats needs are.","be 動詞は後ろの名詞に一致させる。two cats なので are。"],"10":["subject + base verb (I/you/we/they)","I am play tennis on Sundays.","I play tennis on Sundays.","一般動詞前不加 be 動詞；習慣用動詞原形就好。","Do not put am before an ordinary verb; just use the base form.","一般動詞の前に be 動詞は入れない。習慣は動詞の原形だけでよい。"],"11":["he/she/it + verb-s / -es / -ies","He play the guitar.","He plays the guitar.","現在簡單式第三人稱單數，動詞要加 -s，中文沒有這個變化。","In the present simple, he/she/it verbs take -s; Chinese has no such change.","現在形で he/she/it の動詞には -s が付く。日本語・中国語にはない。"],"12":["Do/Does + subject + base verb?","Does he likes coffee?","Does he like coffee?","does 已經帶了第三人稱 -s，後面動詞要回到原形。","Does already carries the -s, so the main verb goes back to base form.","does が三人称の -s を担うので、後ろの動詞は原形に戻す。"],"13":["don't/doesn't + base verb","She don't like milk.","She doesn't like milk.","she/he/it 的否定要用 doesn't，不是 don't。","Use doesn't, not don't, with he/she/it.","she/he/it の否定は don't でなく doesn't。"],"14":["adjective + noun","I have a car red.","I have a red car.","英文形容詞放在名詞前面，不可放在名詞後面（有些語言是後置）。","In English the adjective comes before the noun, never after it.","英語では形容詞は名詞の前に置く。後ろに置かない。"],"15":["in / on / under + place","The book is in the table.","The book is on the table.","在桌「上」用 on（接觸表面），in 是「在裡面」。","On means on a surface; in means inside something.","テーブルの「上」は on（表面に接触）。in は「中」。"],"16":["wh-word + do/does + subject + verb","Where you live?","Where do you live?","疑問詞後面要用倒裝或助動詞，不能直接接主詞。","After a wh-word, use an auxiliary (do) before the subject.","疑問詞の後ろは助動詞 do を主語の前に置く。"],"17":["base verb (+ please)","Please to open the door.","Please open the door.","命令句直接用動詞原形，please 後面不加 to。","Imperatives use the bare verb; do not add to after please.","命令文は動詞の原形だけ。please の後に to は付けない。"],"18":["like + verb-ing","I like swim.","I like swimming.","like 後面接動詞要用 -ing 形，不能直接放原形。","After like, a verb takes -ing, not the base form.","like の後ろの動詞は -ing 形にする。原形は不可。"],"19":["What time is it? / It's + time","What hour is it?","What time is it?","問「幾點」英文固定用 what time，不說 what hour。","To ask the clock time, English uses what time, not what hour.","時刻を尋ねるときは what hour でなく what time。"],"20":["am/is/are + verb-ing","I cooking now.","I am cooking now.","進行式必須有 be 動詞，只有 -ing 不能當完整動詞。","The continuous needs be; verb-ing alone is not a full verb.","進行形には be 動詞が必要。-ing だけでは動詞にならない。"],"21":["state verbs: simple (know, want, like)","I am knowing the answer.","I know the answer.","know、like、want 等狀態動詞不用進行式。","State verbs like know, like, want are not used in the continuous.","know, like, want などの状態動詞は進行形にしない。"],"22":["subject + adverb + verb; be + adverb","I drink always tea.","I always drink tea.","頻率副詞放一般動詞前，不是放動詞後。","Frequency adverbs go before the main verb, not after it.","頻度副詞は一般動詞の前に置く。後ろには置かない。"],"23":["some (positive) / any (negative, question)","I don't have some friends here.","I don't have any friends here.","否定句用 any，some 用在肯定句。","Use any in negatives; some belongs in positive sentences.","否定文では any。some は肯定文で使う。"],"24":["uncountable: some / a piece of (no a/an)","She gave me an advice.","She gave me a piece of advice.","advice 不可數，不能加 an 或變複數，要用 a piece of。","Advice is uncountable: no a/an, no plural. Use a piece of.","advice は不可算名詞。an も複数形も不可で a piece of を使う。"],"25":["how many + plural / how much + uncountable","How much books do you have?","How many books do you have?","books 可數，要用 how many；how much 問不可數或價錢。","Books are countable, so use how many; how much is for uncountables or price.","books は可算なので how many。how much は不可算か値段。"],"26":["verb/preposition + object pronoun","Call I tonight.","Call me tonight.","動詞後面的受詞要用受格 me/him/her/us/them，不是主格。","After a verb, use object pronouns (me, him), not subject pronouns.","動詞の後ろの目的語は主格でなく目的格（me, him など）。"],"27":["noun + 's","This is Toms bike.","This is Tom's bike.","所有格要加撇號 's，少了撇號就只是複數或拼錯。","A possessive needs the apostrophe: Tom's, not Toms.","所有格にはアポストロフィが必要。Toms ではなく Tom's。"],"28":["I/he/she/it was; you/we/they were","They was tired yesterday.","They were tired yesterday.","they 是複數，過去式用 were，不是 was。","They is plural, so the past of be is were, not was.","they は複数なので過去形は was でなく were。"],"29":["verb + -ed (regular past)","I play soccer yesterday.","I played soccer yesterday.","英文動詞要依時間變化，yesterday 就要用過去式 -ed；中文動詞不變。","English verbs change with time: yesterday needs the past -ed form.","英語は動詞が時制で変わる。yesterday なら過去形 -ed。"],"30":["irregular past: go→went, see→saw","I goed to Tokyo last year.","I went to Tokyo last year.","go 是不規則動詞，過去式是 went，不加 -ed。","Go is irregular: its past is went, not goed.","go は不規則動詞で過去形は went。goed とは言わない。"],"31":["Did + subject + base verb?","Did you went to school?","Did you go to school?","did 已經表示過去，後面動詞用原形，不再變過去式。","Did already marks the past, so the main verb stays in base form.","did が過去を表すので、後ろの動詞は原形のまま。"],"32":["at + clock / on + day / in + month, year","The meeting is in Monday.","The meeting is on Monday.","星期和日期用 on，in 用於月份、年份、季節。","Use on with days and dates; in is for months, years and seasons.","曜日・日付には on。in は月・年・季節に使う。"],"33":["am/is/are + going to + base verb","I going to visit my aunt.","I am going to visit my aunt.","be going to 的 be 不能省略，要和主詞配合。","Do not drop be in be going to; it must agree with the subject.","be going to の be は省略できず、主語に合わせる。"],"34":["would like + noun / to + verb","I would like drink a coffee.","I would like to drink a coffee.","would like 後面接動詞時要加 to。","After would like, a verb needs to: would like to drink.","would like の後に動詞を置くときは to が必要。"],"35":["short adj + -er / more + long adj + than","He is more taller than me.","He is taller than me.","taller 已經是比較級，不能再加 more，雙重比較是錯的。","Taller is already comparative; adding more makes a double comparative.","taller はすでに比較級。more を重ねる二重比較は誤り。"],"36":["the + adj-est / the most + adj","She is tallest in the class.","She is the tallest in the class.","最高級前面要加 the。","A superlative needs the in front: the tallest.","最上級の前には the が必要。"],"37":["too + adj / adj + enough","He is enough tall to play.","He is tall enough to play.","enough 修飾形容詞時放在後面，不是前面。","With adjectives, enough comes after the adjective: tall enough.","形容詞を修飾する enough は形容詞の後ろに置く。"],"38":["must / have to / don't have to","I don't must work tomorrow.","I don't have to work tomorrow.","must 沒有 don't must 的用法，「不必」要用 don't have to。","Must has no do-negative; say don't have to for no obligation.","must は don't must と言えない。「不要」は don't have to。"],"39":["should + base verb","You should to see a doctor.","You should see a doctor.","should 是助動詞，後面接原形，不加 to。","Should is a modal, so no to before the base verb.","should は助動詞なので、後ろに to は付けず原形を置く。"],"40":["will + base verb","It will rains tomorrow.","It will rain tomorrow.","will 後面要用動詞原形，不能加 -s。","After will, use the base verb; do not add -s.","will の後ろは動詞の原形。-s は付けない。"],"41":["will (on the spot) / be going to (plan, sign)","","","will 是當下決定，be going to 是早有計畫或有跡象。","Will is for instant decisions; be going to is for plans or visible signs.","will はその場の決定、be going to は事前の計画や兆候。"],"42":["was/were + verb-ing","I was sleep at ten.","I was sleeping at ten.","過去進行式要有 was/were + -ing，只用原形不夠。","The past continuous needs was/were plus -ing, not the base verb.","過去進行形は was/were + -ing。原形だけでは不可。"],"43":["was/were + -ing when + past simple","I was cooking while she called.","I was cooking when she called.","打斷的短動作用 when + 過去簡單式；while 後接持續的進行式。","Use when for the short interrupting action; while takes a continuous action.","割り込む短い動作には when。while は継続動作に使う。"],"44":["have/has + past participle","I have lose my keys.","I have lost my keys.","have 後面要接過去分詞 lost，不是原形。","After have/has use the past participle (lost), not the base form.","have/has の後ろは原形でなく過去分詞（lost）。"],"45":["Have you ever + past participle?","Have you ever went to Japan?","Have you ever been to Japan?","現在完成式用過去分詞：been，不是過去式 went。","The present perfect uses the participle (been), not the past form went.","現在完成形は過去形 went でなく過去分詞 been を使う。"],"46":["for + period / since + starting point","I have known her since five years.","I have known her for five years.","一段時間用 for，起點時間才用 since。","Use for with a length of time; since needs a starting point.","期間には for、起点には since を使う。"],"47":["just/already (+); yet (-, ?) + perfect","I have finished yet.","I have already finished.","yet 只用在否定句和疑問句，肯定句要用 already。","Yet is for negatives and questions; use already in positive sentences.","yet は否定文・疑問文用。肯定文では already を使う。"],"48":["past simple + finished time word","I have seen him yesterday.","I saw him yesterday.","有 yesterday 這類明確過去時間，不能用現在完成式。","With a finished time like yesterday, use the past simple, not present perfect.","yesterday など明確な過去の時点があれば現在完成形は使えない。"],"49":["If + present simple, will + base verb","If it will rain, I will stay home.","If it rains, I will stay home.","if 子句即使指未來也用現在式，不放 will。","In an if-clause, use present simple even for the future; no will.","if 節は未来のことでも現在形を使い、will は入れない。"],"50":["enjoy + verb-ing / want + to + verb","I enjoy to swim.","I enjoy swimming.","enjoy 後面要接 -ing，want 才接 to + 原形。","Enjoy takes -ing; want takes to + base verb.","enjoy の後ろは -ing。want は to + 原形。"],"51":["used to + base verb","I used to living in Taipei.","I used to live in Taipei.","used to 後面接動詞原形，不是 -ing。","After used to, use the base verb, not -ing.","used to の後ろは -ing でなく動詞の原形。"],"52":["adjective + -ly = adverb","He drives careful.","He drives carefully.","修飾動詞要用副詞 carefully，不能用形容詞 careful。","A verb needs an adverb (carefully), not the adjective careful.","動詞を修飾するのは形容詞でなく副詞 carefully。"],"53":["noun + who (person) / which (thing) + verb","The woman which called is my aunt.","The woman who called is my aunt.","關係代名詞指人用 who（或 that），which 用於物。","Use who (or that) for people; which is for things.","人には who（または that）。which は物に使う。"],"54":["a few + plural / a little + uncountable","I have a little friends.","I have a few friends.","friends 是可數複數，要用 a few，a little 配不可數。","Friends is countable, so use a few; a little goes with uncountables.","friends は可算複数なので a few。a little は不可算用。"],"55":["might/may + base verb","It might be rain later.","It might rain later.","might 後面直接接動詞原形，不要再加 be。","After might, use the bare verb; do not add be.","might の後ろは動詞の原形。be は入れない。"],"56":["verb + particle (look for, get up)","I'm looking my keys.","I'm looking for my keys.","look for 是固定片語，缺了 for 就變成「看」的意思。","Look for is a fixed phrasal verb; without for it means something else.","look for は決まった句動詞。for が欠けると意味が変わる。"],"57":["statement, + opposite-polarity tag?","It's a nice day, is it?","It's a nice day, isn't it?","肯定句後面的附加問句要用否定形 isn't it。","After a positive statement, the tag must be negative: isn't it.","肯定文の後の付加疑問は否定形 isn't it にする。"],"58":["so + adj / such + (a/an) + noun","It was so a long day.","It was such a long day.","so 後面接形容詞，後面有名詞時要用 such a。","So goes before an adjective alone; with a noun use such a.","so の後ろは形容詞のみ。名詞があるときは such a。"],"59":["subject = object → reflexive pronoun","I cut me.","I cut myself.","主詞和受詞是同一人時，受詞用反身代名詞 myself。","When subject and object are the same person, use myself.","主語と目的語が同じ人のときは再帰代名詞 myself を使う。"],"60":["have/has been + verb-ing","I have been study English for two years.","I have been studying English for two years.","have been 後面要用 -ing，表示持續中的動作。","After have been, the verb needs -ing to show an ongoing action.","have been の後ろは -ing にして継続中の動作を表す。"],"61":["had + past participle","When I arrived, the film already started.","When I arrived, the film had already started.","更早發生的事要用 had + 過去分詞，才能表示「先發生」。","The earlier action needs had + participle to show it came first.","先に起きたことは had + 過去分詞で表す。"],"62":["If + past simple, would + base verb","If I would have more time, I would learn the piano.","If I had more time, I would learn the piano.","if 子句用過去式，would 只放在主要子句。","Put the past simple in the if-clause; would belongs in the main clause.","if 節は過去形。would は主節にだけ置く。"],"63":["be + past participle (+ by)","This bridge built in 1990.","This bridge was built in 1990.","被動語態一定要有 be 動詞，只有過去分詞不完整。","The passive always needs be plus the past participle.","受動態には必ず be 動詞が必要。過去分詞だけでは不完全。"],"64":["has/have been + p.p. / modal + be + p.p.","The report has been finish.","The report has been finished.","been 之後要用過去分詞 finished，表示「被完成」。","After been, use the past participle: finished.","been の後ろは過去分詞 finished にする。"],"65":["say (that) + clause / tell + person + (that)","He said me that he was tired.","He told me that he was tired.","say 後面不直接接人，要說 say to me 或改用 tell me。","Say cannot take a person directly; use tell me or say to me.","say は人を直接目的語にできない。tell me か say to me にする。"],"66":["ask + wh-word + subject + verb (no inversion)","She asked me where did I live.","She asked me where I lived.","轉述疑問句用肯定語序，不倒裝、不用 did。","In reported questions use statement order, no inversion, no did.","間接疑問は平叙文の語順。倒置も did も使わない。"],"67":["noun, who/which + clause, (no that)","My brother, that lives in Tokyo, is a doctor.","My brother, who lives in Tokyo, is a doctor.","逗號隔開的補充說明不能用 that，指人用 who。","Commas mark extra information; that is not allowed, use who for people.","コンマで区切る補足説明では that は使えない。人には who。"],"68":["wish + past simple (were)","I wish I am taller.","I wish I were taller.","wish 後面表示不真實的願望，動詞要退到過去式 were。","After wish, move the verb back: were, not am, for an unreal wish.","wish の後ろは非現実の願望なので am でなく were にする。"],"69":["must / can't / might + be","He musts be at home; the lights are on.","He must be at home; the lights are on.","must 是助動詞，沒有 -s，後面接原形 be。","Must is a modal: no -s, and it is followed by the base form be.","must は助動詞なので -s は付かず、後ろは原形 be。"],"70":["be/get used to + noun / verb-ing","I am used to get up early.","I am used to getting up early.","be used to 的 to 是介系詞，後面要用 -ing。","In be used to, to is a preposition, so a verb after it takes -ing.","be used to の to は前置詞なので、後ろの動詞は -ing。"],"71":["make/let/have + person + base verb","The teacher made us to write the essay again.","The teacher made us write the essay again.","make、let、have 後面接原形，不加 to。","After make, let, have, use the bare verb without to.","make, let, have の後ろは to なしの原形。"],"72":["ask/tell + person + to + base verb","She asked me open the window.","She asked me to open the window.","ask 或 tell 某人做某事，要用 to + 原形。","Ask or tell someone to do something needs to + base verb.","ask / tell + 人 の後には to + 原形が必要。"],"73":["although + clause / despite + noun/-ing","Although it was raining, but we went out.","Although it was raining, we went out.","although 和 but 不能同時用，中文才會說「雖然…但是」。","Do not use although and but together; Chinese pairs them, English does not.","although と but は同時に使わない。日本語・中国語と違う。"],"74":["will be + verb-ing","This time tomorrow, I will flying to Paris.","This time tomorrow, I will be flying to Paris.","未來進行式需要 will be，少了 be 不成立。","The future continuous needs will be; without be it is wrong.","未来進行形には will be が必要。be が欠けると誤り。"],"75":["in order to / so that + base verb / clause","I saved money for buy a bike.","I saved money to buy a bike.","表示目的要用 to 或 in order to + 原形，不能用 for + 動詞。","To show purpose use to / in order to + verb, not for + verb.","目的は to / in order to + 動詞で表す。for + 動詞は不可。"],"76":["Could you tell me + wh + subject + verb?","Could you tell me where is the station?","Could you tell me where the station is?","間接問句用肯定語序，be 放在主詞後面。","An indirect question uses statement order: the subject comes before is.","間接疑問は平叙文の語順。主語の後に is を置く。"],"77":["both A and B / either…or / neither…nor","I don't like neither coffee nor tea.","I like neither coffee nor tea.","neither 本身就是否定，不能再加 don't，否則變雙重否定。","Neither is already negative; adding don't makes a double negative.","neither はすでに否定。don't を加えると二重否定になる。"],"78":["whatever/wherever/whoever + clause","Whatever you will decide, I will support you.","Whatever you decide, I will support you.","Whatever 引導的子句指未來也用現在式，不加 will。","A whatever-clause uses the present simple even for future; no will.","whatever 節は未来でも現在形を使い、will は入れない。"],"79":["verb + pronoun + particle","Please turn off it.","Please turn it off.","代名詞受詞一定要放在動詞和小品詞中間。","A pronoun object must go between the verb and the particle.","代名詞の目的語は動詞と副詞の間に置く。"],"80":["If + had + p.p., would have + p.p.","If I had studied harder, I would pass.","If I had studied harder, I would have passed.","過去的假設，結果句要用 would have + 過去分詞。","For a past unreal condition, the result clause needs would have + participle.","過去の仮定では、結果の節は would have + 過去分詞。"],"81":["If + had + p.p., would + base verb (now)","If I had taken that job, I would have been rich now.","If I had taken that job, I would be rich now.","now 表示現在的結果，主要子句要用 would + 原形。","Now signals a present result, so use would + base verb in the main clause.","now は現在の結果を示すので、主節は would + 原形にする。"],"82":["should/could have + past participle","I should called you.","I should have called you.","should 後面要接 have + 過去分詞，才表示過去該做沒做。","To talk about the past, use should have + participle, not should + past.","過去のことは should + 過去形でなく should have + 過去分詞。"],"83":["wish / if only + had + past participle","I wish I told her the truth.","I wish I had told her the truth.","對過去的遺憾，wish 後面要退一格用過去完成式 had told。","For past regret, wish needs the past perfect: had told.","過去への後悔は wish の後ろを過去完了 had told にする。"],"84":["have/get + object + past participle","I had my car repair yesterday.","I had my car repaired yesterday.","車是「被修」，所以受詞後面要用過去分詞 repaired。","The car is repaired by someone, so use the participle: repaired.","車は「修理される」側なので、目的語の後ろは過去分詞 repaired。"],"85":["will have + past participle","By 2030, I will had finished my degree.","By 2030, I will have finished my degree.","will 後面要接 have，不能接 had。","After will use have (not had) plus the past participle.","will の後ろは had でなく have + 過去分詞。"],"86":["-ing / p.p. clause, main clause","Walk home, I met an old friend.","Walking home, I met an old friend.","分詞構句要用 -ing 形，不能用動詞原形開頭。","A participle clause needs -ing; a bare verb cannot start it.","分詞構文は動詞の原形でなく -ing 形で始める。"],"87":["suggest/deny/admit + -ing / that","She suggested to go to the beach.","She suggested going to the beach.","suggest 後面接 -ing 或 that 子句，不接 to。","Suggest takes -ing or a that-clause, never to + verb.","suggest の後ろは -ing か that 節。to 不定詞は不可。"],"88":["It is/was + focus + that/who + clause","It were Tom who broke the window.","It was Tom who broke the window.","分裂句的 It 固定配單數 is/was，不隨後面的名詞變化。","In cleft sentences it always takes is/was, whatever the focus noun is.","強調構文の it は常に is/was。後ろの名詞に合わせて変えない。"],"89":["do/does/did + base verb (emphasis)","I do likes your new haircut!","I do like your new haircut!","強調的 do 已帶人稱變化，後面動詞要用原形，不加 -s。","Emphatic do already carries the person ending, so the verb stays base.","強調の do が人称を担うので、動詞は原形のまま -s は付けない。"],"90":["Never + have/has + subject + past participle","Never I have seen such a beautiful place.","Never have I seen such a beautiful place.","中文沒有倒裝，容易照肯定句語序；否定副詞在句首時，助動詞要提到主詞前。","A negative adverb at the start forces question word order: auxiliary before the subject.","否定副詞が文頭に来たら、助動詞を主語の前に出す。"],"91":["first mention: a/an; known: the","I saw a dog. A dog was very big.","I saw a dog. The dog was very big.","中文沒有冠詞；再次提到同一個已知的東西時，要用 the 指「剛才那一隻」。","Use a for new things and the for something already mentioned or known to both people.","初出は a、すでに話題に出たものは the を使う。"],"92":["make + result; do + activity","She did a cake for his birthday.","She made a cake for his birthday.","中文都說「做」；做出成品用 make，做事情或工作用 do，要靠搭配記。","Chinese uses one verb for both; English makes a product but does an activity or task.","日本語は「作る・する」だが、成果物は make、行為や作業は do。"],"93":["Sentence. However, sentence","It was cheap, however it broke quickly.","It was cheap; however, it broke quickly.","however 是副詞不是連接詞，不能只靠逗號接兩句，要用句號或分號。","However is an adverb, not a conjunction, so a comma alone cannot join two sentences.","however は副詞で接続詞ではないので、コンマだけで2文をつなげない。"],"94":["tend to + base verb","Prices tend rising in summer.","Prices tend to rise in summer.","tend 後面一定要接 to + 原形動詞，不能直接接動詞或 -ing。","Tend must be followed by to plus a base verb, not an -ing form.","tend の後ろは to＋動詞の原形で、-ing は使えない。"],"95":["He is said + to-infinitive","He is said be rich.","He is said to be rich.","用被動「據說」時，said 後面要補 to，再接原形動詞。","In the passive form, said needs to before the verb: is said to be.","受身の is said の後ろには to が必要で、to be のようにつなぐ。"],"96":["what + subject + verb","I don't understand what did he say.","I don't understand what he said.","what 子句在句中是名詞子句，不是問句，所以不能用 did 倒裝。","A what-clause inside a sentence is not a question, so it keeps statement word order.","文中の what 節は疑問文ではないので、did を使わず普通の語順にする。"],"97":["unless + positive verb","I won't go unless you don't come with me.","I won't go unless you come with me.","unless 本身已經有「如果不」的意思，後面再加 not 就變成雙重否定。","Unless already means if not, so adding not makes a double negative.","unless がすでに「もし〜でなければ」の意味なので、not は重ねない。"],"98":["as if + past subjunctive (were)","He talks like if he were the boss.","He talks as if he were the boss.","「好像」要用 as if / as though，不能說 like if。","Say as if or as though for \"as if it were so\"; like if is not English.","「まるで〜のように」は as if / as though で、like if とは言わない。"],"99":["","","","正式與非正式要看對象與場合選字，不是文法對錯問題。","Formal or informal wording depends on the reader and situation, not on grammar rules.","フォーマルかカジュアルかは相手と場面で選ぶもので、文法の誤りではない。"],"100":["is believed + to have + past participle","The suspect is believed having left the country.","The suspect is believed to have left the country.","believe 的被動後面要接 to，不能接 -ing；已發生的事用 to have + 過去分詞。","After a passive like is believed, use to-infinitive; for past events use to have + past participle.","is believed の後ろは to 不定詞。過去のことは to have＋過去分詞。"],"101":["suggest + that + subject + base verb","I suggest that he sees a doctor.","I suggest that he see a doctor.","suggest 後面的 that 子句要用原形動詞，所以第三人稱單數不加 -s。","After suggest, a that-clause takes the base verb, so no -s for he.","suggest の that 節は動詞の原形を使うので、he でも -s を付けない。"],"102":["Had + subject + past participle","Did I know, I would have helped.","Had I known, I would have helped.","省略 if 時，過去完成式要倒裝成 Had I known，不能借用 did。","When if is dropped, a past perfect condition inverts: Had I known, not Did I know.","if を省くときは過去完了を倒置して Had I known とする。"],"103":["so + auxiliary + subject","She likes tea, and so likes he.","She likes tea, and so does he.","so 之後要接助動詞再接主詞（so does he），不能照原本動詞順序。","After so, use an auxiliary then the subject: so does he, not so likes he.","so の後ろは助動詞＋主語（so does he）にする。"],"104":["as a matter of fact","As a matter fact, I agree with you.","As a matter of fact, I agree with you.","這是固定片語，of 不能漏掉，要整組背。","It is a fixed phrase; the word of cannot be left out.","決まった表現なので of を落とさずまるごと覚える。"],"105":["verb -> noun (decide -> decision)","Their quick decided surprised us.","Their quick decision surprised us.","名詞化後要用名詞形 decision；形容詞 quick 後面不能放動詞過去式。","After an adjective like quick you need the noun decision, not the verb form decided.","形容詞 quick の後ろには名詞 decision が必要で、動詞の形は使えない。"],"106":["in terms of + noun","In term of price, this phone is the best.","In terms of price, this phone is the best.","固定用法是 in terms of，terms 要用複數。","The fixed phrase is in terms of, with terms in the plural.","決まった形は in terms of で、terms は複数形。"],"107":["adjective + fixed preposition","She is keen in painting.","She is keen on painting.","keen 固定搭配 on；不能依中文「對…有興趣」亂選介系詞。","Keen goes with on; the preposition is fixed and cannot be guessed from your own language.","keen は on と一緒に使う。前置詞は決まっていて母語から推測できない。"],"108":["A, whereas B","He loves summer, whereas but she prefers winter.","He loves summer, whereas she prefers winter.","whereas 本身就表示對比，不能再加 but，中文「但是…而」容易重複。","Whereas already shows contrast, so do not add but.","whereas だけで対比を表すので、but を重ねない。"],"109":["idiom: keep the exact words","The test was a piece of a cake.","The test was a piece of cake.","慣用語要整組記，不能加字或換字；cake 前沒有 a。","Idioms are fixed; adding or changing a word breaks them: a piece of cake.","慣用句は決まった形で覚える。余計な語を足さない。"],"110":["run out of + noun","We ran out the milk.","We ran out of the milk.","run out 後面接名詞要加 of，片語動詞的介系詞不能漏。","Run out needs of before a noun; the particle cannot be dropped.","run out の後ろに名詞が来るときは of が必要。"],"111":["number-noun-adjective (no plural)","He has a five-years-old son.","He has a five-year-old son.","複合形容詞中的名詞不加 s，因為整組在修飾 son。","Inside a compound adjective the noun stays singular: five-year-old.","複合形容詞の中の名詞は単数形のまま：five-year-old。"],"112":["Only then + auxiliary + subject","Only then I realised my mistake.","Only then did I realise my mistake.","Only + 時間詞放句首時，要用助動詞倒裝：did I realise。","Only plus a time phrase at the start triggers inversion: did I realise.","Only＋時を表す語句が文頭に来ると倒置になる：did I realise。"],"113":["intensifier + fixed collocation","The idea is highly ridiculous.","The idea is utterly ridiculous.","加強語氣副詞有固定搭配：utterly ridiculous；highly 多搭 recommended。","Intensifiers pair with certain words: utterly ridiculous, highly recommended.","強調の副詞は相性が決まっている：utterly ridiculous、highly recommended。"],"114":["bound to + base verb","You are bound pass if you study.","You are bound to pass if you study.","be bound 後面要加 to 再接原形動詞，to 不能漏。","Be bound is followed by to plus the base verb.","be bound の後ろは to＋動詞の原形。"],"115":["would rather + base verb","I would rather to stay at home tonight.","I would rather stay at home tonight.","would rather 後面直接接原形，不加 to（情態動詞後面都不加 to）。","Would rather takes the bare infinitive, like other modal verbs: no to.","would rather の後ろは to なしの原形。"],"116":["It's time + subject + past simple","It's time you go to bed.","It's time you went to bed.","It's time 後面接主詞時，動詞用過去式表示「早該做了」。","With a subject after It's time, use the past simple to say it is already late.","It's time の後に主語が来たら動詞は過去形で、「もう遅いくらい」を表す。"],"117":["must have been + -ing","You must have been work all night.","You must have been working all night.","must have been 後面表示持續的動作要用 -ing。","Must have been is followed by an -ing form for an ongoing past action.","must have been の後ろは、継続した動作を表す -ing 形。"],"118":["I'd argue that + full clause","I'd argue that education more important than money.","I'd argue that education is more important than money.","that 子句是完整句子，中文常省略「是」，英文不能漏掉 be 動詞。","The that-clause needs a verb; do not drop is as you would in Chinese.","that 節は完全な文なので be 動詞を落とさない。"],"119":["so + adj + that / too + adj + to","He is too tired that he can't drive.","He is too tired to drive.","too…to 與 so…that 是兩種句型，不能混在一起。","Too…to and so…that are different patterns; do not mix them.","too…to と so…that は別の型なので混ぜない。"],"120":["Subject + to + base verb (future)","PM to visiting Japan next week","PM to visit Japan next week","標題用 to + 原形表示未來計畫，to 後面不能加 -ing。","In headlines, to plus a base verb shows a future plan; do not use -ing.","見出しでは to＋原形で未来の予定を表す。-ing は使わない。"],"121":["verb + adverb (sharply)","Sales rose sharp by 20% last year.","Sales rose sharply by 20% last year.","修飾動詞 rose 要用副詞 sharply，不是形容詞 sharp。","Use the adverb sharply, not the adjective sharp, to describe how sales rose.","動詞 rose を修飾するのは副詞 sharply で、形容詞 sharp ではない。"],"122":["result in = cause; result from = due to","Stress can result to health problems.","Stress can result in health problems.","result 的結果用 in，原因用 from，介系詞不可用 to。","Result takes in for the effect and from for the cause, never to.","result は結果に in、原因に from を使い、to は使えない。"],"123":["A possible solution is to + base verb","A possible solution is build more buses.","A possible solution is to build more buses.","solution is 後面接動作時要用 to + 原形，不能直接接原形。","After solution is, an action needs to plus the base verb.","solution is の後ろで動作を言うときは to＋原形が必要。"],"124":["Do/Does + subject + base verb","Do we really wanting to lose our parks?","Do we really want to lose our parks?","助動詞 do 之後動詞用原形，不能再加 -ing。","After the auxiliary do, the main verb is a base form, not -ing.","助動詞 do の後ろの動詞は原形で、-ing にしない。"],"125":["significant (adj) / significance (noun)","The results are statistically significance.","The results are statistically significant.","are 後面要用形容詞 significant，不是名詞 significance。","After are you need the adjective significant, not the noun significance.","are の後ろは形容詞 significant で、名詞 significance ではない。"],"126":["were + past participle","The samples were collect in June.","The samples were collected in June.","被動語態是 be + 過去分詞，動詞要加 -ed。","The passive is be plus past participle, so collect becomes collected.","受身は be＋過去分詞なので collect は collected にする。"],"127":["suggest that + clause","The data suggest sleep to affect memory.","The data suggest that sleep affects memory.","suggest 後面接 that 子句，不能用「suggest + 人／物 + to 不定詞」。","Suggest takes a that-clause, not an object plus to-infinitive.","suggest の後ろは that 節で、「目的語＋to 不定詞」にはできない。"],"128":["Admittedly, A; however, B","Admittedly, the plan is expensive, however, it will save money in the long run.","Admittedly, the plan is expensive; however, it will save money in the long run.","however 前面要用分號或句號，只用逗號會變成逗號連接兩句。","Before however use a semicolon or full stop; a comma alone creates a comma splice.","however の前はセミコロンかピリオド。コンマだけでは文がつながらない。"],"129":["this/these + noun","Prices have risen. These increase affects everyone.","Prices have risen. This increase affects everyone.","this 對單數、these 對複數，要與後面名詞一致。","This goes with singular nouns and these with plural; match the noun.","this は単数、these は複数名詞に使い、後ろの名詞と一致させる。"],"130":["argues + that + clause","The author argues what exercise improves mood.","The author argues that exercise improves mood.","argue 後面引導內容要用 that，不是 what。","Use that, not what, to introduce the content after argues.","argue の後ろで内容を導くのは that で、what ではない。"],"131":["I am writing to + base verb","I am writing for ask about your opening hours.","I am writing to ask about your opening hours.","表示目的要用 to + 原形，不能用 for + 原形。","Purpose is shown by to plus a base verb, not for plus a verb.","目的は to＋原形で表し、for＋動詞とは言わない。"],"132":["appreciate it if you could","I would appreciate if you could replace it.","I would appreciate it if you could replace it.","appreciate 後面接 if 子句時，中間要加 it。","Appreciate needs it before an if-clause: appreciate it if.","appreciate の後ろに if 節を続けるときは it が必要：appreciate it if。"],"133":["make ends meet","I can barely make end meet.","I can barely make ends meet.","慣用語要整組記住，end 要用複數 ends。","The idiom is fixed: ends is plural.","慣用句は決まった形で、ends は複数形。"],"134":["look into + object","We will look the problem into.","We will look into the problem.","look into 是不可分開的片語動詞，受詞要放在 into 後面。","Look into is inseparable, so the object goes after into.","look into は分離できないので、目的語は into の後ろに置く。"],"135":["mis- + verb","I completely disunderstood the question.","I completely misunderstood the question.","「誤解」的前綴是 mis-，不是 dis-，前綴不能亂換。","The prefix meaning wrongly is mis-, not dis-.","「誤って」を表す接頭辞は mis- で、dis- ではない。"],"136":["develop -> development (-ment)","The develop of the area is rapid.","The development of the area is rapid.","The 後面要名詞，動詞 develop 要加 -ment 變成 development。","After the you need a noun, so develop becomes development.","the の後ろには名詞が必要なので、develop を development にする。"],"137":["heavy rain, strong coffee","We had strong rain all night.","We had heavy rain all night.","rain 習慣搭配 heavy，不是 strong；搭配不能直接用中文字面翻。","Rain collocates with heavy, not strong; do not translate word for word.","rain は heavy と組み、strong とは言わない。直訳は不可。"],"138":["","","","委婉語是選詞的問題，重點在場合與禮貌，不是句型對錯。","A euphemism is a word choice for politeness, not a sentence pattern with a right or wrong form.","婉曲表現は丁寧さのための言葉選びで、文型の正誤ではない。"],"139":["","","","語體轉換是換成較正式的字詞，意思相同，沒有固定的錯誤句型。","Shifting register means swapping to more formal words; there is no single set error.","語体の切り替えはより丁寧な語に言い換えることで、決まった誤文はない。"],"140":["Not only + auxiliary + subject, but also","Not only he apologised, but he also paid for the damage.","Not only did he apologise, but he also paid for the damage.","Not only 放句首時，後面要像問句一樣倒裝：did he apologise。","With Not only first, the clause inverts like a question: did he apologise.","Not only が文頭にあると、疑問文のように倒置：did he apologise。"],"141":["What + subject + verb + is + noun","What I need it is a good night's sleep.","What I need is a good night's sleep.","What 子句本身就是主詞，後面直接接 is，不能再加 it。","The what-clause is the subject, so is follows directly; do not add it.","What 節がそのまま主語なので、すぐ is が続く。it は入れない。"],"142":["Having + past participle, clause","Having finish his homework, he went out.","Having finished his homework, he went out.","Having 後面要用過去分詞，finish 要變 finished。","Having is followed by a past participle: finished, not finish.","Having の後ろは過去分詞なので finished にする。"],"143":["Were it not for + noun","Weren't it for your help, I would have failed.","Were it not for your help, I would have failed.","倒裝條件句的否定是 Were it not for，not 放在 it 後面，不用縮寫 weren't。","In this inversion not follows the subject: Were it not for, never Weren't it for.","倒置条件文の否定は Were it not for で、not は主語の後に置く。"],"144":["Be that as it may","Be it as that may, we must finish today.","Be that as it may, we must finish today.","這是固定片語，詞序不能換成 Be it as that may。","It is a fixed phrase and the word order cannot change.","決まった表現なので語順を変えられない。"],"145":["needn't have + past participle","You needn't to have bought flowers.","You needn't have bought flowers.","needn't 是情態動詞，後面不加 to，直接接 have + 過去分詞。","Needn't is modal, so no to: needn't have bought.","needn't は助動詞なので to を付けず、そのまま have＋過去分詞。"],"146":["by far the + superlative","It was by far the most best meal I've had.","It was by far the best meal I've had.","best 本身已是最高級，不能再加 most（雙重最高級）。","Best is already a superlative; do not add most.","best はすでに最上級なので most を重ねない。"],"147":["","","","反諷靠語氣與情境判斷，沒有固定的文法錯誤。","Irony depends on tone and context, so there is no fixed grammar error.","皮肉は口調と状況で決まるもので、決まった文法の誤りはない。"],"148":["in the dumps","He has been down on the dumps all week.","He has been down in the dumps all week.","慣用語 down in the dumps 的介系詞是 in，不是 on。","The idiom uses in: down in the dumps, not on.","慣用句 down in the dumps の前置詞は in で、on ではない。"],"149":["","","","英式與美式只是用字與拼法的差異，兩種都正確。","British and American forms differ in spelling and word choice; both are correct.","英米の違いは綴りや語の選び方で、どちらも正しい。"],"150":["We could consider X if you + present","We could consider a discount if you will order in bulk.","We could consider a discount if you order in bulk.","if 條件句裡不用 will，用現在式表示未來條件。","In an if-clause use the present tense, not will, for a future condition.","if 節では未来のことでも will を使わず現在形にする。"],"151":["I'd like to + base verb","Today I'd like introduce our new product.","Today I'd like to introduce our new product.","would like 後面要接 to + 原形，to 不能漏。","Would like is followed by to plus a base verb.","would like の後ろは to＋動詞の原形で、to を落とさない。"],"152":["Could I + base verb","Sorry to interrupt, but could I to ask a question?","Sorry to interrupt, but could I ask a question?","could 是情態動詞，後面直接接原形，不加 to。","Could is modal, so it takes the bare infinitive: no to.","could は助動詞なので、to なしで原形が続く。"],"153":["consider + -ing","You might consider to change the timing.","You might consider changing the timing.","consider 後面接動名詞 -ing，不接 to 不定詞。","Consider is followed by an -ing form, not a to-infinitive.","consider の後ろは動名詞 -ing で、to 不定詞ではない。"],"154":["fixed allusion: Achilles' heel","Public speaking is his heel of Achilles.","Public speaking is his Achilles' heel.","典故有固定說法 Achilles' heel，不能照中文「阿基里斯的腳跟」改語序。","The allusion has a fixed form, Achilles' heel; do not rebuild it from your own language.","故事由来の表現は Achilles' heel と決まっていて、語順を変えられない。"],"155":["Actions speak louder than words","Action speak louder than words.","Actions speak louder than words.","諺語主詞用複數 actions，與動詞 speak 一致，也不能改字。","The proverb uses plural actions with speak; it cannot be changed.","ことわざの主語は複数形 actions で、動詞 speak と一致している。"],"156":["under the weather","I'm feeling under the climate today.","I'm feeling under the weather today.","隱喻是固定說法，weather 不能換成近義詞 climate。","Metaphors are fixed; weather cannot be swapped for climate.","比喩は決まった形で、weather を climate に言い換えられない。"],"157":["put up with + noun","I can't put up this noise.","I can't put up with this noise.","三字片語動詞要完整，with 不能漏；put up 單獨是別的意思。","A three-part phrasal verb must be complete; put up alone has a different meaning.","3語の句動詞は全部そろえる。with を落とすと意味が変わる。"],"158":["pay attention (to)","Please do attention to the instructions.","Please pay attention to the instructions.","attention 的搭配動詞是 pay，不是 do，中文「做」不能直接套。","Attention goes with pay, not do.","attention と組む動詞は pay で、do ではない。"],"159":["","","","語氣是作者態度與用字風格，沒有單一的文法錯誤。","Tone is the writer's attitude shown through word choice, not a single grammar rule.","トーンは書き手の態度と言葉選びで、1つの文法の誤りではない。"],"160":["In conclusion, + clause","In conclude, public transport reduces pollution.","In conclusion, public transport reduces pollution.","In 後面要名詞 conclusion，不是動詞 conclude。","After In you need the noun conclusion, not the verb conclude.","In の後ろは名詞 conclusion で、動詞 conclude ではない。"],"161":["Who wouldn't + base verb?","Who wouldn't wants a better life?","Who wouldn't want a better life?","wouldn't 之後動詞用原形，不加 -s。","After wouldn't use the base verb, with no -s.","wouldn't の後ろは動詞の原形で、-s は付けない。"],"162":["A, B and C in the same form","She likes reading, writing and to paint.","She likes reading, writing and painting.","並列的項目要同形：reading, writing, painting 都用 -ing。","Items in a list need the same form: reading, writing, painting.","並べる項目は同じ形にする：reading, writing, painting。"],"163":["the + noun + of + the + noun","The analysis the data revealed a clear trend.","The analysis of the data revealed a clear trend.","名詞化後常用 of 連接被分析的對象，of 不能漏。","A nominalised noun usually links its object with of; do not drop it.","名詞化した語は of で対象につなぐ。of を落とさない。"],"164":["core noun decides verb agreement","The rapid growth of cities cause many problems.","The rapid growth of cities causes many problems.","動詞要與核心名詞 growth（單數）一致，不是旁邊的 cities。","The verb agrees with the head noun growth, not with cities.","動詞は核となる名詞 growth（単数）に合わせ、cities には合わせない。"],"165":["may be due to + noun","This may be due of a lack of sleep.","This may be due to a lack of sleep.","due 的固定搭配是 due to，不是 due of。","Due is followed by to, not of.","due は due to の形で、due of とは言わない。"],"166":["A strength ... is ...","A strength of the study are its large sample.","A strength of the study is its large sample.","主詞是 A strength（單數），所以用 is，不被後面的 study 影響。","The subject is the singular strength, so use is.","主語は単数の A strength なので is を使う。"],"167":["Smith ... whereas Brown + verb(s)","Smith and Lee agree that sleep matters, whereas Brown disagree.","Smith and Lee agree that sleep matters, whereas Brown disagrees.","Brown 是單數第三人稱，動詞要加 -s；對比的兩半各自要主謂一致。","Brown is third person singular, so the verb needs -s in the contrast clause.","Brown は三人称単数なので、対比の後半でも動詞に -s が必要。"],"168":["shall + base verb","The tenant shall to pay rent on the first day of each month.","The tenant shall pay rent on the first day of each month.","shall 是情態動詞，後面直接接原形，不加 to。","Shall is modal, so it takes the base verb without to.","shall は助動詞なので、to なしで動詞の原形が続く。"],"169":["play devil's advocate","Let me play a devil's advocate for a moment.","Let me play devil's advocate for a moment.","這個慣用語 devil's advocate 前面不加 a，要整組記。","The idiom has no article: play devil's advocate.","この慣用句には冠詞を付けない：play devil's advocate。"],"170":["Latin phrase + singular noun + verb","Money per se do not make people happy.","Money per se does not make people happy.","per se 只是修飾語，主詞是 Money（單數、不可數），動詞用 does。","Per se is only a modifier; the subject money is singular, so use does.","per se は修飾語にすぎず、主語 Money は単数なので does を使う。"],"171":["sheer + uncountable noun","It was a sheer luck that we found it.","It was sheer luck that we found it.","luck 不可數，sheer luck 前面不加 a。","Luck is uncountable, so there is no a before sheer luck.","luck は不可算名詞なので、sheer luck の前に a は付けない。"],"172":["","","","同義詞的差別在褒貶內涵，不是文法正誤。","Synonyms differ in positive or negative feeling, not in grammatical correctness.","類義語の違いは良い・悪いのニュアンスで、文法の正誤ではない。"],"173":["abstract noun, no article","The honest is the best policy.","Honesty is the best policy.","要用名詞 honesty 表示概念，形容詞 honest 不能當名詞。","Use the noun honesty for the idea; the adjective honest cannot stand as a noun.","概念を表すには名詞 honesty を使い、形容詞 honest は名詞の代わりにならない。"],"174":["Should + subject + base verb","Should you will need any help, please contact me.","Should you need any help, please contact me.","倒裝的 Should you 後面直接接原形，不再加 will。","In Should you…, the verb is a base form; do not add will.","Should you の後ろは動詞の原形で、will は付けない。"],"175":["Little did + subject + base verb","Little they knew what was coming.","Little did they know what was coming.","Little 放句首表否定時，要倒裝：did they know。","Little at the start is negative and triggers inversion: did they know.","Little が文頭で否定の意味になるときは倒置：did they know。"],"176":["","","","諷刺是一種寫作手法，重點在讀出作者的反話，不是句型錯誤。","Satire is a technique where you read the writer's irony; it is not a sentence error.","風刺は書き手の皮肉を読み取る技法で、文型の誤りではない。"],"177":["exactly + exact number","Exactly about 37% of the students passed.","Exactly 37% of the students passed.","exactly 表示精確，不能和表示大概的 about 一起用，兩者意思衝突。","Exactly means precise, so it cannot be combined with about.","exactly は正確さを表すので、おおよそを表す about とは一緒に使えない。"],"178":["discuss + object (no about)","The article mainly discusses about how cities can cut pollution.","The article mainly discusses how cities can cut pollution.","discuss 是及物動詞，後面直接接受詞，不加 about。","Discuss is transitive, so it takes its object directly with no about.","discuss は他動詞なので、about を付けず目的語を直接続ける。"],"179":["propose that + subject + base verb","I would like to propose that uniforms to be banned.","I would like to propose that uniforms be banned.","propose that 之後用原形動詞 be，不用 to be。","After propose that, use the bare form be, not to be.","propose that の後ろは be の原形で、to be にはしない。"]};
 /* LEX-01 big word bank en (generated by tools/make_words4.py; sources in the in-app credits) */
 LEXBANK("en",`was|v.|是；在（過去式）|1|だった；〜であった|a|That was the best day of my life.|那是我生命中最美的一天。|あの日が私の人生で最高の日だった。
 an|art.|一|1|一つの；ある|h|You had better take an umbrella with you.|你最好隨身帶把傘。|傘を持っていった方がいいよ。
@@ -6110,7 +6111,7 @@ circulation|n.|流通；迴圈；發行量|56|流通；循環|a|Moderate exercis
 clarity|n.|清楚；明晰|56|明瞭さ；明快さ；透明度|h|The teacher explained the rule with great clarity, so everyone understood.|老師把規則解釋得非常清楚，所以每個人都懂了。|先生は規則をとても明確に説明したので、みんなが理解した。
 clutch|n.|抓緊；掌握；離合器；抓住|56|クラッチ|a|He clutched her arm firmly.|他牢牢地抓住了她的手臂。|彼女の腕をしっかりとつかんだ。
 comic|n.|連環漫畫；喜劇演員；滑稽的人；滑稽的|56|コミック|a|All the characters of this comic are girls.|這部漫畫登場的人物全是少女。|この漫画の登場人物は全て少女です。
-commons|n.|平民；下議院；公共食堂|85|庶民；下院；共有地|h|||
+commons|n.|平民；下議院；公共食堂|85|庶民；下院；共有地|h|The bill was debated in the House of Commons.|這項法案在下議院進行辯論。|その法案は庶民院で議論された。
 confirmation|n.|證實；證明；批准|56|確認；確かめ|a|Thank you so much for the punctual confirmation.||早々のご確認、誠に有難うございました。
 constituent|n.|成分；選民；構成物；構成的|56|構成要素；有権者；構成する|d|The senator avowed his devotion to his constituents.||その上院議員は、自分の選挙区の人々のために一身を捧げると率直に言明した。
 controller|n.|控制器；管理者|56|コントローラー；管制官|a|Air traffic controllers are under severe mental strain.||航空管制官は厳しい精神的緊張にさらされている。
@@ -6845,7 +6846,7 @@ inclusion|n.|包含；內含物|60|包括；包含|a|The inclusion of a short vi
 inclusive|adj.|包含的；包括的|60|包括的な；含めた；インクルーシブな|h|This list is inclusive of the past members of the group.||この表には過去の会員も含まれている。
 indefinitely|adv.|無期限地|60|無期限に；果てしなく|h|Some cookies are stored indefinitely on users' hard drives.||いくつかのクッキーは無期限にユーザーのハードディスクに保存される。
 inflate|v.|使膨脹；使得意；使通貨膨脹；充氣|60|膨らませる；膨張させる；水増しする|h|The frog inflated himself more and more, until finally he burst.||カエルはどんどん腹をふくらませとうとう破裂してしまった。
-innings|n.|局；回合；盤|85|回；イニング；好機|h|||
+innings|n.|局；回合；盤|85|回；イニング；好機|h|The team scored three runs in the first innings.|球隊在第一局拿下三分。|チームは第一イニングで三点を取った。
 intellect|n.|智力；出眾的才華；知識分子|60|知性；知力；知識人|d|It is beyond the boundaries of human intellect.||それは人知の限界を越えている。
 intellectually|adv.|智力上；知性上；理智地|60|知的に；知性の面で|h|Intellectually we know prejudice is wrong.||私たちは頭では偏見が間違っていることは知っている。
 intuition|n.|直覺；直覺的知識|60|直感；直観|a|By intuition he knew she was lying.|他憑直覺發現她在撒謊。|彼は直感で彼女の嘘をついているとわかった。
@@ -14086,270 +14087,270 @@ nomenclature|n.|命名法；專門語；術語|81|命名法；専門用語；術
 nonexistent|adj.|不存在的|81|ない；皆無|a|Love is blind, but jealousy can see even nonexistent things.|愛是盲目的，但是嫉妒卻可以看到即使並不存在的東西。|愛は盲目であるが、嫉妬は存在しないものまで見せることがある。
 noose|n.|套索；束縛；陷阱；用套索捉|81|投げ縄；束縛；罠|h|The police tightened the noose around the gang.|警方對那夥人收緊了包圍圈。|警察は一味に対する包囲網を狭めた。
 northbound|adj.|北行的|81|北行きの|h|The northbound train is delayed.|北上的列車誤點了。|北行きの列車が遅れている。
-notoriety|n.|惡名；臭名；聲名狼藉|81|悪名；悪評|d|||
-nutty|adj.|有堅果味的；古怪的|81|ナッツの入った；風変わりな|h|||
-opal|n.|蛋白石；貓眼石|81|オパール；蛋白石|b|||
-outback|n.|內地；內地的|81|奥地；内陸部|h|||
-overdrive|v.|驅使過度；使工作過度；超速檔|81|過度に働かせる；オーバードライブ|d|||
-palsy|n.|中風；麻痺；顫動|81|中気；中風|b|||
+notoriety|n.|惡名；臭名；聲名狼藉|81|悪名；悪評|d|The actor gained notoriety after the scandal.|那位演員在醜聞之後聲名狼藉。|その俳優はスキャンダルの後、悪名を得た。
+nutty|adj.|有堅果味的；古怪的|81|ナッツの入った；風変わりな|h|This bread has a rich, nutty flavor.|這種麵包有濃郁的堅果風味。|このパンは濃厚なナッツの風味がする。
+opal|n.|蛋白石；貓眼石|81|オパール；蛋白石|b|She wore a ring set with a milky white opal.|她戴著一枚鑲有乳白色蛋白石的戒指。|彼女は乳白色のオパールをあしらった指輪をはめていた。
+outback|n.|內地；內地的|81|奥地；内陸部|h|They drove for days across the dry outback.|他們開了好幾天的車穿越乾燥的內陸地區。|彼らは乾燥したアウトバックを何日も車で走った。
+overdrive|v.|驅使過度；使工作過度；超速檔|81|過度に働かせる；オーバードライブ|d|Don't overdrive the old engine on a long trip.|長途旅行時別讓這台老引擎過度運轉。|長旅で古いエンジンを酷使しないでください。
+palsy|n.|中風；麻痺；顫動|81|中気；中風|b|After the stroke, he suffered from palsy in his left hand.|中風之後，他的左手出現麻痺。|脳卒中の後、彼は左手に麻痺が残った。
 pandemic|adj.|大流行的；普遍的；全世界的|81|世界的流行の；広範囲に及ぶ|h|What's the difference between an epidemic and a pandemic?||エピデミックとパンデミックって、何が違うの？
 pang|n.|劇痛；悲痛；苦悶；使劇痛|81|激痛；苦悩|h|He felt the pangs of conscience.||彼は良心のとがめを感じた。
-paparazzi|n.|狗仔隊|81|パパラッチ|d|||
+paparazzi|n.|狗仔隊|81|パパラッチ|d|The paparazzi waited outside the hotel all night.|狗仔隊整晚都在飯店外守候。|パパラッチは一晩中ホテルの外で待ち構えていた。
 paramedic|n.|傘兵軍醫；傘降急救人員|81|救急救命士；救急隊員|d|Paramedics are on the scene.|醫護人員已抵達事發現場。|
-paramilitary|adj.|輔助軍事的|81|準軍事的な；補助軍事の|h|||
-payer|n.|支付者；付款人|81|支払人；支払者|d|||
-penitentiary|n.|監獄；收容所；教養所；用作感化的|81|刑務所；矯正施設|d|||
+paramilitary|adj.|輔助軍事的|81|準軍事的な；補助軍事の|h|The government banned the paramilitary group.|政府取締了那個準軍事組織。|政府はその準軍事組織を禁止した。
+payer|n.|支付者；付款人|81|支払人；支払者|d|The bank will contact the payer if the check bounces.|如果支票跳票，銀行會聯絡付款人。|小切手が不渡りになれば、銀行は支払人に連絡する。
+penitentiary|n.|監獄；收容所；教養所；用作感化的|81|刑務所；矯正施設|d|He spent ten years in the penitentiary.|他在監獄裡待了十年。|彼は十年間刑務所で過ごした。
 perk|n.|津貼；額外待遇|81|特典；役得|b|He perked up when he heard Skura's voice.|他聽到斯庫拉的聲音，便來了精神。|
-peruse|v.|熟讀；精讀；閱讀|81|熟読する；精読する|h|||
-playa|n.|幹鹽湖；河灘；海邊休養地|81|乾燥湖；干上がった湖床|h|||
-playhouse|n.|劇場；兒童之家；玩具房|81|芝居小屋|a|||
-polka|n.|波爾卡舞；女用緊身短上衣|81|ポルカ|a|||
-polytechnic|adj.|各種工藝的；工藝教育的；工藝專科學校；理工專科學校|81|工芸の；工業専門学校|h|||
-popularly|adv.|通俗地；平易地；透過民眾|81|一般的に；広く|h|||
+peruse|v.|熟讀；精讀；閱讀|81|熟読する；精読する|h|I like to peruse the newspaper over breakfast.|我喜歡在早餐時細讀報紙。|私は朝食をとりながら新聞をじっくり読むのが好きだ。
+playa|n.|幹鹽湖；河灘；海邊休養地|81|乾燥湖；干上がった湖床|h|The playa turns into a huge lake after heavy rain.|大雨過後，這片乾鹽湖會變成一座大湖。|大雨の後、そのプラヤは巨大な湖になる。
+playhouse|n.|劇場；兒童之家；玩具房|81|芝居小屋|a|The town's old playhouse puts on a new show every month.|鎮上的老劇場每個月都推出新的演出。|町の古い劇場は毎月新しい公演を行う。
+polka|n.|波爾卡舞；女用緊身短上衣|81|ポルカ|a|The band played a lively polka at the wedding.|樂團在婚禮上演奏了一首輕快的波爾卡。|バンドは結婚式で陽気なポルカを演奏した。
+polytechnic|adj.|各種工藝的；工藝教育的；工藝專科學校；理工專科學校|81|工芸の；工業専門学校|h|She studied at a polytechnic college near the coast.|她就讀於海邊的一所工藝學院。|彼女は海沿いの工科大学で学んだ。
+popularly|adv.|通俗地；平易地；透過民眾|81|一般的に；広く|h|This dish is popularly known as the national favorite.|這道菜被大眾稱為國民美食。|この料理は国民的人気料理として広く知られている。
 pornographic|adj.|淫穢作品的；色情的|81|ポルノの；猥褻な|h|||
-posterior|adj.|在後的；其次的；後面的；後部|81|後方の；後部；お尻|h|||
+posterior|adj.|在後的；其次的；後面的；後部|81|後方の；後部；お尻|h|The posterior part of the skull protects the brain.|頭骨的後部保護著大腦。|頭蓋骨の後部は脳を守っている。
 prank|n.|開玩笑；惡作劇；戲謔；盛裝|81|いたずら；悪ふざけ|b|That naughty boy annoys me by his pranks.||あのわんぱく小僧のいたずらには閉口する。
 precept|n.|規誡；規矩；格言|81|教訓；戒律|a|An ounce of practice is worth a pound of precept.||教訓よりも実行が大切。
-preempt|v.|先買；先取；先發制人地叫牌|81|先取りする；先手を打つ|h|||
+preempt|v.|先買；先取；先發制人地叫牌|81|先取りする；先手を打つ|h|The company tried to preempt its rival by lowering prices.|公司試圖以降價來先發制人，搶在對手之前行動。|その会社は値下げで競合他社を先取りしようとした。
 preferential|adj.|優先的；優惠的|81|優先的|a|He asked her to give him preferential treatment.|他請求她給予優待。|
-prequel|n.|先行篇；前篇|81|前日譚；前編|d|||
-propane|n.|丙烷|81|プロパン|a|||
-prosthetic|adj.|修復術的；彌補性的；非朊基的|81|人工の；義肢の|h|||
+prequel|n.|先行篇；前篇|81|前日譚；前編|d|The prequel explains how the hero's journey began.|這部前傳說明了主角的旅程是如何開始的。|その前日譚は主人公の旅がどう始まったかを説明している。
+propane|n.|丙烷|81|プロパン|a|We use propane to cook on our camping trips.|我們露營時用丙烷來煮飯。|私たちはキャンプでプロパンを使って料理する。
+prosthetic|adj.|修復術的；彌補性的；非朊基的|81|人工の；義肢の|h|He walks with a prosthetic leg.|他靠一隻義肢走路。|彼は義足で歩いている。
 puma|n.|美洲獅；美洲獅毛皮|81|プーマ；ピューマ|b|He took great pains in taming a puma.||彼はピューマを慣らすのに大いに骨を折った。
 quarantine|n.|隔離；封鎖交通；檢疫期|81|検疫|a|The hospital quarantined the infected patients to avoid cross infection.||病院は院内感染を防ぐため、感染患者を隔離した。
-radiology|n.|輻射學；放射學|81|放射線医学；放射線学|d|||
+radiology|n.|輻射學；放射學|81|放射線医学；放射線学|d|She works in the radiology department of the hospital.|她在醫院的放射科工作。|彼女は病院の放射線科で働いている。
 rambling|adj.|漫步的；佈局零亂的；散漫的|81|とりとめのない；散漫な|b|Sarah gets very bored listening to her grandparents rambling on about old times.||サラは祖父母が昔話をくどくどとしゃべるのを聞くとうんざりする。
-rancho|n.|牧人；棚屋；牧場|81|牧場；牧童小屋|h|||
-ratification|n.|批准；承認；認可|81|批准；追認|a|||
+rancho|n.|牧人；棚屋；牧場|81|牧場；牧童小屋|h|They bought a small rancho in the hills.|他們在山丘上買了一座小牧場。|彼らは丘の上に小さな牧場を買った。
+ratification|n.|批准；承認；認可|81|批准；追認|a|The ratification of the treaty took almost a year.|這項條約的批准花了將近一年。|その条約の批准にはほぼ一年かかった。
 reactionary|adj.|反動的；反動主義的；反對改革的；反動分子|81|反動的な；保守的な；反動主義者|d|A conservative is not always a reactionary.|保守分子不一定是反動分子。|保守主義の人が必ずしも反動主義者とは限らない。
-realisation|n.|實現；完成|81|実現；達成；理解|d|||
-rebuff|n.|斷然拒絕；嚴厲拒絕；漠不關心|81|断固たる拒絶；はねつけること|h|||
+realisation|n.|實現；完成|81|実現；達成；理解|d|The realisation of her dream took many years.|她的夢想花了好多年才得以實現。|彼女の夢の実現には何年もかかった。
+rebuff|n.|斷然拒絕；嚴厲拒絕；漠不關心|81|断固たる拒絶；はねつけること|h|His offer met with a cold rebuff.|他的提議遭到冷淡的拒絕。|彼の申し出は冷たくはねつけられた。
 recapture|n.|取回；奪回；再捕獲|81|奪還|a|He had scarcely escaped when he was recaptured.||彼は逃げるか逃げないかのうちにまた捕まった。
-redistribution|n.|重新分配；再分發|81|再分配；再配分|d|||
+redistribution|n.|重新分配；再分發|81|再分配；再配分|d|The new tax aims at the redistribution of wealth.|這項新稅的目的是財富的重新分配。|この新しい税は富の再分配を目的としている。
 redo|v.|再做；重做；改裝|81|やり直す；作り直す|v|It seems Tom is redoing a year.||トム、留年したらしいよ。
-redwood|n.|紅杉；紅樹|81|セコイア；アカスギ|d|||
+redwood|n.|紅杉；紅樹|81|セコイア；アカスギ|d|The tallest redwood in the park is over a hundred meters high.|公園裡最高的紅杉超過一百公尺高。|公園で一番高いレッドウッドは百メートルを超える。
 relentlessly|adv.|不仁慈；嚴酷；無情|81|容赦なく；執拗に|d|The rain fell relentlessly all day long.||雨が一日中絶え間なく降っていた。
-rename|v.|重新命名；再命名；給...改名|81|リネーム|a|||
-repentance|n.|後悔；悔改|81|懺悔；悔い改め|b|||
-resonate|v.|共鳴；共振|81|共鳴する；響く；共感を呼ぶ|h|||
-resourceful|adj.|資源豐富的；策略的；機智的|81|機転の利く；工夫に富んだ；資源豊かな|h|||
-responsiveness|n.|反應靈敏|81|反応の良さ；応答性|v|||
+rename|v.|重新命名；再命名；給...改名|81|リネーム|a|You can rename the file by right-clicking it.|你可以按右鍵來重新命名這個檔案。|ファイルを右クリックして名前を変更できる。
+repentance|n.|後悔；悔改|81|懺悔；悔い改め|b|He wept in repentance for what he had done.|他為自己做過的事哭著悔改。|彼は自分のしたことを悔いて涙を流した。
+resonate|v.|共鳴；共振|81|共鳴する；響く；共感を呼ぶ|h|Her speech seemed to resonate with the whole audience.|她的演講似乎引起了所有觀眾的共鳴。|彼女のスピーチは聴衆全員の心に響いたようだった。
+resourceful|adj.|資源豐富的；策略的；機智的|81|機転の利く；工夫に富んだ；資源豊かな|h|She is a resourceful girl who can fix almost anything.|她是個足智多謀的女孩，幾乎什麼都能修。|彼女はほとんど何でも直せる機転の利く子だ。
+responsiveness|n.|反應靈敏|81|反応の良さ；応答性|v|Customers praised the responsiveness of the support team.|顧客稱讚客服團隊反應迅速。|顧客はサポートチームの対応の速さを評価した。
 reusable|adj.|可以再度使用的|81|再利用可能な|h|These materials are all reusable and recyclable.|那些材料都是可回收且可再利用的。|
-revamp|v.|換新鞋面；修理；修補|81|改修する；手直しする；作り直す|h|||
-reverie|n.|夢想；沉思；幻想曲|81|物思い|b|||
+revamp|v.|換新鞋面；修理；修補|81|改修する；手直しする；作り直す|h|The city plans to revamp the old train station.|市政府計畫翻新舊火車站。|市は古い駅舎を刷新する計画だ。
+reverie|n.|夢想；沉思；幻想曲|81|物思い|b|He sat by the window, lost in reverie.|他坐在窗邊，沉浸在遐想中。|彼は窓辺に座り、物思いにふけっていた。
 rickety|adj.|患佝僂病的；虛弱的；搖擺的|81|ぐらぐらの；壊れかけの；よろめく|h|The newborn giraffe stumbled around on rickety legs.|新生的長頸鹿搖晃著腿跌跌撞撞地走。|
-rife|adj.|流行的；盛傳的；充滿的|81|蔓延している；満ちあふれた|h|||
+rife|adj.|流行的；盛傳的；充滿的|81|蔓延している；満ちあふれた|h|Rumors were rife in the office that morning.|那天早上辦公室裡謠言四起。|その朝、オフィスでは噂が飛び交っていた。
 rowdy|n.|好吵鬧的人；吵鬧的|81|騒々しい人；騒々しい；乱暴な|h|My brother has been much too rowdy lately.||弟の乱暴はこのごろ目に余る。
 rung|n.|踏步；橫檔；輪輻|81|はしごの段；横木|h|The bell has not rung yet.|鐘還沒響。|ベルはまだ鳴っていない。
-saffron|n.|藏紅花；藏紅花柱頭；藏紅花色；藏紅花色的|81|サフラン|b|||
+saffron|n.|藏紅花；藏紅花柱頭；藏紅花色；藏紅花色的|81|サフラン|b|A pinch of saffron gives the rice a golden color.|一小撮藏紅花讓米飯呈現金黃色。|ひとつまみのサフランでご飯が黄金色になる。
 samba|n.|桑巴舞；跳桑巴舞|81|サンバ|a|Samba is a Brazilian rhythm, isn't it?||サンバはブラジルのリズムですね。
-sash|n.|框格；肩帶；腰帶；裝以窗框|81|サッシ|a|||
+sash|n.|框格；肩帶；腰帶；裝以窗框|81|サッシ|a|She tied a red sash around her waist.|她在腰間繫上一條紅色腰帶。|彼女は腰に赤い飾り帯を結んだ。
 sassy|adj.|無禮的；充滿生氣的；時髦的|81|生意気な；活気のある；しゃれた|h|Don't get sassy with me young lady!|別對我放肆，小姑娘!|
-sawdust|n.|鋸屑|81|大鋸屑|b|||
+sawdust|n.|鋸屑|81|大鋸屑|b|The floor of the workshop was covered with sawdust.|工作坊的地板上鋪滿了鋸屑。|作業場の床はおがくずで覆われていた。
 scholastic|adj.|學校的；學校教育的；學者的；經院哲學家|81|学校の；学問の；スコラ学者|h|He exceeds all his brothers in scholastic ability.||学校の勉強では彼は兄弟のだれよりも優れている。
 scrawl|v.|潦草地寫；亂寫|81|走り書きする|a|On the memo was scrawled, "have her practice floating in the water."||メモには、水に浮かぶ練習をさせるように、と殴り書きされていた。
 seduction|n.|教唆；慫恿；誘惑|81|誘惑；魅惑|v|I can't shake off her seduction.||彼女の誘惑に勝てない。
 sender|n.|寄件人；發報機|81|差出人；贈り主|a|Don't flip-flop the addresses of the sender and recipient!|不要把寄件人、收件人地址的姓名填反了！|
-shaggy|adj.|毛髮蓬亂的；粗濃的；草木叢生的|81|毛むくじゃらの；もじゃもじゃの|b|||
-shaman|n.|薩滿教巫醫|81|シャーマン；ゆた|a|||
+shaggy|adj.|毛髮蓬亂的；粗濃的；草木叢生的|81|毛むくじゃらの；もじゃもじゃの|b|A shaggy dog came running up to us.|一隻毛髮蓬亂的狗朝我們跑來。|毛むくじゃらの犬が私たちのほうへ走ってきた。
+shaman|n.|薩滿教巫醫|81|シャーマン；ゆた|a|The shaman performed a ceremony for the village.|薩滿為村子舉行了一場儀式。|シャーマンは村のために儀式を行った。
 shopper|n.|購物者|81|ショッパー|b|The department store was crammed with holiday shoppers.||デパートは休日の買い物客でいっぱいだった。
-signage|n.|標記；標識系統|81|標識；案内表示|h|||
-sitter|n.|坐著的人；坐著被畫像的人|81|シッター|b|||
-sizeable|adj.|相當大的；可觀的|81|かなり大きな；相当な|h|||
+signage|n.|標記；標識系統|81|標識；案内表示|h|The new signage makes the museum easier to find.|新的標示系統讓博物館更容易找到。|新しい標識のおかげで博物館が見つけやすくなった。
+sitter|n.|坐著的人；坐著被畫像的人|81|シッター|b|The painter asked the sitter to hold still.|畫家請模特兒保持不動。|画家はモデルにじっとしているよう頼んだ。
+sizeable|adj.|相當大的；可觀的|81|かなり大きな；相当な|h|The company made a sizeable profit this year.|公司今年賺了一筆可觀的利潤。|その会社は今年かなりの利益を上げた。
 skunk|n.|臭鼬；臭鼬皮；討厭鬼；使慘敗|81|スカンク|a|I almost stepped on a skunk last night.|我昨晚差點踩到一隻臭鼬。|
 sled|n.|雪撬；用雪撬搬運|81|そり；そりで運ぶ|d|Pete came coasting down the hill on his sled.||ピートはそりで丘をすべり降りてきた。
 sleepless|adj.|不睡眠的；睡不著的；不休息的|81|眠れない；不眠の|h|Tom spent a sleepless night thinking of Mary.||トムはメアリーのことを考えて眠れない夜を過ごした。
 slither|v.|不穩地滑動；使滑動|81|滑るように動く；ずるずる這う|h|The slippery snake slithered right out of his hand.|那條蛇滑溜溜的，一下子就從他的手中掉了出來。|そのつるつるした蛇は、彼の手からにょろりと抜け出した。
-slouch|n.|沒精打采的樣子；耷拉；笨人；沒精打采地走|81|猫背；前かがみ；怠け者|v|||
-sludge|n.|軟泥；泥濘|81|ヘドロ；汚泥|a|||
+slouch|n.|沒精打采的樣子；耷拉；笨人；沒精打采地走|81|猫背；前かがみ；怠け者|v|Stop that slouch and sit up straight.|別再垮著肩，坐直一點。|そんなふうに猫背にならず、まっすぐ座りなさい。
+sludge|n.|軟泥；泥濘|81|ヘドロ；汚泥|a|The river bed was full of thick sludge.|河床裡滿是濃稠的淤泥。|川底は厚いヘドロでいっぱいだった。
 slur|n.|連音符；誹謗；玷汙；草率地看過|81|スラー|b|He was drunk and slurring his words.||彼は酔っ払ってだみ声になっていた。
-snip|v.|剪；剪斷；削減|81|切る；切り取る；削減する|h|||
+snip|v.|剪；剪斷；削減|81|切る；切り取る；削減する|h|She used scissors to snip the loose thread.|她用剪刀剪掉鬆掉的線頭。|彼女ははさみで緩んだ糸を切り取った。
 snowfall|n.|降雪；降雪量|81|降雪|a|The train was delayed because of heavy snowfall.|火車因大雪被耽擱了。|大雪のため電車は遅延していた。
 snuggle|v.|偎依；使舒適溫暖；緊抱|81|寄り添う；抱き合う|h|Tom snuggled under the blankets.||トムは毛布の下に潜り込んだ。
-soma|n.|身體；肉體；身體細胞|81|ソーマ|b|||
-somatic|adj.|身體的；肉體的；壁體的|81|身体の；体細胞の|h|||
-songwriting||歌曲創作|81|作詞作曲；曲作り|d|||
-soot|n.|煤煙；炭黑色；燻以煤煙|81|すす|b|||
-sorely|adv.|疼痛地；強烈地；非常|81|ひどく；強く；大いに|h|||
-southbound|adj.|向南行的；向南行駛的|81|南行きの|h|||
+soma|n.|身體；肉體；身體細胞|81|ソーマ|b|Each soma contains the nucleus of the nerve cell.|每個神經細胞體都含有細胞核。|それぞれの細胞体には神経細胞の核が含まれている。
+somatic|adj.|身體的；肉體的；壁體的|81|身体の；体細胞の|h|The patient complained of somatic pain in his back.|病人抱怨背部有軀體性疼痛。|患者は背中の身体的な痛みを訴えた。
+songwriting||歌曲創作|81|作詞作曲；曲作り|d|Songwriting takes patience and a lot of practice.|創作歌曲需要耐心和大量練習。|作曲・作詞には忍耐と多くの練習が必要だ。
+soot|n.|煤煙；炭黑色；燻以煤煙|81|すす|b|The chimney was black with soot.|煙囪被煤煙燻得漆黑。|煙突はすすで真っ黒だった。
+sorely|adv.|疼痛地；強烈地；非常|81|ひどく；強く；大いに|h|You will be sorely missed when you leave.|你離開之後，我們會非常想念你。|あなたがいなくなったらとても寂しくなる。
+southbound|adj.|向南行的；向南行駛的|81|南行きの|h|The southbound train leaves from platform two.|南下的火車從二號月台出發。|南行きの電車は二番ホームから出る。
 spank|v.|打；拍擊；飛跑|81|お尻を叩く；ぴしゃりと打つ|h|When I was a child, I was spanked if I did something wrong.|我小時候做錯事就會被打屁股。|子どもの頃、悪さをするといつも尻を叩かれた。
-specificity|n.|特異性；專一性；特殊性|81|特異性；特定性；特殊性|d|||
-speedway|n.|汽車競賽場；高速公路|81|スピードウェイ|a|||
+specificity|n.|特異性；專一性；特殊性|81|特異性；特定性；特殊性|d|Doctors value the specificity of the new test.|醫生很看重這項新檢測的特異性。|医師たちは新しい検査の特異度を重視している。
+speedway|n.|汽車競賽場；高速公路|81|スピードウェイ|a|Fans packed the speedway to watch the race.|車迷擠滿了賽車場觀看比賽。|ファンはレースを見るためにスピードウェイに詰めかけた。
 spoke|n.|輪輻；裝輪輻；用剎車剎住|81|スポーク；輻|a|The President spoke to the nation on TV.|總統在電視上對國民講話。|大統領はテレビで国民に語りかけた。
-sprite|n.|小妖；小鬼；妖精|81|スプライト|b|||
-stagnation|n.|淤塞；停滯|81|停滞；沈滞|a|||
-staunch|adj.|堅定的；忠實的；止血|81|忠実な；頑固な|b|||
+sprite|n.|小妖；小鬼；妖精|81|スプライト|b|In the story, a tiny sprite lives in the old well.|故事裡，一個小精靈住在老井中。|物語では、小さな妖精が古い井戸に住んでいる。
+stagnation|n.|淤塞；停滯|81|停滞；沈滞|a|Economic stagnation left many people without jobs.|經濟停滯讓許多人失業。|経済の停滞で多くの人が仕事を失った。
+staunch|adj.|堅定的；忠實的；止血|81|忠実な；頑固な|b|He is a staunch supporter of the local team.|他是本地球隊的忠實支持者。|彼は地元チームの熱心な支持者だ。
 stead|n.|代替；接替；有利；對...有利|81|代わり；利益；助け|h|If you can't come, send someone in your stead.||もしあなたが来られなければだれか代理をよこしてください。
-stewardship|n.|管理工作|81|管理；運営；責任ある管理|h|||
-stoppage|n.|停止；中止；阻塞|81|停止；梗塞|a|||
+stewardship|n.|管理工作|81|管理；運営；責任ある管理|h|Good stewardship of water is important in dry areas.|在乾旱地區，妥善管理水資源很重要。|乾燥地域では水の適切な管理が重要だ。
+stoppage|n.|停止；中止；阻塞|81|停止；梗塞|a|A work stoppage delayed the project for a week.|停工使專案延誤了一週。|作業停止でプロジェクトは一週間遅れた。
 stretcher|n.|擔架；延伸器|81|担架；ストレッチャー|a|Crutches are pretty tricky ... "Excuse me, stretcher coming through!"||松葉杖ってけっこうムズいな・・・。「すみません、ストレッチャー通ります！」
-stutter|n.|口吃；結結巴巴；結結巴巴地說|81|吃音；どもる|d|||
-suitability|n.|適合；適當|81|適合性；適切さ；妥当性|h|||
-sulfate|n.|硫酸鹽；硫酸脂|81|硫酸塩|d|||
-superimpose|v.|把放在另一物的上面；添上；附加|81|重ね合わせる；上乗せする；付け加える|h|||
+stutter|n.|口吃；結結巴巴；結結巴巴地說|81|吃音；どもる|d|He had a stutter as a child but overcame it.|他小時候有口吃，後來克服了。|彼は子どものころ吃音があったが克服した。
+suitability|n.|適合；適當|81|適合性；適切さ；妥当性|h|We tested the suitability of the soil for growing rice.|我們測試了這片土壤是否適合種稻。|私たちは土壌が稲作に適しているか調べた。
+sulfate|n.|硫酸鹽；硫酸脂|81|硫酸塩|d|Farmers add ammonium sulfate to the soil as fertilizer.|農民在土壤中添加硫酸銨當作肥料。|農家は肥料として硫酸アンモニウムを土に加える。
+superimpose|v.|把放在另一物的上面；添上；附加|81|重ね合わせる；上乗せする；付け加える|h|The designer will superimpose the text on the photo.|設計師會把文字疊加在照片上。|デザイナーは写真に文字を重ねる予定だ。
 superpower|n.|超級強權；超級大國|81|超大国；超強国|d|The superpowers made significant progress in disarmament.||軍縮については超大国間で意義深い進展があった。
-surveyor|n.|測量員；檢驗員|81|測量士；検査官|b|||
-susceptibility|n.|敏感性；感情|81|感受性；感じやすさ|d|||
-swag|n.|贓物；搖晃|81|盗品|b|||
+surveyor|n.|測量員；檢驗員|81|測量士；検査官|b|The surveyor measured the land before construction began.|測量員在動工前丈量了這塊地。|測量士は着工前に土地を測量した。
+susceptibility|n.|敏感性；感情|81|感受性；感じやすさ|d|Children have a greater susceptibility to colds.|孩子比較容易感冒。|子どもは風邪にかかりやすい。
+swag|n.|贓物；搖晃|81|盗品|b|Visitors left the festival with bags full of free swag.|訪客帶著裝滿免費贈品的袋子離開了活動。|来場者は無料のノベルティでいっぱいの袋を持って会場を後にした。
 sweatshirt|n.|園領長袖運動衫|81|スウェット；スウェットシャツ|b|I think you've put your sweatshirt on inside out.||トレーナー、裏返しなんじゃない？
-swoop|n.|俯衝；攫取；抓取|81|急降下；急襲；ひったくり|d|||
-symmetric|adj.|對稱的；均勻的；勻稱的|81|対称的な；左右対称の|v|||
-synergy|n.|協同作用|81|シナジー|b|||
+swoop|n.|俯衝；攫取；抓取|81|急降下；急襲；ひったくり|d|The hawk made a sudden swoop on the field mouse.|老鷹突然俯衝向田鼠。|タカは野ネズミめがけて急降下した。
+symmetric|adj.|對稱的；均勻的；勻稱的|81|対称的な；左右対称の|v|The two wings of the building are symmetric.|這棟建築的兩翼是對稱的。|その建物の両翼は対称になっている。
+synergy|n.|協同作用|81|シナジー|b|The synergy between the two teams improved results.|兩個團隊之間的協同效應改善了成果。|二つのチームの相乗効果で成果が向上した。
 tacky|adj.|發粘的；破爛的；俗麗的|81|ベタつく；安っぽい；けばけばしい|h|Because he thought Fred's comment was tacky, Larry got up on his high horse.||フレッドの意見がしゃくにさわったラリーは、居丈高な態度に出た。
-taker|n.|取者；捕者；接受者|81|受け取る人；引き受ける人|h|||
+taker|n.|取者；捕者；接受者|81|受け取る人；引き受ける人|h|The offer attracted few takers.|這項提議沒什麼人接受。|その申し出に応じる人はほとんどいなかった。
 tangent|adj.|接觸的；正切的；離題的；切線|81|タンジェント|b|"Eh? Is the tangent cosine divided by sine?" "Other way round!"||「あれ、タンジェントってサインでコサインを割るんだっけ？」「逆、逆」
 tenacity|n.|固執；不屈不撓；頑固|81|粘り強さ；執念|v|I got over the difficulty with my characteristic tenacity.|我憑韌性克服了困難。|私は持ち前の頑張りの精神で難関を突破した。
-therapeutics|n.|治療學|81|治療学；治療法|h|||
-thingy|n.|那個東西；玩意兒|81|あれ；例の物|h|||
-throughput|n.|生產量；透過量|81|スループット|b|||
-tic|n.|痙攣；三叉神經痛|81|チック|b|||
-tome|n.|冊；卷；大本書|81|大冊；大著|d|||
-tong|n.|鉗子；幫會；用鉗子鉗起|81|やっとこ；はさむ|h|||
-topology|n.|地誌學；拓撲學；區域性解剖學|81|トポロジー|b|||
-tracer|n.|追蹤者；描圖者；描繪工具|81|トレーサー|b|||
+therapeutics|n.|治療學|81|治療学；治療法|h|She is studying therapeutics at medical school.|她在醫學院研讀治療學。|彼女は医学部で治療学を学んでいる。
+thingy|n.|那個東西；玩意兒|81|あれ；例の物|h|Hand me that thingy on the table.|把桌上那個東西遞給我。|テーブルの上のあれを取ってくれ。
+throughput|n.|生產量；透過量|81|スループット|b|The factory increased its daily throughput by ten percent.|工廠把每日產量提高了百分之十。|工場は一日の生産量を一割増やした。
+tic|n.|痙攣；三叉神經痛|81|チック|b|He has a nervous tic in his left eye.|他的左眼有神經性抽動。|彼は左目に神経性のチックがある。
+tome|n.|冊；卷；大本書|81|大冊；大著|d|He carried a heavy tome under his arm.|他腋下夾著一本厚重的大書。|彼は分厚い大型本を脇に抱えていた。
+tong|n.|鉗子；幫會；用鉗子鉗起|81|やっとこ；はさむ|h|She picked up the hot coal with a pair of tong.|她用一把鉗子夾起熱炭。|彼女はトングで熱い炭をつかんだ。
+topology|n.|地誌學；拓撲學；區域性解剖學|81|トポロジー|b|Topology studies the shape and connection of space.|拓撲學研究空間的形狀與連結。|トポロジーは空間の形とつながりを研究する。
+tracer|n.|追蹤者；描圖者；描繪工具|81|トレーサー|b|Doctors used a radioactive tracer to follow the blood flow.|醫生用放射性示蹤劑追蹤血流。|医師は放射性トレーサーを使って血流を追跡した。
 transatlantic|adj.|橫渡大西洋的；大西洋彼岸的；美國的|81|大西洋横断の；大西洋の向こう側の|h|Lindbergh's solo nonstop transatlantic flight was a remarkable accomplishment.||リンドバーグの大西洋横断無着陸単独飛行はめざましい偉業であった。
-transnational|adj.|超越國界的；跨國的|81|国境を越えた；多国籍の|h|||
-transporter|n.|輸送人；運輸機|81|輸送機；運搬装置|h|||
+transnational|adj.|超越國界的；跨國的|81|国境を越えた；多国籍の|h|It is a transnational company with offices in many countries.|這是一家在許多國家設有辦公室的跨國公司。|それは多くの国に事務所を持つ多国籍企業だ。
+transporter|n.|輸送人；運輸機|81|輸送機；運搬装置|h|The transporter carried supplies across the desert.|運輸車載著物資穿越沙漠。|輸送車は物資を積んで砂漠を横断した。
 triad|n.|三個一組；三件一組；三和音|81|三和音|b|"Moscow Nights" begins with an E minor triad.|《莫斯科郊外的晚上》以一個E小三和絃開頭。|
-truthfully|adv.|誠實地；深信不疑地|81|正直に；誠実に|h|||
-turret|n.|塔樓；角樓；攻城用仰衝車|81|櫓；ターレット|b|||
+truthfully|adv.|誠實地；深信不疑地|81|正直に；誠実に|h|Truthfully, I did not enjoy the film.|說實話，我不喜歡那部電影。|正直に言うと、あの映画は楽しめなかった。
+turret|n.|塔樓；角樓；攻城用仰衝車|81|櫓；ターレット|b|From the castle turret, we could see the whole valley.|從城堡的塔樓上，我們能看到整個山谷。|城の小塔から谷全体が見渡せた。
 unattended|adj.|無人出席的；無隨員的；無侍從的|81|付き添いのない；放置された|h|Mary blamed Jack for leaving their children unattended.||メアリーは子供たちをほったらかしにしていることでジャックを非難した。
 unbalanced|adj.|不平衡的；錯亂的；不穩定的|81|不均衡な；不安定な；精神が不安定な|h|Your diet is going to be really unbalanced if all you eat is hamburgers.||ハンバーガーばかり食べていると、栄養が偏るよ。
 unbeatable|adj.|無敵的；無與倫比的|81|無敵の；比類のない|h|Liu Bei and Zhuge Liang are an unbeatable team.|劉備和諸葛亮是一支無法戰勝的隊伍。|
 undecided|adj.|未定的；不明確的|81|未定の；決めかねている|h|It is still undecided when we will begin.||いつ始めるのかはまだ決まっていない。
-undertaker|n.|殯葬業者|81|葬儀屋|d|||
+undertaker|n.|殯葬業者|81|葬儀屋|d|The undertaker arranged the funeral for the family.|殯葬業者為這家人安排了喪禮。|葬儀屋は遺族のために葬儀を手配した。
 unfounded|adj.|沒有事實根據的；沒有理由的；虛幻的|81|根拠のない；事実無根の|h|That's a completely unfounded rumor.||それは全く根拠のないうわさです。
 uniformed|adj.|穿制服的|81|制服を着た；統一された|h|There were three uniformed police officers at the crime scene.|犯罪現場有三名穿制服的警察。|
-uninsured|adj.|未保過險的|81|無保険の|h|||
-unintentionally|adv.|非故意地；非存心地；無意之中|81|無意識に；うっかり|a|||
+uninsured|adj.|未保過險的|81|無保険の|h|Many uninsured patients cannot pay their hospital bills.|許多沒有保險的病人付不起醫藥費。|保険に入っていない患者の多くは入院費を払えない。
+unintentionally|adv.|非故意地；非存心地；無意之中|81|無意識に；うっかり|a|I unintentionally deleted the whole file.|我不小心把整個檔案刪掉了。|うっかりファイルを丸ごと削除してしまった。
 unqualified|adj.|不合格的；無資格的；不勝任的|81|無資格の；無条件の|a|Beth is unqualified for such a responsible post.||ベスはこんな責任のある地位には向かない。
-unsolicited|adj.|未經請求的；主動提供的|81|頼まれていない；自発的な|h|||
-untitled|adj.|無稱號的；無標題的；無合法權利的|81|無題|b|||
+unsolicited|adj.|未經請求的；主動提供的|81|頼まれていない；自発的な|h|I keep getting unsolicited emails from strangers.|我一直收到陌生人寄來的垃圾郵件。|知らない人から頼んでもいないメールが届き続ける。
+untitled|adj.|無稱號的；無標題的；無合法權利的|81|無題|b|The untitled painting sold for a high price.|那幅無題的畫作賣出了高價。|その無題の絵は高値で売れた。
 unworthy|adj.|不值得的；不相稱的|81|価値のない；ふさわしくない|v|They are unworthy of the praise given them.||彼らは与えられた賞賛に値しない。
-vagary|n.|狂想；奇特行為；奇想|81|気まぐれ；奇行|h|||
-vandalism|n.|故意毀壞文物的行為；破壞他人財產的行為|81|器物破損；破壊行為|h|||
-variously|adv.|各種各樣；種種；不同|81|さまざまに；種々に|h|||
+vagary|n.|狂想；奇特行為；奇想|81|気まぐれ；奇行|h|The weather was subject to the vagary of the season.|天氣隨著季節的變化而反覆無常。|天気は季節の気まぐれに左右された。
+vandalism|n.|故意毀壞文物的行為；破壞他人財產的行為|81|器物破損；破壊行為|h|The city spends money each year to clean up vandalism.|市政府每年都花錢清除蓄意破壞的痕跡。|市は毎年、破壊行為の後始末に費用をかけている。
+variously|adv.|各種各樣；種種；不同|81|さまざまに；種々に|h|The plant is variously called a weed or a herb.|這種植物有時被稱為雜草，有時被稱為香草。|その植物は雑草とも薬草とも呼ばれている。
 vertex|n.|頂點；最高點；頭頂|81|頂点|a|How many vertices and faces does a pentagonal prism have?||五角柱の頂点の数と面の数は，それぞれいくつですか。
 virulent|adj.|劇毒的；致命的；刻毒的|81|猛毒の；悪性の；悪意に満ちた|h|Ebola is one of the most virulent viruses known to man.|埃博拉是人類已知的最致命的病毒之一。|
-viz|adv.|<正；書；尤英>即|81|すなわち|h|||
+viz|adv.|<正；書；尤英>即|81|すなわち|h|Three students were chosen, viz. Anna, Ben, and Carl.|選出了三名學生，即安娜、班和卡爾。|三人の生徒が選ばれた。すなわちアンナ、ベン、カールである。
 wares|n.|貨物；商品|81|商品；製品|h|He had to reduce the price of his wares.||彼は自分の品物の値段を下げねばならなかった。
-wasteland|n.|荒地；未開墾地|81|荒野；荒地|a|||
-watercolor|n.|水彩顏料；水彩畫|81|水彩絵の具；水彩画|h|||
+wasteland|n.|荒地；未開墾地|81|荒野；荒地|a|The old farm became a barren wasteland.|那座舊農場變成了一片荒地。|その古い農場は不毛の荒れ地になった。
+watercolor|n.|水彩顏料；水彩畫|81|水彩絵の具；水彩画|h|She bought a new box of watercolor paints.|她買了一盒新的水彩顏料。|彼女は新しい水彩絵の具のセットを買った。
 waterway|n.|航道；水路|81|水路；澪|a|The waterways branch out across the plain.|水道如樹枝般越過了平原。|平野を横切って水路が枝分かれしている。
 weiner|n.|法蘭克福香腸|81|フランクフルトソーセージ|h|||
-whoop|n.|大叫；吶喊；一點點；叫喊|81|大声；雄叫び；歓声|h|||
-whopping|adj.|巨大的；天大的；非常地|81|途方もない；非常に大きな|h|||
-willful|adj.|任性的；故意的；有意的|81|わがままな；故意の|a|||
-woodwork|n.|木製品；木製傢俱；木工手藝|81|木工品；木製家具；木工技術|d|||
-worded|adj.|措辭…的|81|言葉で表した|h|||
-yellowish|adj.|淡黃的；微黃的|81|黄色みがかった|d|||
+whoop|n.|大叫；吶喊；一點點；叫喊|81|大声；雄叫び；歓声|h|The crowd let out a loud whoop of joy.|群眾發出一聲歡呼。|観衆は喜びの大歓声を上げた。
+whopping|adj.|巨大的；天大的；非常地|81|途方もない；非常に大きな|h|He won a whopping amount of money in the contest.|他在比賽中贏得了一大筆驚人的獎金。|彼はコンテストで途方もない額の賞金を獲得した。
+willful|adj.|任性的；故意的；有意的|81|わがままな；故意の|a|The willful child refused to listen to anyone.|那個任性的孩子誰的話都不聽。|わがままな子どもは誰の話も聞こうとしなかった。
+woodwork|n.|木製品；木製傢俱；木工手藝|81|木工品；木製家具；木工技術|d|The workshop teaches basic woodwork to beginners.|這間工坊教初學者基本的木工。|その工房では初心者に基本的な木工を教えている。
+worded|adj.|措辭…的|81|言葉で表した|h|The letter was carefully worded to avoid offense.|這封信措辭謹慎以免冒犯他人。|その手紙は相手を怒らせないよう慎重に言葉が選ばれていた。
+yellowish|adj.|淡黃的；微黃的|81|黄色みがかった|d|The leaves turn yellowish in early autumn.|葉子在初秋時會變成淡黃色。|葉は初秋になると黄色がかってくる。
 zulu|n.|祖魯語；祖魯人|81|ズールー語；ズールー人|d|The Zulu tribe in South Africa has its own language.|南非的祖魯族人有著自己獨特的語言。|南アフリカのズールー族は独自の言語を持っている。
 abet|v.|教唆；煽動；慫恿|81|教唆する；そそのかす|h|She abetted him in escaping from prison.||彼女は彼をそそのかして刑務所から脱走させた。
 abode|n.|住所；住處|81|住まい；住居|v|What do you think of our new abode?||私たちの新居をご覧になってはいかがですか。
 abomination|n.|厭惡；痛惡；令人厭惡的事物|81|嫌悪；忌まわしいもの|h|The sight of you is an abomination to me.||おまえなんか見るのも嫌だ。
-accolade|n.|榮譽；讚美；騎士爵位的授予禮|81|栄誉；称賛；叙勲|h|||
-acetate|n.|醋酸鹽|81|アセテート|b|||
+accolade|n.|榮譽；讚美；騎士爵位的授予禮|81|栄誉；称賛；叙勲|h|The film received many accolades from critics.|這部電影獲得了影評人的許多讚譽。|その映画は批評家から多くの称賛を受けた。
+acetate|n.|醋酸鹽|81|アセテート|b|This fabric is made of acetate and feels very smooth.|這種布料是醋酸纖維做的，摸起來很滑順。|この生地はアセテート製で、とても滑らかだ。
 acorn|n.|橡樹果實|81|どんぐり|a|From a small acorn grows a tall oak tree.|一粒小小的橡實可以長成一棵高大的橡樹。|小さなドングリから、背の高いオークが育ちます。
 acquiesce|v.|默許；默然同意|81|黙認する；承諾する|h|The son acquiesced in his parents' wishes.||息子は仕方なく両親の希望に従った。
 acquired|adj.|獲得的；後天的|81|後天的|a|Many words are acquired through reading.|讀書可以學會很多生字。|読書を通じて多くの言葉が習得される。
 acquittal|n.|無罪開釋|81|無罪放免|b|By definition the fact it’s depression means it’ll be an acquittal.||うつ病だから，何を言っても無罪放免さ。
-actin|n.|肌動蛋白|81|アクチン|d|||
+actin|n.|肌動蛋白|81|アクチン|d|Actin is a protein that helps muscles contract.|肌動蛋白是幫助肌肉收縮的蛋白質。|アクチンは筋肉の収縮を助けるタンパク質だ。
 acutely|adv.|尖銳地；劇烈地|81|鋭く；痛切に|a|I was acutely aware of how very important mathematical education was.||算数教育が非常に大事だと痛切に感じていた。
-adhesion|n.|附著；粘著；支援|81|接着；癒着|a|||
-adjutant|n.|助手；副官；輔助的|81|副官|b|||
-affordability|n.|支付能力；負擔能力；可購性|81|手頃さ；支払い能力|h|||
-alderman|n.|市政委員會委員；高階市政官|81|市議会議員|h|||
-alienation|n.|疏遠；離間；轉讓|81|疎外|a|||
+adhesion|n.|附著；粘著；支援|81|接着；癒着|a|This tape has poor adhesion on wet surfaces.|這種膠帶在潮濕表面上的黏著力很差。|このテープは濡れた面では接着力が弱い。
+adjutant|n.|助手；副官；輔助的|81|副官|b|The general's adjutant handled all his letters.|將軍的副官處理他所有的信件。|将軍の副官が彼の手紙をすべて処理した。
+affordability|n.|支付能力；負擔能力；可購性|81|手頃さ；支払い能力|h|Housing affordability is a major concern for young people.|住房負擔能力是年輕人的一大擔憂。|住宅の手頃さは若者にとって大きな関心事だ。
+alderman|n.|市政委員會委員；高階市政官|81|市議会議員|h|The alderman spoke at the town meeting.|市議員在鎮民大會上發言。|市会議員が町の集会で発言した。
+alienation|n.|疏遠；離間；轉讓|81|疎外|a|Many immigrants feel a sense of alienation at first.|許多移民起初會有疏離感。|多くの移民は最初、疎外感を覚える。
 allotment|n.|分配；撥款；命運|81|割り当て；配当|a|A good method for investing is a monthly allotment.||よい投資方法としては月払いの分割がある。
 angelic|adj.|天使的；天使般的|81|天使のような；天使の|h|She is by no means angelic.||彼女は決して天使のような人ではない。
-annexation|n.|合併；附加；附加物|81|併合|b|||
+annexation|n.|合併；附加；附加物|81|併合|b|The annexation of the territory caused a dispute.|這塊領土的併吞引發了爭議。|その領土の併合は紛争を引き起こした。
 anthrax|n.|炭疽|81|炭疽|b|||
 antithesis|n.|對偶；對照；對立面|81|対照；正反対；アンチテーゼ|v|Death is the antithesis of life.||死は生の正反対である。
-aqueous|adj.|水的；似水的；水成的|81|水の；水性の|h|||
-arbiter|n.|仲裁人；裁決者；公斷人|81|仲裁人；裁定者|h|||
+aqueous|adj.|水的；似水的；水成的|81|水の；水性の|h|The solution is aqueous, so it dissolves easily in water.|這種溶液是水溶液，所以很容易溶於水。|その溶液は水性なので、水に簡単に溶ける。
+arbiter|n.|仲裁人；裁決者；公斷人|81|仲裁人；裁定者|h|The judge acted as an arbiter in the dispute.|法官在這場糾紛中擔任仲裁者。|裁判官はその紛争で調停者を務めた。
 archer|n.|弓箭手；射箭運動員|81|アーチャー；射手|b|The archer killed the deer.|射手打死了鹿。|射手は鹿を射た。
-astral|adj.|星的；多星的；靈魂的|81|アストラル|b|||
-atrium|n.|中庭；心房|81|吹き抜け；心房|b|||
-atypical|adj.|非典型的|81|非定型の；典型的でない|h|||
-auctioneer|n.|拍賣商；拍賣|81|競売人；オークショニア|d|||
-aunty|n.|阿姨；姨媽；舅媽|81|おば；おばさん|h|||
-authorship|n.|原作者；根源；原創造者|81|著者であること；作者|h|||
+astral|adj.|星的；多星的；靈魂的|81|アストラル|b|The writer described an astral journey through the stars.|作家描寫了一場穿越群星的靈魂之旅。|作家は星々の間を巡る星界の旅を描いた。
+atrium|n.|中庭；心房|81|吹き抜け；心房|b|Sunlight fills the atrium of the new library.|陽光灑滿了新圖書館的中庭。|新しい図書館の吹き抜けには日光が降り注ぐ。
+atypical|adj.|非典型的|81|非定型の；典型的でない|h|The doctor said the symptoms were atypical for this illness.|醫生說這些症狀對這種疾病來說並不典型。|医師はこの病気にしては症状が非典型的だと言った。
+auctioneer|n.|拍賣商；拍賣|81|競売人；オークショニア|d|The auctioneer banged his hammer and said, "Sold!"|拍賣官敲下槌子說：「成交！」|競売人は木槌を打ち、「落札！」と言った。
+aunty|n.|阿姨；姨媽；舅媽|81|おば；おばさん|h|My aunty makes the best dumplings in the family.|我阿姨做的餃子是全家最好吃的。|うちのおばさんが作る餃子は家族の中で一番おいしい。
+authorship|n.|原作者；根源；原創造者|81|著者であること；作者|h|The authorship of the poem is still unknown.|這首詩的作者至今仍不明。|その詩の作者が誰かはまだ分かっていない。
 avenge|v.|為...報復；報仇|81|復讐する；仇を討つ|h|He avenged the murder of his father.|他對殺父兇手進行了報復。|彼は父の殺されたのを復讐した。
 avian|adj.|鳥類的；鳥|81|鳥の；鳥類の|h|Avian medicine - diagnosis and treatment of illnesses.||飼鳥の医学―病気の診断とその治療。
 awry|adj.|歪的；錯誤的；歪斜地；錯地|81|歪んだ；誤って|h|The best laid plans of mice and men often go awry.||この上なく入念に準備した計画でもしばしば失敗する。
 baggy|adj.|袋狀的；松垂的|81|だぶだぶの；ゆったりした|h|These pants tend to go baggy at the knees.||このズボンはひざが出やすい。
-bah|int.|呸|81|ちぇっ；ふん|h|||
-bailout||跳傘|81|ベイルアウト|b|||
-ballast|n.|壓載物；壓艙物|81|バラスト；バラス|b|||
-banded|adj.|有帶子的|81|帯のついた；縞模様の|h|||
+bah|int.|呸|81|ちぇっ；ふん|h|Bah! I don't believe a word of it.|呸！我一個字都不信。|ふん！そんな話はひと言も信じない。
+bailout||跳傘|81|ベイルアウト|b|The pilot ordered everyone to bailout before the plane crashed.|飛行員在飛機墜毀前命令所有人跳傘。|パイロットは墜落前に全員にパラシュートで脱出するよう命じた。
+ballast|n.|壓載物；壓艙物|81|バラスト；バラス|b|The ship carried sand as ballast to stay steady.|這艘船載著沙子當壓艙物以保持穩定。|その船は安定を保つためにバラストとして砂を積んでいた。
+banded|adj.|有帶子的|81|帯のついた；縞模様の|h|A banded owl perched on the branch.|一隻有條紋的貓頭鷹停在樹枝上。|縞模様のフクロウが枝にとまっていた。
 battleship|n.|戰列艦；主力艦|81|戦艦|a|It took many torpedo hits to send the battleship Bismarck to Davy Jones's locker.||戦艦ビスマルク号を海のもくずとするには、何発もの魚雷を命中させなければならなかった。
-blackjack|n.|閃鋅礦；撲克牌的二十一點；包革金屬棍棒|81|ブラックジャック；革の棍棒|d|||
+blackjack|n.|閃鋅礦；撲克牌的二十一點；包革金屬棍棒|81|ブラックジャック；革の棍棒|d|They played blackjack at the party for fun.|他們在派對上玩二十一點取樂。|彼らはパーティーで遊びでブラックジャックをした。
 blight|n.|枯萎病；使染上枯萎病；破壞|81|立ち枯れ病；荒廃|d|The governor's recent scandal was a blight on her otherwise pristine track record.|州長最近的醜聞玷汙了她原本完美無瑕的政績。|
-bluegrass|n.|六月禾；早熟禾熟植物|81|ブルーグラス|b|||
+bluegrass|n.|六月禾；早熟禾熟植物|81|ブルーグラス|b|The farm in Kentucky is known for its bluegrass.|肯塔基州的那座農場以藍草聞名。|ケンタッキーのその牧場はブルーグラスで知られている。
 bode|v.|預示|81|予告する；兆しを示す|h|His laziness boded ill for the future.|他的懶惰是他未來不好的預兆。|彼の怠惰は将来に対する悪い前兆だった。
 bombshell|n.|炸彈；突發而驚人的事物|81|爆弾；衝撃的な出来事|h|Suddenly, he dropped us a bombshell.||いきなり爆弾発言ぶっこんできた。
 bonnet|n.|軟帽|81|ボンネット|a|How do I open the bonnet?||どうやってボンネットを開けるのですか。
 bouncer|n.|（夜店的）保鑣；彈跳的東西|81|用心棒|b|The bouncer asked to see her I.D.|保鏢要求看她的身份證。|
 brazen|adj.|黃銅製的；厚顏無恥的；厚臉皮地對待|81|厚かましい；図々しい；真鍮製の|v|His brazen act of defiance almost cost him his life.||その恥知らずな抵抗活動のために、彼は危うく命を失いかけた。
-breezy|adj.|有微風的；通風好的；活潑的|81|そよ風の吹く；快活な|h|||
-budgetary|adj.|預算的|81|予算の|h|||
-bullish|adj.|似公牛的；看漲的；上揚的|81|強気の；上昇の|h|||
-burnout|n.|燒盡；燒壞；熄火|81|燃え尽き；燃え尽きた状態|h|||
-byte|n.|位元組；位組|81|バイト|b|||
-cameo|n.|刻有浮雕的寶石或貝殼|81|カメオ|b|||
+breezy|adj.|有微風的；通風好的；活潑的|81|そよ風の吹く；快活な|h|It was a breezy afternoon by the sea.|那是個海邊微風徐徐的午後。|海辺の風が心地よい午後だった。
+budgetary|adj.|預算的|81|予算の|h|The team faces budgetary limits this year.|團隊今年面臨預算上的限制。|チームは今年、予算の制約に直面している。
+bullish|adj.|似公牛的；看漲的；上揚的|81|強気の；上昇の|h|Investors are bullish about the company's future.|投資人看好這家公司的前景。|投資家たちはその会社の将来に強気だ。
+burnout|n.|燒盡；燒壞；熄火|81|燃え尽き；燃え尽きた状態|h|Working too many hours can lead to burnout.|工作時數太長可能導致職業倦怠。|長時間働きすぎると燃え尽き症候群になりかねない。
+byte|n.|位元組；位組|81|バイト|b|A byte is made up of eight bits.|一個位元組由八個位元組成。|1バイトは8ビットでできている。
+cameo|n.|刻有浮雕的寶石或貝殼|81|カメオ|b|The old actor made a brief cameo in the film.|那位老演員在片中客串了一個短短的角色。|その老俳優は映画にほんの少しカメオ出演した。
 camo|n.|迷彩服；保護色|81|迷彩服；迷彩|h|Most of the soldiers were wearing camo.||兵士のほとんどが迷彩服を着ていました。
-cancerous|adj.|癌的；似癌的；生癌的|81|癌性の；癌のような|h|||
-cantor|n.|祈禱文吟誦人；領唱者|81|聖歌の独唱者|h|||
-capitalization|n.|資本化；資本總額；本金化|81|資本化；資本総額；大文字表記|h|||
+cancerous|adj.|癌的；似癌的；生癌的|81|癌性の；癌のような|h|The doctor removed the cancerous cells early.|醫生及早切除了癌細胞。|医師は早期に癌細胞を取り除いた。
+cantor|n.|祈禱文吟誦人；領唱者|81|聖歌の独唱者|h|The cantor led the congregation in song.|領唱者帶領會眾唱歌。|カントルは会衆の歌を先導した。
+capitalization|n.|資本化；資本總額；本金化|81|資本化；資本総額；大文字表記|h|The capitalization of the company reached ten million dollars.|這家公司的資本總額達到一千萬美元。|その会社の資本総額は一千万ドルに達した。
 carcinogen|n.|致癌物質|81|発がん物質|d|Certain artificial sweeteners are known to be carcinogens.||ある種の人工甘味料には発癌性があることが知られている。
-carcinoma|n.|癌|81|癌腫|b|||
-cashmere|n.|開士米；山羊絨|81|カシミヤ|b|||
+carcinoma|n.|癌|81|癌腫|b|The test showed a small carcinoma in the lung.|檢查顯示肺部有一個小小的癌。|検査で肺に小さな癌腫が見つかった。
+cashmere|n.|開士米；山羊絨|81|カシミヤ|b|She wore a soft cashmere scarf in winter.|她冬天圍一條柔軟的羊絨圍巾。|彼女は冬に柔らかいカシミヤのマフラーを巻いていた。
 caviar|n.|魚子醬|81|キャビア|a|Steak and caviar are my favorite dishes.||ステーキとキャビアが私の好物だ。
-centrist|n.|中間黨派的成員；溫和主義者|81|中道派；穏健派|h|||
-chakra|n.|人體精神力量的中心|81|チャクラ|b|||
-chaser|n.|追逐者；（烈酒後喝的）淡飲料|81|チェイサー|b|||
+centrist|n.|中間黨派的成員；溫和主義者|81|中道派；穏健派|h|As a centrist, he often votes with both sides.|身為中間派，他常常兩邊都投票支持。|中道派の彼は、よく両方の側に投票する。
+chakra|n.|人體精神力量的中心|81|チャクラ|b|In yoga, each chakra is linked to a part of the body.|在瑜伽中，每個脈輪都與身體的某個部位相連。|ヨガでは、それぞれのチャクラが体の一部とつながっている。
+chaser|n.|追逐者；（烈酒後喝的）淡飲料|81|チェイサー|b|He drank a glass of water as a chaser after the whiskey.|他喝完威士忌後，再喝一杯水當作後飲。|彼はウイスキーの後にチェイサーとして水を一杯飲んだ。
 chastity|n.|純潔；貞操|81|貞操；貞淑|b|God, please give me chastity and continence, but not yet.||神よ、私に貞潔さと堅固さをおあたえください。ですが、いますぐにではなく。
 chime|n.|鐘聲；鍾；和諧；鳴|81|チャイム|a|"I think so, too," she chimed in.|“我也那樣覺得。”她附和道。|「私もそう思うわ」と彼女は相づちを打った。
-chipotle|n.|乾紅辣椒；煙味辣椒；墨西哥風味快速便餐|81|燻製赤唐辛子；チポトレ|h|||
-chromium|n.|鉻|81|クロム|a|||
-claimant|n.|提出要求者；原告|81|請求者；原告|v|||
+chipotle|n.|乾紅辣椒；煙味辣椒；墨西哥風味快速便餐|81|燻製赤唐辛子；チポトレ|h|The sauce gets its smoky taste from chipotle peppers.|這種醬汁的煙燻味來自奇波雷辣椒。|そのソースのスモーキーな味はチポトレ唐辛子からくる。
+chromium|n.|鉻|81|クロム|a|Chromium is used to make steel shiny and rust-proof.|鉻被用來讓鋼材閃亮且不生鏽。|クロムは鋼を光らせ、錆びにくくするために使われる。
+claimant|n.|提出要求者；原告|81|請求者；原告|v|The claimant said he had not received the payment.|索賠人說他沒有收到款項。|請求人は支払いを受け取っていないと述べた。
 clarinet|n.|豎笛；單簧管；黑管|81|クラリネット|b|Neither Tom nor Mary knows how to play the clarinet.|湯姆和瑪麗都不會吹單簧管。|トムとメアリーは二人ともクラリネットの吹き方を知らない。
 climber|n.|登山者|81|クライマー|b|The mountain climbers reached the summit before dark.||登山家達は暗くなる前に頂上に着いた。
 clique|n.|派系；集團；結黨|81|派閥；閥|a|I'm opposed to political power being monopolized within a clique.||政権のたらい回しは反対だ。
 cockroach|n.|蟑螂|81|ゴキブリ；ゴキ|a|She's only interested in fish and cockroaches.|她只對魚和蟑螂感興趣。|彼女は魚とゴキブリにだけ興味がある。
 coliseum|n.|大體育館；大劇場；大公共娛樂場|81|大競技場；大劇場|h|If you have ever visited Rome, you must have seen the Coliseum.||ローマを訪れたことがおありなら、コロセウムをご覧になったにちがいない。
-collaborator|n.|合幹者；合作者；通敵者|81|コラボレーター|b|||
-collectible|adj.|可收集的；可蒐集的；可徵收的|81|収集可能な；収集品|h|||
-completeness|n.|完全|81|完全さ|b|||
+collaborator|n.|合幹者；合作者；通敵者|81|コラボレーター|b|She thanked her collaborator for the help on the project.|她感謝合作夥伴在專案上的協助。|彼女はプロジェクトでの協力に対して共同作業者に感謝した。
+collectible|adj.|可收集的；可蒐集的；可徵收的|81|収集可能な；収集品|h|He keeps a shelf of collectible toys in his room.|他的房間裡有一整櫃可收藏的玩具。|彼は部屋に収集用のおもちゃを並べた棚を持っている。
+completeness|n.|完全|81|完全さ|b|The completeness of the report impressed the manager.|這份報告的完整性讓經理印象深刻。|その報告書の完全さに部長は感心した。
 compliant|adj.|順從的；屈從的|81|従順な；服従的な|h|According to custom, the bride should be compliant.|根據習俗，新娘應該循規蹈矩。|
 conceivable|adj.|想得到的；可想象的；可理解的|81|想像できる；考えられる|h|It is conceivable that he knows the rumor.||おそらく彼はその噂を知っているだろう。
-concierge|n.|看門人；門房|81|コンシェルジュ|b|||
+concierge|n.|看門人；門房|81|コンシェルジュ|b|The hotel concierge booked a table for us.|飯店的服務台幫我們訂了位子。|ホテルのコンシェルジュが私たちのために席を予約してくれた。
 condescending|adj.|謙遜的；故意屈尊的；有優越感的|81|恩着せがましい；見下した|d|Sami was extremely rude and condescending to Layla.|Sami對Layla非常粗魯和傲慢。|
 confidant|n.|心腹朋友；知己|81|腹心の友；親友|d|He is my boss's friend and confidant.||彼は私の主人の腹心の友。
 constipation|n.|便秘；秘結|81|便秘|a|I'm suffering from chronic constipation.||慢性的な便秘で苦しんでいます。
 consultative|adj.|商議的；協議的；諮詢的|81|協議の；諮問の|h|The abbreviation of "Chinese People's Political Consultative Conference" is "CPPCC".|“中國人民政治協商會議”的簡稱是“人民政協”。|
-contemplation|n.|注視；沉思；盤算|81|黙考；沈思|b|||
-contextual|adj.|上下文的；前後關係的|81|文脈上の；前後関係の|h|||
-cookery|n.|烹調法；烹調術|81|料理法；調理技術|d|||
-cordon|n.|哨兵線；非常警戒線；飾帶；用警戒線圍住|81|警戒線；非常線|d|||
-corny|adj.|穀類的；鄉巴佬似的；粗野的|81|陳腐な；古くさい|h|||
-corolla|n.|花冠|81|カローラ；花冠|a|||
-corral|n.|畜欄；把...關進畜欄|81|家畜囲い；囲い込む|d|||
-councilman|n.|委員；市議會議員|81|市議会議員|h|||
-crazed|adj.|癲狂的；瘋狂的|81|狂乱した；熱狂した|h|||
-creme|n.|奶油調味液；乳劑；香甜的酒|81|クリーム；リキュール|h|||
-croft|n.|小田地；小農場|81|小作地；小農場|h|||
+contemplation|n.|注視；沉思；盤算|81|黙考；沈思|b|He sat in quiet contemplation by the lake.|他靜靜地坐在湖邊沉思。|彼は湖のほとりで静かに瞑想にふけった。
+contextual|adj.|上下文的；前後關係的|81|文脈上の；前後関係の|h|You can guess the word from the contextual clues.|你可以從上下文線索猜出這個字。|文脈上の手がかりからその単語を推測できる。
+cookery|n.|烹調法；烹調術|81|料理法；調理技術|d|She is teaching a class in Italian cookery.|她正在教一堂義大利烹飪課。|彼女はイタリア料理の料理教室を教えている。
+cordon|n.|哨兵線；非常警戒線；飾帶；用警戒線圍住|81|警戒線；非常線|d|Police set up a cordon around the building.|警方在大樓四周設置了封鎖線。|警察は建物の周りに非常線を張った。
+corny|adj.|穀類的；鄉巴佬似的；粗野的|81|陳腐な；古くさい|h|His jokes are so corny that everyone groans.|他的笑話老套到大家都在嘆氣。|彼のジョークはありきたりすぎて、みんなうめき声をあげる。
+corolla|n.|花冠|81|カローラ；花冠|a|The corolla of the flower is bright yellow.|這朵花的花冠是亮黃色的。|その花の花冠は鮮やかな黄色だ。
+corral|n.|畜欄；把...關進畜欄|81|家畜囲い；囲い込む|d|The cowboys drove the horses into the corral.|牛仔們把馬趕進畜欄。|カウボーイたちは馬を囲いの中へ追い込んだ。
+councilman|n.|委員；市議會議員|81|市議会議員|h|The councilman promised to repair the road.|議員承諾會修好那條路。|市議会議員はその道路を修理すると約束した。
+crazed|adj.|癲狂的；瘋狂的|81|狂乱した；熱狂した|h|The crazed crowd rushed toward the stage.|瘋狂的群眾衝向舞台。|熱狂した群衆はステージへ殺到した。
+creme|n.|奶油調味液；乳劑；香甜的酒|81|クリーム；リキュール|h|The cake is topped with a layer of vanilla creme.|蛋糕上鋪了一層香草奶油。|ケーキの上にはバニラクリームの層がのっている。
+croft|n.|小田地；小農場|81|小作地；小農場|h|The family lived on a small croft in the north.|這家人住在北方的一小塊租地農場上。|その一家は北部の小さな小作地に住んでいた。
 crossword|n.|縱橫填字遊戲；縱橫填字字謎|81|クロスワード|a|He is involved in working out a crossword puzzle.||彼はクロスワードパズルを解くのに熱中している。
-crux|n.|十字架形；關鍵；難題|81|核心；急所；難問|d|||
-cuddly|adj.|可愛的；適於摟抱的；喜歡擁抱的|81|抱きしめたくなる；かわいらしい|h|||
-curvy|adj.|彎曲的；曲線美的|81|曲線美の；曲がりくねった|h|||
+crux|n.|十字架形；關鍵；難題|81|核心；急所；難問|d|The crux of the problem is a lack of money.|問題的癥結在於缺錢。|問題の核心は資金不足にある。
+cuddly|adj.|可愛的；適於摟抱的；喜歡擁抱的|81|抱きしめたくなる；かわいらしい|h|The cuddly puppy fell asleep in her arms.|那隻討人喜愛的小狗在她懷裡睡著了。|抱きしめたくなるような子犬は彼女の腕の中で眠ってしまった。
+curvy|adj.|彎曲的；曲線美的|81|曲線美の；曲がりくねった|h|We drove down a narrow, curvy road through the hills.|我們沿著一條狹窄蜿蜒的路穿過山丘。|私たちは丘を抜ける狭くて曲がりくねった道を走った。
 custard|n.|蛋奶糕|81|カスタード|b|I had some custard pudding for an afternoon snack.||おやつにプリンを食べた。
-cyclic|adj.|週期的；輪轉的；迴圈的|81|周期的な；循環の|h|||
-cyst|n.|包囊；囊腫|81|嚢胞；嚢腫|b|||
+cyclic|adj.|週期的；輪轉的；迴圈的|81|周期的な；循環の|h|The seasons follow a cyclic pattern every year.|四季每年都依循週期性的模式。|季節は毎年、周期的なパターンを繰り返す。
+cyst|n.|包囊；囊腫|81|嚢胞；嚢腫|b|The doctor removed a small cyst from her arm.|醫生從她手臂上切除了一個小囊腫。|医師は彼女の腕から小さな嚢胞を取り除いた。
 dabble|v.|玩水；撥弄；涉獵；濺溼|81|手を出す；かじる；水をはねる|h|What a fool she is to dabble in stocks!||株に手を出すなんて彼女はなんと愚かなのだろう。
-decisively|adv.|果斷地；決然地|81|決定的に；断固として|a|||
-definitively|adv.|決定性地；最後地|81|決定的に；最終的に|h|||
-degeneration|n.|退化；惡化；墮落|81|退化|b|||
+decisively|adv.|果斷地；決然地|81|決定的に；断固として|a|The manager acted decisively to solve the problem.|經理果斷地行動來解決問題。|部長は問題を解決するために決然と行動した。
+definitively|adv.|決定性地；最後地|81|決定的に；最終的に|h|The study definitively proved the old theory wrong.|這項研究明確證明了舊理論是錯的。|その研究は古い理論が誤りだと決定的に証明した。
+degeneration|n.|退化；惡化；墮落|81|退化|b|The disease causes slow degeneration of the muscles.|這種疾病會導致肌肉緩慢退化。|その病気は筋肉をゆっくりと変性させる。
 demeanour|n.|行為；舉止|81|振る舞い；態度|d|From beginning to end Tom has only spoken with a lackluster demeanour.||トムは最初から最後まで淡々と話した。
 democratically|adv.|民主地；民主主義地|81|民主的に；民主主義的に|h|Zelensky is a democratically elected president of a sovereign country.|澤倫斯基是一位主權國家的民選總統。|
 denigrate|v.|使變黑；玷汙；詆譭|81|中傷する；けなす|h|2ch, where there are many posts praising specific companies, or, conversely, denigrating their rivals.||特定の企業を賞賛する書き込みや、逆にライバル企業を貶める書き込みが多い2ch。
@@ -14358,211 +14359,211 @@ deodorant|n.|除臭藥；防臭劑；止臭的；防臭的|81|デオドラント
 deregulation|n.|撤消管制規定；解除控制|81|規制緩和；規制撤廃|d|Therefore, they cannot catalyze deregulation without "external pressure".||したがって、「外圧」がなければ規制緩和を促すことはできない。
 disarmament|n.|裁軍|81|軍縮；武装解除|d|Disarmament is in practice difficult in many countries.||多くの国において軍備縮小は実際には難しい。
 dishonesty|n.|不誠實|81|不正直|b|I expostulated with him on his dishonesty.||彼の不正直をいさめた。
-disorderly|adj.|無秩序的；亂的；騷亂的|81|無秩序な；乱雑な；騒々しい|v|||
+disorderly|adj.|無秩序的；亂的；騷亂的|81|無秩序な；乱雑な；騒々しい|v|The teacher stopped the disorderly crowd of students.|老師制止了秩序混亂的學生群。|先生は秩序のない生徒の群れを止めた。
 displeasure|n.|不愉快；生氣；不滿|81|不快；不満|a|A frown may express anger or displeasure.||しかめっ面は、怒りや不快感を表すことがあります。
 doppler|adj.|多普勒的|81|ドップラー|b|I'm not good at science, but I remember the Doppler effect.||理科は苦手だがドップラー効果だけは覚えてる。
-doubly|adv.|加倍地；雙重地|81|二重に；とりわけ|h|||
+doubly|adv.|加倍地；雙重地|81|二重に；とりわけ|h|It was doubly hard to leave because we loved the place.|因為我們很愛那個地方，所以離開加倍困難。|その場所が大好きだったので、去るのは二重につらかった。
 doughnut|n.|油炸圈餅；環狀物|81|ドーナツ|a|I want to buy a dozen doughnuts.|我想買十二個甜甜圈。|1ダースのドーナッツを買いたいです。
-downloadable|adj.|可下載的|81|ダウンロード可能な|h|||
-drab|adj.|土褐色的；單調的|81|くすんだ；単調な|h|||
+downloadable|adj.|可下載的|81|ダウンロード可能な|h|The app offers many downloadable lessons.|這個應用程式提供許多可下載的課程。|そのアプリはダウンロード可能なレッスンを多数提供している。
+drab|adj.|土褐色的；單調的|81|くすんだ；単調な|h|The room was painted in a drab brown color.|房間被漆成單調的土褐色。|その部屋は地味な茶色に塗られていた。
 droop|v.|下垂；消沉；使下垂|81|垂れ下がる；しおれる|b|The heads of the flowers in the garden were drooping.|花園中一片花枝累垂的樣子。|
 drove|n.|畜群|81|群れ；群衆|h|Before this car, I drove a Nissan.|在這輛車之前，我開的是輛日產汽車。|この車の前は、ニッサン車に乗っていました。
-duality|n.|二元性|81|二元；双対|b|||
-duplex|adj.|雙的；複式的；雙聯的|81|デュプレックス|b|||
+duality|n.|二元性|81|二元；双対|b|The poem explores the duality of good and evil.|這首詩探討善與惡的二元性。|その詩は善と悪の二元性を探っている。
+duplex|adj.|雙的；複式的；雙聯的|81|デュプレックス|b|They live in a duplex near the park.|他們住在公園附近的雙拼住宅。|彼らは公園の近くのデュプレックスに住んでいる。
 duplication|n.|副本；複製|81|重複；二重化|a|Edison invented a device for duplication.||エジソンは複写の装置を発明した。
 eavesdrop|v.|偷聽；屋簷水|81|盗み聞きする；立ち聞きする|h|I didn't mean to eavesdrop.|我沒想偷聽的。|立ち聞きするつもりはなかったんだよ。
-edict|n.|佈告；法令|81|布告|a|||
-effortless|adj.|容易的；不費力氣的|81|楽な；苦労のない|h|||
+edict|n.|佈告；法令|81|布告|a|The king issued an edict banning the festival.|國王頒布了禁止這個節日的法令。|王は祭りを禁じる勅令を出した。
+effortless|adj.|容易的；不費力氣的|81|楽な；苦労のない|h|The dancer moved with effortless grace.|舞者以毫不費力的優雅姿態舞動。|ダンサーは楽々とした優雅さで動いた。
 embankment|n.|堤防；築堤|81|土手；盛り土|a|Blossoms have come out on the embankment.|岸邊開滿了鮮花。|花々が土手に咲いた。
-emblematic|adj.|象徵的；典型的|81|象徴的な；典型的な|h|||
-emergent|adj.|緊急的；浮現的；出現的|81|出現しつつある；新たな|h|||
+emblematic|adj.|象徵的；典型的|81|象徴的な；典型的な|h|The dove is emblematic of peace.|鴿子是和平的象徵。|ハトは平和の象徴だ。
+emergent|adj.|緊急的；浮現的；出現的|81|出現しつつある；新たな|h|The company is entering the emergent market for solar power.|公司正進入新興的太陽能市場。|その会社は新興の太陽光発電市場に参入しようとしている。
 enchanting|adj.|迷人的；嫵媚的；迷惑人的|81|魅惑的な；うっとりさせる|h|The forest in the fall is splendidly colorful, a thoroughly enchanting sight.|秋天的森林五彩斑斕，景色十分迷人。|
-endgame|n.|最後階段；尾聲|81|終盤|a|||
+endgame|n.|最後階段；尾聲|81|終盤|a|Both players are careful in the endgame of the chess match.|在這場棋賽的終局階段，雙方棋手都很謹慎。|チェスの試合の終盤で、両者は慎重だった。
 enliven|v.|使活潑；使生動|81|活気づける|b|The sight of his mother Instantly enlivened the child.||母の姿を見て子供はすぐに元気になった。
-epithet|n.|渾名；綽號；稱號|81|異名；あだ名；称号|h|||
-equivalence|n.|同等；等價；等值|81|等価；同値|a|||
-eradication|n.|連根拔除；殲滅；消滅|81|撲滅；根絶|a|||
+epithet|n.|渾名；綽號；稱號|81|異名；あだ名；称号|h|He earned the epithet "the Great" for his wise rule.|他因英明的統治而得到「大帝」的稱號。|彼は賢明な統治により「大王」という異名を得た。
+equivalence|n.|同等；等價；等值|81|等価；同値|a|There is no equivalence between the two terms.|這兩個詞之間並不等同。|その二つの用語は同等ではない。
+eradication|n.|連根拔除；殲滅；消滅|81|撲滅；根絶|a|The eradication of the disease took decades.|根除這種疾病花了好幾十年。|その病気の根絶には何十年もかかった。
 ere|conj.|在...以前；毋寧|81|〜より前に|h|Able was I ere I saw him.||彼を見るまでは私は強かった。
 etching|n.|蝕刻版畫；蝕刻畫；蝕刻術|81|エッチング|a|Nothing rivals his racehorse etching.||競走馬を描いたエッチングで彼に並ぶものはいない。
-ethereal|adj.|輕的；飄渺的；天上的|81|繊細な；天上の；儚い|h|||
-ethnically|adv.|人種上；民族上|81|民族的に；人種的に|h|||
-euphemism|n.|委婉說法；委婉語|81|婉曲表現；婉曲語|d|||
+ethereal|adj.|輕的；飄渺的；天上的|81|繊細な；天上の；儚い|h|The singer's voice had an ethereal quality.|歌手的嗓音有一種空靈的特質。|その歌手の声には天上のような透き通った響きがあった。
+ethnically|adv.|人種上；民族上|81|民族的に；人種的に|h|The town is ethnically diverse, with many cultures.|這個城鎮在種族上很多元，有許多文化。|その町は民族的に多様で、多くの文化がある。
+euphemism|n.|委婉說法；委婉語|81|婉曲表現；婉曲語|d|"Passed away" is a euphemism for "died."|「過世」是「死亡」的委婉說法。|「亡くなる」は「死ぬ」の婉曲表現だ。
 euthanasia|n.|安樂死|81|安楽死|a|Euthanasia comes into conflict with the Hippocratic oath.|安樂死與希波克拉底誓言相衝突。|
-exchequer|n.|財政部；國庫|81|国庫；財務省|h|||
-exonerate|v.|免除；證明無罪|81|無罪を証明する；免除する|h|||
-exponentially|adv.|以指數方式|81|指数関数的に；急速に|h|||
+exchequer|n.|財政部；國庫|81|国庫；財務省|h|The chancellor of the Exchequer announced the new budget.|財政大臣宣布了新預算。|財務大臣が新しい予算を発表した。
+exonerate|v.|免除；證明無罪|81|無罪を証明する；免除する|h|The new evidence helped exonerate the accused man.|新證據幫助證明了被告無罪。|新たな証拠が被告の無実を証明するのに役立った。
+exponentially|adv.|以指數方式|81|指数関数的に；急速に|h|The number of users grew exponentially after the launch.|上線之後，用戶數以指數方式成長。|サービス開始後、利用者数は指数関数的に増えた。
 eyeshadow||眼影|81|アイシャドウ|a|Gently layer gold eyeshadow on the eyelids.|在眼皮上輕輕疊加金色眼影。|
-fabian|adj.|費邊式的；拖延時間的；費邊社社員；費邊社支持者|81|フェビアン主義の；遅延戦術の|h|||
-fatality|n.|不幸；厄運；致命性|81|死亡事故；致死性|h|||
+fabian|adj.|費邊式的；拖延時間的；費邊社社員；費邊社支持者|81|フェビアン主義の；遅延戦術の|h|The general followed a Fabian strategy of delay and patience.|將軍採取了拖延與耐心的費邊式策略。|将軍は時間を稼いで忍耐する持久戦略をとった。
+fatality|n.|不幸；厄運；致命性|81|死亡事故；致死性|h|The accident had a high fatality rate.|那場事故的致死率很高。|その事故は死亡率が高かった。
 femininity|n.|婦女特質；溫柔；柔弱性|81|女らしさ；女性らしさ|h|What's "femininity"? That word's not in my dictionary.||「女らしさ」って何？そんな言葉、私の辞書にないし。
-finisher|n.|完工者；精整工；整理工|81|仕上げ工；仕上げ機|d|||
-fissure|n.|裂縫；裂溝；裂開；分裂|81|裂け目；亀裂|d|||
-fixate|v.|使固定；使不變；注視|81|固定する；凝視する|h|||
+finisher|n.|完工者；精整工；整理工|81|仕上げ工；仕上げ機|d|The finisher added the last coat of paint to the table.|整修工人為桌子上了最後一層漆。|仕上げ職人はテーブルに最後の塗装を施した。
+fissure|n.|裂縫；裂溝；裂開；分裂|81|裂け目；亀裂|d|A deep fissure ran across the rock.|一道深深的裂縫橫過那塊岩石。|深い亀裂が岩を横切っていた。
+fixate|v.|使固定；使不變；注視|81|固定する；凝視する|h|Babies often fixate on bright, moving objects.|嬰兒常常會盯著明亮、移動的物體看。|赤ちゃんは明るく動くものに目を向けて離さないことが多い。
 flunk|n.|失敗；不及格；考試不及格|81|落第；不合格；落第させる|h|He flunked his driving test three times.||彼は免許試験を三度落ちた。
-footwork|n.|腳的動作；腳力；現場採訪活動|81|フットワーク|a|||
-frontman|n.|主唱；出面人物：是名義上的負責人；但又缺少權威|81|看板役；フロントマン|d|||
-furrow|n.|犁溝；車轍；皺紋；犁|81|畝；わだち；しわ|d|||
-gabby|adj.|饒舌的|81|おしゃべりな；口達者な|h|||
+footwork|n.|腳的動作；腳力；現場採訪活動|81|フットワーク|a|The boxer's quick footwork helped him win.|拳擊手靈活的腳步幫助他取勝。|ボクサーの素早いフットワークが勝利につながった。
+frontman|n.|主唱；出面人物：是名義上的負責人；但又缺少權威|81|看板役；フロントマン|d|The frontman of the band wrote most of the songs.|樂團的主唱寫了大部分的歌曲。|そのバンドのフロントマンが曲のほとんどを書いた。
+furrow|n.|犁溝；車轍；皺紋；犁|81|畝；わだち；しわ|d|The farmer plowed a straight furrow across the field.|農夫在田裡犁出一條筆直的犁溝。|農夫は畑にまっすぐな畝を耕した。
+gabby|adj.|饒舌的|81|おしゃべりな；口達者な|h|My gabby neighbor talks to everyone on the street.|我那個愛講話的鄰居跟街上的每個人聊天。|おしゃべりな隣人は通りのみんなに話しかける。
 gambler|n.|賭博者；賭徒|81|ギャンブラー；博徒|a|The gambler lost a good deal of money.||その賭博師はたくさんの金を失った。
-garnet|n.|石榴石；深紅色|81|ガーネット|b|||
-gauntlet|n.|鐵手套；長手套；夾擊|81|ガントレット|b|||
-ghostly|adj.|幽靈的；影子似的；精神的|81|幽霊のような；亡霊の|h|||
-gnarled|adj.|多節的；扭曲的；多瘤的|81|節くれだった；ねじ曲がった|h|||
-goliath|n.|哥利亞|81|ゴリアテ；巨人|d|||
-grandiose|adj.|宏偉的；壯麗的；誇張的|81|壮大な；大げさな|h|||
+garnet|n.|石榴石；深紅色|81|ガーネット|b|The necklace was set with a deep red garnet.|那條項鍊鑲著一顆深紅色的石榴石。|そのネックレスには深紅のガーネットがはめ込まれていた。
+gauntlet|n.|鐵手套；長手套；夾擊|81|ガントレット|b|The knight threw down his gauntlet as a challenge.|騎士丟下他的鐵手套作為挑戰。|騎士は挑戦の印として籠手を投げ捨てた。
+ghostly|adj.|幽靈的；影子似的；精神的|81|幽霊のような；亡霊の|h|A ghostly figure appeared in the mist.|一個幽靈般的身影在霧中出現。|霧の中に幽霊のような人影が現れた。
+gnarled|adj.|多節的；扭曲的；多瘤的|81|節くれだった；ねじ曲がった|h|The old farmer had gnarled hands from years of work.|那位老農夫的雙手因多年勞動而粗糙多節。|老いた農夫の手は長年の労働でごつごつしていた。
+goliath|n.|哥利亞|81|ゴリアテ；巨人|d|The small firm took on a Goliath of the industry.|這家小公司挑戰了業界的巨人。|その小さな会社は業界の巨人に立ち向かった。
+grandiose|adj.|宏偉的；壯麗的；誇張的|81|壮大な；大げさな|h|He had a grandiose plan to build a giant tower.|他有一個宏大的計畫，要蓋一座巨塔。|彼は巨大な塔を建てるという壮大な計画を持っていた。
 grapple|v.|抓住；掌握；繫緊|81|取っ組み合う；取り組む；つかむ|v|Party leaders are grappling with flaws in the party system.||党幹部らは、党組織の欠陥問題に取り組んでいます。
-greenfield|adj.|未開發地區的；待開發地區的|81|未開発の；新規の|h|||
+greenfield|adj.|未開發地區的；待開發地區的|81|未開発の；新規の|h|The company will build a factory on greenfield land.|公司將在未開發的土地上蓋一座工廠。|その会社は未開発地に工場を建てる予定だ。
 gripping|adj.|抓的；吸引人的；扣人心絃的|81|手に汗握る；引きつける|h|I have a gripping pain here.||ここが締めつけられるように痛みます。
 grisly|adj.|可怕的；厲害的；令人畏懼的|81|おぞましい；恐ろしい|h|Police arrived at the grisly crime scene.|警察到達了可怕的犯罪現場。|
 grub|n.|幼蟲；乏味之人；尋找；翻掘|81|幼虫；食べ物；掘り返す|d|June beetle grubs feed on plant roots.|六月金龜子的幼蟲以植物根部為食。|
-hackney|n.|乘用馬；出租馬車；出租；役使|81|辻馬車；貸し馬|h|||
+hackney|n.|乘用馬；出租馬車；出租；役使|81|辻馬車；貸し馬|h|The visitors took a hackney to the theater.|訪客搭出租馬車前往劇院。|訪問客は辻馬車に乗って劇場へ向かった。
 halal|n.|伊斯蘭教律法的合法食物；按伊斯蘭教律法屠宰牲畜|81|ハラール|b|Is the food at the restaurant halal?|這個飯館的菜是清真嗎？|
 hammock|n.|吊床|81|ハンモック|b|She idled away many hours lying in the hammock.||彼女はハンモックに寝そべって多くの時間を過ごした。
 hangout|n.|常去的地方；聚集處|81|たまり場|h|This bar is a popular student hangout.||このバーは学生のたまり場として知られている。
-harem|n.|閨房；妻妾|81|ハーレム；内廷|a|||
+harem|n.|閨房；妻妾|81|ハーレム；内廷|a|The story takes place in the harem of an old palace.|故事發生在一座古老宮殿的後宮裡。|物語は古い宮殿のハーレムを舞台にしている。
 heinous|adj.|可憎的；令人髮指的|81|極悪な|b|Tom was the victim of a heinous crime.||トムは凶悪犯罪の被害者になった。
 hiatus|n.|中斷；空白；裂縫|81|中断；空白|b|The band is on hiatus.||そのバンドはただいまお休みです。
-hickory|n.|山核桃樹；山核桃木|81|ヒッコリー|b|||
+hickory|n.|山核桃樹；山核桃木|81|ヒッコリー|b|The smoke from hickory wood gives the meat a rich taste.|山核桃木的煙讓肉有濃郁的風味。|ヒッコリー材の煙が肉に豊かな風味を与える。
 hijab|n.|穆斯林婦女戴的面紗或頭巾|81|ヒジャーブ|b|I want to try and wear a hijab.||ヒジャブ、被ってみたい。
 hippo|n.|河馬|81|カバ|d|Elephants are heavier than hippos, aren't they?|大象比河馬重，不是嗎 ?|
-hiya|int.|你好!|81|やあ；こんにちは|h|||
+hiya|int.|你好!|81|やあ；こんにちは|h|Hiya! How have you been?|嗨！你最近好嗎？|やあ！元気にしてた？
 hoard|n.|貯藏物；密藏的金錢；囤積；貯藏|81|貯蔵品；蓄える|h|My friends are my estate. Forgive me then the avarice to hoard them.||私の友人は私の財産だ。ですので友人を蓄えたがる私の貪欲さを見逃してください。
 horseshoe|n.|馬蹄鐵；裝蹄鐵於|81|蹄鉄|b|This is a horseshoe magnet.||これはU字形磁石です。
-horticultural|adj.|園藝的|81|園芸の|h|||
-huff|v.|激怒；發怒；提高價格；吹氣|81|憤慨；むくれる|h|||
+horticultural|adj.|園藝的|81|園芸の|h|She attended a horticultural show to learn about roses.|她參加了園藝展來了解玫瑰。|彼女はバラについて学ぶために園芸ショーに参加した。
+huff|v.|激怒；發怒；提高價格；吹氣|81|憤慨；むくれる|h|He began to huff and puff as he climbed the stairs.|他爬樓梯時開始喘著大氣。|彼は階段を上るとき、息を切らし始めた。
 humbly|adv.|謙遜地；卑賤地；低聲下氣地|81|謙虚に；へりくだって|h|To be continued next time, and thus I most humbly request your attendance then.||次回につづく、ということで、どうかお付き合いのほど、平にお願いいたします。
-hyperbolic|adj.|雙曲線的；誇張法的|81|双曲線の；誇張的な|h|||
-hypnotic|adj.|催眠的；在受催眠狀態中；易於催眠的；催眠藥|81|催眠の；催眠薬|h|||
-icing|n.|糖衣；結冰|81|アイシング|b|||
+hyperbolic|adj.|雙曲線的；誇張法的|81|双曲線の；誇張的な|h|The speaker used hyperbolic language to make his point.|講者用誇張的語言來強調他的論點。|話し手は自分の主張を強調するために誇張した言葉を使った。
+hypnotic|adj.|催眠的；在受催眠狀態中；易於催眠的；催眠藥|81|催眠の；催眠薬|h|The soft music had a hypnotic effect on the baby.|柔和的音樂對嬰兒有催眠的效果。|柔らかな音楽は赤ちゃんに催眠効果をもたらした。
+icing|n.|糖衣；結冰|81|アイシング|b|She spread pink icing on the birthday cake.|她在生日蛋糕上抹了粉紅色的糖霜。|彼女は誕生日ケーキにピンクのアイシングを塗った。
 idealistic|adj.|理想主義的；唯心論的；唯心主義的|81|理想主義の；観念論的な|h|It may sound idealistic, but that doesn't necessarily mean it's unrealistic.||理想主義的に聞こえるかもしれないが、だからといって必ずしも非現実的であるとは限らない。
-identifier|n.|檢驗人；識別符號|81|識別子|b|||
-impedance|n.|阻抗|81|インピーダンス|b|||
+identifier|n.|檢驗人；識別符號|81|識別子|b|Please show an identifier like a passport at the desk.|請在櫃檯出示護照之類的識別證件。|窓口でパスポートなどの身分証明を提示してください。
+impedance|n.|阻抗|81|インピーダンス|b|The impedance of the circuit changes with the frequency.|電路的阻抗隨頻率而變化。|回路のインピーダンスは周波数によって変わる。
 imperialist|n.|帝國主義者；皇帝統治的擁護者；皇帝派的人；帝國主義的|81|帝国主義者；帝国主義の|d|"You, Sir, are an imperialist!" "And you, Sir, are a troll."|"先生, 你是一個帝國主義者!" "而你, 先生, 是一個巨魔。"|
-inaction|n.|不活動；無為；怠惰|81|無活動；怠惰|h|||
-incubator|n.|孵卵器；細菌培養器；早產兒保育器|81|インキュベータ；孵化器|b|||
+inaction|n.|不活動；無為；怠惰|81|無活動；怠惰|h|Years of government inaction made the problem worse.|政府多年的不作為讓問題更加惡化。|政府の長年の無策が問題を悪化させた。
+incubator|n.|孵卵器；細菌培養器；早產兒保育器|81|インキュベータ；孵化器|b|The baby was kept in an incubator after birth.|嬰兒出生後被放在保溫箱中照顧。|赤ちゃんは生まれた後、保育器に入れられた。
 indistinguishable|adj.|不能辨別的；不能區別的|81|区別のつかない|h|The twins are indistinguishable from each other.|這對雙胞胎沒法區分。|その双子は見分けがつかない。
-induct|v.|引導；使入門；引入|81|導く；入会させる|h|||
-infestation|n.|騷擾；大批出沒；橫行|81|大量発生；はびこること|h|||
-informally|adv.|非正式地；不拘禮節地|81|非公式に；打ち解けて|h|||
+induct|v.|引導；使入門；引入|81|導く；入会させる|h|The school will induct new members next week.|學校下週將接納新成員入會。|学校は来週、新しい会員を迎え入れる。
+infestation|n.|騷擾；大批出沒；橫行|81|大量発生；はびこること|h|The house had an infestation of ants.|那棟房子螞蟻氾濫成災。|その家にはアリが大量発生していた。
+informally|adv.|非正式地；不拘禮節地|81|非公式に；打ち解けて|h|We spoke informally over coffee before the meeting.|開會前，我們在咖啡桌邊非正式地交談。|会議の前にコーヒーを飲みながらくだけた話をした。
 infraction|n.|違反；侵害|81|違反；侵害|h|He was excluded from the club for infractions of the rules.|他觸犯會規，被踢出了俱樂部。|彼は規則違反のかどでクラブから除名された。
-inhalation|n.|吸入|81|吸入；吸気|a|||
+inhalation|n.|吸入|81|吸入；吸気|a|Smoke inhalation is dangerous during a fire.|火災時吸入濃煙很危險。|火事の際、煙の吸入は危険だ。
 inseparable|adj.|不能分的|81|不可分|a|Good health is inseparable from exercise and moderation.|健康與運動及節制密不可分。|健康は運動と節制と不可分の関係にある。
-institutionalized|adj.|使成慣例的；有組織的；遭受收容機構所產生的不良影響的|81|制度化された；施設化した|h|||
-interchangeable|adj.|可互換的|81|交換可能な；互換性のある|h|||
-intercontinental|adj.|大陸間的；洲際的|81|大陸間の；洲際の|h|||
+institutionalized|adj.|使成慣例的；有組織的；遭受收容機構所產生的不良影響的|81|制度化された；施設化した|h|He lives in an institutionalized home for the elderly.|他住在一間制度化管理的養老院。|彼は施設化された高齢者ホームに住んでいる。
+interchangeable|adj.|可互換的|81|交換可能な；互換性のある|h|The two parts are interchangeable, so use either one.|這兩個零件可以互換，用哪一個都行。|その二つの部品は交換可能なので、どちらを使ってもよい。
+intercontinental|adj.|大陸間的；洲際的|81|大陸間の；洲際の|h|The airline offers intercontinental flights to Asia.|這家航空公司提供飛往亞洲的洲際航班。|その航空会社はアジアへの大陸間フライトを提供している。
 intolerable|adj.|無法忍受的；難耐的|81|耐えられない；我慢できない|v|The pain from the compound fracture was almost intolerable.||複雑骨折の痛みはほとんど耐え難かった。
 intravenous|adj.|靜脈內的|81|静脈内の|h|I had an intravenous drip in hospital.||私は病院で点滴を受けた。
-invitational|adj.|邀請的；慫恿|81|招待制の；招待の|h|||
+invitational|adj.|邀請的；慫恿|81|招待制の；招待の|h|He was invited to an invitational tournament in the spring.|他受邀參加了春季的邀請賽。|彼は春の招待大会に招かれた。
 ironman||鋼鐵人；鋼鐵俠|81|鉄人；アイアンマン|d|||
-isotope|n.|同位素|81|アイソトープ|b|||
-jinx|n.|不祥物；厄運；使倒黴|81|不吉なもの；不運|h|||
+isotope|n.|同位素|81|アイソトープ|b|Scientists use an isotope of carbon to date old objects.|科學家用碳的同位素來測定古物的年代。|科学者は炭素の同位体を使って古い物の年代を測る。
+jinx|n.|不祥物；厄運；使倒黴|81|不吉なもの；不運|h|Some players believe a jinx follows the team.|有些球員相信球隊被厄運纏身。|チームに不運がついて回ると信じる選手もいる。
 jobless|adj.|失職的；無職業的|81|失業中の；無職の|h|The jobless rate in Japan was 3.4 percent in September 2015.|在2015年9月日本的失業率為3.4％。|2015年9月の日本の失業率は3.4パーセントだった。
-juniper|n.|杜松屬|81|ネズ属；ビャクシン|h|||
-jurisprudence|n.|法律學；法律體系|81|法学；法体系|d|||
-juror|n.|陪審員；審查委員|81|陪審員；審査員|d|||
+juniper|n.|杜松屬|81|ネズ属；ビャクシン|h|The path was lined with juniper bushes.|小徑兩旁種著杜松灌木。|小道にはビャクシンの茂みが並んでいた。
+jurisprudence|n.|法律學；法律體系|81|法学；法体系|d|She studied jurisprudence at a famous law school.|她在一所著名的法學院研讀法理學。|彼女は有名なロースクールで法学を学んだ。
+juror|n.|陪審員；審查委員|81|陪審員；審査員|d|Each juror must listen carefully to the evidence.|每位陪審員都必須仔細聆聽證據。|陪審員はそれぞれ証拠をよく聞かなければならない。
 lactose|n.|乳糖|81|乳糖；ラクトース|b|This bottle of yogurt does not contain lactose.|這瓶酸奶不含乳糖。|
-laird|n.|地主；領主|81|地主；領主|h|||
-lander|n.|出鐵槽；著陸器；把鉤工人|81|着陸機；探査機|h|||
+laird|n.|地主；領主|81|地主；領主|h|The laird owned most of the land around the village.|領主擁有村莊周圍大部分的土地。|地主は村の周りの土地の大半を所有していた。
+lander|n.|出鐵槽；著陸器；把鉤工人|81|着陸機；探査機|h|The lander touched down gently on the moon.|登陸器輕輕降落在月球上。|着陸機は月面にそっと降り立った。
 lasagna||烤寬麵條|81|ラザニア|b|Lasagna is one of my favorite foods.||私はラザニアが大好物なんだ。
 laziness|n.|怠惰；無精打采|81|怠惰；ものぐさ|v|His laziness boded ill for the future.|他的懶惰是他未來不好的預兆。|彼の怠惰は将来に対する悪い前兆だった。
-leech|n.|水蛭；吸血鬼；榨取他人利益的人；以水蛭吸血|81|ひる；リーチ|b|||
-letterman|n.|運動員|81|大学の運動選手|h|||
-lev|n.|列弗|81|レフ|b|||
-linkage|n.|聯合；連鎖；結合|81|連動；連結；つながり|v|||
-loathing|n.|非常討厭；嫌惡；極不情願|81|嫌悪；憎悪|d|||
-lockout|n.|封閉工廠|81|ロックアウト|b|||
+leech|n.|水蛭；吸血鬼；榨取他人利益的人；以水蛭吸血|81|ひる；リーチ|b|A leech clung to his leg after he crossed the stream.|他過溪之後，一隻水蛭黏在他的腿上。|小川を渡った後、ヒルが彼の脚に吸い付いていた。
+letterman|n.|運動員|81|大学の運動選手|h|The letterman wore his school jacket proudly.|那位校隊運動員驕傲地穿著他的校隊外套。|レターマンは校名入りのジャケットを誇らしげに着ていた。
+lev|n.|列弗|81|レフ|b|One lev is worth very little in other currencies.|一列弗相當於其他貨幣的價值很低。|1レフは他の通貨に比べてほとんど価値がない。
+linkage|n.|聯合；連鎖；結合|81|連動；連結；つながり|v|There is a strong linkage between diet and health.|飲食與健康之間有很強的關聯。|食事と健康の間には強い関連がある。
+loathing|n.|非常討厭；嫌惡；極不情願|81|嫌悪；憎悪|d|She looked at the mess with loathing.|她厭惡地看著那團亂。|彼女は嫌悪の目でその散らかりようを見た。
+lockout|n.|封閉工廠|81|ロックアウト|b|The lockout left the workers without pay for a month.|停工封廠讓工人一個月沒有薪水。|ロックアウトのせいで労働者は一か月間給料がなかった。
 lovingly|adv.|鍾愛地；親切地|81|愛情深く；優しく|h|My father embraced my mother lovingly.||父は母のことを優しく抱きしめた。
-lube|n.|潤滑油|81|潤滑油|d|||
+lube|n.|潤滑油|81|潤滑油|d|The mechanic put some lube on the squeaky hinge.|技師在吱吱作響的鉸鏈上抹了一些潤滑油。|整備士はきしむ蝶番に潤滑油を差した。
 lukewarm|adj.|微溫的；不熱的；不熱情的|81|ぬるい；生ぬるい|a|Mary likes her coffee steaming hot, while Tom likes his lukewarm.||メアリーは熱々のコーヒーが好きだけど、トムはぬるめが好きなんだ。
-lurid|adj.|火燒似的；蒼白的；華麗的|81|どぎつい；毒々しい|h|||
-luscious|adj.|甘美的；濃厚的；滿足感官的|81|甘美な；芳醇な|h|||
-machete|n.|大砍刀|81|マチェーテ；山刀|v|||
+lurid|adj.|火燒似的；蒼白的；華麗的|81|どぎつい；毒々しい|h|The newspaper printed lurid details of the case.|報紙刊登了這起案件聳動的細節。|新聞はその事件のどぎつい詳細を載せた。
+luscious|adj.|甘美的；濃厚的；滿足感官的|81|甘美な；芳醇な|h|The cake had a luscious chocolate filling.|蛋糕裡有誘人的巧克力內餡。|そのケーキには濃厚なチョコレートのフィリングが入っていた。
+machete|n.|大砍刀|81|マチェーテ；山刀|v|A farmer cut the sugar cane with a machete.|農夫用大砍刀砍甘蔗。|農夫は大なたでサトウキビを切った。
 madly|adv.|發狂地；精神失常地；愚蠢地|81|狂ったように；猛烈に|h|He is madly in love with that girl.||彼はあの娘に完全に参っている。
-malaise|n.|不舒服|81|不快感；倦怠感|h|||
+malaise|n.|不舒服|81|不快感；倦怠感|h|A general malaise settled over the town after the news.|聽到消息後，一種普遍的不安籠罩全鎮。|その知らせの後、町には全体的な倦怠感が広がった。
 manhood|n.|成年；勇氣；男兒|81|成人；男らしさ|h|He is now in the prime of manhood.||彼は今男盛りだ。
 marshmallow|n.|藥用蜀葵；蜀葵糖劑|81|マシュマロ；ギモーヴ|b|If I could send you a marshmallow, Trang, I would.|Trang，如果我能寄給你一個棉花糖，我會這麼做的。|トラング、もしあなたにマシュマロを送れたら、私は送るよ。
-martyrdom|n.|殉教；殉難；殉節|81|殉難；殉教|a|||
-masonic|adj.|共濟會會員的|81|フリーメイソンの|h|||
-menopause|n.|絕經期|81|更年期；閉経|a|||
-metaphysics|n.|形而上學；玄學；空頭理論|81|形而上学|b|||
-midwestern|adj.|美國中西部的|81|米国中西部の|h|||
-minimise|v.|使減到最少/最小；使降到最低限度；使縮到最小|81|最小限にする；最小化する|h|||
-minnow|n.|鯉科淡水小魚|81|小魚；ミノー|b|||
+martyrdom|n.|殉教；殉難；殉節|81|殉難；殉教|a|The saint's martyrdom is remembered every year.|人們每年都紀念這位聖徒的殉教。|その聖人の殉教は毎年記念されている。
+masonic|adj.|共濟會會員的|81|フリーメイソンの|h|He wore a masonic ring on his finger.|他手指上戴著一枚共濟會戒指。|彼は指にフリーメーソンの指輪をはめていた。
+menopause|n.|絕經期|81|更年期；閉経|a|Many women experience hot flashes around menopause.|許多女性在更年期前後會經歷潮熱。|多くの女性は閉経の頃にほてりを経験する。
+metaphysics|n.|形而上學；玄學；空頭理論|81|形而上学|b|He enjoys reading books about metaphysics and the mind.|他喜歡讀有關形上學與心靈的書。|彼は形而上学や心についての本を読むのが好きだ。
+midwestern|adj.|美國中西部的|81|米国中西部の|h|A midwestern farm family welcomed us warmly.|一個美國中西部的農家熱情地歡迎我們。|中西部の農家の人々が私たちを温かく迎えてくれた。
+minimise|v.|使減到最少/最小；使降到最低限度；使縮到最小|81|最小限にする；最小化する|h|We should minimise waste to protect the environment.|我們應該盡量減少浪費以保護環境。|環境を守るために廃棄物は最小限に抑えるべきだ。
+minnow|n.|鯉科淡水小魚|81|小魚；ミノー|b|A small minnow darted through the clear water.|一條小鰷魚在清澈的水中竄過。|小さなミノーが澄んだ水の中をさっと泳いだ。
 miserably|adv.|非常不幸地；可悲地；貧困地|81|みじめに；哀れに|h|It was down to her that he lived so miserably.||彼女のおかげで彼はみじめな暮らしをした。
-modal|adj.|形式的；樣式的；形態上的|81|様式の；モーダル；法の|v|||
-modernism|n.|現代作風；現代主義；現代思想|81|モダニズム|a|||
-mol|n.|摩爾；克分子|81|モル|d|||
+modal|adj.|形式的；樣式的；形態上的|81|様式の；モーダル；法の|v|"Can" and "must" are modal verbs in English.|「can」和「must」是英語的情態動詞。|「can」と「must」は英語の助動詞だ。
+modernism|n.|現代作風；現代主義；現代思想|81|モダニズム|a|Modernism changed art and architecture in the last century.|現代主義改變了上個世紀的藝術與建築。|モダニズムは前世紀の芸術と建築を変えた。
+mol|n.|摩爾；克分子|81|モル|d|One mol of water has a mass of about eighteen grams.|一摩爾的水質量約為十八公克。|水1モルの質量は約18グラムである。
 moo|v.|發哞聲；牛叫聲|81|モーと鳴く；牛の鳴き声|v|"Moo, moo," said the cow.||「モーモー」と牛は鳴いた。
-morphological|adj.|形態的；形態學的；詞法的|81|形態学の；形態論の|h|||
+morphological|adj.|形態的；形態學的；詞法的|81|形態学の；形態論の|h|The teacher explained the morphological structure of the word.|老師解釋了這個字的詞形結構。|先生はその単語の形態論的な構造を説明した。
 motherboard|n.|底板；母板|81|マザーボード|b|Where's the box the motherboard came in?|主機板的包裝盒在哪裡？|
-motorized|adj.|摩托化的；機動化的|81|動力化された；モーター付きの|h|||
-motorsport|n.|賽車運動；摩托車運動|81|モータースポーツ；自動車競技|d|||
-mottled|adj.|雜色的；斑駁的|81|まだらの|b|||
+motorized|adj.|摩托化的；機動化的|81|動力化された；モーター付きの|h|A motorized wheelchair helped her get around town.|電動輪椅幫助她在城裡行動。|電動車いすのおかげで彼女は町を移動できた。
+motorsport|n.|賽車運動；摩托車運動|81|モータースポーツ；自動車競技|d|He has loved motorsport since he was a boy.|他從小就熱愛賽車運動。|彼は少年のころからモータースポーツが大好きだ。
+mottled|adj.|雜色的；斑駁的|81|まだらの|b|The cat had a mottled coat of brown and white.|那隻貓有一身棕白相間的斑駁毛色。|その猫は茶色と白のまだら模様の毛をしていた。
 mouthpiece|n.|發話筒；代言人；送話口|81|マウスピース；代弁者|b|She covered the mouthpiece of the phone with her hand.|她用手捂住了電話的話筒。|彼女は電話の送話口を手でおおった。
-movable|n.|活動的東西；動產；可動的；可移動的|81|移動可能な；動産|h|||
-muck|n.|垃圾；肥料；施肥；弄髒|81|汚物；肥料；汚す|d|||
+movable|n.|活動的東西；動產；可動的；可移動的|81|移動可能な；動産|h|The movers carried the movable furniture out first.|搬家工人先搬出可移動的家具。|引っ越し業者は動かせる家具を先に運び出した。
+muck|n.|垃圾；肥料；施肥；弄髒|81|汚物；肥料；汚す|d|He came home covered in muck after the football game.|足球賽後他渾身是泥地回到家。|サッカーの試合の後、彼は泥だらけで帰宅した。
 mucus|n.|粘液|81|粘液|b|I have mucus coming out of my eyes.||目やにが出ます。
-musket|n.|火槍|81|マスケット銃；小銃|d|||
-mutilated|adj.|殘缺不全的；被毀損的|81|体を損傷させた；損なった|h|||
+musket|n.|火槍|81|マスケット銃；小銃|d|The museum displays a musket from the old war.|博物館展示著一支舊戰爭時期的火槍。|博物館には昔の戦争のマスケット銃が展示されている。
+mutilated|adj.|殘缺不全的；被毀損的|81|体を損傷させた；損なった|h|A mutilated coin was found in the old field.|人們在舊田地裡發現了一枚殘缺不全的硬幣。|古い畑で欠けた硬貨が見つかった。
 mutilation|n.|切斷；毀損|81|切断；損傷|h|||
 nab|v.|捉住；逮捕；搶奪|81|捕まえる；逮捕する；ひっつかむ|h|The robber was nabbed this morning.||盗人は今朝あげられた。
 nameless|adj.|無名的；匿名的；不可名狀的|81|無名|a|This poem was written by a nameless poet.||この詩は無名の詩人によって書かれた。
 negotiator|n.|磋商者；交涉者；議定者|81|ネゴシエーター|b|We have a good negotiator on the staff.||スタッフに交渉事がうまいのがいます。
-nemesis|n.|復仇女神；給與懲罰的人；天罰|81|ネメシス|b|||
-neonatal|adj.|出生不滿一個月的嬰兒|81|新生児の|h|||
-nerdy|adj.|傻瓜似的；蠢的|81|オタクっぽい；ぱっとしない|h|||
-neuronal|adj.|神經原；軸索；神經細胞|81|神経細胞の|h|||
-newfound|adj.|新發現的|81|新たに見つけた；新たな|h|||
+nemesis|n.|復仇女神；給與懲罰的人；天罰|81|ネメシス|b|The detective's old nemesis was finally caught.|那位偵探的宿敵終於被抓到了。|その探偵の宿敵がついに捕まった。
+neonatal|adj.|出生不滿一個月的嬰兒|81|新生児の|h|The hospital has a special unit for neonatal care.|這家醫院設有新生兒照護的專門病房。|その病院には新生児ケアの専門病棟がある。
+nerdy|adj.|傻瓜似的；蠢的|81|オタクっぽい；ぱっとしない|h|He is a nerdy kid who loves math and robots.|他是個愛數學和機器人的書呆子小孩。|彼は数学とロボットが大好きなオタクっぽい子だ。
+neuronal|adj.|神經原；軸索；神經細胞|81|神経細胞の|h|Neuronal activity increases when we learn new things.|當我們學習新事物時，神經元活動會增加。|新しいことを学ぶと、神経細胞の活動が高まる。
+newfound|adj.|新發現的|81|新たに見つけた；新たな|h|She danced with newfound confidence.|她帶著新發現的自信跳舞。|彼女は新たに見つけた自信を持って踊った。
 newsroom|n.|新聞編輯部；報刊閱覽室；售報處|81|編集局；報道部|h|Where's the newsroom of this newspaper company?|這家報社的新聞編輯室在哪裡？|
 nifty|adj.|俏皮的；時髦的；俏皮話；漂亮話|81|すてきな；気の利いた|h|That was a nifty way of doing it.||それは抜け目のないやり方だった。
 nugget|n.|金塊；貴金屬塊；小塊|81|ナゲット|b|This project is a gold nugget.|這個專案是一塊金塊。|
-observational|adj.|觀察的；觀測的|81|観察の；観測の|h|||
-offbeat|adj.|不平常的；離奇的；不落俗套的；弱拍|81|風変わりな；型破りの|h|||
-ombudsman|n.|調查官|81|オンブズマン|a|||
+observational|adj.|觀察的；觀測的|81|観察の；観測の|h|The study is purely observational and involved no experiment.|這項研究純粹是觀察性的，沒有做實驗。|その研究は純粋に観察的で、実験は行われなかった。
+offbeat|adj.|不平常的；離奇的；不落俗套的；弱拍|81|風変わりな；型破りの|h|The film has an offbeat sense of humor.|這部電影有一種不落俗套的幽默感。|その映画には一風変わったユーモアがある。
+ombudsman|n.|調查官|81|オンブズマン|a|The ombudsman looked into the complaints from citizens.|監察使調查了市民的投訴。|オンブズマンは市民からの苦情を調べた。
 omelet|n.|煎蛋卷；煎蛋餅；炒蛋|81|オムレツ；卵焼き|d|You can't make an omelet without breaking eggs.||卵を割らずにオムレツは作れない。
-omnibus|n.|公共汽車；公共馬車；精選集；綜合性的|81|オムニバス|a|||
-onerous|adj.|繁重的；負有法律責任的|81|負担の重い；過酷な|h|||
-oof|n.|錢；現鈔|81|うっ；お金|v|||
-orally|adv.|口頭；口語；口述|81|口頭で；口述で|h|||
-outburst|n.|爆發；突發；破裂|81|爆発；噴出；突発|d|||
-outlandish|adj.|外國氣派的；偏僻的；古怪的|81|奇抜な；風変わりな|h|||
-overarching|adj.|首要的；在…上方成拱形|81|包括的な；最も重要な|h|||
+omnibus|n.|公共汽車；公共馬車；精選集；綜合性的|81|オムニバス|a|The publisher released an omnibus of all her short stories.|出版社發行了她所有短篇小說的合集。|出版社は彼女の短編小説をすべて収めた選集を出した。
+onerous|adj.|繁重的；負有法律責任的|81|負担の重い；過酷な|h|The new rules place an onerous burden on small shops.|新規定對小商店造成沉重的負擔。|新しい規則は小さな店に重い負担を課している。
+oof|n.|錢；現鈔|81|うっ；お金|v|"Oof, that box is heavy!" he said.|「哎喲，這箱子好重！」他說。|「うっ、この箱重い！」と彼は言った。
+orally|adv.|口頭；口語；口述|81|口頭で；口述で|h|The student answered the teacher's question orally.|學生用口頭回答老師的問題。|生徒は先生の質問に口頭で答えた。
+outburst|n.|爆發；突發；破裂|81|爆発；噴出；突発|d|There was an outburst of laughter in the room.|房間裡爆出一陣笑聲。|部屋に笑いが爆発した。
+outlandish|adj.|外國氣派的；偏僻的；古怪的|81|奇抜な；風変わりな|h|He showed up at the party in an outlandish costume.|他穿著一套古怪的服裝出現在派對上。|彼は奇抜な衣装でパーティーに現れた。
+overarching|adj.|首要的；在…上方成拱形|81|包括的な；最も重要な|h|The overarching goal is to improve public health.|首要目標是改善公共衛生。|最も大きな目標は公衆衛生の向上だ。
 overgrown|adj.|發育過度的；生長過大的；不合身的|81|伸び放題の；過度に成長した|h|The garden was overgrown with weeds.||庭には雑草が生い茂っていた。
 overpriced|adj.|價格過高的；定價太高的；將…標價過高；索價過高|81|割高な；値段が高すぎる|h|I agree with the opinion that real estate is overpriced.||不動産が高すぎるという意見に賛成だ。
-overtly|adv.|明顯地；公開地；公然地|81|公然と；あからさまに|h|||
-painless|adj.|無痛的；不痛的|81|無痛|b|||
-palladium|n.|鈀|81|パラジウム|b|||
+overtly|adv.|明顯地；公開地；公然地|81|公然と；あからさまに|h|She overtly challenged the manager's decision.|她公開地質疑了經理的決定。|彼女は部長の決定に公然と異議を唱えた。
+painless|adj.|無痛的；不痛的|81|無痛|b|The new treatment is quick and almost painless.|這種新療法快速而且幾乎不痛。|その新しい治療は短時間でほとんど痛みがない。
+palladium|n.|鈀|81|パラジウム|b|Palladium is a rare metal used in many machines.|鈀是一種用在許多機器裡的稀有金屬。|パラジウムは多くの機械に使われる希少な金属だ。
 pander|v.|勾引；慫恿；卑劣地迎合；拉皮條者|81|迎合する；おもねる|h|That party is always pandering to the middle class.||あの党はいつも中流階級に迎合しています。
 panoramic|adj.|全景的|81|パノラマの；全景の|h|This castle tower commands a panoramic view of the whole city.||この城の塔から町の全景が見渡せる。
 parlour|n.|客廳；會客室；雅座；客廳的|81|客間；応接室|d|Mary went to the nail parlour.||メアリーならネイルサロンに行ったよ。
 particulars|n.|細節；詳細情況；詳情|81|細目|a|For particulars, apply to the college.||詳細は大学に問い合わせて下さい。
-passer|n.|過路人；旅客；考試合格者|81|通行人；合格者|h|||
-pathologist|n.|病理學家|81|病理学者|d|||
-pelt|n.|毛皮；投擲|81|毛皮；投げつけること|d|||
-peroxide|n.|過氧化物|81|過酸化物；オキシドール|v|||
-perpetually|adv.|永恆地；持久地|81|永遠に；絶えず|h|||
-personalised|adj.|個人化的|81|個人向けの；個人化された|h|||
+passer|n.|過路人；旅客；考試合格者|81|通行人；合格者|h|A passer asked us if we needed any help.|一位路人問我們需不需要幫忙。|通りがかりの人が私たちに助けが必要かと尋ねた。
+pathologist|n.|病理學家|81|病理学者|d|The pathologist examined the sample under a microscope.|病理學家用顯微鏡檢查了樣本。|病理医は顕微鏡で検体を調べた。
+pelt|n.|毛皮；投擲|81|毛皮；投げつけること|d|The hunter sold the pelt for a good price.|獵人以不錯的價錢賣掉了毛皮。|猟師はその毛皮をいい値段で売った。
+peroxide|n.|過氧化物|81|過酸化物；オキシドール|v|She used hydrogen peroxide to clean the small cut.|她用雙氧水清理小傷口。|彼女は小さな切り傷を過酸化水素で消毒した。
+perpetually|adv.|永恆地；持久地|81|永遠に；絶えず|h|The old man seemed perpetually tired.|那位老人似乎永遠都很疲倦。|その老人はいつも疲れているように見えた。
+personalised|adj.|個人化的|81|個人向けの；個人化された|h|She gave him a personalised gift with his name on it.|她送他一份刻有他名字的個人化禮物。|彼女は彼の名前入りのオリジナルの贈り物をした。
 phantom|n.|幻影；虛位；幽靈；幻覺的|81|幻；幻影|a|I caught a glimpse of the phantom sitting behind the wheel.||車を運転している幽霊を見た。
 phew|int.|咳；哦；唷|81|ふう；くう|b|Phew, we made it in time. My bladder was about to explode.||あぁ、間に合った。膀胱が破裂するところだった！
-pixie|n.|妖精；喜歡惡作劇的精靈；小鬼；淘氣的|81|ピクシー|b|||
+pixie|n.|妖精；喜歡惡作劇的精靈；小鬼；淘氣的|81|ピクシー|b|The little pixie in the story loves to play tricks.|故事裡的小精靈喜歡惡作劇。|物語に出てくる小さな妖精はいたずらが大好きだ。
 plating|n.|電鍍；鍍層；金屬外表的鍍層|81|メッキ；鍍金|b|The plating on this fountain pen has worn off.|這支鋼筆的鍍層被磨掉了。|
-pom|n.|波美拉尼亞種小狗；砰的一聲；發砰砰聲|81|ポメラニアン|h|||
-possessive|n.|所有格；所有的；佔有的|81|所有格の；独占欲の強い|h|||
-postdoctoral|adj.|博士後的|81|博士号取得後の|h|||
-powerfully|adv.|強有力；強大；效力大|81|力強く；強力に|v|||
+pom|n.|波美拉尼亞種小狗；砰的一聲；發砰砰聲|81|ポメラニアン|h|The woman held a fluffy pom puppy in her lap.|那位女士腿上抱著一隻毛茸茸的博美犬。|女性はふわふわのポメラニアンの子犬を膝に抱いていた。
+possessive|n.|所有格；所有的；佔有的|81|所有格の；独占欲の強い|h|"Mine" is a possessive pronoun in English.|「mine」是英語中的所有格代名詞。|「mine」は英語の所有代名詞だ。
+postdoctoral|adj.|博士後的|81|博士号取得後の|h|She won a postdoctoral position at a university abroad.|她在國外的一所大學取得了博士後職位。|彼女は海外の大学でポスドクの職を得た。
+powerfully|adv.|強有力；強大；效力大|81|力強く；強力に|v|The speaker powerfully moved the audience.|講者強而有力地打動了聽眾。|話し手は力強く聴衆の心を動かした。
 precocious|adj.|早熟的；像大人的|81|早熟な；おませな|v|She's a precocious one eh?||彼女はちょっとおませさんだね。
 prefecture|n.|地方長官的職位；縣|81|県；府|a|How many prefectures are there in Japan?|日本有多少個縣?|日本には、都道府県は幾つあるの？
 prenatal|adj.|出生以前的；孕期的|81|出生前の；妊娠中の|h|The next discussion concerns the transplantation of prenatal tissues.||次の議論は出生前の組織移植に関するものである。
-prentice|n.|學徒；初學者；徒弟的；無經驗的|81|見習い；初心者|h|||
-presenter|n.|節目主持人；奉獻者；提出者|81|演者；プレゼンター|b|||
-preventable|adj.|可防止的；可阻止的；可預防的|81|防げる；予防可能な|h|||
-preventative|adj.|預防的；防止的；預防法；預防措施|81|予防の；予防策|h|||
-primed|adj.|待發的|81|準備の整った；待機中の|h|||
-probate|n.|遺囑查驗；遺囑查訖證；查驗；處以緩刑|81|遺言検認；遺言検認証書|h|||
-proverbial|adj.|諺語的；諺語式的；聞名的|81|ことわざの；周知の|h|||
-proximal|adj.|最接近的；近中心的；近身體中央的|81|近位の；中心に近い|h|||
-puffy|adj.|脹大的；肥胖的；喘氣的|81|腫れぼったい|b|||
-pummel|v.|擊；打；揍|81|殴る；連打する|h|||
+prentice|n.|學徒；初學者；徒弟的；無經驗的|81|見習い；初心者|h|The prentice learned the trade from an old master.|學徒向一位老師傅學習這門手藝。|見習いは老いた親方からその技を学んだ。
+presenter|n.|節目主持人；奉獻者；提出者|81|演者；プレゼンター|b|The presenter welcomed viewers to the evening show.|主持人歡迎觀眾收看晚間節目。|司会者は夜の番組の視聴者を歓迎した。
+preventable|adj.|可防止的；可阻止的；可預防的|81|防げる；予防可能な|h|Many diseases are preventable with simple habits.|許多疾病只要養成簡單的習慣就能預防。|多くの病気は簡単な習慣で予防できる。
+preventative|adj.|預防的；防止的；預防法；預防措施|81|予防の；予防策|h|Take preventative steps to avoid getting sick this winter.|採取預防措施，避免今年冬天生病。|この冬、病気にならないよう予防策を取りなさい。
+primed|adj.|待發的|81|準備の整った；待機中の|h|The team was primed and ready for the big game.|球隊已做好萬全準備迎接大賽。|チームは準備万端で大一番に備えていた。
+probate|n.|遺囑查驗；遺囑查訖證；查驗；處以緩刑|81|遺言検認；遺言検認証書|h|The lawyer helped the family through the probate process.|律師協助這家人處理遺囑認證程序。|弁護士は遺言検認の手続きで家族を支援した。
+proverbial|adj.|諺語的；諺語式的；聞名的|81|ことわざの；周知の|h|It was a proverbial case of too many cooks.|那正是俗話所說的「人多手雜」的例子。|それはまさに諺にある「船頭多くして船山に登る」の例だった。
+proximal|adj.|最接近的；近中心的；近身體中央的|81|近位の；中心に近い|h|The doctor checked the proximal end of the bone.|醫生檢查了骨頭的近端。|医師は骨の近位端を調べた。
+puffy|adj.|脹大的；肥胖的；喘氣的|81|腫れぼったい|b|Her eyes were puffy from lack of sleep.|她的眼睛因睡眠不足而浮腫。|睡眠不足で彼女の目は腫れぼったかった。
+pummel|v.|擊；打；揍|81|殴る；連打する|h|The waves continued to pummel the old pier.|海浪不斷猛擊那座舊碼頭。|波は古い桟橋を絶え間なく打ちつけた。
 putt|v.|擊球入洞；輕擊高爾夫球|81|パット|a|He tried to putt the ball into the hole from three meters away.|他試著從三公尺外把球推進洞裡。|彼は3メートル離れた所からボールをパットしてカップに入れようとした。
 quadruple|adj.|四倍的；四重的；四部分組成的；四倍|81|四倍の；四重の|h|The company plans to quadruple its sales within five years.|這家公司打算在五年內讓銷售額成長四倍。|その会社は5年以内に売上を4倍にする計画だ。
 qualm|n.|暈眩；不安；疑慮|81|不安；疑念|h|He had no qualms in doing so.|他這麼做，沒有任何不安。|彼はそうする事に後ろめたさを感じなかった。
@@ -15465,1628 +15466,1628 @@ ska|n.|斯卡|83|スカ|b|He plays in a ska band.|他在一個斯卡樂團裡演
 skiff|n.|小艇；輕舟；小型帆船|83|小型ボート；軽快な小舟|h|The fisherman rowed his skiff across the bay.|漁夫划著小艇橫渡海灣。|漁師は小舟を漕いで湾を渡った。
 skit|n.|諷刺文；戲文；小喜劇|83|スキット|b|The skit was presented by fifth grade students.||その寸劇は５年生全員によって上演された。
 sleigh|n.|雪撬；用雪撬搬運|83|ソリ|b|The children rode a sleigh through the snow.|孩子們坐著雪橇穿過雪地。|子供たちはそりで雪の中を進んだ。
-snipe|n.|沙錐；香菸屁股；狙擊；獵鳥|83|ヤマシギ；狙撃する；こそこそ批判する|h|||
-snooker|n.|彩色檯球；阻撓|83|スヌーカー|b|||
-sobriety|n.|節制飲酒；戒酒；節制|83|しらふ；節制|b|||
+snipe|n.|沙錐；香菸屁股；狙擊；獵鳥|83|ヤマシギ；狙撃する；こそこそ批判する|h|A snipe stood still in the wet grass by the pond.|一隻沙錐鳥靜靜站在池塘邊的濕草地上。|シギが池のそばの濡れた草の上でじっとしていた。
+snooker|n.|彩色檯球；阻撓|83|スヌーカー|b|My uncle plays snooker with his friends every Friday.|我叔叔每週五都跟朋友打彩色撞球。|おじは毎週金曜日に友人とスヌーカーをする。
+sobriety|n.|節制飲酒；戒酒；節制|83|しらふ；節制|b|The judge praised his sobriety and honesty.|法官稱讚他的節制與誠實。|裁判官は彼の節制と誠実さを称賛した。
 sociologist|n.|社會學家|83|社会学者|d|The sociologist has a habit of scratching his back.||その社会学者は背中を掻く癖がある。
 sociopath|n.|反社會的人|83|ソシオパス|b|Sociopaths rarely display remorse or feelings of guilt for their crimes.|反社會者極少為他們的罪行顯露懊悔或有罪惡的感覺。|
-solemnly|adv.|莊嚴地；嚴肅地|83|厳かに；まじめに|h|||
+solemnly|adv.|莊嚴地；嚴肅地|83|厳かに；まじめに|h|He solemnly promised to keep the secret.|他鄭重地承諾保守祕密。|彼は秘密を守ると厳かに約束した。
 sordid|adj.|骯髒的；貪婪的；卑鄙的|83|汚い；卑しい；けちな|h|Sami's sordid love affair destroyed his marriage.|薩米這段不堪入目的婚外情毀了他的婚姻。|
-southward|n.|朝南的方向；在南方的；往南方的|83|南方の；南へ|h|||
+southward|n.|朝南的方向；在南方的；往南方的|83|南方の；南へ|h|The birds fly southward for the winter.|鳥兒向南飛去過冬。|鳥たちは冬を越すために南へ飛んでいく。
 spar|n.|晶石；圓材；拳鬥；裝圓材於|83|スパー|b|However not attacking your partner in sparring is not a kindness!||だが、組み手で手を出さないのは優しさではない！！
-sparkly||閃耀的|83|きらきら光る|h|||
-spool|n.|線軸；纏線框；纏繞線上軸上；纏繞|83|糸巻き；スプール|b|||
+sparkly||閃耀的|83|きらきら光る|h|She wore a sparkly dress to the party.|她穿著一件閃閃發亮的洋裝去參加派對。|彼女はきらきら光るドレスでパーティーに出かけた。
+spool|n.|線軸；纏線框；纏繞線上軸上；纏繞|83|糸巻き；スプール|b|She wound the thread onto the spool.|她把線纏繞到線軸上。|彼女は糸をスプールに巻きつけた。
 sprinkler|n.|灑水車；灑水器|83|スプリンクラー|a|I thought this building had a sprinkler system.||この建物にはスプリンクラーがあると思っていました。
 squeaky|adj.|吱吱響的；發軋聲的|83|きしむ；キーキー鳴る|h|Who wants to buy a motorcycle with squeaky brakes?||ブレーキがキーキーいうバイクなんて欲しがる人いるわけ？
-squishy|adj.|溼軟的；粘糊糊的|83|ふにゃふにゃした|b|||
+squishy|adj.|溼軟的；粘糊糊的|83|ふにゃふにゃした|b|The ripe peach felt soft and squishy in my hand.|熟透的桃子握在手裡又軟又濕潤。|熟した桃は手の中でぐにゃっと柔らかかった。
 starling|n.|歐椋鳥；橋墩尖端|83|ムクドリ；橋脚の先端|d|Can you return starling chicks to their parents?||ムクドリのヒナを親鳥に返せますか。
 stave|n.|狹板；梯級；棍棒；擊穿|83|鏡板；段；棍棒；壊す|h|The Fed is trying to stave off a run on the banks.||米国連邦準備銀行は銀行の取り付け騒ぎを食い止めようとしています。
-stigmatize|v.|打烙印；誣衊|83|汚名を着せる；烙印を押す；中傷する|h|||
+stigmatize|v.|打烙印；誣衊|83|汚名を着せる；烙印を押す；中傷する|h|We should not stigmatize people who ask for help.|我們不該對尋求幫助的人貼上污名的標籤。|助けを求める人にレッテルを貼るべきではない。
 stinging|adj.|刺人的；刺一般的；激烈的|83|刺すような；辛辣な|b|I have a stinging pain here.||ここにひりひりする痛みがあります。
 stow|v.|收藏；裝填；貯藏|83|収納する；詰め込む；蓄える|h|Stow away carefully the clothes you removed.||脱いだ服はちゃんと片付けてよね。
 strangle|v.|勒死；扼死；壓制；被扼死|83|絞め殺す|a|The postmortem showed that she had been strangled.||死体解剖の結果、絞殺と判明しました。
-streamer|n.|橫幅；飾帶；直播主|83|吹き流し；紙テープ；配信者|b|||
-stringer|n.|縱梁；樓梯基；上弦工人|83|縦通材；通信員|b|||
-subversion|n.|顛覆；打倒；破壞|83|転覆；破壊；打倒|h|||
+streamer|n.|橫幅；飾帶；直播主|83|吹き流し；紙テープ；配信者|b|The children waved a red streamer at the parade.|孩子們在遊行中揮舞著一條紅色彩帶。|子どもたちはパレードで赤い吹き流しを振った。
+stringer|n.|縱梁；樓梯基；上弦工人|83|縦通材；通信員|b|The carpenter fixed a stringer to support the stairs.|木匠裝了一根樓梯縱梁來支撐階梯。|大工は階段を支えるために側桁を取り付けた。
+subversion|n.|顛覆；打倒；破壞|83|転覆；破壊；打倒|h|The government accused him of subversion.|政府指控他進行顛覆活動。|政府は彼を反逆行為で告発した。
 suffix|n.|字尾；下標；添字尾|83|接尾辞|b|Agglutinative languages have a lot of suffixes.|黏著語有許多字尾。|
-surgically|adv.|如外科手術般地|83|外科手術のように；精密に|h|||
-tabernacle|n.|臨時房屋；帳篷；暫附肉體；把...置於神龕|83|仮小屋；天幕；聖櫃の幕屋|h|||
-tagline|n.|宣傳詞；標籤行；作為一個口號或信條|83|キャッチフレーズ；宣伝文句；標語|h|||
-takedown|n.|拆卸；失面子；羞辱；可拆卸的|83|解体；引き倒し；痛烈な批判|v|||
+surgically|adv.|如外科手術般地|83|外科手術のように；精密に|h|The old tree was surgically removed from the yard.|那棵老樹被精準地從院子裡移除。|その古木は庭から外科手術のように精密に取り除かれた。
+tabernacle|n.|臨時房屋；帳篷；暫附肉體；把...置於神龕|83|仮小屋；天幕；聖櫃の幕屋|h|The tabernacle was a portable tent used for worship.|會幕是一種用來敬拜的可攜式帳篷。|幕屋は礼拝に使われる移動式の天幕だった。
+tagline|n.|宣傳詞；標籤行；作為一個口號或信條|83|キャッチフレーズ；宣伝文句；標語|h|The company's tagline is short and easy to remember.|這家公司的標語簡短又好記。|その会社のキャッチフレーズは短くて覚えやすい。
+takedown|n.|拆卸；失面子；羞辱；可拆卸的|83|解体；引き倒し；痛烈な批判|v|The takedown of the old bridge started this morning.|舊橋的拆除作業今天早上開始了。|古い橋の取り壊しは今朝始まった。
 talon|n.|爪；如爪的手；魔爪|83|かぎ爪；鋭い爪；魔の手|h|A smart falcon hides its talons.||能ある鷹は爪を隠す。
-tangy|adj.|有強烈鹽味的；氣味刺鼻的；有刺激性的|83|ぴりっとした；刺激的な；塩辛い|h|||
-tarmac|n.|柏油碎石；柏油碎石路|83|タールマカダム；アスファルト舗装道路|h|||
-teeny|adj.|極小的；小小的|83|ちっちゃな；極小の|h|||
-telecast|v.|電視廣播|83|テレビ放送；テレビで放送する|d|||
-tensor|n.|張肌；張量|83|テンソル|b|||
+tangy|adj.|有強烈鹽味的；氣味刺鼻的；有刺激性的|83|ぴりっとした；刺激的な；塩辛い|h|The lemon sauce has a tangy flavor.|檸檬醬有一股酸爽的風味。|レモンソースはぴりっとした酸味がある。
+tarmac|n.|柏油碎石；柏油碎石路|83|タールマカダム；アスファルト舗装道路|h|The plane rolled slowly across the tarmac.|飛機緩緩滑過柏油跑道。|飛行機は滑走路をゆっくりと進んだ。
+teeny|adj.|極小的；小小的|83|ちっちゃな；極小の|h|There's a teeny spider on the window.|窗戶上有一隻小小的蜘蛛。|窓に小さなクモがいる。
+telecast|v.|電視廣播|83|テレビ放送；テレビで放送する|d|The channel will telecast the final game live.|電視台將現場轉播決賽。|そのチャンネルは決勝戦を生中継する。
+tensor|n.|張肌；張量|83|テンソル|b|A tensor is used to describe forces in physics.|張量被用來描述物理學中的力。|テンソルは物理学で力を表すのに使われる。
 terminally|adv.|在末端；末尾；每期|83|末期的に；最終的に；期限ごとに|h|He was terminally ill with cancer.||彼は癌にかかって回復の見込みはなかった。
-testimonial|n.|證明書；介紹信；獎品；證明書的|83|推薦状；感謝状；表彰状|v|||
-thence|adv.|從那時起；從那時以後；從那裡起|83|そこから；それゆえに；その後|d|||
-thoracic|adj.|胸的|83|胸の；胸部の|h|||
-thyme|n.|百里香|83|タイム|b|||
-ticker|n.|滴答響的東西；斷續器|83|ティッカー；心臓；時計|v|||
-tiff|n.|一口淡酒；小爭吵；小口角|83|軽い口論；ちょっとした仲たがい；少量の酒|h|||
-tirade|n.|激烈的長篇演說|83|長々とした非難；激しい罵倒|h|||
+testimonial|n.|證明書；介紹信；獎品；證明書的|83|推薦状；感謝状；表彰状|v|He wrote a testimonial for the young chef.|他為那位年輕主廚寫了一封推薦信。|彼はその若いシェフのために推薦状を書いた。
+thence|adv.|從那時起；從那時以後；從那裡起|83|そこから；それゆえに；その後|d|He left the city and thence traveled to the coast.|他離開了城市，從那裡前往海岸。|彼は街を出て、そこから海岸へ旅した。
+thoracic|adj.|胸的|83|胸の；胸部の|h|The doctor examined the thoracic area of the patient.|醫生檢查了病人的胸部區域。|医師は患者の胸部を診察した。
+thyme|n.|百里香|83|タイム|b|She added fresh thyme to the soup.|她在湯裡加了新鮮的百里香。|彼女はスープに新鮮なタイムを加えた。
+ticker|n.|滴答響的東西；斷續器|83|ティッカー；心臓；時計|v|The old ticker on the wall kept time loudly.|牆上的老鐘滴答作響地計時。|壁の古い時計が大きな音を立てて時を刻んでいた。
+tiff|n.|一口淡酒；小爭吵；小口角|83|軽い口論；ちょっとした仲たがい；少量の酒|h|The couple had a small tiff over dinner.|這對情侶在晚餐時為小事吵了一架。|二人は夕食のときにちょっとした口げんかをした。
+tirade|n.|激烈的長篇演說|83|長々とした非難；激しい罵倒|h|The manager launched into a long tirade about lateness.|經理對遲到問題發表了一長串激烈的演說。|部長は遅刻について長々と激しく非難した。
 tireless|adj.|不疲倦的；不厭倦的；不屈不撓的|83|疲れを知らない；たゆまぬ|h|It was your tireless efforts and devotion that made the event successful.||イベントが成功したのは貴殿のたゆみ無い努力と献身のおかげです。
-tomography|n.|X線斷層攝影術|83|断層撮影法；エックス線断層撮影|h|||
-toner|n.|調色劑|83|トナー|b|||
-toot|n.|嘟嘟聲；作樂；吹喇叭|83|プーッと鳴らす|b|||
-totem|n.|圖騰；標誌物；崇拜物|83|トーテム|b|||
-townhouse|n.|連棟房屋；城市住房|83|タウンハウス；連棟式住宅|h|||
-transferable|adj.|可轉移的|83|譲渡可能な；移転可能な|h|||
-transponder|n.|發射機應答器|83|トランスポンダー|a|||
-trashy|adj.|碎屑的；沒用的；垃圾似的|83|くだらない；安っぽい；くずの|h|||
-trimester|n.|三個月；一學期|83|三か月；学期の三分の一|h|||
-truncated|adj.|切短的；縮短了的；截短的|83|短縮された；途中で切られた|h|||
-trusty|adj.|可信任的；可信賴的；可靠的；可信任的人|83|信頼できる；頼りになる；信頼できる人|h|||
-tumultuous|adj.|吵鬧的；紛亂的；騷亂的|83|騒がしい；混乱した；荒れ狂う|h|||
-tusk|n.|長牙；獠牙；尖物；以長牙刺戳|83|牙|b|||
-twister|n.|纏繞者；纏繞機；不老實的人|83|竜巻；ねじる人；ごまかす人|d|||
+tomography|n.|X線斷層攝影術|83|断層撮影法；エックス線断層撮影|h|The scan used tomography to show the inside of the brain.|這次掃描用斷層攝影顯示大腦內部。|そのスキャンは断層撮影で脳の内部を映した。
+toner|n.|調色劑|83|トナー|b|We need to change the toner in the printer.|我們得更換印表機的碳粉。|プリンターのトナーを交換する必要がある。
+toot|n.|嘟嘟聲；作樂；吹喇叭|83|プーッと鳴らす|b|The driver gave a short toot of the horn.|司機短促地按了一下喇叭。|運転手は短くクラクションを鳴らした。
+totem|n.|圖騰；標誌物；崇拜物|83|トーテム|b|The tribe carved a totem from a tall cedar tree.|部落用一棵高大的雪松雕刻了一根圖騰柱。|部族は高いスギの木からトーテムを彫った。
+townhouse|n.|連棟房屋；城市住房|83|タウンハウス；連棟式住宅|h|They bought a townhouse close to the city center.|他們在市中心附近買了一棟連棟住宅。|彼らは市の中心に近いタウンハウスを買った。
+transferable|adj.|可轉移的|83|譲渡可能な；移転可能な|h|This ticket is not transferable to another person.|這張票不能轉讓給別人。|このチケットは他の人に譲渡できない。
+transponder|n.|發射機應答器|83|トランスポンダー|a|The plane's transponder sends its position to the tower.|飛機的應答器會把位置傳給塔台。|飛行機のトランスポンダーは位置を管制塔に送る。
+trashy|adj.|碎屑的；沒用的；垃圾似的|83|くだらない；安っぽい；くずの|h|He doesn't read trashy novels anymore.|他不再讀那些低俗的小說了。|彼はもう低俗な小説は読まない。
+trimester|n.|三個月；一學期|83|三か月；学期の三分の一|h|She felt very tired in her first trimester.|她在懷孕前三個月覺得非常疲倦。|彼女は妊娠初期にとても疲れを感じた。
+truncated|adj.|切短的；縮短了的；截短的|83|短縮された；途中で切られた|h|The truncated report left out several important details.|這份被刪減的報告漏掉了幾個重要的細節。|短縮された報告書は重要な点がいくつか抜けていた。
+trusty|adj.|可信任的；可信賴的；可靠的；可信任的人|83|信頼できる；頼りになる；信頼できる人|h|He took out his trusty old knife to cut the rope.|他拿出可靠的老刀子來割繩子。|彼は頼りになる古いナイフを取り出してロープを切った。
+tumultuous|adj.|吵鬧的；紛亂的；騷亂的|83|騒がしい；混乱した；荒れ狂う|h|The team received a tumultuous welcome at the airport.|球隊在機場受到喧鬧熱烈的歡迎。|チームは空港で熱狂的な歓迎を受けた。
+tusk|n.|長牙；獠牙；尖物；以長牙刺戳|83|牙|b|The elephant's long tusk was covered with dust.|大象的長牙上沾滿了灰塵。|ゾウの長い牙はほこりにまみれていた。
+twister|n.|纏繞者；纏繞機；不老實的人|83|竜巻；ねじる人；ごまかす人|d|A twister swept across the open farmland.|一場龍捲風橫掃過空曠的農地。|竜巻が広い農地を横切った。
 ummm||嗯|83|うーん；えーと|h|Ummm. I have no idea how to answer the teacher's question.||ウー、先生の質問は難しくて分からないんだよな。
 unannounced|adj.|未經宣佈的|83|予告なしの；公表されていない|h|Rumors about unannounced gaming consoles are common.||発表されていないゲーム機のうわさが立つのはよくあることです。
-unclean|adj.|不潔淨的；不純潔的；行為不檢的|83|不潔；不浄|a|||
-unconfirmed|adj.|未最後認可的；未最後確定的；未確證的|83|未確認の；未確定の|h|||
+unclean|adj.|不潔淨的；不純潔的；行為不檢的|83|不潔；不浄|a|The old kitchen felt unclean and smelled bad.|那間舊廚房感覺不乾淨，還有臭味。|古い台所は不潔に感じられ、嫌な臭いがした。
+unconfirmed|adj.|未最後認可的；未最後確定的；未確證的|83|未確認の；未確定の|h|The news is still unconfirmed, so we should wait.|這個消息仍未獲證實，所以我們應該等等。|その知らせはまだ確認されていないので、待つべきだ。
 unconsciously|adv.|無意識地；無意中；不知不覺地|83|思わず；知らず知らず|a|Unconsciously my mom took hold of the chair.|母親無意中握住了椅子。|お母さんは無意識に椅子をつかんだ。
-undated|adj.|未標日期的|83|日付のない|h|||
+undated|adj.|未標日期的|83|日付のない|h|He found an undated letter in the drawer.|他在抽屜裡發現了一封沒有日期的信。|彼は引き出しの中に日付のない手紙を見つけた。
 undefined|adj.|不明確的；未下定義的|83|定義されていない；未定の|h|The result of dividing any number by zero is undefined.||何らかの数字をゼロで割り算すると未定義の解になる。
-undetected|adj.|未被發現的|83|見つからない；検出されない|h|||
+undetected|adj.|未被發現的|83|見つからない；検出されない|h|The problem went undetected for several weeks.|這個問題好幾週都沒有被發現。|その問題は数週間気づかれなかった。
 unequivocally|adv.|只有一種含意地；清楚明白地|83|明確に；はっきりと；疑いなく|h|This is unequivocally the worst meal I have ever had.|這毋庸置疑是我吃過的最糟糕的一頓飯。|
-unfaithful|adj.|不誠實的；不忠實的|83|不誠実な；浮気の；不忠実な|h|||
-unholy|adj.|不神聖的；不虔誠的；邪惡的|83|神聖でない；不信心な；邪悪な|h|||
-unitary|adj.|單位的；單一的；歸一的|83|単位の；単一の；統一的な|h|||
-unskilled|adj.|無技能的；不熟練的；拙劣的|83|未熟練の；不器用な；技術のない|v|||
-untrained|adj.|未經訓練的|83|訓練を受けていない；未熟な|h|||
-unwittingly|adv.|不知情地；不知不覺地；不經意地|83|知らず知らずのうちに；うっかり|h|||
-unwritten|adj.|非書面的；沒有寫的；沒有記錄的|83|不文の；書かれていない|b|||
-valkyrie|n.|瓦爾基里|83|ワルキューレ；ヴァルキリー|b|||
-vee|n.|V字形物；V字形的|83|ブイ字形；ブイ字形の|h|||
-vehicular|adj.|車的；作為媒介的；用車輛運載的|83|車両の；車両による|h|||
-ventral|adj.|腹的；腹部的；腹面的；腹鰭|83|腹の；腹部の；腹面の|h|||
-vernacular|n.|本地話；方言；地方的；用本地語寫成的|83|方言；土地の言葉；口語の|h|||
-vindication|n.|辯護；證明無辜；辯明|83|弁明；無罪の証明；正当性の立証|d|||
-virgo|n.|處女座；維爾格鉻鎳鎢|83|乙女座；ビルゴ|d|||
-virtuoso|n.|演奏名家；大師|83|名演奏家；名人|b|||
-wad|n.|小軟團；小軟塊；一卷；揉成一團|83|小さな塊；札束；丸める|h|||
-watcher|n.|看守人；守望者；哨兵|83|見張り人；観察者；ウォッチャー|v|||
+unfaithful|adj.|不誠實的；不忠實的|83|不誠実な；浮気の；不忠実な|h|He was accused of being unfaithful to his friends.|他被指責對朋友不忠。|彼は友人に対して不誠実だと責められた。
+unholy|adj.|不神聖的；不虔誠的；邪惡的|83|神聖でない；不信心な；邪悪な|h|The noise at midnight was an unholy racket.|午夜的噪音簡直是惡魔般的喧鬧。|真夜中の騒音はとんでもないやかましさだった。
+unitary|adj.|單位的；單一的；歸一的|83|単位の；単一の；統一的な|h|The country has a unitary system of government.|這個國家實行單一制政府。|その国は単一制の政府を持っている。
+unskilled|adj.|無技能的；不熟練的；拙劣的|83|未熟練の；不器用な；技術のない|v|The company hires unskilled workers and trains them.|公司僱用沒有技能的工人並加以訓練。|その会社は未熟練の労働者を雇って訓練する。
+untrained|adj.|未經訓練的|83|訓練を受けていない；未熟な|h|An untrained eye might miss the small difference.|沒受過訓練的眼睛可能會錯過那細微的差異。|訓練を受けていない目では小さな違いを見逃すかもしれない。
+unwittingly|adv.|不知情地；不知不覺地；不經意地|83|知らず知らずのうちに；うっかり|h|She unwittingly gave away the surprise.|她不小心洩漏了驚喜。|彼女は知らないうちにサプライズをばらしてしまった。
+unwritten|adj.|非書面的；沒有寫的；沒有記錄的|83|不文の；書かれていない|b|There is an unwritten rule to be quiet in the library.|在圖書館保持安靜是一條不成文的規定。|図書館では静かにするという不文律がある。
+valkyrie|n.|瓦爾基里|83|ワルキューレ；ヴァルキリー|b|In the myth, a valkyrie carries fallen heroes to the hall.|神話中，女武神把陣亡的英雄帶往大殿。|神話では、ヴァルキリーが倒れた英雄を広間へ運ぶ。
+vee|n.|V字形物；V字形的|83|ブイ字形；ブイ字形の|h|The birds flew in a vee across the sky.|鳥兒排成V字形飛過天空。|鳥たちはV字になって空を飛んでいった。
+vehicular|adj.|車的；作為媒介的；用車輛運載的|83|車両の；車両による|h|Vehicular traffic is not allowed in the old square.|舊廣場禁止車輛通行。|旧広場では車両の通行は禁止されている。
+ventral|adj.|腹的；腹部的；腹面的；腹鰭|83|腹の；腹部の；腹面の|h|The fish has a pale ventral side.|這種魚的腹面顏色較淡。|その魚は腹側が淡い色をしている。
+vernacular|n.|本地話；方言；地方的；用本地語寫成的|83|方言；土地の言葉；口語の|h|The book is written in the vernacular so everyone can read it.|這本書用白話寫成，讓每個人都能讀。|その本は誰でも読めるように口語で書かれている。
+vindication|n.|辯護；證明無辜；辯明|83|弁明；無罪の証明；正当性の立証|d|The new evidence was a complete vindication of his claim.|新證據完全證明了他的主張是對的。|新しい証拠は彼の主張の完全な正しさを証明した。
+virgo|n.|處女座；維爾格鉻鎳鎢|83|乙女座；ビルゴ|d|Her birthday is in September, so she is a virgo.|她的生日在九月，所以是處女座。|彼女の誕生日は九月なので、おとめ座だ。
+virtuoso|n.|演奏名家；大師|83|名演奏家；名人|b|The violinist is a true virtuoso.|那位小提琴家是真正的大師。|そのバイオリニストは真の名演奏家だ。
+wad|n.|小軟團；小軟塊；一卷；揉成一團|83|小さな塊；札束；丸める|h|He pulled a wad of bills out of his pocket.|他從口袋裡掏出一疊鈔票。|彼はポケットから札束を取り出した。
+watcher|n.|看守人；守望者；哨兵|83|見張り人；観察者；ウォッチャー|v|A night watcher kept an eye on the harbor.|一名夜間守望者看守著港口。|夜の見張り番が港を見張っていた。
 weirdly|adv.|古怪地|83|奇妙に；不思議に|h|My leg fell asleep because I sat weirdly.||変な座り方したから足がしびれた。
-wesleyan|adj.|衛斯理公會派的；約翰衛斯理的|83|ウェスレー派の；ウェズリアン|h|||
-westbound|adj.|向西行的；向西駛的|83|西行きの；西へ向かう|h|||
+wesleyan|adj.|衛斯理公會派的；約翰衛斯理的|83|ウェスレー派の；ウェズリアン|h|He attended a wesleyan church on Sundays.|他每週日都去衛理公會教堂。|彼は日曜日にウェスレー派の教会に通っていた。
+westbound|adj.|向西行的；向西駛的|83|西行きの；西へ向かう|h|The westbound train was delayed by snow.|向西行駛的火車因下雪而誤點。|西行きの列車は雪で遅れた。
 westerly|adj.|向西的；自西的；向西；往西|83|西寄りの；西からの；西へ|h|The typhoon moved in a westerly direction.||台風は西に向かって進んだ。
-whey|n.|乳清|83|ホエイ|b|||
+whey|n.|乳清|83|ホエイ|b|Whey is the liquid left after making cheese.|乳清是做起司後剩下的液體。|ホエーはチーズを作った後に残る液体だ。
 whiplash|n.|鞭子的頂端；鞭繩|83|鞭打ち症|b|I had a whiplash injury two months ago.||２か月前にむち打ち症をやりました。
 widower|n.|鰥夫|83|やもめ；男やもめ|b|A man whose wife is dead is called a widower.|死了妻子的人叫做鰥夫。|妻が死んだ男の人は男やもめと呼ばれます。
-wildcat|n.|野貓；兇悍的人；非法經營的；不可靠的|83|山猫；ワイルドキャット|a|||
-willfully|adv.|故意地；任性固執地|83|故意に；わざと；頑固に|h|||
+wildcat|n.|野貓；兇悍的人；非法經營的；不可靠的|83|山猫；ワイルドキャット|a|A wildcat crept silently through the tall grass.|一隻野貓悄悄穿過高高的草叢。|ヤマネコが背の高い草の中を静かに忍び寄った。
+willfully|adv.|故意地；任性固執地|83|故意に；わざと；頑固に|h|He willfully ignored the warning signs.|他故意無視了那些警告標誌。|彼は警告の標識をわざと無視した。
 willpower|n.|毅力；意志力|83|意志力；根性|v|Tom has a lot of willpower.||トムは意志が強い。
-winch|n.|曲柄；絞車；用絞盤拉|83|ウインチ|b|||
+winch|n.|曲柄；絞車；用絞盤拉|83|ウインチ|b|The workers used a winch to lift the heavy boat.|工人們用絞盤吊起那艘沉重的船。|作業員たちはウインチで重い船を引き上げた。
 wobbly|adj.|擺動的；不穩定的|83|ぐらぐらする；不安定な|h|All I did was run a little and now my knees are wobbly.|只跑了一點點，膝蓋就開始發抖。|少し走っただけで膝がガクガクしてるよ。
 woodworking|n.|木工活；木工行業|83|木工|a|Their highest skill was woodworking.||彼らの最高の技術は木工細工に見られた。
-workstation|n.|工作站|83|ワークステーション|a|||
+workstation|n.|工作站|83|ワークステーション|a|Each employee has a workstation with a large screen.|每位員工都有一個配有大螢幕的工作站。|各社員は大きな画面のあるワークステーションを持っている。
 worsen|v.|使更壞；使惡化；變得更壞；惡化|83|悪化させる；悪化する|h|They were apprehensive that the situation would worsen.||彼らは事態の悪化を懸念した。
 wraith|n.|生魂；幻影；幽靈|83|亡霊；幻影；生霊|d|His voice was drowned out by the wraith's sudden howl.||彼の声は悪霊の突然の咆哮にかき消される。
-xenophobic|adj.|畏懼和憎恨外國人的|83|外国人嫌いの；排外的な|h|||
+xenophobic|adj.|畏懼和憎恨外國人的|83|外国人嫌いの；排外的な|h|The speech was criticized as xenophobic.|那場演說被批評為仇外。|その演説は外国人嫌いだと批判された。
 yam|n.|山藥；薯蕷|83|ヤム|b|Have you ever eaten purple-yam ice cream?||ウベアイスクリームを食べた事があるか。
 yuck|int.|啐|83|うえっ|b|Yuck, there's a hair floating in the soup.||オェッ、スープの中に髪の毛が浮いてるよ。
-yugoslav|adj.|南斯拉夫的；南斯拉夫人的|83|ユーゴスラビアの；ユーゴスラビア人|h|||
-zig|n.|鋸齒狀的角折轉變；改變方向；急轉；轉彎|83|ジグザグの折れ曲がり；急転換する|h|||
+yugoslav|adj.|南斯拉夫的；南斯拉夫人的|83|ユーゴスラビアの；ユーゴスラビア人|h|The old yugoslav stamp was worth a lot of money.|那枚舊的南斯拉夫郵票價值不菲。|その古いユーゴスラビアの切手はかなりの価値があった。
+zig|n.|鋸齒狀的角折轉變；改變方向；急轉；轉彎|83|ジグザグの折れ曲がり；急転換する|h|The road makes a sharp zig to the left before the bridge.|這條路在橋前向左急轉折。|道は橋の手前で左へ急にジグザグに折れる。
 zoological|adj.|動物學的|83|動物学の|h|In the zoological gardens of Mars, there are animals from Earth.||火星の動物園には、地球の動物がいる。
 aback|adv.|向後；朝後；突然|83|後ろへ；不意に；驚いて|h|Walter was taken aback by John's cruel insult.||ウォルターはジョンのひどい侮辱に面食らった。
-acacia|n.|洋槐；刺槐；阿拉伯樹膠|83|アカシア|b|||
-accretion|n.|自然增大；新增；新增物|83|自然な増大；付加；付加物|h|||
-actionable|adj.|可提起訴訟的|83|訴訟の対象となる；行動を起こせる|h|||
-adrenal|adj.|腎上的；腎上腺的；腎上腺|83|副腎の；副腎|h|||
+acacia|n.|洋槐；刺槐；阿拉伯樹膠|83|アカシア|b|An acacia tree provided shade for the animals.|一棵相思樹為動物們提供了遮蔭。|アカシアの木が動物たちに日陰を作ってくれた。
+accretion|n.|自然增大；新增；新增物|83|自然な増大；付加；付加物|h|The accretion of sand slowly formed a new island.|沙子的逐漸堆積慢慢形成了一座新島。|砂の堆積が少しずつ新しい島を作った。
+actionable|adj.|可提起訴訟的|83|訴訟の対象となる；行動を起こせる|h|The lawyer said the claim was actionable in court.|律師說這項主張可以在法庭上提起訴訟。|弁護士はその主張は法廷で訴えられると言った。
+adrenal|adj.|腎上的；腎上腺的；腎上腺|83|副腎の；副腎|h|The adrenal glands sit above the kidneys.|腎上腺位於腎臟上方。|副腎は腎臓の上にある。
 afield|adv.|離開著；偏離著；在戰場上|83|遠くへ；野外に；戦場で|h|Don't go too far afield.||あまり遠くへ行ってはいけないよ。
-agonizing|adj.|折磨人的；痛苦難忍的|83|苦しい；苦悶の；苦痛を伴う|h|||
-airstrike|n.|空襲；空中打擊|83|空襲；空爆；航空攻撃|h|||
+agonizing|adj.|折磨人的；痛苦難忍的|83|苦しい；苦悶の；苦痛を伴う|h|He waited in agonizing silence for the results.|他在令人煎熬的沉默中等待結果。|彼は耐えがたい沈黙の中で結果を待った。
+airstrike|n.|空襲；空中打擊|83|空襲；空爆；航空攻撃|h|The news reported an airstrike on the border.|新聞報導了邊境發生的一次空襲。|ニュースは国境での空爆を報じた。
 allay|v.|使平靜；使緩和|83|和らげる；静める|h|By love alone is enmity allayed.||忍を行じてのみ、よく怨みを解くことを得る。
-amalgam|n.|汞合金；汞齊|83|アマルガム|b|||
+amalgam|n.|汞合金；汞齊|83|アマルガム|b|The dentist filled the tooth with an amalgam.|牙醫用汞合金補了那顆牙。|歯科医は歯にアマルガムを詰めた。
 ameliorate|v.|改善；改良；改進|83|改善する；改良する|h|Financial reforms may ameliorate the current economic difficulties.||財政改革は今の財政難を改善するかもしれません。
 amethyst|n.|紫水晶；紫藍色寶石|83|アメジスト|b|That amethyst brooch was Marilla's most treasured possession.||そのアメジストのブローチは、マリラの一番の宝物だった。
 amiss|adj.|有毛病的；出差錯的；錯誤地；不順當|83|不都合な；間違って；具合の悪い|h|Don't take it amiss if I criticize your work.||君の仕事に文句をつけても気を悪くしないでくれ。
-ancillary|adj.|從屬的；輔助的；副的|83|付随的な；補助の；副次的な|h|||
-anemic|adj.|貧血的；患貧血症的；無活力的|83|貧血の；活力のない|h|||
-antennae||天線；觸鬚；觸角|83|触角；アンテナ|h|||
-antimicrobial|adj.|抗菌的；抗菌劑|83|抗菌性の；抗菌剤|d|||
-apnea|n.|呼吸暫停；窒息|83|無呼吸；窒息|h|||
-apoptosis|n.|細胞凋亡；細胞死亡|83|アポトーシス；細胞自然死|v|||
+ancillary|adj.|從屬的；輔助的；副的|83|付随的な；補助の；副次的な|h|The school also offers ancillary services such as tutoring.|學校也提供輔導等輔助服務。|学校は個別指導などの付随サービスも提供している。
+anemic|adj.|貧血的；患貧血症的；無活力的|83|貧血の；活力のない|h|The doctor said she looked anemic and needed more iron.|醫生說她看起來貧血，需要多補充鐵質。|医師は彼女が貧血気味で、もっと鉄分が必要だと言った。
+antennae||天線；觸鬚；觸角|83|触角；アンテナ|h|The butterfly cleaned its antennae with its legs.|蝴蝶用腳整理牠的觸角。|チョウは足で触角を手入れした。
+antimicrobial|adj.|抗菌的；抗菌劑|83|抗菌性の；抗菌剤|d|The soap contains an antimicrobial ingredient.|這種肥皂含有抗菌成分。|その石けんには抗菌成分が含まれている。
+apnea|n.|呼吸暫停；窒息|83|無呼吸；窒息|h|Sleep apnea can cause loud snoring at night.|睡眠呼吸中止症可能導致夜間大聲打鼾。|睡眠時無呼吸症は夜に大きないびきを引き起こすことがある。
+apoptosis|n.|細胞凋亡；細胞死亡|83|アポトーシス；細胞自然死|v|Apoptosis is how the body removes old cells.|細胞凋亡是身體清除老舊細胞的方式。|アポトーシスは体が古い細胞を取り除く仕組みだ。
 apricot|n.|杏子；杏樹；杏黃色；杏黃色的|83|あんず；アプリコット|a|I like rhubarb tarts more than apricot tarts.||ルバーブタルトの方がアプリコットタルトより好きだ。
-archangel|n.|天使長；第八級天使|83|大天使；天使長|d|||
-armpit|n.|腋窩|83|脇；脇の下|a|||
-arty|adj.|裝作愛好藝術的；附庸風雅的|83|芸術気取りの；芸術好きを装う|h|||
-ascendancy|n.|優勢；支配地位|83|優勢；支配|h|||
-assertiveness|n.|魄力；自信|83|自己主張；積極性；自信|d|||
-athleticism|n.|體育活動；對運動的熱愛|83|運動能力；スポーツ好き|h|||
-authoritarianism|n.|獨裁主義；權力主義|83|権威主義；独裁主義|d|||
-awkwardness|n.|笨拙；不熟練；不靈活|83|ぎこちなさ；不器用さ；気まずさ|h|||
+archangel|n.|天使長；第八級天使|83|大天使；天使長|d|The painting shows an archangel with large wings.|這幅畫描繪了一位長著大翅膀的大天使。|その絵は大きな翼を持つ大天使を描いている。
+armpit|n.|腋窩|83|脇；脇の下|a|He felt a sharp pain in his armpit.|他的腋下感到一陣劇痛。|彼はわきの下に鋭い痛みを感じた。
+arty|adj.|裝作愛好藝術的；附庸風雅的|83|芸術気取りの；芸術好きを装う|h|She lives in an arty neighborhood full of galleries.|她住在一個滿是畫廊的藝術氣息街區。|彼女は画廊が並ぶ芸術的な地区に住んでいる。
+ascendancy|n.|優勢；支配地位|83|優勢；支配|h|The empire's ascendancy lasted for two centuries.|這個帝國的優勢地位持續了兩個世紀。|その帝国の優位は二世紀続いた。
+assertiveness|n.|魄力；自信|83|自己主張；積極性；自信|d|Assertiveness helps you speak up in meetings.|自信果斷能幫助你在會議中發言。|自己主張ができれば、会議で発言しやすくなる。
+athleticism|n.|體育活動；對運動的熱愛|83|運動能力；スポーツ好き|h|Her athleticism made her a star on the team.|她出色的運動能力讓她成為隊上的明星。|その運動能力の高さで彼女はチームのスターになった。
+authoritarianism|n.|獨裁主義；權力主義|83|権威主義；独裁主義|d|Many people fear the rise of authoritarianism.|許多人害怕威權主義的興起。|多くの人が権威主義の台頭を恐れている。
+awkwardness|n.|笨拙；不熟練；不靈活|83|ぎこちなさ；不器用さ；気まずさ|h|He laughed to hide his awkwardness.|他用笑來掩飾自己的笨拙。|彼はぎこちなさを隠すために笑った。
 backer|n.|援助者；支持者|83|支援者；後援者|b|The backer is waiting to see how the deal pans out.||後援者は取引がどんな結果になるか様子を見ています。
-bailiff|n.|法警；郡副司法長官；鄉長|83|執行吏；裁判所の廷吏；荘園の管理人|d|||
+bailiff|n.|法警；郡副司法長官；鄉長|83|執行吏；裁判所の廷吏；荘園の管理人|d|The bailiff asked everyone to stand as the judge entered.|法官入場時，法警請大家起立。|裁判官が入廷すると、廷吏は全員に起立するよう求めた。
 bard|n.|吟遊詩人；詩人|83|吟遊詩人|b|I got the OK so I unthinkingly created the clichéd 'grass runner thief/bard' character.||ＯＫが出たので、思わずグラスランナーのシーフ・バードというベタなキャラを作っちゃいましたよ。
-baritone|n.|男中音；男中音歌手；低音銅管樂器|83|バリトン|a|||
+baritone|n.|男中音；男中音歌手；低音銅管樂器|83|バリトン|a|The baritone sang the final song of the evening.|男中音唱了當晚的最後一首歌。|バリトン歌手がその夜の最後の歌を歌った。
 bawl|n.|大叫聲；大叫|83|大声；大声で泣く；怒鳴る|h|I'm tired of him bawling me out.|我厭煩了他對我說教。|彼の説教にはうんざりだ。
-beanie|n.|無簷小便帽|83|ビーニー|b|||
+beanie|n.|無簷小便帽|83|ビーニー|b|He pulled his beanie over his ears in the cold.|天氣冷，他把毛線帽拉下來蓋住耳朵。|寒さで彼はビーニーを耳まで引き下げた。
 beholder|n.|觀看者|83|見る人；観察者|h|Beauty is in the eye of the beholder.|情人眼裡出西施。|美は見る人の目の中にある。
-belated|adj.|遲來的|83|遅ればせながらの；遅れた|v|||
+belated|adj.|遲來的|83|遅ればせながらの；遅れた|v|She sent her belated birthday wishes by mail.|她寄來了遲到的生日祝福。|彼女は遅ればせの誕生日祝いを郵便で送った。
 belch|v.|打嗝；噴吐；吼叫著發出|83|ゲップ；おくび|b|The volcano is belching out flames and smoke.||火山が炎と煙を噴き出している。
-biometric||計量生物學|83|生体計測の；生体認証の|h|||
+biometric||計量生物學|83|生体計測の；生体認証の|h|The airport uses biometric scanners to check passports.|機場使用生物辨識掃描器來檢查護照。|空港では生体認証スキャナーでパスポートを確認する。
 blackened|adj.|塗上辣椒粉和調味品後油炸的；熏製的；變黑；把…弄黑|83|黒くなった；唐辛子で味付けし焼いた|h|How on earth could this pan become so burnt and blackened.||何をどうやったら、鍋がこんなに真っ黒焦げになるわけ？
 blister|n.|水皰|83|まめ；水疱|b|I've got blisters on my feet.|我的腳起水泡了。|足にまめができたんだ。
 blooming|adj.|盛開的|83|咲いている；真っ盛りの|v|The roses in the garden are blooming.|在花園裡的玫瑰正盛開著。|庭のバラが咲いている。
 bookkeeping|n.|簿記|83|簿記|a|Tom adopted our method of bookkeeping.||トムはわたしたちの簿記の方法を採用した。
 braille|n.|布萊葉點字法；用布萊葉點字法印刷|83|点字|a|Books written in braille are very important for people with visual impairments.||点字で書かれた本は、目の不自由な人にとってとても大切です。
-bugger|n.|老兄；傢伙；困擾；雞姦|83|野郎；やつ；厄介者|h|||
+bugger|n.|老兄；傢伙；困擾；雞姦|83|野郎；やつ；厄介者|h|Don't be a bugger and take the last piece of cake.|別當個討厭鬼，把最後一塊蛋糕拿走。|最後のケーキを取って意地悪するなよ。
 bushy|adj.|灌木一樣的；灌木茂密的；濃密的|83|茂った；ふさふさした|h|His bushy brows accented his face.||毛深いまゆ毛が彼の顔の特徴だった。
-caloric|adj.|熱的；熱量的；卡的|83|熱の；熱量の；カロリーの|h|||
+caloric|adj.|熱的；熱量的；卡的|83|熱の；熱量の；カロリーの|h|The caloric content of this meal is quite high.|這頓飯的熱量相當高。|この食事のカロリーはかなり高い。
 camaraderie|n.|友情；同志之愛|83|友情；仲間意識|d|Reading this book, I felt a renewing sense of the importance of camaraderie.||この本を読んで、友情の大切さを改めて実感しました。
 campaigner|n.|從軍者；老兵；競選者|83|運動家；闘士；選挙運動員|d|The eloquent campaigner was elected hands down.||その雄弁な候補者は選挙に楽勝した。
-capricorn|n.|摩羯宮；摩羯座|83|山羊座|b|||
-captaincy|n.|艦長的職位；大將的才略；艦長的銜頭|83|艦長の職；キャプテンの地位|h|||
-carbide|n.|碳化物|83|カーバイド；炭化物|b|||
-carmine|n.|胭脂紅；洋紅色；深紅色；胭脂紅的|83|カルミン|b|||
+capricorn|n.|摩羯宮；摩羯座|83|山羊座|b|Someone born in January is often a capricorn.|一月出生的人通常是摩羯座。|一月生まれの人はたいていやぎ座だ。
+captaincy|n.|艦長的職位；大將的才略；艦長的銜頭|83|艦長の職；キャプテンの地位|h|He took on the captaincy of the football team.|他接任了足球隊的隊長職務。|彼はサッカーチームのキャプテンを引き受けた。
+carbide|n.|碳化物|83|カーバイド；炭化物|b|Tungsten carbide is used to make hard cutting tools.|碳化鎢被用來製作堅硬的切削工具。|炭化タングステンは硬い切削工具を作るのに使われる。
+carmine|n.|胭脂紅；洋紅色；深紅色；胭脂紅的|83|カルミン|b|She painted her lips a deep carmine.|她把嘴唇塗成深胭脂紅色。|彼女は唇を深いカーマインに塗った。
 cask|n.|桶；木桶；裝入桶內|83|樽；キャスク|a|Wine is put in casks to age.||ワインはたるの中に入れて熟成させる。
-celibate|n.|獨身者；獨身主義者；獨身的；獨身主義的|83|独身者；独身の；禁欲的な|h|||
-cervix|n.|器官的頸部；頸|83|頸部；子宮頸部|d|||
-chairmanship|n.|主席的身份或資格|83|議長の職；議長職|v|||
+celibate|n.|獨身者；獨身主義者；獨身的；獨身主義的|83|独身者；独身の；禁欲的な|h|The monk lived as a celibate for many years.|那位僧侶多年來一直過著獨身生活。|その僧は長年独身者として暮らした。
+cervix|n.|器官的頸部；頸|83|頸部；子宮頸部|d|The doctor explained the test for the cervix.|醫生說明了子宮頸的檢查。|医師は子宮頸部の検査について説明した。
+chairmanship|n.|主席的身份或資格|83|議長の職；議長職|v|She took over the chairmanship of the committee in May.|她在五月接任了委員會的主席職務。|彼女は五月に委員会の議長職を引き継いだ。
 chameleon|n.|美洲變色蜥蜴；善變的人|83|カメレオン|a|The chameleon can take on any color.||カメレオンはどんな色にでもなれる。
-chardonnay|n.|夏敦埃酒|83|シャルドネ|b|||
+chardonnay|n.|夏敦埃酒|83|シャルドネ|b|We shared a bottle of chardonnay with dinner.|晚餐時我們一起喝了一瓶夏多內白酒。|私たちは夕食にシャルドネを一本分け合った。
 checkered|adj.|盛衰無常的；多波折的；有格子花的|83|変化に富んだ；格子柄の；起伏のある|h|My summer school dress is blue and white checkered.||夏の通学服は白と青のチェックです。
 checkmate|n.|擊破；徹底失敗；制止；大敗|83|詰み；チェックメイト|b|Two fat men trying to pass through a narrow doorway are in checkmate.||狭い戸口を通り抜けようとする二人の肥った男が行き詰まっている。
 cheery|adj.|愉快的|83|陽気な；明るい|h|He seems cheery but, on the contrary, he is sad.||彼は陽気そうに見えるが、本当はそれに反して悲しんでいるのだ。
-chit|n.|小孩；少女；芽；摘去芽|83|伝票；メモ；小娘|v|||
-classically|adv.|古典主義地；擬古地|83|古典的に；伝統的に|h|||
-cobbler|n.|皮匠；補鞋匠；笨工匠|83|靴修理屋|b|||
-coercive|adj.|強制的；強壓的；強迫的|83|強制的な；威圧的な|h|||
-colorectal|adj.|結腸直腸的|83|結腸直腸の|h|||
-commendation|n.|讚賞；嘉獎；推薦|83|表彰|a|||
-conclusively|adv.|最後；釋疑；確定性|83|決定的に；明確に|h|||
-conduction|n.|傳導|83|伝導；導通|b|||
-confiscation|n.|沒收；充公|83|没収；押収|d|||
-connective|adj.|易於連線的；連線的；連線物；關聯詞|83|連結する；接続の；接続詞|h|||
-conscription|n.|徵兵；募兵；徵用|83|徴兵|a|||
-consignment|n.|委託|83|委託販売；積送品|b|||
-consumerism|n.|保護消費者利益運動|83|消費者主義；消費者保護運動|h|||
-contort|v.|扭彎；曲解|83|ねじ曲げる；歪める|d|||
-copious|adj.|很多的；豐富的；內容豐富的|83|豊富な；大量の|h|||
-coronation|n.|加冕禮|83|戴冠；コロネーション|b|||
-cosmology|n.|宇宙哲學；宇宙論|83|宇宙論|b|||
-coursework||國外的碩士入學方式分為兩種；為普通形式的碩士入學方式|83|課程研究；レポート課題|h|||
-criminality|n.|犯罪；有罪；犯罪行為|83|犯罪性；犯罪行為|d|||
-criminology|n.|犯罪學；刑事學|83|犯罪学|d|||
-crusty|adj.|有硬皮的；易怒的|83|皮の固い；気難しい|b|||
-cumin|n.|蒔蘿；土茴香子|83|クミン|b|||
+chit|n.|小孩；少女；芽；摘去芽|83|伝票；メモ；小娘|v|The little chit ran off to play in the garden.|那個小丫頭跑去花園裡玩了。|その小さな娘は庭に遊びに走っていった。
+classically|adv.|古典主義地；擬古地|83|古典的に；伝統的に|h|She is classically trained as a pianist.|她接受過古典的鋼琴訓練。|彼女はピアニストとして古典的な訓練を受けている。
+cobbler|n.|皮匠；補鞋匠；笨工匠|83|靴修理屋|b|The village cobbler repaired my old boots.|村裡的補鞋匠修好了我的舊靴子。|村の靴修理屋が私の古いブーツを直してくれた。
+coercive|adj.|強制的；強壓的；強迫的|83|強制的な；威圧的な|h|The rules were criticized as coercive and unfair.|這些規定被批評為強制又不公平。|その規則は強制的で不公平だと批判された。
+colorectal|adj.|結腸直腸的|83|結腸直腸の|h|The doctor explained the screening for colorectal cancer.|醫生說明了大腸直腸癌的篩檢。|医師は大腸がんの検診について説明した。
+commendation|n.|讚賞；嘉獎；推薦|83|表彰|a|The firefighter received a commendation for bravery.|那位消防員因英勇表現獲得嘉獎。|その消防士は勇敢さをたたえられて表彰された。
+conclusively|adv.|最後；釋疑；確定性|83|決定的に；明確に|h|The test conclusively proved that the water was safe.|這項檢測確鑿地證明了水是安全的。|その検査は水が安全であることを決定的に証明した。
+conduction|n.|傳導|83|伝導；導通|b|Copper is good at heat conduction.|銅的導熱性很好。|銅は熱伝導に優れている。
+confiscation|n.|沒收；充公|83|没収；押収|d|The confiscation of the goods surprised the traders.|貨物被沒收讓商人們很驚訝。|品物の没収は商人たちを驚かせた。
+connective|adj.|易於連線的；連線的；連線物；關聯詞|83|連結する；接続の；接続詞|h|Connective tissue holds the body's organs in place.|結締組織把身體的器官固定在原位。|結合組織は体の器官を所定の位置に保っている。
+conscription|n.|徵兵；募兵；徵用|83|徴兵|a|Conscription ended in the country in the last century.|該國的徵兵制在上個世紀結束了。|その国では前世紀に徴兵制が終わった。
+consignment|n.|委託|83|委託販売；積送品|b|The shop sells art on consignment from local artists.|這家店以寄賣方式販售本地藝術家的作品。|その店は地元の芸術家の作品を委託販売している。
+consumerism|n.|保護消費者利益運動|83|消費者主義；消費者保護運動|h|Critics say consumerism harms the environment.|批評者說消費主義會傷害環境。|批評家は消費主義が環境を害すると言う。
+contort|v.|扭彎；曲解|83|ねじ曲げる；歪める|d|The gymnast can contort her body into amazing shapes.|那位體操選手能把身體扭成驚人的形狀。|その体操選手は体をあり得ない形にねじ曲げることができる。
+copious|adj.|很多的；豐富的；內容豐富的|83|豊富な；大量の|h|She took copious notes during the lecture.|她在課堂上做了大量筆記。|彼女は講義中にたくさんのメモを取った。
+coronation|n.|加冕禮|83|戴冠；コロネーション|b|Crowds gathered in the street for the coronation.|群眾聚集在街上觀看加冕典禮。|戴冠式を見ようと群衆が通りに集まった。
+cosmology|n.|宇宙哲學；宇宙論|83|宇宙論|b|He studies cosmology to understand the origin of the universe.|他研究宇宙論來了解宇宙的起源。|彼は宇宙の起源を理解するために宇宙論を研究している。
+coursework||國外的碩士入學方式分為兩種；為普通形式的碩士入學方式|83|課程研究；レポート課題|h|The coursework for this class includes three essays.|這門課的課業包含三篇論文。|この授業の課題には三本のエッセイが含まれる。
+criminality|n.|犯罪；有罪；犯罪行為|83|犯罪性；犯罪行為|d|The report shows a drop in criminality in the city.|報告顯示該市的犯罪率下降。|報告書は市内の犯罪性の低下を示している。
+criminology|n.|犯罪學；刑事學|83|犯罪学|d|She studied criminology at university.|她在大學念犯罪學。|彼女は大学で犯罪学を学んだ。
+crusty|adj.|有硬皮的；易怒的|83|皮の固い；気難しい|b|He broke off a piece of crusty bread.|他撕下一塊外皮酥脆的麵包。|彼は皮のかたいパンをちぎった。
+cumin|n.|蒔蘿；土茴香子|83|クミン|b|Cumin gives the stew a warm, earthy flavor.|孜然讓燉菜帶有溫暖而樸實的風味。|クミンはシチューに温かく土っぽい風味を与える。
 daydream|n.|白日夢；做白日夢|83|空想；白昼夢|a|I waste a lot of time daydreaming.|我浪費了很多時間作白日夢。|私は空想にふけって多くの時間を無駄に過ごす。
-deadpan|n.|無表情的臉|83|無表情；無表情な顔|h|||
+deadpan|n.|無表情的臉|83|無表情；無表情な顔|h|He said it with a deadpan face, so no one knew he was joking.|他面無表情地說這句話，所以沒人知道他在開玩笑。|彼は無表情で言ったので、誰も冗談だと分からなかった。
 deafening|adj.|震耳欲聾的|83|耳をつんざくような；耳の聞こえなくする|h|The lion produces a deafening roar.||ライオンはとどろくようなうなり声を上げる。
-debunk|v.|揭穿；暴露；拆穿假面具|83|暴く；正体を明らかにする|h|||
-decal|n.|貼花紙；貼花釉法|83|デカール|b|||
-degenerative|adj.|退步的；退化的；變質的|83|変性の；退行性の|h|||
-demean|v.|貶低身分；貶損|83|卑しめる|b|||
-demented|adj.|發狂的；精神錯亂的|83|錯乱した；気が狂った|h|||
-denizen|n.|居民；外籍居民；外來語；給...居住權|83|住人；常連；帰化人|h|||
+debunk|v.|揭穿；暴露；拆穿假面具|83|暴く；正体を明らかにする|h|The scientist worked to debunk the popular myth.|科學家努力揭穿那個流行的迷思。|科学者はその一般的な俗説を覆そうと努めた。
+decal|n.|貼花紙；貼花釉法|83|デカール|b|He stuck a decal of a star on his bike.|他在腳踏車上貼了一張星星貼紙。|彼は自転車に星のデカールを貼った。
+degenerative|adj.|退步的；退化的；變質的|83|変性の；退行性の|h|It is a degenerative disease that affects the joints.|這是一種影響關節的退化性疾病。|それは関節に影響する変性疾患だ。
+demean|v.|貶低身分；貶損|83|卑しめる|b|It is wrong to demean people because of their jobs.|因為別人的工作而貶低他們是不對的。|職業を理由に人を貶めるのは間違っている。
+demented|adj.|發狂的；精神錯亂的|83|錯乱した；気が狂った|h|He felt as if he were going demented from the noise.|他覺得自己快被噪音逼瘋了。|彼は騒音で気が変になりそうだった。
+denizen|n.|居民；外籍居民；外來語；給...居住權|83|住人；常連；帰化人|h|The pond is home to many denizen fish and frogs.|這座池塘是許多魚和青蛙的居所。|その池には多くの魚やカエルが住みついている。
 derogatory|adj.|貶損的|83|侮辱的な；軽蔑的な|h|She made some derogatory remarks about her colleagues.||彼女は同僚たちの悪口を言った。
-deterrence|n.|威懾；威懾力量|83|抑止；抑止力|d|||
-devotional|adj.|忠誠的；信仰的；虔誠的|83|信心深い；礼拝の；信仰の|h|||
-didactic|adj.|教訓的；說教的；教導的|83|教訓的な；説教じみた|h|||
-dielectric|n.|電介質；絕緣體；非傳導性的|83|誘電体；絶縁体|d|||
-disavow|v.|否認；否定；拒絕對...承擔責任|83|否認する；関係を否定する|h|||
-disinfectant|adj.|消毒的；殺菌的；消毒劑；殺菌劑|83|消毒の；消毒剤|d|||
-disordered|adj.|混亂的；發狂的；害了病的|83|乱れた；秩序のない；病的な|h|||
-disorganized|adj.|無組織的；紊亂的|83|組織化されていない；混乱した|h|||
-distal|adj.|末梢的|83|末梢の；遠位の|h|||
-docket|n.|摘要；記事表；在...上附加摘要|83|要約；審理予定表；摘要を付ける|h|||
-doggie|n.|小狗；狗兒|83|ワンちゃん|a|||
-dojo|n.|道場；柔道訓練學校|83|道場|a|||
-dour|adj.|陰沉的；嚴厲的；頑強的|83|陰気な；厳しい；頑固な|h|||
-dowry|n.|嫁妝|83|持参金；嫁入り道具|d|||
-drawl|v.|慢吞吞地說；故意拉長調子講話；慢吞吞拉長調子的說話方式|83|ゆっくりとした話し方；間延びした口調で話す|h|||
-druid|n.|巫師；占卜者；祭師|83|ドルイド|b|||
-duchy|n.|公爵領地；公國；直轄領地|83|公爵領；公国|d|||
-dud|n.|衣服；啞彈；無用物；無用的|83|役に立たないもの；不発弾；役立たずの|h|||
-electrification|n.|起電；帶電；電氣化|83|電化；帯電|a|||
+deterrence|n.|威懾；威懾力量|83|抑止；抑止力|d|The country relied on deterrence to avoid war.|該國靠著嚇阻力量來避免戰爭。|その国は戦争を避けるために抑止力に頼った。
+devotional|adj.|忠誠的；信仰的；虔誠的|83|信心深い；礼拝の；信仰の|h|She reads a short devotional text every morning.|她每天早上讀一小段靈修文章。|彼女は毎朝短い祈りの文を読む。
+didactic|adj.|教訓的；說教的；教導的|83|教訓的な；説教じみた|h|The film is didactic and tries to teach a lesson.|這部電影帶有說教意味，想傳達一個道理。|その映画は教訓的で、何かを教えようとしている。
+dielectric|n.|電介質；絕緣體；非傳導性的|83|誘電体；絶縁体|d|Glass acts as a dielectric between the two plates.|玻璃在兩塊板之間扮演絕緣介質。|ガラスは二枚の板の間で誘電体として働く。
+disavow|v.|否認；否定；拒絕對...承擔責任|83|否認する；関係を否定する|h|The minister tried to disavow the earlier statement.|部長試圖否認先前的聲明。|大臣は以前の発言を否認しようとした。
+disinfectant|adj.|消毒的；殺菌的；消毒劑；殺菌劑|83|消毒の；消毒剤|d|The nurse cleaned the table with a disinfectant spray.|護理師用消毒噴霧清潔桌子。|看護師は消毒スプレーでテーブルを拭いた。
+disordered|adj.|混亂的；發狂的；害了病的|83|乱れた；秩序のない；病的な|h|His room was messy and his thoughts were disordered.|他的房間凌亂，思緒也很混亂。|彼の部屋は散らかり、考えも乱れていた。
+disorganized|adj.|無組織的；紊亂的|83|組織化されていない；混乱した|h|The disorganized meeting wasted everyone's time.|那場毫無組織的會議浪費了大家的時間。|その段取りの悪い会議はみんなの時間を無駄にした。
+distal|adj.|末梢的|83|末梢の；遠位の|h|The doctor checked the distal end of the finger.|醫生檢查了手指的末端。|医師は指の遠位端を調べた。
+docket|n.|摘要；記事表；在...上附加摘要|83|要約；審理予定表；摘要を付ける|h|The judge read the case from the docket.|法官從案件表上讀出了這個案子。|裁判官は訴訟日程表からその事件を読み上げた。
+doggie|n.|小狗；狗兒|83|ワンちゃん|a|The little doggie wagged his tail happily.|那隻小狗開心地搖著尾巴。|小さなワンちゃんはうれしそうにしっぽを振った。
+dojo|n.|道場；柔道訓練學校|83|道場|a|The students bowed before entering the dojo.|學生們在進入道場前先鞠躬。|生徒たちは道場に入る前にお辞儀をした。
+dour|adj.|陰沉的；嚴厲的；頑強的|83|陰気な；厳しい；頑固な|h|The old teacher had a dour look on his face.|那位老師臉上帶著陰沉的神情。|老教師は気難しい顔をしていた。
+dowry|n.|嫁妝|83|持参金；嫁入り道具|d|In some cultures, the bride's family gives a dowry.|在某些文化中，新娘的家人會給嫁妝。|ある文化では、花嫁の家族が持参金を贈る。
+drawl|v.|慢吞吞地說；故意拉長調子講話；慢吞吞拉長調子的說話方式|83|ゆっくりとした話し方；間延びした口調で話す|h|He tends to drawl when he is tired.|他累的時候說話會拖長音調。|彼は疲れると間延びした話し方になる。
+druid|n.|巫師；占卜者；祭師|83|ドルイド|b|The druid in the story spoke to the trees.|故事裡的德魯伊對著樹說話。|物語の中のドルイドは木々に語りかけた。
+duchy|n.|公爵領地；公國；直轄領地|83|公爵領；公国|d|The duchy was ruled by a duke for many years.|這個公國由一位公爵統治了很多年。|その公国は長年公爵によって治められた。
+dud|n.|衣服；啞彈；無用物；無用的|83|役に立たないもの；不発弾；役立たずの|h|The firework turned out to be a dud and never went off.|那支煙火是個啞彈，根本沒有炸開。|その花火は不発で、結局上がらなかった。
+electrification|n.|起電；帶電；電氣化|83|電化；帯電|a|The electrification of the railways improved travel.|鐵路電氣化改善了旅行。|鉄道の電化は旅を改善した。
 enchantment|n.|魔法；妖術；魅力|83|魔法；魅惑；魅力|h|Distance lends enchantment to the view.||離れて見ると景色に魅力がつく。
-endogenous|adj.|內源的|83|内因性の；内生の|h|||
-endothelial|adj.|內皮的|83|内皮の|h|||
-enforceable|adj.|可實施的；可強行的|83|執行可能な；強制できる|h|||
-enforcer|n.|實施者；強制者|83|取り締まる人；強制する人；暴力団員|h|||
-eponymous|adj.|齊名的|83|同名の；名前の由来となった|h|||
+endogenous|adj.|內源的|83|内因性の；内生の|h|The body makes endogenous hormones on its own.|身體自己製造內源性荷爾蒙。|体は内因性のホルモンを自ら作り出す。
+endothelial|adj.|內皮的|83|内皮の|h|Endothelial cells line the inside of blood vessels.|內皮細胞襯在血管的內側。|内皮細胞は血管の内側を覆っている。
+enforceable|adj.|可實施的；可強行的|83|執行可能な；強制できる|h|The agreement is clear and enforceable in court.|這份協議內容明確，在法庭上可以強制執行。|その合意は明確で、法廷で強制力がある。
+enforcer|n.|實施者；強制者|83|取り締まる人；強制する人；暴力団員|h|The new enforcer made sure everyone followed the rules.|新來的執行者確保每個人都遵守規則。|新しい取り締まり役は全員が規則を守るようにした。
+eponymous|adj.|齊名的|83|同名の；名前の由来となった|h|The singer's eponymous debut album sold well.|那位歌手同名的首張專輯銷量很好。|その歌手の同名のデビューアルバムはよく売れた。
 equinox|n.|晝夜平分點；春分；秋分|83|昼夜平分点；春分；秋分|h|Autumn Equinox Day falls on Friday this year.||秋分の日は、今年は金曜日に当たります。
 erotica|n.|色情作品|83|エロティカ；官能文学|h|||
-ethnographic|adj.|人種志的|83|民族誌の；民族学の|h|||
-excise|n.|消費稅；貨物稅；國產稅；切除|83|物品税；消費税；切除する|d|||
-excitation|n.|刺激；鼓舞；興奮|83|励起；励弧|b|||
-expat|v.|逐出國外；脫離國籍；放逐；亡命國外者|83|国外在住者；国外追放する|h|||
-experiential|adj.|經驗的；根據經驗的；經驗上的|83|経験的な；経験による|h|||
-expiry|n.|終結；滿期；呼氣|83|満期；終了；呼気|h|||
-externalize|v.|給...以外型；使客觀化；使具體化|84|外在化させる；表に表す|h|||
+ethnographic|adj.|人種志的|83|民族誌の；民族学の|h|The ethnographic study took two years of fieldwork.|這項民族誌研究花了兩年的田野調查。|その民族誌的研究には二年間の現地調査がかかった。
+excise|n.|消費稅；貨物稅；國產稅；切除|83|物品税；消費税；切除する|d|The excise on fuel was raised this year.|今年燃料的貨物稅調高了。|今年、燃料の物品税が引き上げられた。
+excitation|n.|刺激；鼓舞；興奮|83|励起；励弧|b|Loud music increased the excitation of the crowd.|大聲的音樂提升了群眾的興奮。|大音量の音楽が観衆の興奮を高めた。
+expat|v.|逐出國外；脫離國籍；放逐；亡命國外者|83|国外在住者；国外追放する|h|The expat community in the city organizes a market each month.|這座城市的外籍人士社群每月舉辦一次市集。|その街の駐在員コミュニティは毎月マーケットを開く。
+experiential|adj.|經驗的；根據經驗的；經驗上的|83|経験的な；経験による|h|Experiential learning means learning by doing.|體驗式學習就是從做中學。|体験的学習とは、やりながら学ぶことだ。
+expiry|n.|終結；滿期；呼氣|83|満期；終了；呼気|h|Check the expiry date on the milk before you drink it.|喝牛奶前先檢查保存期限。|牛乳を飲む前に消費期限を確認してください。
+externalize|v.|給...以外型；使客觀化；使具體化|84|外在化させる；表に表す|h|Writing in a diary helps her externalize her feelings.|寫日記幫助她把感受表達出來。|日記を書くことで彼女は気持ちを外に表すことができる。
 extravagance|n.|奢侈；浪費；放肆的言行|84|浪費；ぜいたく|b|His extravagance is out of proportion to his wage.||彼のぜいたくぶりは収入と不釣り合いである。
 eyelid|n.|眼皮；眼瞼|84|まぶた；瞼|a|Were your eyelids stuck together when you woke up this morning?|您今天早上醒來的時候您的眼皮有沒有粘在一起？|今朝目が覚めたら、まぶたがくっついて開かなかったのですか？
-faceless|adj.|無面的；無個性的；匿名的|84|顔のない；匿名の；個性のない|h|||
-fantastically|adv.|空想地；捕風捉影地|84|空想的に；途方もなく|h|||
+faceless|adj.|無面的；無個性的；匿名的|84|顔のない；匿名の；個性のない|h|The faceless crowd moved slowly through the station.|無臉孔的人群緩緩穿過車站。|顔のない群衆が駅の中をゆっくりと進んだ。
+fantastically|adv.|空想地；捕風捉影地|84|空想的に；途方もなく|h|The weather was fantastically good for the whole trip.|整趟旅行的天氣都好得不可思議。|旅行の間ずっと、天気は素晴らしくよかった。
 faraway|adj.|遙遠的；恍惚的；出神的|84|遠い；夢見るような|b|One can see faraway objects with a telescope.||望遠鏡を使って遠くの物体を見ることができる。
-fascia|n.|帶；招牌|84|帯状の部分；看板|h|||
-fecal|adj.|排洩物的；渣滓的|84|糞便の；排泄物の|h|||
-federalism|n.|聯邦制；聯邦主義|84|連邦制；連邦主義|d|||
-femur|n.|大腿骨；腿節|84|大腿骨|d|||
-fey|adj.|註定要死的|84|死を予感させる；妖精のような|h|||
-figuratively|adv.|象徵性地；比喻地|84|比喩的に；象徴的に|h|||
-financier|n.|財政家；金融家；從事欺騙性金融活動；欺騙|84|金融業者；資本家|b|||
+fascia|n.|帶；招牌|84|帯状の部分；看板|h|The shop's fascia was painted bright blue.|這家店的招牌被漆成亮藍色。|その店の看板板は鮮やかな青に塗られていた。
+fecal|adj.|排洩物的；渣滓的|84|糞便の；排泄物の|h|Farmers use fecal matter as natural fertilizer.|農民把糞便當成天然肥料。|農家は糞便を天然の肥料として使う。
+federalism|n.|聯邦制；聯邦主義|84|連邦制；連邦主義|d|Federalism divides power between national and local governments.|聯邦制把權力分配給中央與地方政府。|連邦制は国と地方の政府の間で権力を分ける。
+femur|n.|大腿骨；腿節|84|大腿骨|d|The femur is the longest bone in the human body.|股骨是人體最長的骨頭。|大腿骨は人体で最も長い骨だ。
+fey|adj.|註定要死的|84|死を予感させる；妖精のような|h|The poet wrote of a fey light among the hills.|詩人寫到山丘之間一道不祥而詭異的光。|詩人は丘の間の不思議で不吉な光について書いた。
+figuratively|adv.|象徵性地；比喻地|84|比喩的に；象徴的に|h|"Break a leg" is meant figuratively, not literally.|「祝你好運」是比喻的說法，不是字面上的意思。|「頑張れ」という言い回しは文字どおりではなく比喩的な意味だ。
+financier|n.|財政家；金融家；從事欺騙性金融活動；欺騙|84|金融業者；資本家|b|The financier gave money to help build the new school.|那位金融家出資幫忙興建新學校。|その金融家は新しい学校の建設を支援するために資金を出した。
 fizz|v.|嘶嘶響；顯示興奮；嘶嘶聲；興奮|84|シュワシュワ泡立つ|b|This cola has lost its fizz and doesn't taste any good.||このコーラ、炭酸が抜けちゃっておいしくない。
-fleshy|adj.|肉的；肉體的|84|肉付きのよい；多肉の|b|||
+fleshy|adj.|肉的；肉體的|84|肉付きのよい；多肉の|b|The fruit was thick and fleshy inside.|這種水果裡面又厚又多肉。|その果物は中が厚くて果肉が多かった。
 florist|n.|花匠；花商；花卉研究者|84|花屋|a|Is there a florist in the hotel?||ホテルの中に花屋はありますか。
-foodstuff|n.|食品；糧食|84|食材；食料品|a|||
+foodstuff|n.|食品；糧食|84|食材；食料品|a|The store sells foodstuff from many countries.|這家店販售來自許多國家的食品。|その店は多くの国の食料品を売っている。
 foreplay|n.|性交前的愛撫；前奏；前戲|84|前戯；前奏|d|||
-forester|n.|林務員；森林動物；森林居民|84|林務官；森林居住者|d|||
-foxy|adj.|如狐的；狡猾的；赤褐色的|84|狡猾な；きつね色の；魅力的な|h|||
-freelancer|n.|自由記者；自由作家|84|フリーランサー|a|||
-frontage|n.|房子的正面；前方；臨街地|84|間口|a|||
-fructose|n.|果糖|84|果糖；フルクトース|b|||
-fryer|n.|做油煎食物的人；可供油炸的食品；油炸鍋|84|フライヤー|b|||
+forester|n.|林務員；森林動物；森林居民|84|林務官；森林居住者|d|The forester planted young trees on the hill.|林務員在山坡上種下了樹苗。|森林管理人は丘に若木を植えた。
+foxy|adj.|如狐的；狡猾的；赤褐色的|84|狡猾な；きつね色の；魅力的な|h|The fox had a foxy red coat in the winter sun.|狐狸在冬陽下有一身狡猾的赤褐色毛皮。|キツネは冬の日差しの中で赤茶色の毛並みを輝かせていた。
+freelancer|n.|自由記者；自由作家|84|フリーランサー|a|As a freelancer, she chooses her own working hours.|身為自由工作者，她可以自己決定工作時間。|フリーランスの彼女は自分で勤務時間を決める。
+frontage|n.|房子的正面；前方；臨街地|84|間口|a|The shop has a wide frontage on the main street.|這家店在大街上有一個寬闊的門面。|その店は大通りに面して間口が広い。
+fructose|n.|果糖|84|果糖；フルクトース|b|Fructose is the sugar found in many fruits.|果糖是許多水果中含有的糖。|果糖は多くの果物に含まれる糖だ。
+fryer|n.|做油煎食物的人；可供油炸的食品；油炸鍋|84|フライヤー|b|He cooked the chicken in a deep fryer.|他用油炸鍋炸雞肉。|彼はディープフライヤーで鶏肉を揚げた。
 gangsta|n.|岡斯特說唱樂|84|ギャングスタ|b|||
-gargantuan|adj.|巨大的；龐大的|84|巨大な；膨大な|h|||
-garish|adj.|穿著花哨的；炫耀的；過分裝飾的|84|けばけばしい|b|||
-gasket|n.|襯墊；墊圈；束帆索|84|ガスケット；パッキン；索具|d|||
-gelatin|n.|明膠；凝膠體；動物膠|84|ゼラチン|a|||
-generality|n.|概論；概說；大要|84|概論；大まかな言い方；一般論|h|||
-genomics||基因組學|84|ジェノミクス|b|||
-geophysical|adj.|地球物理學的|84|地球物理学の|h|||
-gestation|n.|妊娠；妊娠期；孕育|84|妊娠；妊娠期間；育成|d|||
+gargantuan|adj.|巨大的；龐大的|84|巨大な；膨大な|h|The city was building a gargantuan stadium.|那座城市正在興建一座龐大的體育場。|その街は巨大なスタジアムを建設していた。
+garish|adj.|穿著花哨的；炫耀的；過分裝飾的|84|けばけばしい|b|The shop window was full of garish colors.|櫥窗裡盡是俗艷的色彩。|店のショーウィンドウはけばけばしい色であふれていた。
+gasket|n.|襯墊；墊圈；束帆索|84|ガスケット；パッキン；索具|d|The mechanic replaced the old gasket in the engine.|技師更換了引擎裡的舊墊圈。|整備士はエンジンの古いガスケットを交換した。
+gelatin|n.|明膠；凝膠體；動物膠|84|ゼラチン|a|She dissolved gelatin in warm water to make jelly.|她把明膠溶在溫水中來做果凍。|彼女はゼリーを作るためにゼラチンを温水に溶かした。
+generality|n.|概論；概說；大要|84|概論；大まかな言い方；一般論|h|The teacher spoke in generality about the exam.|老師概括地談了一下考試。|先生は試験について大まかに話した。
+genomics||基因組學|84|ジェノミクス|b|Genomics helps doctors understand inherited diseases.|基因組學幫助醫生了解遺傳疾病。|ゲノミクスは医師が遺伝病を理解する助けになる。
+geophysical|adj.|地球物理學的|84|地球物理学の|h|Geophysical surveys can show what lies under the ground.|地球物理調查可以顯示地底下有什麼。|地球物理探査で地下に何があるか分かる。
+gestation|n.|妊娠；妊娠期；孕育|84|妊娠；妊娠期間；育成|d|The gestation period of an elephant is almost two years.|大象的懷孕期將近兩年。|ゾウの妊娠期間は二年近くある。
 glaucoma|n.|綠內障；青光眼|84|緑内障|b|I had an operation for glaucoma last year.|我去年動了青光眼手術。|去年緑内障で手術を受けました。
-goaltender|n.|守門員|84|ゴールテンダー；ゴールキーパー|d|||
+goaltender|n.|守門員|84|ゴールテンダー；ゴールキーパー|d|The goaltender saved three shots in the final minute.|守門員在最後一分鐘擋下了三次射門。|ゴールキーパーは最後の一分間に三本のシュートを止めた。
 goof|n.|呆子；傻瓜；弄糟|84|間抜け；へま；失敗する|h|He goofed on the job and got fired.||彼は仕事をさぼってくびになってしまった。
-gory|adj.|血淋淋的；滿是血的；血汙的|84|血まみれの；残虐な|h|||
+gory|adj.|血淋淋的；滿是血的；血汙的|84|血まみれの；残虐な|h|The movie was too gory for young children.|這部電影太血腥，不適合小孩看。|その映画は小さな子どもには血なまぐさすぎた。
 grandad|n.|爺爺；老太爺；外公|84|おじいちゃん；祖父|h|My Grandad is living on the verge of death.||私のおじいさんは生死の境目にいる。
 granola|n.|格蘭諾拉燕麥卷|84|グラノーラ|b|I only ate one granola bar.||グラノーラバーを１本食べただけなんだ。
-graphically|adv.|生動地；活靈活現地；用圖表表示|84|生き生きと；図表で示して|h|||
+graphically|adv.|生動地；活靈活現地；用圖表表示|84|生き生きと；図表で示して|h|The book graphically describes life in the old city.|這本書生動地描寫了舊城裡的生活。|その本は旧市街の暮らしを生き生きと描いている。
 greenish|adj.|呈綠色的|84|緑がかった|d|The mucus is greenish yellow.||鼻汁は黄緑色です。
 gripe|n.|抱怨；牢騷|84|不満；愚痴；握る|h|Don't gripe about petty stuff like this!||こんな些細なことでガタガタ文句言うな。
-grotto|n.|洞穴；巖穴；洞室|84|洞窟；岩屋|v|||
-grower|n.|栽培者；生長物|84|栽培者；育つもの|d|||
-grunge|n.|<美俚>蹩腳貨；難看的東西；乏味的東西|84|グランジ；汚れ|v|||
-halting|adj.|跛的；蹣跚的；猶豫的|84|たどたどしい；ためらいがちな|b|||
-harrowing|adj.|痛心的；悲慘的|84|痛ましい；ひどく悲惨な|h|||
-hatchback|n.|有向上開啟的後門的汽車|84|ハッチバック車；後部ドア付きの車|h|||
-headband|n.|頭巾；頭飾帶|84|ヘアバンド；鉢巻き|a|||
-headless|adj.|無頭的；無領導者的；無知的|84|頭のない；指導者のいない；無知の|h|||
+grotto|n.|洞穴；巖穴；洞室|84|洞窟；岩屋|v|The children found a hidden grotto by the sea.|孩子們在海邊發現了一個隱蔽的洞窟。|子どもたちは海辺に隠れた洞窟を見つけた。
+grower|n.|栽培者；生長物|84|栽培者；育つもの|d|The grower sells fresh tomatoes at the market.|栽種者在市場賣新鮮的番茄。|栽培者は市場で新鮮なトマトを売っている。
+grunge|n.|<美俚>蹩腳貨；難看的東西；乏味的東西|84|グランジ；汚れ|v|He listened to grunge music in the nineties.|他在九〇年代聽過油漬搖滾。|彼は九〇年代にグランジを聴いていた。
+halting|adj.|跛的；蹣跚的；猶豫的|84|たどたどしい；ためらいがちな|b|He spoke in a halting voice, unsure of the words.|他用結結巴巴的聲音說話，不確定該怎麼用字。|彼は言葉に自信がなく、とぎれとぎれの声で話した。
+harrowing|adj.|痛心的；悲慘的|84|痛ましい；ひどく悲惨な|h|It was a harrowing story of survival at sea.|那是一個關於海上求生、令人心痛的故事。|それは海での生き残りを描いた、胸が痛む物語だった。
+hatchback|n.|有向上開啟的後門的汽車|84|ハッチバック車；後部ドア付きの車|h|They bought a small hatchback for city driving.|他們買了一輛小型掀背車用來開在市區。|彼らは街乗り用に小さなハッチバックを買った。
+headband|n.|頭巾；頭飾帶|84|ヘアバンド；鉢巻き|a|She wore a soft headband while she exercised.|她運動時戴著一條柔軟的頭帶。|彼女は運動中、柔らかいヘッドバンドをつけていた。
+headless|adj.|無頭的；無領導者的；無知的|84|頭のない；指導者のいない；無知の|h|The headless statue stood at the end of the hall.|那尊無頭的雕像立在大廳盡頭。|頭のない像が廊下の突き当たりに立っていた。
 hemorrhage|n.|出血|84|出血；大量出血|d|Mother had a large lung hemorrhage and died.||母は夥しい喀血をして死にました。
-heretic|n.|異教徒；異端者|84|異端者；異教徒|d|||
+heretic|n.|異教徒；異端者|84|異端者；異教徒|d|The church once called him a heretic for his ideas.|教會曾因他的想法而稱他為異端。|教会はかつて彼の考えを理由に異端者と呼んだ。
 hernia|n.|疝氣|84|ヘルニア|a|Do you have a hernia?||ヘルニアを患ってますか？
-hilariously|adv.|引人發笑地；滑稽地；喜不自禁地|84|滑稽に；愉快に|h|||
+hilariously|adv.|引人發笑地；滑稽地；喜不自禁地|84|滑稽に；愉快に|h|The comedian was hilariously funny on stage.|那位喜劇演員在台上滑稽得令人捧腹。|そのコメディアンは舞台で笑えるほど面白かった。
 hilt|n.|柄；刀把|84|柄|b|He's living his role to the hilt.||彼は自分の役割を十二分に生かしていますよ。
-hippocampus|n.|馬頭魚尾的怪獸；海馬|84|海馬；海馬状の怪獣|d|||
+hippocampus|n.|馬頭魚尾的怪獸；海馬|84|海馬；海馬状の怪獣|d|The hippocampus plays a key role in forming memories.|海馬迴在形成記憶時扮演關鍵角色。|海馬は記憶を作る上で重要な役割を果たす。
 homing|n.|歸航；動物的返回性；有返回性的；回家的|84|ホーミング；帰巣|a|Birds have a homing instinct.||鳥には帰巣本能がある。
 hoot|n.|叫囂；嘲罵聲；鳴響；大聲叫囂|84|ヤジ；汽笛の音；大声でののしる|h|They hooted at his suggestion.||彼らは彼の提案をやじった。
-hula|n.|呼拉圈舞；草裙舞|84|フラ；フラダンス|b|||
+hula|n.|呼拉圈舞；草裙舞|84|フラ；フラダンス|b|The girls learned to dance the hula at summer camp.|女孩們在夏令營學跳草裙舞。|少女たちはサマーキャンプでフラダンスを習った。
 humanism|n.|人本主義；人文主義；人道主義|84|ヒューマニズム；人道主義|a|The poet always takes account of humanism before everything.||その詩人は常に何よりも人間性を大事に考える。
-hummus|n.|鷹嘴豆泥；鷹嘴豆沙|84|フムス|b|||
-huntsman|n.|獵人；管獵犬者|84|猟師；猟犬の飼育係|d|||
-hustler|n.|催促者；拉客的人；騙子|84|ハスラー|b|||
-hyperbole|n.|誇張法|84|誇張法；誇張表現|d|||
+hummus|n.|鷹嘴豆泥；鷹嘴豆沙|84|フムス|b|We ate hummus with warm bread.|我們就著溫熱的麵包吃鷹嘴豆泥。|私たちは温かいパンと一緒にフムスを食べた。
+huntsman|n.|獵人；管獵犬者|84|猟師；猟犬の飼育係|d|The huntsman and his dogs entered the forest.|獵人帶著他的獵犬走進森林。|猟師は犬を連れて森に入った。
+hustler|n.|催促者；拉客的人；騙子|84|ハスラー|b|The street hustler tried to sell fake watches.|那個街頭騙子想賣假手錶。|通りの詐欺師は偽物の時計を売ろうとした。
+hyperbole|n.|誇張法|84|誇張法；誇張表現|d|It was hyperbole to say the whole city came to the party.|說全城的人都來參加派對是誇張的說法。|町中の人がパーティーに来たというのは誇張だった。
 hypothermia|n.|低體溫|84|低体温症|d|They were treated for hypothermia.|他們因體溫過低接受了治療。|
-ideologically|adv.|思想上；思想體系；意識形態|84|イデオロギー的に|h|||
+ideologically|adv.|思想上；思想體系；意識形態|84|イデオロギー的に|h|The two parties are ideologically very different.|這兩個政黨在意識形態上截然不同。|二つの政党はイデオロギー的に大きく異なる。
 illustrative|adj.|說明的；解說的；作例證的|84|説明的な；例証となる|h|The photos are for illustrative purposes only. The actual delivered product may differ.||写真はイメージです。実際にお届けする商品とは異なる場合がございます。
 immunization|n.|免疫|84|免疫；予防接種|d|If you have a certificate of immunization, please bring it when you come.||もし予防接種証明書があったらお持ちください。
 impatience|n.|性急；難耐；焦急|84|焦り；焦燥|a|The audience showed their impatience by stamping of feet.||聴衆は足を踏みならしていらだちを示した。
-imperil|v.|使處於危險；危害|84|危険にさらす；危害を加える|d|||
-implantation|n.|移植；鼓吹；灌輸|84|移植；植え付け；教え込み|h|||
-implode|v.|內爆；向內破裂；爆裂|84|内側に破裂する；内爆する|h|||
-inappropriately|adv.|不恰當；不適當；不適宜|84|不適切に；場違いに|h|||
-incendiary|adj.|放火的；煽動的；燃燒的；縱火犯人|84|放火の；扇動的な；焼夷弾|h|||
-incomparable|adj.|無比的；不能比較的|84|比類のない；比べようのない|d|||
-indiscriminate|adj.|無差別的；任意的；雜亂的|84|無差別の；見境のない|h|||
-indistinct|adj.|不清楚的；朦朧的；難以清楚辨認的|84|不明瞭な；ぼんやりした|h|||
-ineffectual|adj.|無效的；無益的|84|効果のない；無力な|h|||
-inexorable|adj.|無情的；冷酷的|84|容赦ない；止めようのない|h|||
-inexplicably|adv.|說不清|84|説明のつかないほど|h|||
-infatuation|n.|迷惑；迷戀；醉心|84|夢中；のぼせ上がり|b|||
-infield|n.|農宅周圍的田園；耕地；內野|84|内野|a|||
-informer|n.|密告者；控告者；通知者|84|密告者；情報提供者|d|||
-infrequent|adj.|稀少的；珍貴的；罕見的|84|まれな；めったにない|h|||
-infrequently|adv.|很少發生；不常發生；罕見|84|めったに；まれに|h|||
+imperil|v.|使處於危險；危害|84|危険にさらす；危害を加える|d|The storm threatened to imperil the small village.|暴風雨有可能危及那座小村莊。|嵐は小さな村を危険にさらしかねなかった。
+implantation|n.|移植；鼓吹；灌輸|84|移植；植え付け；教え込み|h|The implantation of the new device went well.|新裝置的植入進行得很順利。|新しい装置の埋め込みはうまくいった。
+implode|v.|內爆；向內破裂；爆裂|84|内側に破裂する；内爆する|h|The old building might implode during the demolition.|那棟老建築在拆除時可能會內爆倒塌。|その古い建物は解体中に内側へ崩れるかもしれない。
+inappropriately|adv.|不恰當；不適當；不適宜|84|不適切に；場違いに|h|He was scolded for behaving inappropriately at the dinner.|他因在晚宴上舉止不當而被責備。|彼は夕食会で不適切にふるまって叱られた。
+incendiary|adj.|放火的；煽動的；燃燒的；縱火犯人|84|放火の；扇動的な；焼夷弾|h|The speaker made an incendiary remark that upset the crowd.|講者發表了煽動性的言論，讓群眾很不滿。|話し手は群衆を怒らせる扇動的な発言をした。
+incomparable|adj.|無比的；不能比較的|84|比類のない；比べようのない|d|The view from the mountain was incomparable.|山上的景色無與倫比。|山からの眺めは比類のないものだった。
+indiscriminate|adj.|無差別的；任意的；雜亂的|84|無差別の；見境のない|h|The hail caused indiscriminate damage to the fields.|冰雹對田地造成了不分青紅皂白的破壞。|雹は畑に見境のない被害を与えた。
+indistinct|adj.|不清楚的；朦朧的；難以清楚辨認的|84|不明瞭な；ぼんやりした|h|The sign was too indistinct to read from far away.|那塊告示牌太模糊，從遠處看不清楚。|その標識は不鮮明すぎて遠くからは読めなかった。
+ineffectual|adj.|無效的；無益的|84|効果のない；無力な|h|Their efforts to stop the flood were ineffectual.|他們阻止洪水的努力徒勞無功。|洪水を止めようとする彼らの努力は効果がなかった。
+inexorable|adj.|無情的；冷酷的|84|容赦ない；止めようのない|h|The inexorable rise of the sea threatens the island.|海平面無情的上升威脅著這座島嶼。|容赦なく上昇する海面が島を脅かしている。
+inexplicably|adv.|說不清|84|説明のつかないほど|h|The lights inexplicably went out during dinner.|晚餐時燈莫名其妙地熄滅了。|夕食中に明かりが不可解にも消えた。
+infatuation|n.|迷惑；迷戀；醉心|84|夢中；のぼせ上がり|b|His infatuation with the singer lasted only a summer.|他對那位歌手的迷戀只持續了一個夏天。|その歌手への彼の熱中は夏の間だけだった。
+infield|n.|農宅周圍的田園；耕地；內野|84|内野|a|The cattle grazed in the infield near the farmhouse.|牛群在農舍附近的近田裡吃草。|牛は農家の近くの内畑で草を食べていた。
+informer|n.|密告者；控告者；通知者|84|密告者；情報提供者|d|The informer told the police where the thief was hiding.|告密者告訴警察小偷躲在哪裡。|密告者は泥棒の隠れ場所を警察に伝えた。
+infrequent|adj.|稀少的；珍貴的；罕見的|84|まれな；めったにない|h|Rain is infrequent in this desert region.|這片沙漠地區很少下雨。|この砂漠地帯ではめったに雨が降らない。
+infrequently|adv.|很少發生；不常發生；罕見|84|めったに；まれに|h|The bus runs infrequently on Sundays.|公車週日的班次很少。|バスは日曜日は本数が少ない。
 innovator|n.|改革者；創新者|84|イノベーター|b|Innovators think outside the box.||イノベーションを起こす人は、いったん今までの枠組みから外に出て考える。
-internment|n.|拘留|84|抑留|a|||
-intracellular|adj.|胞內的；細胞內的|84|細胞内の|h|||
-introspection|n.|內省；反省|84|内省；内観|a|||
-irk|v.|使厭倦；使苦惱|84|いらいらさせる；うんざりさせる|h|||
+internment|n.|拘留|84|抑留|a|The internment of the prisoners lasted for years.|囚犯的拘禁持續了好幾年。|捕虜たちの抑留は何年も続いた。
+intracellular|adj.|胞內的；細胞內的|84|細胞内の|h|Intracellular fluid is found inside the cell.|細胞內液存在於細胞內部。|細胞内液は細胞の内部にある。
+introspection|n.|內省；反省|84|内省；内観|a|After a quiet hour of introspection, she made her choice.|經過一個小時安靜的自我反省，她做出了選擇。|一時間の静かな内省の後、彼女は決断した。
+irk|v.|使厭倦；使苦惱|84|いらいらさせる；うんざりさせる|h|The constant noise began to irk him.|持續不斷的噪音開始惹惱他。|絶え間ない騒音が彼をいらだたせ始めた。
 irreplaceable|adj.|不能調換的；不能代替的|84|代わりのきかない；かけがえのない|d|You are someone irreplaceable to me.||あなたは私にとって、掛け替えのない人です。
-jazzy|adj.|爵士的；奔放的；激烈的|84|派手な；ジャズ風の|h|||
-jumpsuit|n.|連衣褲|84|つなぎ服；ジャンプスーツ|d|||
-kami|n.|神道教的神|84|神；神道の神|d|||
-kingpin|n.|中心立軸；中心人物；首腦|84|首領；中心人物；要|h|||
+jazzy|adj.|爵士的；奔放的；激烈的|84|派手な；ジャズ風の|h|The band played a jazzy tune at the cafe.|樂團在咖啡館演奏了一首爵士風的曲子。|バンドはカフェでジャズ風の曲を演奏した。
+jumpsuit|n.|連衣褲|84|つなぎ服；ジャンプスーツ|d|The pilot wore a gray jumpsuit.|飛行員穿著一件灰色連身褲裝。|パイロットは灰色のつなぎを着ていた。
+kami|n.|神道教的神|84|神；神道の神|d|People pray to the kami at the small shrine.|人們在小神社向神明祈禱。|人々は小さな神社でカミに祈る。
+kingpin|n.|中心立軸；中心人物；首腦|84|首領；中心人物；要|h|The police arrested the kingpin of the smuggling ring.|警方逮捕了走私集團的首腦。|警察は密輸組織の首領を逮捕した。
 lair|n.|獸穴；獸窩；泥潭；進入獸穴|84|ねぐら；巣穴；隠れ家|h|A bear spends the winter in its lair.||クマは冬は穴の中で過ごします。
 landline|n.|輸送路線；地上通訊線；地平線|84|固定電話；地上通信線|h|The man is using the landline to call.|男人正在用座機打電話。|
-lard|v.|塗加豬油；夾雜；潤色；豬油|84|ラード；豚脂|a|||
-largo|adj.|緩慢的；緩慢地|84|ラルゴ|b|||
-likeable|adj.|可愛的；值得喜歡的；迷人的|84|好感の持てる；魅力的な|h|||
-lingo|n.|外國話；隱語|84|外国語；専門用語；隠語|h|||
+lard|v.|塗加豬油；夾雜；潤色；豬油|84|ラード；豚脂|a|The cook decided to lard the roast with strips of fat.|廚師決定在烤肉上夾塞肥肉條。|料理人はロースト肉に脂身の細切りを差し込むことにした。
+largo|adj.|緩慢的；緩慢地|84|ラルゴ|b|The second movement is played largo and with deep feeling.|第二樂章以緩板演奏，帶著深沉的情感。|第二楽章はラルゴで深い感情を込めて演奏される。
+likeable|adj.|可愛的；值得喜歡的；迷人的|84|好感の持てる；魅力的な|h|He is a very likeable boy, and everyone enjoys his company.|他是個很討人喜歡的男孩，大家都喜歡跟他在一起。|彼はとても感じのいい少年で、みんな彼と一緒にいるのを楽しむ。
+lingo|n.|外國話；隱語|84|外国語；専門用語；隠語|h|Doctors use medical lingo that is hard to follow.|醫生使用的專業行話很難懂。|医師は聞き取りにくい医学の専門用語を使う。
 lisp|v.|咬著舌說；口齒不清|84|舌足らずに話す；さ行を不明瞭に発音する|h|He speaks with a lisp.||彼は舌足らずな喋り方をする。
 lob|v.|把球挑高；蹣跚地走|84|ロブ|a|Rather than passing, lobbing is the way to win.||パッシングではなくロブで勝負だ。
 loon|n.|懶人；潛鳥；笨蛋|84|のろま；水鳥のアビ|h|Because there's a red-throated loon on the coin.||硬貨に「あび」がついてるからよ。
-looney|n.|瘋人；大傻瓜|84|ばか；変人|h|||
-lope|v.|大步慢跑|84|大股で軽快に走る|h|||
-lowland|n.|低地；蘇格蘭低地；低地的|84|低地；低地の|h|||
+looney|n.|瘋人；大傻瓜|84|ばか；変人|h|The old looney tune played in the background.|那首老舊的瘋狂小調在背景中播放著。|古いルーニーな曲が背景で流れていた。
+lope|v.|大步慢跑|84|大股で軽快に走る|h|A fox began to lope across the field.|一隻狐狸開始在田野上大步慢跑。|キツネが野原をゆっくりと大股で駆け始めた。
+lowland|n.|低地；蘇格蘭低地；低地的|84|低地；低地の|h|The river runs through a wide lowland.|這條河流過一片寬闊的低地。|その川は広い低地を流れている。
 lullaby|n.|搖籃曲；催眠曲；輕柔的音樂|84|ララバイ；子守唄|a|Ann sang a lullaby for her little sister.||アンは妹のために子守唄を歌ってあげた。
-luminary|n.|發光體；傑出人物|84|著名人；発光体|h|||
+luminary|n.|發光體；傑出人物|84|著名人；発光体|h|The festival was attended by many luminary figures.|許多傑出人物出席了這場節慶。|その祭りには多くの著名人が出席した。
 lynch|n.|私刑；私罰；處以私刑處死；加私刑|84|私刑；私刑にする|h|||
-maestro|n.|音樂大師；大音樂家|84|マエストロ|a|||
+maestro|n.|音樂大師；大音樂家|84|マエストロ|a|The audience applauded the maestro after the concert.|音樂會結束後，觀眾向大師鼓掌。|コンサートの後、聴衆は巨匠に拍手を送った。
 mainframe|n.|主機|84|メインフレーム；大型コンピューター|d|The scientists used an IBM mainframe computer to make their calculations.||科学者たちは、IBMのメインフレームを計算に使いました。
-manger|n.|馬槽；牛槽；擋水板|84|飼い葉桶；まぐさ桶|d|||
-manicure|n.|修指甲術；修指甲；修指甲師|84|マニキュア|a|||
-materialistic|adj.|唯物論的；唯物主義的|84|物質主義の；唯物的な|h|||
-matron|n.|婦女；主婦；女總管|84|既婚婦人；寮母；看護婦長|h|||
-meaty|adj.|肉的；似肉的；多肉的|84|肉の多い；内容の濃い|h|||
-meditative|adj.|默想的；耽於默想的；冥想的|84|瞑想的な；思索にふける|h|||
+manger|n.|馬槽；牛槽；擋水板|84|飼い葉桶；まぐさ桶|d|The baby in the story was laid in a manger.|故事裡的嬰兒被放在馬槽裡。|物語の赤ん坊は飼い葉桶に寝かされた。
+manicure|n.|修指甲術；修指甲；修指甲師|84|マニキュア|a|She went to the salon to get a manicure.|她去美容院修指甲。|彼女はマニキュアをしてもらうためにサロンへ行った。
+materialistic|adj.|唯物論的；唯物主義的|84|物質主義の；唯物的な|h|He is too materialistic and cares only about money.|他太物質主義，只在乎金錢。|彼は物質主義的すぎて、お金のことしか気にしない。
+matron|n.|婦女；主婦；女總管|84|既婚婦人；寮母；看護婦長|h|The matron of the old school managed the nurses.|老學校的女舍監管理護理人員。|昔の学校の寮母は看護師たちを取りまとめていた。
+meaty|adj.|肉的；似肉的；多肉的|84|肉の多い；内容の濃い|h|The soup is thick and meaty with big pieces of beef.|這道湯濃稠又多肉，有大塊牛肉。|そのスープは濃厚で、大きな牛肉がたっぷり入っている。
+meditative|adj.|默想的；耽於默想的；冥想的|84|瞑想的な；思索にふける|h|She sat in a meditative mood by the window.|她以沉思的心情坐在窗邊。|彼女は窓辺で瞑想的な気分で座っていた。
 mermaid|n.|美人魚；善泳的女子|84|マーメイド；人魚|a|The legend says that she was a mermaid.||伝説では、彼女は人魚だったと言われる。
-metastatic|adj.|轉移性的；變態的；變形的|84|転移性の；変形の|h|||
-methanol|n.|甲醇|84|メタノール|a|||
+metastatic|adj.|轉移性的；變態的；變形的|84|転移性の；変形の|h|The doctor explained that the cancer was metastatic.|醫生說明這個癌症已經轉移了。|医師はその癌が転移性だと説明した。
+methanol|n.|甲醇|84|メタノール|a|Methanol is a poisonous liquid used as fuel.|甲醇是一種有毒的液體，可用作燃料。|メタノールは燃料に使われる有毒な液体だ。
 mew|n.|貓叫聲；海鷗；咪咪叫|84|猫の鳴き声；かもめ；ミャーと鳴く|h|The cats next door mew a lot.||隣の猫ってね、よく鳴くの。
-mica|n.|雲母|84|雲母；マイカ|b|||
-midget|n.|侏儒；小型的|84|小人；超小型の|v|||
-militarily|adv.|在軍事上|84|軍事的に|h|||
-millet|n.|稷；粟；黍|84|きび|b|||
-misogynistic||歧視女性的；厭惡女人的|84|女性蔑視の；女嫌いの|h|||
-mocha|n.|穆哈上等咖啡；用咖啡調味的|84|モカ|b|||
-moisturizer|n.|潤膚霜；保溼霜|84|保湿クリーム；潤いクリーム|h|||
-molasses|n.|糖蜜|84|糖蜜|b|||
+mica|n.|雲母|84|雲母；マイカ|b|The thin sheets of mica shone in the sunlight.|薄薄的雲母片在陽光下閃閃發亮。|薄い雲母の板が日光に輝いていた。
+midget|n.|侏儒；小型的|84|小人；超小型の|v|The tiny midget plane flew over the field.|那架小小的迷你飛機飛過田野。|小さなミジェット機が畑の上を飛んだ。
+militarily|adv.|在軍事上|84|軍事的に|h|The country is militarily strong but poor.|這個國家在軍事上很強，卻很貧窮。|その国は軍事的には強いが貧しい。
+millet|n.|稷；粟；黍|84|きび|b|Millet is a small grain used in many cuisines.|小米是許多料理中使用的一種細小穀物。|キビは多くの料理に使われる小さな穀物だ。
+misogynistic||歧視女性的；厭惡女人的|84|女性蔑視の；女嫌いの|h|The critic called the song misogynistic and rude.|評論家說這首歌厭惡女性又無禮。|批評家はその歌を女性蔑視的で下品だと評した。
+mocha|n.|穆哈上等咖啡；用咖啡調味的|84|モカ|b|She ordered a hot mocha with whipped cream.|她點了一杯加鮮奶油的熱摩卡。|彼女はホイップクリーム入りのホットモカを注文した。
+moisturizer|n.|潤膚霜；保溼霜|84|保湿クリーム；潤いクリーム|h|Apply a moisturizer after washing your face.|洗完臉後要擦保濕乳液。|洗顔の後は保湿剤を塗ってください。
+molasses|n.|糖蜜|84|糖蜜|b|Grandma used molasses to bake the gingerbread.|奶奶用糖蜜來烤薑餅。|祖母は糖蜜を使ってジンジャーブレッドを焼いた。
 molestation|n.|調戲；干擾；妨礙|84|いたずら；妨害；嫌がらせ|d|||
-monogram|n.|字母組合|84|モノグラム|b|||
-motoring|n.|駕車；乘汽車|84|自動車運転；ドライブ|h|||
-mush|n.|濃粥；感傷的話；軟塊；帶狗撬在雪上前進|84|おかゆ；感傷的な言葉；雪上を犬ぞりで進む|h|||
-mystique|n.|神秘的氣氛；奧秘；秘訣|84|神秘的な雰囲気；神秘性；秘訣|d|||
-mythic|adj.|神話的；存在於神話中的；神話式的|84|神話の；神話的な|h|||
-nacho|n.|烤乾酪辣味玉米片|84|ナチョス|b|||
-nanotechnology|n.|奈米技術；毫微技術；纖技術|84|ナノテクノロジー；超微細技術|d|||
-networked|adj.|網路的；廣播電視聯播的|84|ネットワーク化された；放送網で放送された|h|||
-nick|n.|刻痕；缺口；劃痕；刻痕於|84|刻み目；傷|v|||
+monogram|n.|字母組合|84|モノグラム|b|The towel had his monogram stitched on the corner.|毛巾的角落繡著他名字的字母組合圖案。|タオルの角には彼のモノグラムが刺繍されていた。
+motoring|n.|駕車；乘汽車|84|自動車運転；ドライブ|h|The magazine is popular with people who love motoring.|這本雜誌受到喜愛駕車的人歡迎。|その雑誌はドライブ好きの人に人気がある。
+mush|n.|濃粥；感傷的話；軟塊；帶狗撬在雪上前進|84|おかゆ；感傷的な言葉；雪上を犬ぞりで進む|h|He ate a bowl of hot mush for breakfast.|他早餐吃了一碗熱騰騰的粥糊。|彼は朝食に熱いマッシュを一杯食べた。
+mystique|n.|神秘的氣氛；奧秘；秘訣|84|神秘的な雰囲気；神秘性；秘訣|d|The old castle has a certain mystique.|那座古堡有一種獨特的神祕氣息。|その古城にはある種の神秘的な雰囲気がある。
+mythic|adj.|神話的；存在於神話中的；神話式的|84|神話の；神話的な|h|The mythic hero fought a giant in the legend.|傳說中，神話英雄與巨人搏鬥。|伝説では、神話の英雄が巨人と戦った。
+nacho|n.|烤乾酪辣味玉米片|84|ナチョス|b|We shared a plate of nacho chips at the game.|我們在球賽上分食了一盤玉米片。|試合で私たちはナチョスを一皿分け合った。
+nanotechnology|n.|奈米技術；毫微技術；纖技術|84|ナノテクノロジー；超微細技術|d|Nanotechnology works with things smaller than a human hair.|奈米科技處理比人類頭髮還小的東西。|ナノテクノロジーは髪の毛より小さな物を扱う。
+networked|adj.|網路的；廣播電視聯播的|84|ネットワーク化された；放送網で放送された|h|The networked computers share one printer.|這些連網的電腦共用一台印表機。|ネットワークでつながったコンピューターは一台のプリンターを共有する。
+nick|n.|刻痕；缺口；劃痕；刻痕於|84|刻み目；傷|v|He found a small nick on the edge of the plate.|他發現盤子邊緣有一個小缺口。|彼は皿の縁に小さな欠けを見つけた。
 nix|n.|無；皆無；水中精靈；停|84|何もない；水の精；やめる|h|We had to nix tomorrow's meeting because of a scheduling problem.|因為日程安排的問題，我們必須取消明天的會議。|
-normalize|v.|使常態化；使合標準；使合規格|84|正常化する；標準化する|a|||
-nucleotide|n.|核苷酸|84|ヌクレオチド|b|||
+normalize|v.|使常態化；使合標準；使合規格|84|正常化する；標準化する|a|The law helped to normalize relations between the two countries.|這項法律幫助兩國關係正常化。|その法律は二国間の関係の正常化に役立った。
+nucleotide|n.|核苷酸|84|ヌクレオチド|b|Each nucleotide is a part of a DNA strand.|每個核苷酸都是DNA鏈的一部分。|ヌクレオチドはそれぞれDNA鎖の一部だ。
 numeric|adj.|數值的；數字的；數；數字|84|数値の；数字の；数|h|She wrote the date in numeric form.|她用數字的形式寫了日期。|彼女は日付を数字で書いた。
-offshoot|n.|分支；旁系；衍生事物|84|派生物；分家；枝|v|||
-onshore|adj.|向陸的；陸上的；在國內的；向陸地|84|陸上の；陸に向かう|b|||
-onyx|n.|縞瑪瑙|84|オニキス|b|||
-orc|n.|虎鯨；樂隊；妖魔|84|オーク；シャチ|v|||
-orthogonal|adj.|直角的；正交的；正交直線；矩形面|84|直交の|b|||
+offshoot|n.|分支；旁系；衍生事物|84|派生物；分家；枝|v|The shop is an offshoot of the family business.|這家店是家族事業的分支。|その店は家業から枝分かれしたものだ。
+onshore|adj.|向陸的；陸上的；在國內的；向陸地|84|陸上の；陸に向かう|b|The onshore wind brought cooler air to the town.|向岸風為小鎮帶來較涼的空氣。|陸向きの風が町に涼しい空気を運んだ。
+onyx|n.|縞瑪瑙|84|オニキス|b|She wore a ring set with a black onyx.|她戴著一枚鑲著黑色縞瑪瑙的戒指。|彼女は黒いオニキスのはまった指輪をつけていた。
+orc|n.|虎鯨；樂隊；妖魔|84|オーク；シャチ|v|The orc in the game carries a huge axe.|遊戲裡的獸人拿著一把巨大的斧頭。|ゲームの中のオークは巨大な斧を持っている。
+orthogonal|adj.|直角的；正交的；正交直線；矩形面|84|直交の|b|The two lines are orthogonal to each other.|這兩條線彼此正交。|二本の線は互いに直交している。
 osteoporosis|n.|骨質疏鬆症|84|骨粗鬆症|b|My grandmother suffers from osteoporosis.|我外婆患有骨質疏鬆症。|私の祖母は骨粗鬆症を患っている。
-outbound|adj.|開往國外的|84|国外行きの；出発する|h|||
-outfitted|adj.|裝備好的|84|装備された；服を供給された|h|||
-outflow|n.|流出；流出物|84|流出|a|||
-outnumber|v.|數目超過；比...多|84|数で上回る；より多い|h|||
+outbound|adj.|開往國外的|84|国外行きの；出発する|h|The outbound train to the airport leaves at noon.|開往機場的列車中午出發。|空港行きの列車は正午に出発する。
+outfitted|adj.|裝備好的|84|装備された；服を供給された|h|The hikers were fully outfitted for the cold.|登山客為了寒冷天氣配備齊全。|ハイカーたちは寒さに備えて十分に装備を整えていた。
+outflow|n.|流出；流出物|84|流出|a|There was a steady outflow of water from the pipe.|水管不斷有水流出。|パイプから水が絶えず流れ出ていた。
+outnumber|v.|數目超過；比...多|84|数で上回る；より多い|h|Girls outnumber boys in the class.|班上女生人數比男生多。|そのクラスでは女子が男子より多い。
 outperform|v.|勝過；做得比……好|84|凌駕する；より優れた成績を上げる|h|Multinational corporations outperform traditional corporations operating in just one country.|跨國企業遠勝於傳統的單一國家企業。|
-outsourced|adj.|外包的|84|外注された；外部委託された|h|||
+outsourced|adj.|外包的|84|外注された；外部委託された|h|Most of the work is outsourced to another company.|大部分的工作都外包給另一家公司。|仕事の大半は別の会社に外注されている。
 outwardly|adv.|表面上；在外；外表上|84|表面上；外見上|h|The inside defects never fail to express themselves outwardly.||内面の欠点はきっと外面に現れるものだ。
 overkill|n.|超量毀傷；過度殺傷威力；過度地殺傷|84|オーバーキル|b|The fiscal austerity may lead to an overkill of the economy.||緊縮財政政策は経済を冷やし過ぎることになるかもしれない。
-overlord|n.|大君主；最高君主；霸主|84|大君主；支配者|h|||
+overlord|n.|大君主；最高君主；霸主|84|大君主；支配者|h|The overlord demanded taxes from all the villages.|大君主要求所有村莊繳稅。|大君主はすべての村に税を要求した。
 overpowering|adj.|無法抵抗的；壓倒性的；強烈得使人無法忍受的|84|圧倒的な；耐えがたいほど強烈な|h|The smell of the perfume is overpowering.||香水の匂いがきつ過ぎだよ。
 overuse|v.|使用過度；過度使用；任意驅使|84|使いすぎる；過剰な使用|h|It's not a good idea to overuse memes when talking.|說話玩太多梗不太好吧。|
 overworked|adj.|工作過度的；勞累過度的|84|働きすぎた；過労の|h|He worked day and night and overworked himself.||彼は日夜働いて過労になった。
-pacifist|n.|和平主義者；反戰論者；不抵抗主義者|84|平和主義者；反戦論者|d|||
-paladin|n.|騎士；武士；衛道者|84|パラディン|b|||
-papacy|n.|羅馬教皇職位；教皇權；教皇世系|84|教皇職；教皇権|h|||
+pacifist|n.|和平主義者；反戰論者；不抵抗主義者|84|平和主義者；反戦論者|d|As a pacifist, he refused to join the army.|身為和平主義者，他拒絕加入軍隊。|平和主義者の彼は軍隊に入ることを拒んだ。
+paladin|n.|騎士；武士；衛道者|84|パラディン|b|The paladin swore to protect the weak.|聖騎士發誓要保護弱者。|聖騎士は弱い者を守ると誓った。
+papacy|n.|羅馬教皇職位；教皇權；教皇世系|84|教皇職；教皇権|h|The papacy has a long history in Rome.|教宗制度在羅馬有悠久的歷史。|教皇制はローマで長い歴史を持つ。
 pariah|n.|賤民；被放逐者|84|のけ者；被追放者|d|Putin will be a pariah on the international stage.|普丁將成為國際舞臺上的棄兒。|
-passively|adv.|被動；守勢；受動|84|受け身に；消極的に|h|||
-patina|n.|綠鏽；光澤；古色|84|緑青；古色；趣|v|||
-peacetime|n.|平時時期；和平|84|平時|a|||
-perforated|adj.|穿孔的|84|穴の開いた|b|||
+passively|adv.|被動；守勢；受動|84|受け身に；消極的に|h|He sat passively and let the others decide.|他被動地坐著，讓其他人決定。|彼は受け身のまま座って、他の人に決めさせた。
+patina|n.|綠鏽；光澤；古色|84|緑青；古色；趣|v|The old copper pot had a lovely patina.|那只老銅鍋有一層漂亮的銅綠光澤。|その古い銅鍋は美しい緑青をまとっていた。
+peacetime|n.|平時時期；和平|84|平時|a|Many people enjoy the peacetime after a long war.|許多人享受長期戰爭後的和平時期。|長い戦争の後の平時を楽しむ人は多い。
+perforated|adj.|穿孔的|84|穴の開いた|b|Use a perforated sheet so the paper tears easily.|使用有穿孔的紙張，這樣紙很容易撕開。|紙が簡単に切れるように、ミシン目の入ったシートを使ってください。
 personification|n.|擬人；人格化；擬人法|84|擬人化；化身|b|Tom is the personification of an inferiority complex.||トムは、劣等感の塊だ。
 peso|n.|比索|84|ペソ|b|I'd like to change these pesos, please.||ペソを両替して欲しいんですけど。
-petitioner|n.|請願人；訴願人；原告|84|請願者；申立人|d|||
-picker|n.|啄者；啄物；採摘者|84|摘み取る人；収穫者|h|||
-pita|n.|皮塔餅|84|ピタ|b|||
-pitchfork|n.|乾草叉；草靶；音叉；驟然把...塞進|84|干し草用の熊手；突然押し込む|h|||
+petitioner|n.|請願人；訴願人；原告|84|請願者；申立人|d|The petitioner asked the court to review the case.|請願人請求法院重新審理這個案子。|申立人は裁判所に事件の再審理を求めた。
+picker|n.|啄者；啄物；採摘者|84|摘み取る人；収穫者|h|A cotton picker works long hours in the sun.|採棉工人在太陽下長時間工作。|綿摘み人は日差しの中で長時間働く。
+pita|n.|皮塔餅|84|ピタ|b|He tore a piece of warm pita and dipped it in the sauce.|他撕了一塊溫熱的皮塔餅，沾了醬汁。|彼は温かいピタをちぎってソースに浸した。
+pitchfork|n.|乾草叉；草靶；音叉；驟然把...塞進|84|干し草用の熊手；突然押し込む|h|The farmer lifted the hay with a pitchfork.|農夫用乾草叉把乾草挑起來。|農夫は干し草をくま手ですくい上げた。
 platonic|adj.|空談的；不實際的；柏拉圖哲學的|84|プラトニック|b|He's not my boyfriend, it's just platonic love with benefits!||彼氏じゃないわ、利益をともなう純愛よ！
-playtime|n.|遊戲時間；娛樂時間；演出時間|84|遊び時間；娯楽時間；上演時間|d|||
-polemic|adj.|爭辯的；好爭論的；爭論；辯論|84|論争的な；議論好きな；論争|h|||
-poodle|n.|鬈毛狗；追隨者；把的毛修剪成拳曲狀|84|プードル|b|||
-portage|n.|陸上運輸；搬運；轉到陸上運輸|84|陸上輸送；荷運び；陸路で運ぶ|h|||
-positional|adj.|位置的；地位的|84|位置の；地位の|h|||
-postpartum|adj.|產後的|84|産後の|h|||
+playtime|n.|遊戲時間；娛樂時間；演出時間|84|遊び時間；娯楽時間；上演時間|d|The children ran to the yard at playtime.|遊戲時間一到，孩子們就跑到院子裡。|子どもたちは遊びの時間になると庭へ走っていった。
+polemic|adj.|爭辯的；好爭論的；爭論；辯論|84|論争的な；議論好きな；論争|h|He wrote a polemic essay against the new law.|他寫了一篇反對新法的論戰文章。|彼は新しい法律に反対する論争的なエッセイを書いた。
+poodle|n.|鬈毛狗；追隨者；把的毛修剪成拳曲狀|84|プードル|b|The white poodle jumped onto the sofa.|那隻白色貴賓狗跳上了沙發。|白いプードルがソファに飛び乗った。
+portage|n.|陸上運輸；搬運；轉到陸上運輸|84|陸上輸送；荷運び；陸路で運ぶ|h|The hikers paid a man to help with the portage around the rapids.|健行者付錢請人幫忙搬運行李繞過急流。|ハイカーたちは急流を迂回する運搬を手伝う男性に料金を払った。
+positional|adj.|位置的；地位的|84|位置の；地位の|h|The coach changed the team's positional play in the second half.|教練在下半場改變了球隊的位置打法。|コーチは後半にチームのポジション戦術を変えた。
+postpartum|adj.|產後的|84|産後の|h|She joined a postpartum support group for new mothers.|她加入了一個給新手媽媽的產後支持團體。|彼女は新米ママのための産後サポートグループに入った。
 pout|n.|撅嘴；生氣；條鱈|84|口をとがらせる；ふくれっ面|a|She pouted when she was told to wash the dishes.||皿洗いをするように言われ、彼女は口を尖らせた。
 pox|n.|痘病；痘；瘟疫|84|痘瘡；疱疹；疫病|h|The child has a case of chicken pox.|這孩子有水痘的症狀。|その子には水疱瘡の症状がある。
-preamble|n.|引言；序文；前言|84|前文；序文；前置き|d|||
-precautionary|adj.|預先警戒的；預防的；留心的|84|予防の；警戒の；用心の|h|||
-predictably|adv.|可預言地|84|予想どおりに；案の定|h|||
+preamble|n.|引言；序文；前言|84|前文；序文；前置き|d|The preamble of the law explains its main purpose.|這項法律的序文說明了它的主要目的。|その法律の前文は主な目的を説明している。
+precautionary|adj.|預先警戒的；預防的；留心的|84|予防の；警戒の；用心の|h|They took precautionary measures before the storm arrived.|暴風雨來臨前，他們採取了預防措施。|嵐が来る前に、彼らは予防措置を取った。
+predictably|adv.|可預言地|84|予想どおりに；案の定|h|Predictably, the train was late again today.|不出所料，火車今天又誤點了。|予想どおり、今日も電車が遅れた。
 premonition|n.|預告；預感；徵兆|84|予感；前兆；虫の知らせ|d|My premonition turned out to be right.|我的預感被證明是正確的。|嫌な予感が的中した。
 pretzel|n.|椒鹽捲餅；法國號|84|プレッツェル|b|I had an urge to eat an authentic pretzel!||本場のプレッツェルが食べてみたくなった！
-primo|adj.|第一的；首先的|84|第一の；最初の|h|||
-principled|adj.|原則的；有原則的；原則性的|84|原則に基づいた；原則的な|h|||
+primo|adj.|第一的；首先的|84|第一の；最初の|h|It was a primo spot for watching the sunset.|那是個欣賞夕陽的絕佳地點。|そこは夕日を眺めるのに最高の場所だった。
+principled|adj.|原則的；有原則的；原則性的|84|原則に基づいた；原則的な|h|He is a principled man who never lies.|他是個有原則的人，從不說謊。|彼は決して嘘をつかない、信念のある人だ。
 profusely|adv.|極其豐富地；大量地|84|大量に；しきりに|b|I apologized profusely for my being late.||私は自分の遅刻を平謝りに謝った。
-progesterone|n.|孕酮；孕激素|84|プロジェステロン|b|||
-puritan|n.|清教徒；清教徒的|84|清教徒；ピューリタン|b|||
-purportedly|adv.|據稱|84|伝えられるところでは；と称して|h|||
+progesterone|n.|孕酮；孕激素|84|プロジェステロン|b|The doctor checked her progesterone level during pregnancy.|醫生在懷孕期間檢查了她的黃體素濃度。|医師は妊娠中の彼女のプロゲステロン値を調べた。
+puritan|n.|清教徒；清教徒的|84|清教徒；ピューリタン|b|The puritan family lived a simple life.|那個清教徒家庭過著簡樸的生活。|そのピューリタンの一家は質素な暮らしをしていた。
+purportedly|adv.|據稱|84|伝えられるところでは；と称して|h|The painting was purportedly made by a famous artist.|這幅畫據稱是由一位著名畫家所作。|その絵は有名な画家が描いたとされている。
 pus|n.|膿；膿汁|84|膿；膿汁|b|Pus is coming out of my right ear.||右耳からうみが出ます。
 pushy|adj.|粗魯的；固執己見的；好勝而愛出風頭的|84|押し付けがましい|b|Don't you think you are a little too pushy?||少し、出しゃばりすぎると思わないか。
 quadratic|adj.|二次的；二次方程式|84|二次の；二次方程式|h|A quadratic function cannot be used here.|二次函式在這裡是不可用的。|
-racecourse|n.|賽馬場；水道；跑道|84|競馬場|a|||
-racy|adj.|保持原味的；活潑的；生動的|84|生き生きとした；活発な；際どい|h|||
-ramshackle|adj.|象要倒的；搖晃的；放蕩的|84|今にも崩れそうな；ぼろぼろの|h|||
-reappear|v.|再出現|84|再び現れる；再出現する|h|||
+racecourse|n.|賽馬場；水道；跑道|84|競馬場|a|Thousands of fans filled the racecourse on Saturday.|週六有數千名球迷湧入賽馬場。|土曜日、数千人のファンが競馬場を埋めた。
+racy|adj.|保持原味的；活潑的；生動的|84|生き生きとした；活発な；際どい|h|The story is a bit racy, so it's not for young kids.|這個故事有點露骨，不適合年幼的孩子。|その話は少し際どいので、小さな子ども向きではない。
+ramshackle|adj.|象要倒的；搖晃的；放蕩的|84|今にも崩れそうな；ぼろぼろの|h|They lived in a ramshackle house by the river.|他們住在河邊一棟搖搖欲墜的房子裡。|彼らは川のそばのぼろぼろの家に住んでいた。
+reappear|v.|再出現|84|再び現れる；再出現する|h|The sun will reappear after the clouds pass.|雲散之後，太陽會再度出現。|雲が過ぎれば、太陽はまた現れる。
 recklessly|adv.|不注意；粗心大意；不在乎|84|無謀に；軽率に|v|He survived an accident last year, but still drives recklessly.|他去年在事故中倖存了，可是他仍然很魯莽地開車。|
-recoup|v.|償還；賠償；補償；補償損失|84|損失を取り戻す；償還する；補償する|h|||
-redeemer|n.|買回者；贖當者；贖身者|84|買い戻す人；救い主；贖い主|h|||
-reflector|n.|反射鏡；反射物|84|リフレクター|b|||
-reflux|n.|逆流；退潮|84|逆流；退潮|d|||
+recoup|v.|償還；賠償；補償；補償損失|84|損失を取り戻す；償還する；補償する|h|The shop hopes to recoup its losses by next spring.|這家店希望在明年春天前挽回損失。|その店は来春までに損失を取り戻したいと考えている。
+redeemer|n.|買回者；贖當者；贖身者|84|買い戻す人；救い主；贖い主|h|In the story, the hero is called the redeemer of the town.|故事中，那位英雄被稱為小鎮的救贖者。|物語では、その英雄は町の救い主と呼ばれている。
+reflector|n.|反射鏡；反射物|84|リフレクター|b|A small reflector on the bike makes it safer at night.|腳踏車上的小反光片讓夜間騎乘更安全。|自転車の小さな反射板のおかげで夜でも安全だ。
+reflux|n.|逆流；退潮|84|逆流；退潮|d|Acid reflux can cause pain in the chest after meals.|胃酸逆流可能在飯後引起胸痛。|逆流性食道炎は食後に胸の痛みを起こすことがある。
 regimental|adj.|團的；附屬於團的；團服；軍服|84|連隊の；連隊制服|h|This dog is our regimental mascot.||この犬は我が連隊のマスコットだ。
-regionally|adv.|在地區範圍內；地區性地|84|地域的に；地方的に|h|||
+regionally|adv.|在地區範圍內；地區性地|84|地域的に；地方的に|h|The festival is celebrated regionally rather than nationally.|這個節日是以地區性而非全國性的方式慶祝。|その祭りは全国ではなく地域ごとに祝われる。
 reissue|v.|再發給；重新發行|84|再発行する|b|Can you reissue them right away?||すぐに再発行していただけますか。
 remover|n.|移轉者；搬家公司；脫塗劑|84|リムーバー|b|Nail polish remover stinks a lot.|洗甲水的味道很難聞。|マニキュア落としは臭いがきつい。
-reprehensible|adj.|應斥責的；應該譴責的|84|非難されるべき；とがめられるべき|h|||
+reprehensible|adj.|應斥責的；應該譴責的|84|非難されるべき；とがめられるべき|h|His reprehensible behavior shocked the whole town.|他令人不齒的行為震驚了全鎮。|彼の非難されるべき行いは町中を驚かせた。
 reread|v.|重讀；再讀|84|読み返す|a|The mother occasionally reread her son's letter.|這位母親偶爾會重溫她的兒子的信件。|
 resigned|adj.|服從的；聽任的；已辭職的|84|諦めた；甘受した；辞職した|h|There is a rumor that he has resigned.|謠言說他辭職了。|彼が辞職したという噂がある。
-resistor|n.|電阻器|84|抵抗器|d|||
+resistor|n.|電阻器|84|抵抗器|d|A resistor limits the flow of electric current.|電阻器限制電流的流動。|抵抗器は電流の流れを制限する。
 restructure|v.|更改結構；重建；調整|84|構造を改める；再編成する；立て直す|h|Thanks to a fundamental restructuring, our surplus has swelled three-fold.||抜本的な合理化のおかげで、わが社の利益は３倍に増えた。
-resuscitate|v.|復甦；復興|84|蘇生させる；復活させる；よみがえらせる|h|||
-retainer|n.|家臣；聘用費；（牙齒）維持器|84|家臣；弁護依頼料；保定装置|a|||
-rhapsody|n.|吟誦史詩；狂文；狂喜|84|ラプソディ；狂詩曲|b|||
-rhea|n.|美洲鴕；苧麻|84|レア|a|||
-rigorously|adv.|嚴厲地；殘酷地|84|厳格に；厳密に|h|||
-roadblock|n.|障礙；障礙物|84|道路封鎖；障害；障壁|d|||
-roving|adj.|徘徊的；流動的；流浪；漫遊|84|放浪の；巡回の；移動する|h|||
-rune|n.|詩歌；古代北歐文字；神秘的記號|84|ルーン文字；秘密の記号；詩歌|h|||
-sable|n.|黑貂；黑貂皮；深褐色；黑貂皮的|84|セーブル；くろてん|b|||
-sabre|n.|軍刀；騎兵；用馬刀砍|84|サーベル；軍刀|v|||
-sahib|n.|大人；閣下；先生|84|旦那様；閣下；先生|h|||
-sass|n.|狂妄的話；燉水果；頂嘴；出言無理|84|生意気な口答え；無礼な物言い|h|||
+resuscitate|v.|復甦；復興|84|蘇生させる；復活させる；よみがえらせる|h|The nurse tried to resuscitate the patient.|護理師試著讓病人恢復呼吸心跳。|看護師は患者を蘇生させようとした。
+retainer|n.|家臣；聘用費；（牙齒）維持器|84|家臣；弁護依頼料；保定装置|a|He paid the lawyer a retainer to take the case.|他付給律師一筆聘用費來接下這個案子。|彼は事件を引き受けてもらうため、弁護士に着手金を払った。
+rhapsody|n.|吟誦史詩；狂文；狂喜|84|ラプソディ；狂詩曲|b|The pianist played a famous rhapsody by Liszt.|鋼琴家演奏了李斯特的一首著名狂想曲。|ピアニストはリストの有名なラプソディを演奏した。
+rhea|n.|美洲鴕；苧麻|84|レア|a|A rhea is a large bird that cannot fly.|美洲鴕是一種不會飛的大型鳥類。|レアは飛べない大型の鳥だ。
+rigorously|adv.|嚴厲地；殘酷地|84|厳格に；厳密に|h|The samples were rigorously tested in the lab.|樣本在實驗室中經過嚴格的檢測。|サンプルは研究室で厳密に検査された。
+roadblock|n.|障礙；障礙物|84|道路封鎖；障害；障壁|d|Police set up a roadblock on the main highway.|警方在主要公路上設置了路障。|警察は幹線道路に検問所を設けた。
+roving|adj.|徘徊的；流動的；流浪；漫遊|84|放浪の；巡回の；移動する|h|A roving reporter asked people about the election.|一名流動記者向民眾詢問關於選舉的看法。|巡回記者が選挙について人々に尋ねた。
+rune|n.|詩歌；古代北歐文字；神秘的記號|84|ルーン文字；秘密の記号；詩歌|h|The old stone was carved with a Norse rune.|那塊老石頭上刻著一個北歐符文。|その古い石には北欧のルーン文字が刻まれていた。
+sable|n.|黑貂；黑貂皮；深褐色；黑貂皮的|84|セーブル；くろてん|b|The sable has a thick, soft coat for the cold.|貂有厚而柔軟的毛皮來抵禦寒冷。|クロテンは寒さに備えて厚く柔らかい毛皮を持っている。
+sabre|n.|軍刀；騎兵；用馬刀砍|84|サーベル；軍刀|v|The officer carried a sabre at his side.|軍官腰間佩著一把軍刀。|将校は腰にサーベルを下げていた。
+sahib|n.|大人；閣下；先生|84|旦那様；閣下；先生|h|The villagers greeted the visitor politely as sahib.|村民恭敬地稱呼這位訪客為老爺。|村人たちは訪問者を丁寧に「旦那様」と呼んで迎えた。
+sass|n.|狂妄的話；燉水果；頂嘴；出言無理|84|生意気な口答え；無礼な物言い|h|Don't give me any sass, young man.|年輕人，別跟我頂嘴。|口答えはやめなさい、君。
 saucepan|n.|深平底鍋；燉鍋|84|片手鍋；深い鍋|h|Melt the butter in the saucepan, and add the finely chopped onion.||バターをシチュー鍋で溶かし、刻んだ玉ねぎと合わせます。
-savory|adj.|風味極佳的；可口的；味香的；開胃菜|84|風味の良い；塩味の；キダチハッカ|v|||
-scion|n.|接穗；子孫|84|子孫；後継者；接ぎ穂|d|||
+savory|adj.|風味極佳的；可口的；味香的；開胃菜|84|風味の良い；塩味の；キダチハッカ|v|The soup was warm and savory on a cold night.|寒夜裡這碗湯溫暖又可口。|寒い夜、そのスープは温かくておいしかった。
+scion|n.|接穗；子孫|84|子孫；後継者；接ぎ穂|d|He is the scion of a famous family of artists.|他是一個著名藝術世家的後裔。|彼は有名な芸術家一族の子孫だ。
 scorpion|n.|蠍子；心黑的人；蠍尾鞭|84|さそり；スコーピオン|b|Yanni's dog ate the scorpion.||ヤニーの犬がサソリを食べちゃったの。
 secede|v.|正式脫離；分離|84|正式に脱退する；離脱する；分離する|h|Japan seceded from the League of Nations in 1933.||日本は国際連盟から１９３３年に脱退した。
-seer|n.|預言者；先知；幻想家|84|予言者；先見者；預言者|d|||
-segmented|adj.|分段的|84|分節された；区分された|h|||
-senatorial|adj.|參議院的；由參議員組成的|84|上院の；元老院の；議員の|h|||
-sepsis|n.|膿毒病|84|敗血症|b|||
-setter|n.|從事安裝的人；調節器；眼線|84|セッター|b|||
-shag|n.|粗毛；蓬亂一團；使蓬鬆；使雜亂|84|粗い毛；もじゃもじゃ；毛を乱す|h|||
-sharpness|n.|銳利；嚴厲；疾速|84|鋭さ；鮮明さ|a|||
+seer|n.|預言者；先知；幻想家|84|予言者；先見者；預言者|d|The old seer predicted a long, hard winter.|那位年長的先知預言會有一個漫長而嚴酷的冬天。|年老いた予言者は長くて厳しい冬を予言した。
+segmented|adj.|分段的|84|分節された；区分された|h|The worm has a segmented body.|這種蟲有分節的身體。|その虫は体が節に分かれている。
+senatorial|adj.|參議院的；由參議員組成的|84|上院の；元老院の；議員の|h|He was elected to the senatorial seat last year.|他去年當選了參議員席位。|彼は昨年、上院議員の席に選ばれた。
+sepsis|n.|膿毒病|84|敗血症|b|Sepsis is a serious illness that needs quick treatment.|敗血症是一種需要迅速治療的嚴重疾病。|敗血症は迅速な治療が必要な重い病気だ。
+setter|n.|從事安裝的人；調節器；眼線|84|セッター|b|The setter brought the ball up for the spiker.|舉球員把球托起來給扣球手。|セッターはスパイカーのためにボールを上げた。
+shag|n.|粗毛；蓬亂一團；使蓬鬆；使雜亂|84|粗い毛；もじゃもじゃ；毛を乱す|h|The old rug had a thick shag pile.|那條舊地毯有厚厚的長絨。|その古いラグは毛足の長いシャグだった。
+sharpness|n.|銳利；嚴厲；疾速|84|鋭さ；鮮明さ|a|The sharpness of the knife surprised her.|那把刀的鋒利讓她很驚訝。|ナイフの切れ味の鋭さに彼女は驚いた。
 shh|int.|噓；安靜一點|84|しっ；静かに|h|Shh, you're speaking too loudly.|噓，太大聲啦。|しーっ、声が大きい。
-shifter|n.|搬移東西者；迴避論點者；領班|84|移動させる人；話題をそらす人；現場監督|h|||
-shipper|n.|託運人；發貨人|84|荷主|b|||
+shifter|n.|搬移東西者；迴避論點者；領班|84|移動させる人；話題をそらす人；現場監督|h|He worked as a shifter in a warehouse, moving boxes all day.|他在倉庫當搬運工，整天搬箱子。|彼は倉庫で一日中箱を運ぶ作業員として働いていた。
+shipper|n.|託運人；發貨人|84|荷主|b|The shipper promised to deliver the goods by Friday.|託運人答應週五前把貨送到。|荷主は金曜日までに商品を届けると約束した。
 shoddy|adj.|用長彈毛做的；以次充好的；長彈毛；軟再生毛|84|粗悪な；安物の；反毛で作った|h|I've never seen this shoddy of an excuse in my life.||こんな下手な言いわけ初めて見た。
-shoemaker|n.|鞋店營業員；皮鞋匠|84|靴職人；靴屋|d|||
+shoemaker|n.|鞋店營業員；皮鞋匠|84|靴職人；靴屋|d|The old shoemaker repaired my boots for free.|那位老鞋匠免費幫我修好了靴子。|年老いた靴職人は私のブーツを無料で直してくれた。
 shoplifting|n.|入店行竊|84|万引き|a|I don't know what to do about his shoplifting.||彼の万引きはどうしたものかわからない。
 showy|adj.|豔麗的；炫耀的|84|派手；これ見よがし|a|This showy dress isn't appropriate for me.||この派手な服は私には向きません。
-sidle|v.|橫著走；悄悄貼近；側身而行；側走|84|横歩きする；そっと近づく；こそこそ寄る|h|||
-signatory|n.|協議的簽署者；簽約國；簽署的；簽約的|84|署名者；調印国；調印の|d|||
-silo|n.|筒倉；青貯窖|84|サイロ|a|||
+sidle|v.|橫著走；悄悄貼近；側身而行；側走|84|横歩きする；そっと近づく；こそこそ寄る|h|The boy tried to sidle past the guard unnoticed.|男孩試著悄悄側身從守衛旁走過而不被發現。|少年は気づかれないように警備員のそばをこっそり横歩きで通ろうとした。
+signatory|n.|協議的簽署者；簽約國；簽署的；簽約的|84|署名者；調印国；調印の|d|Each signatory must sign on the last page.|每位簽署人都必須在最後一頁簽名。|署名者は全員、最後のページに署名しなければならない。
+silo|n.|筒倉；青貯窖|84|サイロ|a|The farmer stores grain in a tall silo.|農夫把穀物存放在高高的筒倉裡。|農家は穀物を高いサイロに貯蔵している。
 silvery|adj.|像銀的；銀色的；銀鈴一般的|84|銀色の；銀のような；澄んだ|h|He had a lot of straight, silvery hair.||ふさふさとしたまっすぐな銀髪をしていました。
-simplification|n.|單一化；單純化；簡單化|84|簡素化；単純化|v|||
+simplification|n.|單一化；單純化；簡單化|84|簡素化；単純化|v|The simplification of the form saved everyone time.|表格的簡化為大家節省了時間。|書式の簡素化でみんなの時間が節約できた。
 slush|n.|爛泥；雪水；無聊的言情內容；濺溼|84|半解けの雪；ぬかるみ|b|The governor took the money out of a slush fund.||州知事は黒い金に手をつけました。
 smattering|n.|膚淺的知識；一知半解的知識；片斷的知識|84|生かじり；浅い知識；少しの知識|d|He has a smattering of Greek.||彼はギリシャ語が少しわかる。
-snapper|n.|咬人的狗；厲聲說話的人；撳鈕|84|噛みつく犬；ぱちんと鳴らす人；押しボタン|h|||
-snappy|adj.|厲聲說話的；生氣勃勃的；時髦的|84|きびきびした；いらいらした；おしゃれな|h|||
+snapper|n.|咬人的狗；厲聲說話的人；撳鈕|84|噛みつく犬；ぱちんと鳴らす人；押しボタン|h|The red snapper was grilled with lemon.|紅鯛魚被拿來配檸檬烤了。|フエダイをレモンと一緒にグリルで焼いた。
+snappy|adj.|厲聲說話的；生氣勃勃的；時髦的|84|きびきびした；いらいらした；おしゃれな|h|He gave a snappy answer and left the room.|他尖刻地回了一句就離開了房間。|彼はぶっきらぼうに答えて部屋を出ていった。
 snooze|v.|小睡；打盹兒；懶散地打發日子|84|うたた寝する|b|Mary is having a snooze after lunch.|瑪麗在睡午覺呢。|
-snort|v.|噴著氣弄響鼻子；輕蔑地哼；嘶嘶響著排氣；哼著鼻子說|84|鼻を鳴らす；鼻息を荒くする；あざ笑う|d|||
-snub|n.|冷落；怠慢；斥責；制動用的|84|冷遇；無視；叱責；制動の|h|||
-socialization|n.|社會化；社會主義化|84|社会化；社会主義化|d|||
-solitaire|n.|單人紙牌戲|84|ソリティア|b|||
-sorcery|n.|巫術；魔術|84|魔術；魔法|b|||
-soreness|n.|痛苦；悲傷；憤慨|84|痛み；苦痛；憤り|d|||
+snort|v.|噴著氣弄響鼻子；輕蔑地哼；嘶嘶響著排氣；哼著鼻子說|84|鼻を鳴らす；鼻息を荒くする；あざ笑う|d|The horse gave a loud snort and shook its head.|馬大聲噴了一口氣，甩了甩頭。|馬は大きく鼻を鳴らして頭を振った。
+snub|n.|冷落；怠慢；斥責；制動用的|84|冷遇；無視；叱責；制動の|h|His snub of the invitation hurt her feelings.|他無視這份邀請，傷了她的心。|彼が招待を冷たく断ったので、彼女は傷ついた。
+socialization|n.|社會化；社會主義化|84|社会化；社会主義化|d|School helps with the socialization of young children.|學校有助於幼兒的社會化。|学校は幼い子どもの社会化を助ける。
+solitaire|n.|單人紙牌戲|84|ソリティア|b|He played solitaire on the train to pass time.|他在火車上玩單人紙牌打發時間。|彼は時間をつぶすために電車でソリティアをした。
+sorcery|n.|巫術；魔術|84|魔術；魔法|b|In the old tale, a witch used sorcery to change a prince into a frog.|在古老的故事裡，女巫用巫術把王子變成青蛙。|昔話では、魔女が魔術で王子をカエルに変えた。
+soreness|n.|痛苦；悲傷；憤慨|84|痛み；苦痛；憤り|d|After the long hike, he felt soreness in his legs.|長途健行後，他覺得雙腿痠痛。|長いハイキングの後、彼は脚に痛みを感じた。
 sphinx|n.|史芬克斯；人面獅身像；天蛾|84|スフィンクス|a|The Sphinx began to walk around him.||スフィンクスは彼のまわりを歩き始めた。
-spore|n.|孢子；長孢子|84|胞子；芽胞|a|||
-stakeholder|n.|賭金保管者|84|利害関係者；賭け金の保管人|d|||
-stalwart|n.|健壯的人；高大結實的；堅定的|84|屈強な人；頑強な；堅固な|h|||
+spore|n.|孢子；長孢子|84|胞子；芽胞|a|A single spore can grow into a new fungus.|一顆孢子可以長成新的真菌。|一つの胞子から新しい菌類が育つことがある。
+stakeholder|n.|賭金保管者|84|利害関係者；賭け金の保管人|d|Every stakeholder should have a say in the plan.|每一位利害關係人都應該對計畫有發言權。|すべての利害関係者が計画に意見を言えるべきだ。
+stalwart|n.|健壯的人；高大結實的；堅定的|84|屈強な人；頑強な；堅固な|h|He was a stalwart supporter of the village school.|他是村裡學校的堅定支持者。|彼は村の学校の揺るぎない支援者だった。
 stonewall|v.|防守擋擊；圍以石牆；妨礙或阻礙|84|妨害する；防御する；石の塀で囲む|h|The trial lawyers couldn't get past the Mafia leader's stonewalling tactics.||法廷弁護士達はマフィアのボスの用いる黙秘戦術をかわすことができなかった。
-storied|adj.|傳說上有名的；以歷史畫裝飾的；分層的|84|伝説的な；歴史画で飾られた；階層のある|h|||
+storied|adj.|傳說上有名的；以歷史畫裝飾的；分層的|84|伝説的な；歴史画で飾られた；階層のある|h|The storied castle has stood on the hill for centuries.|這座傳說中的古堡在山上已矗立了幾個世紀。|その名高い城は何世紀も丘の上に立っている。
 stupidly|adv.|愚蠢地|84|愚かに；馬鹿みたいに|h|I could do nothing but stare stupidly at the printed page.||私は本に書かれた文字をぼうっと見ているだけだった。
-subclass|n.|亞綱；子集|84|亜綱；下位クラス；部分集合|d|||
-subculture|n.|次文化|84|サブカルチャー|b|||
-successively|adv.|接連著地；相繼地|84|相次いで|a|||
-succulent|adj.|多汁的；多水分的|84|多汁の；みずみずしい；多肉の|h|||
+subclass|n.|亞綱；子集|84|亜綱；下位クラス；部分集合|d|The program defines a subclass of the main object.|這個程式定義了主物件的一個子類別。|そのプログラムは主なオブジェクトのサブクラスを定義している。
+subculture|n.|次文化|84|サブカルチャー|b|Punk music grew from a small subculture into a global style.|龐克音樂從一個小小的次文化發展成全球風格。|パンク音楽は小さなサブカルチャーから世界的なスタイルへ成長した。
+successively|adv.|接連著地；相繼地|84|相次いで|a|The team won three games successively.|球隊接連贏了三場比賽。|チームは三試合連続で勝った。
+succulent|adj.|多汁的；多水分的|84|多汁の；みずみずしい；多肉の|h|The succulent peach dripped juice down her hand.|多汁的桃子讓果汁順著她的手流下。|ジューシーな桃の汁が彼女の手を伝って流れた。
 suitor|n.|起訴者；請願者；求婚者|84|求婚者；原告|v|Her suitors were all after her money.||彼女の求婚者は皆彼女の金が目当てだった。
-superannuation|n.|年老退休；退職；體弱退休|84|老齢年金；退職；定年退職|h|||
-superbly|adv.|雄偉地；壯麗地；上等地|84|見事に；素晴らしく；極上に|h|||
-surly|adj.|不和藹的；無禮的；板面孔的|84|無愛想な；不機嫌な；ぶっきらぼうな|h|||
+superannuation|n.|年老退休；退職；體弱退休|84|老齢年金；退職；定年退職|h|He receives a monthly check from his superannuation fund.|他每個月從退休金基金領一筆錢。|彼は退職年金基金から毎月小切手を受け取っている。
+superbly|adv.|雄偉地；壯麗地；上等地|84|見事に；素晴らしく；極上に|h|The choir sang superbly at the festival.|合唱團在藝術節上唱得極為出色。|合唱団は祭りですばらしい歌を披露した。
+surly|adj.|不和藹的；無禮的；板面孔的|84|無愛想な；不機嫌な；ぶっきらぼうな|h|The surly clerk didn't even look up when I came in.|那位態度粗魯的店員在我進門時連頭都沒抬。|無愛想な店員は私が入っても顔を上げなかった。
 suture|n.|縫合；縫合處；縫合線|84|縫合；縫合糸；縫い目|d|Many doctors are using some form of absorbable sutures.||多くの医者はある種の吸収性縫合糸を使っている。
-swain|n.|鄉村青年；情郎；求愛者|84|田舎の若者；恋人；求愛者|h|||
+swain|n.|鄉村青年；情郎；求愛者|84|田舎の若者；恋人；求愛者|h|In the old song, a swain sings to the girl he loves.|在老歌裡，一位鄉村青年向心愛的女孩唱歌。|古い歌では、若い田舎の青年が恋人に歌いかける。
 sweetly|adv.|甜美地；愜意地；討人喜歡地|84|甘く；優しく|a|He's talking very sweetly to her.|他對她大灌迷湯。|
 swivel|n.|轉環；旋轉軸承；轉椅座架；旋轉|84|旋回装置；回転軸受；回転する|h|A desk stood in the centre, with a red leather swivel chair.||中央には机が据えられていて、赤い革張りの回転椅子がそえてあった。
-synaptic|adj.|突觸的；聯合的|84|シナプスの；接合の|h|||
-tarp|n.|防水布；油布|84|タープ|b|||
+synaptic|adj.|突觸的；聯合的|84|シナプスの；接合の|h|Synaptic connections in the brain grow as we learn.|隨著我們學習，大腦中的突觸連結會增加。|学ぶにつれて、脳のシナプス結合は増える。
+tarp|n.|防水布；油布|84|タープ|b|We covered the wood pile with a blue tarp.|我們用一張藍色防水布蓋住柴堆。|私たちは薪の山に青いシートをかけた。
 tasteful|adj.|有鑑賞力的；趣味高雅的；雅觀的|84|趣味の良い；上品な；品のよい|d|For my tastes, I'd prefer plainer, or rather, more tasteful clothing.||僕的にはもっと地味ってか渋い服が欲しいんですけどね。
-tearful|adj.|含淚的；使人流淚的；流淚的|84|涙ながらの；涙を誘う|h|||
-telemetry|n.|遙測技術；遙測資料|84|テレメトリー|b|||
+tearful|adj.|含淚的；使人流淚的；流淚的|84|涙ながらの；涙を誘う|h|The child gave a tearful goodbye at the station.|孩子在車站含淚道別。|子どもは駅で涙ながらに別れを告げた。
+telemetry|n.|遙測技術；遙測資料|84|テレメトリー|b|Engineers use telemetry to monitor the satellite from the ground.|工程師用遙測技術從地面監控衛星。|技術者はテレメトリーを使って地上から衛星を監視する。
 terraced|adj.|階地的；有平臺的；沿斜坡建造的|84|段々畑の；テラス状の；段丘状の|h|Hey, you wanna go check out the terraced rice paddies?||ねぇ、棚田を見に行ってみない？
-thoroughbred|adj.|受過嚴格訓練的；良種的；受過嚴格訓練的人；良種動物|84|サラブレッド|a|||
+thoroughbred|adj.|受過嚴格訓練的；良種的；受過嚴格訓練的人；良種動物|84|サラブレッド|a|She rode a thoroughbred horse in the race.|她騎著一匹純種馬參加比賽。|彼女は競走でサラブレッドに乗った。
 titty|n.|乳房；乳頭|84|乳房；乳首|h|||
 toolbox|n.|工具箱|84|工具箱|d|I keep my hammer in the toolbox.||私はハンマーを工具箱に入れています。
-topographic|adj.|地形的；地形學的|84|地形の；地形学の|h|||
+topographic|adj.|地形的；地形學的|84|地形の；地形学の|h|The topographic map shows hills and valleys clearly.|這張地形圖清楚顯示了丘陵與山谷。|その地形図は丘と谷をはっきり示している。
 touchstone|n.|試金石；檢驗標準|84|試金石|a|Dreams are the touchstones of our characters.||夢は我々の性格の試金石である。
-trawl|n.|拖網；用拖網捕魚|84|トロール；底引き網|a|||
+trawl|n.|拖網；用拖網捕魚|84|トロール；底引き網|a|The fishing boat dragged a trawl along the sea bottom.|漁船沿著海底拖著一張拖網。|漁船は海底に沿ってトロール網を引いた。
 treachery|n.|背叛；變節|84|裏切り|a|He is capable of treachery.||あの男は裏切りもしかねない。
 trinket|n.|小件飾物；無價值的瑣碎東西；小玩意兒|84|安っぽい装身具；小物；がらくた|h|He lured her with trinkets.||彼は彼女を安易な餌で誘き寄せた。
-tutu|n.|短裙|84|チュチュ|b|||
-typography|n.|凸版印刷術；排印；印刷版面式樣|84|タイポグラフィ|b|||
-umbilical|adj.|臍帶的；臍的；近臍的|84|へその；臍帯の；へそ状の|h|||
-ump|n.|裁判員；當裁判|84|審判員；審判をする|h|||
-unaccompanied|adj.|無伴侶的；無伴隨的；無伴奏的|84|付き添いのない；単独の；伴奏のない|h|||
-unauthorised|adj.|無權的|84|無許可の；権限のない|h|||
-uncensored|adj.|未經審查的；無保留的|84|検閲されていない；ありのままの|h|||
+tutu|n.|短裙|84|チュチュ|b|The little girl wore a pink tutu to her ballet class.|小女孩穿著粉紅色的芭蕾短裙去上芭蕾課。|少女はピンクのチュチュを着てバレエ教室に行った。
+typography|n.|凸版印刷術；排印；印刷版面式樣|84|タイポグラフィ|b|Good typography makes a book easier to read.|優良的排版讓書更容易閱讀。|優れたタイポグラフィーは本を読みやすくする。
+umbilical|adj.|臍帶的；臍的；近臍的|84|へその；臍帯の；へそ状の|h|The nurse carefully cut the umbilical cord.|護理師小心地剪斷臍帶。|看護師は臍の緒を慎重に切った。
+ump|n.|裁判員；當裁判|84|審判員；審判をする|h|The ump called the runner out at third base.|裁判宣告跑者在三壘出局。|審判は三塁の走者にアウトを宣告した。
+unaccompanied|adj.|無伴侶的；無伴隨的；無伴奏的|84|付き添いのない；単独の；伴奏のない|h|Children who are unaccompanied must wait in this room.|沒有人陪同的孩子必須在這間房間等候。|付き添いのない子どもはこの部屋で待たなければならない。
+unauthorised|adj.|無權的|84|無許可の；権限のない|h|Unauthorised entry to the lab is strictly forbidden.|嚴禁未經授權進入實驗室。|実験室への無許可の立ち入りは固く禁じられている。
+uncensored|adj.|未經審查的；無保留的|84|検閲されていない；ありのままの|h|The uncensored version of the film runs ten minutes longer.|這部電影的未刪減版長了十分鐘。|その映画の無修正版は十分長い。
 uncomfortably|adv.|不舒適地；不自在地；令人不快地|84|居心地悪く；不快なほどに|h|While not experiencing high fevers, she said, her body gets uncomfortably warm.|她說，雖然沒發高燒，但身體暖得難受。|
-uncontrollably|adv.|無法控制地|84|制御できずに；抑えきれずに|h|||
-undiscovered|adj.|未發現的；未被發覺的；尚不為人所知的|84|未発見の；まだ知られていない|h|||
-unduly|adv.|不適當地；過度地|84|過度に；不当に|h|||
-unforgivable|adj.|不可原諒的；不可饒恕的|84|許しがたい；許されない|h|||
-unhelpful|adj.|不起幫助作用的；無用的；無益的|84|役に立たない；非協力的な|h|||
+uncontrollably|adv.|無法控制地|84|制御できずに；抑えきれずに|h|The children laughed uncontrollably at the clown.|孩子們對著小丑笑得無法自制。|子どもたちはピエロを見て抑えきれずに笑った。
+undiscovered|adj.|未發現的；未被發覺的；尚不為人所知的|84|未発見の；まだ知られていない|h|The explorers found an undiscovered island in the bay.|探險家在海灣裡發現了一座未被發現的島。|探検家たちは湾で未発見の島を見つけた。
+unduly|adv.|不適當地；過度地|84|過度に；不当に|h|There is no need to be unduly worried about the test.|不必為這次考試過度擔心。|テストのことで過度に心配する必要はない。
+unforgivable|adj.|不可原諒的；不可饒恕的|84|許しがたい；許されない|h|Breaking a promise like that is unforgivable.|違背那樣的承諾是不可原諒的。|そんな約束を破るのは許されないことだ。
+unhelpful|adj.|不起幫助作用的；無用的；無益的|84|役に立たない；非協力的な|h|The clerk was rude and unhelpful.|店員既無禮又毫無幫助。|店員は失礼で、全く役に立たなかった。
 unicorn|n.|似馬的獨角獸|84|一角獣|b|I am the most beautiful unicorn in the world.||俺様は世にも美しいユニコーン様でござるぞ。
-unincorporated||未組成社團的；未被承認為自治組織的；未包含在內的|84|法人化されていない；組織されていない；含まれない|h|||
-uninformed|adj.|沒有得到通知的；未被告知的；無知的|84|情報を知らされていない；無知な|h|||
+unincorporated||未組成社團的；未被承認為自治組織的；未包含在內的|84|法人化されていない；組織されていない；含まれない|h|The unincorporated area has no mayor or city hall.|這個未設市的地區沒有市長也沒有市政廳。|その自治体に属さない地域には市長も市役所もない。
+uninformed|adj.|沒有得到通知的；未被告知的；無知的|84|情報を知らされていない；無知な|h|The unfair rule left many people uninformed about their rights.|這項不公平的規定讓許多人不清楚自己的權利。|その不公平な規則のせいで、多くの人は自分の権利を知らされなかった。
 uninterested|adj.|不感興趣的；無利害關係的|84|無関心な|a|I told him of our plans, but he seemed uninterested.||私は彼に計画を話したが彼には関心がないようだった。
-unisex|adj.|男女皆宜的|84|男女共用の；ユニセックスの|h|||
+unisex|adj.|男女皆宜的|84|男女共用の；ユニセックスの|h|The shop sells unisex shirts in many sizes.|這家店賣各種尺寸的中性襯衫。|その店は男女兼用のシャツをいろいろなサイズで売っている。
 unproductive|adj.|不生產的；無出產的；不毛的|84|非生産的な；実りのない|h|The retired often feel that they are useless and unproductive.||退職者は、自分たちを用なしで非生産的と感じることが多い。
-unresponsive|adj.|反應遲鈍的；感受性遲鈍的；不回答的|84|反応の鈍い；応じない|h|||
+unresponsive|adj.|反應遲鈍的；感受性遲鈍的；不回答的|84|反応の鈍い；応じない|h|The patient was unresponsive when the nurse called his name.|護理師叫他的名字時，病人沒有反應。|看護師が名前を呼んでも患者は反応しなかった。
 unsatisfied|adj.|未得到滿足的；不滿意的|84|物足りない|a|He is unsatisfied with the result.|他對結果不滿意。|彼はその結果に決して満足していない。
 unsupported|adj.|未經證實的；未得到支援的；未得到贊助的|84|裏付けのない；支援されていない|h|Warning: unsupported characters are displayed using the '_' character.||注意：サポートされていない文字は「_」と表示されます。
-unsurprisingly|adv.|不出所料的；不出奇的；意料中的|84|当然のことながら；案の定|h|||
-untenable|adj.|不能防守的；不能維持的；支援不住的|84|維持できない；守りきれない；成り立たない|h|||
-unwavering|adj.|不動搖的；堅定的|84|揺るがない；確固とした|d|||
-uptight|adj.|緊張的；拮据的；心情焦躁的|84|緊張した；いらいらした；窮屈な|h|||
-usability|n.|可用性|84|ユーザビリティ|b|||
+unsurprisingly|adv.|不出所料的；不出奇的；意料中的|84|当然のことながら；案の定|h|Unsurprisingly, the cheapest hotel was also the loudest.|不出所料，最便宜的飯店也是最吵的。|当然のことながら、一番安いホテルは一番うるさかった。
+untenable|adj.|不能防守的；不能維持的；支援不住的|84|維持できない；守りきれない；成り立たない|h|The company's position became untenable after the loss.|虧損之後，公司的處境變得站不住腳。|損失の後、会社の立場は維持できなくなった。
+unwavering|adj.|不動搖的；堅定的|84|揺るがない；確固とした|d|She had an unwavering belief in her team.|她對自己的團隊抱持堅定不移的信心。|彼女はチームへの揺るぎない信頼を持っていた。
+uptight|adj.|緊張的；拮据的；心情焦躁的|84|緊張した；いらいらした；窮屈な|h|He felt uptight before the big interview.|大型面試前他覺得很緊繃。|重要な面接の前、彼は緊張していた。
+usability|n.|可用性|84|ユーザビリティ|b|The designers tested the usability of the new website.|設計師測試了新網站的易用性。|デザイナーは新しいウェブサイトの使いやすさをテストした。
 uterine|adj.|子宮的；同母異父的|84|子宮の；母親の違う|h|I'd like to have an intra-uterine device.||避妊リングをしたいのです。
 vane|n.|風向標；風信旗；變化不定的事物|84|風見；羽根|b|The weather vane points north.||風見は北をさしている。
-vert|n.|草木；綠色|84|草木；緑色|h|||
-vilify|v.|誹謗；貶低|84|中傷する；けなす；こき下ろす|h|||
-voluptuous|adj.|驕奢淫逸的；貪圖酒色的；妖嬈的|84|官能的な；豊満な|a|||
-waddle|v.|搖搖擺擺地走；蹣跚而行；蹣跚|84|よちよち歩く；よたよた歩く|h|||
-wanderer|n.|漫遊者；流浪者；徘徊者|84|放浪者|b|||
-warlock|n.|術士；魔術師|84|ワーロック|b|||
+vert|n.|草木；綠色|84|草木；緑色|h|The old poem used the word vert for green.|那首古詩用「vert」來表示綠色。|その古い詩では緑を表すのに「vert」という語が使われた。
+vilify|v.|誹謗；貶低|84|中傷する；けなす；こき下ろす|h|The newspaper tried to vilify the mayor.|報紙試圖詆毀市長。|新聞は市長を中傷しようとした。
+voluptuous|adj.|驕奢淫逸的；貪圖酒色的；妖嬈的|84|官能的な；豊満な|a|The painter was known for his voluptuous figures.|這位畫家以豐滿誘人的人物形象聞名。|その画家は官能的で豊満な人物像で知られていた。
+waddle|v.|搖搖擺擺地走；蹣跚而行；蹣跚|84|よちよち歩く；よたよた歩く|h|The duck began to waddle across the road.|鴨子開始搖搖擺擺地過馬路。|アヒルは道を横切ってよちよちと歩き出した。
+wanderer|n.|漫遊者；流浪者；徘徊者|84|放浪者|b|The wanderer rested under a tree before moving on.|流浪者在樹下休息後才繼續前行。|さすらい人は木陰で休んでから先へ進んだ。
+warlock|n.|術士；魔術師|84|ワーロック|b|In the tale, the warlock lived in a tower.|故事裡，那名男巫住在一座塔裡。|その話では、魔法使いは塔に住んでいた。
 watchman|n.|巡夜者；看守人|84|見張り番；警備員|b|A watchman sat with his legs crossed.||１人の警備員が脚を組んで座っていた。
 weasel|n.|鼬鼠；狡猾的人；告密者；躲避|84|イタチ；ウィーゼル|b|The weasel is noted for its bad smell.||いたちはその悪臭で知られている。
-whereupon|conj.|因此；於是|84|それによって；そこで|h|||
+whereupon|conj.|因此；於是|84|それによって；そこで|h|He finished his speech, whereupon everyone clapped.|他結束了演講，於是大家都鼓掌了。|彼が話を終えると、そこで全員が拍手した。
 whiteness|n.|白；蒼白；潔白|84|白さ；潔白|b|The whiteness of the lily is a symbol of purity.||ゆりの白さは純潔の象徴だ。
-whitish|adj.|發白的；帶白色的|84|白っぽい|b|||
+whitish|adj.|發白的；帶白色的|84|白っぽい|b|The sky was a whitish gray before the snow.|下雪前的天空是帶白的灰色。|雪の前、空は白っぽい灰色だった。
 wick|n.|燈芯；油繩|84|芯；灯心|a|A candle without a wick is no candle at all.|蠟燭沒有了芯，就不能算是蠟燭了。|
-wicker|n.|柳條；柳條編的|84|柳細工；柳細工の|h|||
+wicker|n.|柳條；柳條編的|84|柳細工；柳細工の|h|She put the laundry in a wicker basket.|她把衣服放進柳條籃子裡。|彼女は洗濯物を柳の籠に入れた。
 yank|v.|猛拉|84|ぐいと引く；強く引っ張る|h|Mother yanked the bedclothes off Hiroshi.||母はひろしの夜具をぐいと引き剥がした。
 absurdly|adv.|荒謬地；荒唐地；愚蠢地|84|馬鹿げて；ばかばかしく|h|My heart is beating absurdly quickly.||めちゃくちゃ心臓が動く。
-abysmal|adj.|深不可測的；無底的|84|底なしの；ひどい；最悪の|h|||
+abysmal|adj.|深不可測的；無底的|84|底なしの；ひどい；最悪の|h|The weather this week has been abysmal.|這週的天氣糟透了。|今週の天気はひどいものだった。
 accede|v.|同意；正式加入；就任|84|同意する；就任する；加入する|h|She willingly acceded to my request.||彼女は快く私の要求に応じてくれた。
-aegis|n.|羊皮盾；保護；庇護|84|イージス|b|||
-airtime||電影或電視節目開始的時間|84|放送時間；番組の放送時間|h|||
-allowable|adj.|允許的；許可的；容許的|84|許容できる；許される；容認される|h|||
-amphetamine|n.|苯丙胺；安非他明|84|アンフェタミン|b|||
+aegis|n.|羊皮盾；保護；庇護|84|イージス|b|The project was carried out under the aegis of the university.|這項計畫是在大學的庇護下進行的。|そのプロジェクトは大学の後援のもとで実施された。
+airtime||電影或電視節目開始的時間|84|放送時間；番組の放送時間|h|The show lost airtime when the game ran late.|球賽延長時，這個節目失去了播出時間。|試合が延びて、その番組は放送時間を失った。
+allowable|adj.|允許的；許可的；容許的|84|許容できる；許される；容認される|h|The maximum allowable weight for the bag is twenty kilos.|這個袋子允許的最大重量是二十公斤。|そのバッグに許される最大重量は二十キロだ。
+amphetamine|n.|苯丙胺；安非他明|84|アンフェタミン|b|The doctor warned that amphetamine can be dangerous.|醫生警告安非他命可能很危險。|医師はアンフェタミンが危険になりうると警告した。
 amulet|n.|護身符|84|アミュレット；呪符|b|Tom thought the amulet would protect him from harm.|湯姆以為護身符能保護他免受傷害。|
-anachronistic|adj.|時代錯誤的|84|時代錯誤の；時代遅れの|h|||
-anaconda|n.|水蟒；似水蟒的大蟒|84|アナコンダ|b|||
+anachronistic|adj.|時代錯誤的|84|時代錯誤の；時代遅れの|h|Using a typewriter today seems anachronistic.|今天使用打字機似乎不合時宜。|今日タイプライターを使うのは時代錯誤に思える。
+anaconda|n.|水蟒；似水蟒的大蟒|84|アナコンダ|b|An anaconda can grow longer than a car.|水蚺可以長得比一輛車還長。|アナコンダは車より長く成長することがある。
 anaesthetic|n.|麻醉劑；麻藥；麻木的；麻醉的|84|麻酔薬；麻酔の；感覚のない|d|I'll give you a local anaesthetic.||局部麻酔をしますね。
-animator|n.|賦與生氣者；鼓舞者；漫畫製作者|84|アニメーター|b|||
-antidepressant|adj.|抗抑鬱的；抗抑制；抗抑鬱劑|84|抗うつ薬；抗うつの|d|||
-antioxidant|n.|抗氧化劑；防老化劑|84|抗酸化剤；老化防止剤|d|||
-anvil|n.|鐵砧|84|金敷き；アンビル|b|||
-aorta|n.|主動脈|84|大動脈|a|||
-archeological|adj.|考古學的|84|考古学の；考古学的な|h|||
-argyle|n.|多色菱形花紋；多色菱形圖案的襪子；有多色菱形圖案的|84|アーガイル|b|||
+animator|n.|賦與生氣者；鼓舞者；漫畫製作者|84|アニメーター|b|The animator spent months drawing the film's characters.|動畫師花了好幾個月繪製電影的角色。|アニメーターは何か月もかけて映画のキャラクターを描いた。
+antidepressant|adj.|抗抑鬱的；抗抑制；抗抑鬱劑|84|抗うつ薬；抗うつの|d|The doctor prescribed an antidepressant for her.|醫生為她開了抗憂鬱藥。|医師は彼女に抗うつ薬を処方した。
+antioxidant|n.|抗氧化劑；防老化劑|84|抗酸化剤；老化防止剤|d|Blueberries are rich in antioxidant substances.|藍莓富含抗氧化物質。|ブルーベリーは抗酸化物質が豊富だ。
+anvil|n.|鐵砧|84|金敷き；アンビル|b|The blacksmith struck the hot iron on the anvil.|鐵匠把燒紅的鐵敲在鐵砧上。|鍛冶屋は熱した鉄を金床の上で打った。
+aorta|n.|主動脈|84|大動脈|a|The aorta carries blood from the heart to the body.|主動脈把血液從心臟送到全身。|大動脈は心臓から全身へ血液を運ぶ。
+archeological|adj.|考古學的|84|考古学の；考古学的な|h|The archeological team found old pottery at the site.|考古隊在遺址發現了古老的陶器。|考古学チームはその遺跡で古い陶器を見つけた。
+argyle|n.|多色菱形花紋；多色菱形圖案的襪子；有多色菱形圖案的|84|アーガイル|b|He wore an argyle sweater with a diamond pattern.|他穿著一件菱形花紋的阿蓋爾毛衣。|彼はひし形模様のアーガイルのセーターを着ていた。
 artifice|n.|詭計；技巧；巧妙|84|手管；術策|b|The language of truth must be, with no doubt, simple and without artifice.|真理的語言必定是樸實無華、毫無矯飾的。|
 artistically|adv.|富有藝術地；在藝術上|84|芸術的に；芸術の面で|h|The food is always arranged so artistically.||その料理はいつもこのように芸術的に盛りつけられる。
-ashram|n.|修行的處所；聚會所；嬉皮群居村|84|アーシュラム|b|||
+ashram|n.|修行的處所；聚會所；嬉皮群居村|84|アーシュラム|b|She spent a week at a quiet ashram in the mountains.|她在山裡一座安靜的靜修院待了一週。|彼女は山の静かなアシュラムで一週間過ごした。
 askew|adj.|歪斜的；歪斜地|84|斜めの；ゆがんだ；斜めに|h|He wore his hat askew.||彼は帽子を斜めにかぶっていた。
 asterisk|n.|星號|84|アスタリスク|b|The asterisks mark important references.||星印は重要な参照文献を示す。
-atrial|adj.|門廊；心房|84|心房の；心房性の|h|||
-audiovisual|adj.|視聽的；視聽教學的|84|オーディオビジュアル|b|||
+atrial|adj.|門廊；心房|84|心房の；心房性の|h|The atrial wall of the heart is quite thin.|心臟的心房壁相當薄。|心臓の心房の壁はかなり薄い。
+audiovisual|adj.|視聽的；視聽教學的|84|オーディオビジュアル|b|The school bought new audiovisual equipment for its classrooms.|學校為教室購買了新的視聽設備。|学校は教室用に新しい視聴覚機器を買った。
 ayatollah|n.|阿亞圖拉|84|アヤトラ；大アヤトラ|d|||
-baa|n.|羊叫聲；羊叫|84|メー；メーメー|b|||
-baht|n.|銖|84|バーツ|b|||
+baa|n.|羊叫聲；羊叫|84|メー；メーメー|b|The lamb let out a soft baa near the fence.|小羊在柵欄邊輕輕咩了一聲。|子羊が柵のそばでメーと小さく鳴いた。
+baht|n.|銖|84|バーツ|b|One baht is worth about three cents.|一泰銖大約值三美分。|1バーツはおよそ3セントの価値がある。
 befriend|v.|待人如友；扶助|84|友人になる；親切にする；助ける|h|So as to compensate for myself, I befriend the conventional.||自分を補うために常識的な方々と親しくさせていただいております。
 bhp||制動馬力|84|制動馬力|h|||
-bib|n.|圍兜；號碼布|84|よだれかけ；ゼッケン|b|||
-bionic|adj.|超越人力的|84|人間離れした；超人的な|h|||
-birthing|adj.|和生育有關的；在分娩過程中使用的|84|出産の；分娩の|h|||
+bib|n.|圍兜；號碼布|84|よだれかけ；ゼッケン|b|The baby wore a bib while eating.|寶寶吃飯時戴著圍兜。|赤ちゃんは食事中によだれかけをつけていた。
+bionic|adj.|超越人力的|84|人間離れした；超人的な|h|The scientists built a bionic arm for the patient.|科學家為病人製作了一隻仿生手臂。|科学者たちは患者のためにバイオニックの腕を作った。
+birthing|adj.|和生育有關的；在分娩過程中使用的|84|出産の；分娩の|h|The hospital has a modern birthing room.|這家醫院有一間現代化的分娩室。|その病院には最新の分娩室がある。
 blip|n.|光點；清脆的短音|84|光点；ピッという短い音|h|It's just a blip on a screen.|只是在螢幕上閃了一下。|
 blissful|adj.|充滿喜悅的|84|至福の；幸せに満ちた|h|How about spending an elegant and blissful time at a beauty salon?||エステサロンで優雅な至福のひとときを過ごしてみませんか？
-boardroom|n.|會議室；證券交換場所|84|役員会議室；重役会|h|||
-bogey|n.|柏忌（高爾夫）；妖怪|84|ボギー；お化け|a|||
-boron|n.|硼|84|ボロン；ホウ素|b|||
+boardroom|n.|會議室；證券交換場所|84|役員会議室；重役会|h|The directors met in the boardroom at nine.|董事們九點在會議室開會。|取締役たちは九時に役員会議室に集まった。
+bogey|n.|柏忌（高爾夫）；妖怪|84|ボギー；お化け|a|He scored a bogey on the last hole of the golf game.|他在高爾夫球賽的最後一洞打了柏忌。|彼はゴルフの最終ホールでボギーを打った。
+boron|n.|硼|84|ボロン；ホウ素|b|Boron is used in making strong glass.|硼被用來製作堅固的玻璃。|ホウ素は丈夫なガラスの製造に使われる。
 bossy|adj.|專橫的；浮雕裝飾的|84|威張った；指図好きな|h|I'm sorry for being so bossy.||偉そうにすみません。
-botch|v.|拙笨地修補；糟蹋；拙笨的修補；難看的補綴|84|下手に直す；台無しにする；へたな修繕|h|||
+botch|v.|拙笨地修補；糟蹋；拙笨的修補；難看的補綴|84|下手に直す；台無しにする；へたな修繕|h|I'm afraid I will botch the job if I rush.|我怕太趕的話會把工作搞砸。|急ぐと仕事をやり損なってしまいそうだ。
 bottomless|adj.|無底的；無限的；深不可測的|84|底なし；底抜け|b|He fell into the bottomless pit.||彼は奈落の底に落ちた。
-buoyancy|n.|浮力；彈性；快活|84|浮力|b|||
+buoyancy|n.|浮力；彈性；快活|84|浮力|b|The buoyancy of salt water helps you float.|鹽水的浮力能幫助你浮起來。|塩水の浮力は体を浮かせるのに役立つ。
 buttermilk|n.|脫脂乳；酪乳|84|バターミルク；脱脂乳|d|Where can I buy buttermilk in Boston?||ボストンでバターミルクが買えるところって、どこ？
 caddy|n.|小盒子；小罐；茶葉罐|84|茶筒；小箱；キャディー|d|The golfer gave his caddy some medicine.||ゴルファーはキャディーに薬を与えた。
-capitulate|v.|投降|84|降伏する；屈服する|h|||
+capitulate|v.|投降|84|降伏する；屈服する|h|The soldiers had to capitulate after a long siege.|經過長期圍困，士兵們不得不投降。|長い包囲の後、兵士たちは降伏せざるを得なかった。
 cataract|n.|大瀑布；奔流；暴雨|84|白内障；大瀑布|v|Are cataracts common in dogs?||白内障は、犬にはよくあることなんですか？
-catchphrase|n.|吸引人們注意的話/字句|84|キャッチフレーズ；うたい文句|a|||
-centralised|adj.|集中的；中央集權的|84|中央集権化された|h|||
+catchphrase|n.|吸引人們注意的話/字句|84|キャッチフレーズ；うたい文句|a|"Just do it" is a famous catchphrase.|「Just do it」是一句有名的標語。|「Just do it」は有名なキャッチフレーズだ。
+centralised|adj.|集中的；中央集權的|84|中央集権化された|h|The country moved to a more centralised system of government.|該國轉向更集中化的政府體制。|その国はより中央集権的な政治体制へと移行した。
 centrifugal|adj.|離心的；離心機；轉筒|84|遠心の；遠心力の；遠心分離機|h|This is centrifugal force; Newton viewed it as absolute motion.||これは遠心力ですがニュートンは絶対運動と見なしています。
-charade|n.|字謎遊戲|84|ジェスチャーゲーム；見せかけ；茶番|d|||
+charade|n.|字謎遊戲|84|ジェスチャーゲーム；見せかけ；茶番|d|The family played charade after dinner.|一家人晚餐後玩猜字謎遊戲。|家族は夕食後にジェスチャーゲームをした。
 cheetah|n.|獵豹|84|チーター|b|A cheetah runs as fast as any animal.||チータは他のどの動物にも劣らず速く走る。
-chevalier|n.|各級爵位的成員；騎士；最低階的貴族|84|シュヴァリエ|b|||
+chevalier|n.|各級爵位的成員；騎士；最低階的貴族|84|シュヴァリエ|b|The chevalier bowed to the queen.|騎士向女王鞠躬。|騎士は女王にお辞儀をした。
 chewy|adj.|需要多嚼的；難嚼的|84|歯ごたえのある|b|I want a chewy sweet.||もちもちスイーツが食べたい。
-chez|prep.|於；在|84|…の家で；…のところで|h|||
+chez|prep.|於；在|84|…の家で；…のところで|h|We had dinner chez my aunt last night.|昨晚我們在我阿姨家吃晚餐。|昨夜、私たちはおばの家で夕食をとった。
 childlike|adj.|孩子似的；天真爛漫的|84|子供のような；無邪気な|h|His childlike laugh is charming.|他孩子般的笑很迷人。|彼の子供っぽい笑い方が素敵よね。
-chiropractic|n.|按摩療法|84|カイロプラクティック|b|||
-chromatography|n.|色譜法|84|クロマトグラフィー|b|||
-circadian|adj.|24小時生理節奏的|84|24時間周期の|h|||
-cirque|n.|圓形場地；圓環；環形排列|84|カール|b|||
+chiropractic|n.|按摩療法|84|カイロプラクティック|b|He sees a chiropractic doctor for his back pain.|他為了背痛去看脊椎按摩醫師。|彼は背中の痛みでカイロプラクティックの医者にかかっている。
+chromatography|n.|色譜法|84|クロマトグラフィー|b|Chromatography is used to separate the parts of a mixture.|色層分析法被用來分離混合物的各成分。|クロマトグラフィーは混合物の成分を分離するために使われる。
+circadian|adj.|24小時生理節奏的|84|24時間周期の|h|Our circadian rhythm tells us when to sleep.|我們的晝夜節律告訴我們何時該睡覺。|私たちの概日リズムはいつ眠るかを教えてくれる。
+cirque|n.|圓形場地；圓環；環形排列|84|カール|b|The climbers rested in a glacial cirque below the peak.|登山者在山頂下方的冰斗中休息。|登山者たちは山頂の下の氷河のカールで休んだ。
 citizenry|n.|市民|84|市民；国民|d|The revolt was led by the southern citizenry.||暴動は南部の国民によって先導された。
-clemency|n.|仁慈；寬厚；仁厚|84|慈悲；寛大さ；温情|d|||
+clemency|n.|仁慈；寬厚；仁厚|84|慈悲；寛大さ；温情|d|The judge showed clemency because it was his first offense.|因為是初犯，法官表現出寬容。|初犯だったので、裁判官は寛大な処置を取った。
 clitoris|n.|陰核；陰蒂|84|クリトリス|b|||
 clump|n.|叢；塊；笨重的腳步聲|84|木立；塊；ドスンという足音|d|There are clumps of daisies here and there.||あちこちにヒナギクが群生している。
-coincidental|adj.|一致的；符合的；巧合的|84|偶然の；符合する；一致する|h|||
-colliery|n.|煤礦|84|炭鉱|d|||
-communicative|adj.|健談的；愛說話的；交際的|84|話好きな；意思疎通のよい；伝達の|h|||
+coincidental|adj.|一致的；符合的；巧合的|84|偶然の；符合する；一致する|h|It was a coincidental meeting, not a planned one.|那是一次巧合的相遇，不是事先安排的。|それは計画されたものではなく、偶然の出会いだった。
+colliery|n.|煤礦|84|炭鉱|d|His grandfather worked in a colliery for forty years.|他的祖父在煤礦場工作了四十年。|彼の祖父は炭鉱で四十年間働いた。
+communicative|adj.|健談的；愛說話的；交際的|84|話好きな；意思疎通のよい；伝達の|h|She is a communicative girl who talks easily with strangers.|她是個健談的女孩，跟陌生人也能輕鬆聊天。|彼女はおしゃべりで、知らない人とも気軽に話せる。
 communicator|n.|傳播者；通訊裝置；列車內通話裝置|84|コミュニケーター|b|We are the great communicators.||私たちは意志疎通が上手だ。
-compendium|n.|綱要；概略|84|概要；要約集；概論|h|||
+compendium|n.|綱要；概略|84|概要；要約集；概論|h|The book is a compendium of useful garden tips.|這本書彙集了實用的園藝訣竅。|その本は役立つ園芸のコツを集めた概要書だ。
 comprehensively|adv.|包括地；包括一切地|84|包括的に；網羅的に；すべてにわたって|h|This video explained Japanese grammar comprehensively.||このビデオは、網羅的に日本語の文法を解説しました。
-conceivably|adv.|想得到地；想象上；以為|84|考えられる限り；ひょっとすると|h|||
-confectionery|n.|甜食；糕餅製造業；糖果店|84|菓子|a|||
-consecutively|adv.|連續地|84|連続して；続けざまに|h|||
-constabulary|adj.|警察的；警官的；警官隊；警察|84|警察の；警察隊|h|||
-constitutionality|n.|合憲法性|84|合憲|a|||
-controllable|adj.|可管理的；能操縱的；可控制的|84|制御可能な；管理できる|h|||
-convoluted|adj.|盤繞的；迴旋的；旋繞的|84|複雑な；入り組んだ；錯綜した|h|||
+conceivably|adv.|想得到地；想象上；以為|84|考えられる限り；ひょっとすると|h|He could conceivably finish the work by tonight.|他有可能在今晚前完成工作。|彼は今夜までに仕事を終えることもありうる。
+confectionery|n.|甜食；糕餅製造業；糖果店|84|菓子|a|The confectionery shop sells sweets from many countries.|這家糖果店販售來自許多國家的甜點。|その菓子店は多くの国のお菓子を売っている。
+consecutively|adv.|連續地|84|連続して；続けざまに|h|It rained consecutively for five days.|連續下了五天的雨。|五日間連続して雨が降った。
+constabulary|adj.|警察的；警官的；警官隊；警察|84|警察の；警察隊|h|The constabulary patrolled the village at night.|警察隊夜間在村裡巡邏。|警察隊は夜に村を巡回した。
+constitutionality|n.|合憲法性|84|合憲|a|The court examined the constitutionality of the new law.|法院審查了這項新法的合憲性。|裁判所は新しい法律の合憲性を審査した。
+controllable|adj.|可管理的；能操縱的；可控制的|84|制御可能な；管理できる|h|Fear is controllable if you breathe slowly.|只要慢慢呼吸，恐懼是可以控制的。|ゆっくり呼吸すれば、恐怖はコントロールできる。
+convoluted|adj.|盤繞的；迴旋的；旋繞的|84|複雑な；入り組んだ；錯綜した|h|The plot of the movie was too convoluted to follow.|這部電影的情節太錯綜複雜，難以跟上。|その映画の筋は入り組みすぎて追えなかった。
 coriander|n.|芫荽|84|香菜；パクチー|b|Don't forget to bring coriander, chili peppers, and ginger.||コリアンダー、チリペッパー、ジンジャーを忘れずに持ってきてよ。
-cornea|n.|角膜|84|角膜|a|||
+cornea|n.|角膜|84|角膜|a|The cornea covers the front of the eye.|角膜覆蓋在眼睛的前方。|角膜は目の前面を覆っている。
 corporal|n.|下士；肉體的|84|伍長；肉体の|b|The trend of public opinion is against corporal punishment.||世論の趨勢は体罰反対の方向である。
-cote|n.|棚；窩；欄|84|鳩小屋；家畜小屋|h|||
+cote|n.|棚；窩；欄|84|鳩小屋；家畜小屋|h|The farmer built a cote for the doves.|農夫為鴿子蓋了一個鴿舍。|農夫はハトのために小屋を建てた。
 countenance|n.|面容；面部表情；支援|84|顔つき；支持|b|He changed his countenance when he saw me.||彼は私を見たとき、表情を変えた。
-credo|n.|信條|84|信条|b|||
-crucially|adv.|至關重要地；關鍵地|84|極めて重要に；決定的に|h|||
+credo|n.|信條|84|信条|b|Honesty is the credo of our family.|誠實是我們家的信條。|正直さは私たちの家族の信条だ。
+crucially|adv.|至關重要地；關鍵地|84|極めて重要に；決定的に|h|Crucially, we need more time to finish the work.|最關鍵的是，我們需要更多時間來完成工作。|重要なのは、仕事を終えるためにもっと時間が必要だということだ。
 cruelly|adv.|殘忍地；殘酷地；極|84|残酷に；ひどく|h|It's shameful to treat a child so cruelly.||子供をあんなに残酷に扱うなんて恥ずかしいことだ。
-crypt|n.|土窖；地穴；地下室|84|地下室；地下納骨堂|v|||
-cull|v.|採；摘；揀；揀出的等外品|84|選び出す；間引く；選別品|d|||
-curd|n.|凝乳|84|凝乳；カード|v|||
-damnation|n.|非難；被罰下地獄；詛咒；糟了|84|地獄行き；非難；畜生|h|||
-damper|n.|令人掃興的人；增溼器；阻尼器|84|ダンパー；水を差すもの|b|||
+crypt|n.|土窖；地穴；地下室|84|地下室；地下納骨堂|v|The old church has a crypt beneath its floor.|老教堂的地板下有一座地下墓室。|その古い教会の床下には地下納骨堂がある。
+cull|v.|採；摘；揀；揀出的等外品|84|選び出す；間引く；選別品|d|The farmer will cull the weakest sheep from the flock.|農夫會從羊群中淘汰最弱的羊。|農夫は群れから最も弱い羊を選んで間引く。
+curd|n.|凝乳|84|凝乳；カード|v|She put a spoonful of curd on her toast.|她在吐司上放了一匙凝乳。|彼女はトーストにカードをひとさじのせた。
+damnation|n.|非難；被罰下地獄；詛咒；糟了|84|地獄行き；非難；畜生|h|The preacher spoke of damnation and mercy.|牧師談到了詛咒與慈悲。|説教師は永遠の罰と慈悲について語った。
+damper|n.|令人掃興的人；增溼器；阻尼器|84|ダンパー；水を差すもの|b|The rain was a damper on our picnic plans.|這場雨潑了我們野餐計畫一盆冷水。|雨は私たちのピクニック計画に水を差した。
 dapper|adj.|整潔的；整齊的；短小精悍的|84|身なりのよい；こざっぱりした；小柄で俊敏な|h|I'm looking pretty dapper thanks the haircut my mom gave me the other day.||この間、母さんに髪切ってもらったら、すごくさっぱりした。
-darkly|adv.|暗；黑；呈黑|84|暗く；不吉に|h|||
+darkly|adv.|暗；黑；呈黑|84|暗く；不吉に|h|The old man looked darkly at the stranger.|老人陰沉地看著那個陌生人。|老人は見知らぬ人を暗い目つきで見た。
 deathbed|n.|臨死所臥之床；臨終之時|84|臨終|a|On his deathbed he asked me to continue writing to you.||彼は死ぬ間際にあなたに手紙を書き続けるように頼みました。
 decorator|n.|裝飾家；裱糊工；室內外牆壁油漆工|84|デコレーター|b|She has aspirations to become an interior decorator.||彼女の抱負は室内装飾家になることです。
-deflation|n.|放氣；縮小；通貨緊縮|84|デフレ；デフレーション|a|||
+deflation|n.|放氣；縮小；通貨緊縮|84|デフレ；デフレーション|a|Deflation can cause prices to fall across the economy.|通貨緊縮可能使整體經濟的物價下跌。|デフレは経済全体で物価を下げる可能性がある。
 delirious|adj.|神志昏迷的；發狂的|84|うわ言を言う；錯乱した；有頂天の|h|He seems delirious with a high fever.||彼は高熱に浮かされているようだ。
-demeaning|adj.|降低身份的；有損人格的|84|品位を下げる；屈辱的な|h|||
+demeaning|adj.|降低身份的；有損人格的|84|品位を下げる；屈辱的な|h|He found the job demeaning and quit.|他覺得這份工作有損尊嚴，就辭職了。|彼はその仕事が屈辱的だと感じて辞めた。
 demote|v.|使降級；使降職|84|降格させる；降等させる|h|He got the section chief's daughter pregnant and was demoted.||彼は部長の娘さんを妊娠させて、左遷されました。
-dengue|n.|登革熱|84|デング熱|b|||
-denominational|adj.|宗派的；教派的|84|宗派の；教派の|h|||
-depository|n.|倉庫；貯藏所；受託者|84|倉庫；保管所；受託者|d|||
-dermatology|n.|皮膚醫學；皮膚病學|84|皮膚科|a|||
-detachable|adj.|可分離的|84|取り外しのできる；分離できる|h|||
-deterministic|adj.|決定論的；命運註定論的|84|決定論的な；宿命論の|h|||
-detonation|n.|爆炸；爆裂；爆炸聲|84|爆轟；デトネーション|b|||
-detritus|n.|碎石|84|岩屑；瓦礫|d|||
+dengue|n.|登革熱|84|デング熱|b|Dengue is spread by mosquitoes in warm countries.|登革熱在溫暖的國家由蚊子傳播。|デング熱は暖かい国で蚊によって広がる。
+denominational|adj.|宗派的；教派的|84|宗派の；教派の|h|The conference was attended by members of many denominational groups.|許多教派團體的成員參加了這場會議。|その会議には多くの宗派の団体のメンバーが出席した。
+depository|n.|倉庫；貯藏所；受託者|84|倉庫；保管所；受託者|d|The bank is a depository for her savings.|銀行是她存放積蓄的地方。|銀行は彼女の貯金の預け先だ。
+dermatology|n.|皮膚醫學；皮膚病學|84|皮膚科|a|She works in dermatology at a children's clinic.|她在一家兒童診所的皮膚科工作。|彼女は小児クリニックの皮膚科で働いている。
+detachable|adj.|可分離的|84|取り外しのできる；分離できる|h|The jacket has a detachable hood.|這件外套有可拆卸的帽子。|そのジャケットには取り外せるフードがついている。
+deterministic|adj.|決定論的；命運註定論的|84|決定論的な；宿命論の|h|Some scientists believe in a deterministic view of nature.|有些科學家相信決定論的自然觀。|自然に対して決定論的な見方を信じる科学者もいる。
+detonation|n.|爆炸；爆裂；爆炸聲|84|爆轟；デトネーション|b|They heard a loud detonation in the distance.|他們聽到遠處傳來一聲巨大的爆炸。|彼らは遠くで大きな爆発音を聞いた。
+detritus|n.|碎石|84|岩屑；瓦礫|d|The river washed detritus down the valley.|河水把碎屑沖到山谷下游。|川は砕けた堆積物を谷の下へ流した。
 deuce|n.|兩點；平手；平分|84|デュース|b|There will be the deuce to pay.||後のたたりが恐いぞ。
-devolve|v.|轉移；下放；委託；被移交|84|委譲する；移譲される；引き継がれる|h|||
-diocesan|adj.|主教管區的；教區主教|84|司教区の；司教|h|||
-disconcerting|adj.|困惑的；不安的；尷尬的；使不安|84|当惑させる；落ち着かない|h|||
-disembodied|adj.|脫離肉體的|84|肉体を離れた；実体のない|h|||
+devolve|v.|轉移；下放；委託；被移交|84|委譲する；移譲される；引き継がれる|h|Power will devolve to the local councils next year.|明年權力將下放給地方議會。|来年、権限は地方議会に委譲される。
+diocesan|adj.|主教管區的；教區主教|84|司教区の；司教|h|The diocesan office sent a letter to all churches.|教區辦公室寄信給所有教堂。|教区事務所はすべての教会に手紙を送った。
+disconcerting|adj.|困惑的；不安的；尷尬的；使不安|84|当惑させる；落ち着かない|h|It was disconcerting to hear my name called in the dark.|在黑暗中聽見有人叫我的名字，令人不安。|暗闇で自分の名前を呼ばれて、不安になった。
+disembodied|adj.|脫離肉體的|84|肉体を離れた；実体のない|h|A disembodied voice came from the speaker.|一個沒有身影的聲音從擴音器傳出來。|スピーカーから姿のない声が聞こえてきた。
 dishearten|v.|使...氣餒；使...沮喪|84|気落ちさせる；落胆させる|h|He was not a man to be disheartened by a single failure.||彼は、たった一回の失敗でくじけるような男ではなかった。
-disingenuous|adj.|不老實的；不誠實的；狡猾的|84|不誠実な；腹黒い；ずるい|h|||
+disingenuous|adj.|不老實的；不誠實的；狡猾的|84|不誠実な；腹黒い；ずるい|h|It was disingenuous of him to say he knew nothing.|他說自己什麼都不知道，這樣說並不誠實。|何も知らないと言うのは彼の不誠実な態度だった。
 displeased|adj.|不快的；生氣的|84|不満な；不愉快な；怒った|h|If she was displeased, she never showed it.|如果她不高興，她從來不表現出來。|彼女は不愉快に思ったとしても、決して顔に出さなかった。
 disqualify|v.|使不適合；取消...資格|84|失格させる；資格を取り消す|h|He was disqualified from taking part in the contest.||彼はそのコンテストへの参加資格を失った。
 divest|v.|使擺脫；使脫去；奪去|84|手放す；剥奪する；取り去る|h|The Board of Trustees voted to divest the organization's overseas holdings.||理事会は海外の持ち株を放棄することを議決しました。
-doctrinal|adj.|教義的；教誨的；學說的|84|教義の；教理の|h|||
-dram|n.|打蘭；少量的酒；微量|84|ダラム；ドラム|b|||
-dryness|n.|乾燥；乾燥無味；冷淡|84|乾燥|a|||
-easterly|adj.|東的；向東的；從東的；向東|84|東の；東からの；東へ|h|||
-echelon|n.|梯形；梯陣；梯次編隊；排成梯隊|84|階層；梯形編成|b|||
-edema|n.|水腫；浮腫|84|浮腫；水腫|b|||
-edwardian|adj.|英王愛德華時代的|84|エドワード朝の；エドワード七世時代の|h|||
-elector|n.|有選舉權的人；選舉人|84|選挙人；有権者|d|||
-electrostatic|adj.|靜電的；靜電學的|84|静電気の；静電気学の|h|||
+doctrinal|adj.|教義的；教誨的；學說的|84|教義の；教理の|h|The two churches have a doctrinal difference.|這兩間教會在教義上有差異。|二つの教会には教義上の違いがある。
+dram|n.|打蘭；少量的酒；微量|84|ダラム；ドラム|b|He poured a dram of whiskey into the glass.|他在杯子裡倒了一點點威士忌。|彼はグラスにウイスキーをほんの少し注いだ。
+dryness|n.|乾燥；乾燥無味；冷淡|84|乾燥|a|Use cream to fight the dryness of your skin in winter.|冬天用乳霜來對抗肌膚的乾燥。|冬は肌の乾燥を防ぐためにクリームを使いなさい。
+easterly|adj.|東的；向東的；從東的；向東|84|東の；東からの；東へ|h|An easterly wind blew across the bay.|一陣東風吹過海灣。|東風が湾を吹き渡った。
+echelon|n.|梯形；梯陣；梯次編隊；排成梯隊|84|階層；梯形編成|b|He was promoted to the upper echelon of the company.|他被升到公司的高階層。|彼は会社の上層部に昇進した。
+edema|n.|水腫；浮腫|84|浮腫；水腫|b|The doctor noticed edema in her ankles.|醫生注意到她的腳踝有水腫。|医師は彼女の足首にむくみがあるのに気づいた。
+edwardian|adj.|英王愛德華時代的|84|エドワード朝の；エドワード七世時代の|h|The house was built in the Edwardian style.|這棟房子是愛德華式風格建造的。|その家はエドワード朝様式で建てられた。
+elector|n.|有選舉權的人；選舉人|84|選挙人；有権者|d|Each elector votes for a candidate once.|每位選民只能投票給候選人一次。|有権者はそれぞれ一度だけ候補者に投票する。
+electrostatic|adj.|靜電的；靜電學的|84|静電気の；静電気学の|h|The balloon stuck to the wall because of electrostatic force.|氣球因為靜電力而黏在牆上。|風船は静電気の力で壁にくっついた。
 elegantly|adv.|優美地|84|優雅に；上品に|h|She smoothly and elegantly poured the water into the glass.||滞りのない、優雅な仕草でグラスに水を注ぎ込んだ。
 eloquently|adv.|善辯地；富於表現力地|84|雄弁に；説得力をもって|h|He spoke on more and more eloquently.||彼はますます雄弁に話し始めた。
-empathetic|adj.|移情作用的；同感的|84|共感的な；感情移入できる|h|||
+empathetic|adj.|移情作用的；同感的|84|共感的な；感情移入できる|h|She is an empathetic listener who understands feelings.|她是個懂得感受的善於共情的傾聽者。|彼女は気持ちを理解する共感力のある聞き手だ。
 emulator|n.|模擬器；競爭者|84|エミュレーター|b|You can play PS2 games on a PC using an emulator.|您可以使用模擬器在電腦上玩 PS2 遊戲。|
-encode|v.|把譯成密碼|84|暗号化する；符号化する|h|||
-endpoint|n.|端點；末端；終結點|84|終点；終端；終了点|h|||
-enlistment|n.|徵募；服役期限|84|入隊；徴募|b|||
-entrant|n.|新會員；新成員；進入者|84|参加者；新入生|b|||
-episodic|adj.|插曲似的|84|挿話的な；断片的な；エピソード形式の|h|||
-equalizer|n.|使相等的東西；平衡裝置；均壓器|84|イコライザ|b|||
-ergo|adv.|所以；因此|84|ゆえに；したがって|h|||
-erstwhile|adv.|以前；往昔地；以前的；往昔的|84|かつての；以前の；以前に|h|||
-esophagus|n.|食道|84|食道|a|||
+encode|v.|把譯成密碼|84|暗号化する；符号化する|h|We use a code to encode secret messages.|我們用密碼來把祕密訊息編碼。|私たちは暗号を使って秘密のメッセージを符号化する。
+endpoint|n.|端點；末端；終結點|84|終点；終端；終了点|h|The endpoint of the trail is a small lake.|這條步道的終點是一座小湖。|その道の終点は小さな湖だ。
+enlistment|n.|徵募；服役期限|84|入隊；徴募|b|His enlistment in the navy lasted four years.|他在海軍的服役期為四年。|彼の海軍での入隊期間は四年だった。
+entrant|n.|新會員；新成員；進入者|84|参加者；新入生|b|Each entrant must pay a small fee.|每位參賽者都必須繳一小筆費用。|参加者は全員、少額の料金を払わなければならない。
+episodic|adj.|插曲似的|84|挿話的な；断片的な；エピソード形式の|h|The film has an episodic structure with short scenes.|這部電影結構零散，由一小段一小段的場景組成。|その映画は短い場面からなる断片的な構成だ。
+equalizer|n.|使相等的東西；平衡裝置；均壓器|84|イコライザ|b|He adjusted the equalizer to improve the sound.|他調整等化器來改善音質。|彼は音を良くするためにイコライザーを調整した。
+ergo|adv.|所以；因此|84|ゆえに；したがって|h|I think, ergo I am.|我思，故我在。|我思う、ゆえに我あり。
+erstwhile|adv.|以前；往昔地；以前的；往昔的|84|かつての；以前の；以前に|h|My erstwhile friend now lives abroad.|我以前的朋友現在住在國外。|かつての友人は今、海外に住んでいる。
+esophagus|n.|食道|84|食道|a|Food passes down the esophagus to the stomach.|食物經由食道進入胃。|食べ物は食道を通って胃に入る。
 eugenics|n.|優生學|84|優生学|b|||
-executor|n.|執行者|84|執行者；遺言執行人|d|||
-exorcist|n.|驅魔的人；召魂者|84|エクソシスト|b|||
-expectant|n.|預期者；期待者；候選人；預期的|84|期待に満ちた；妊娠中の|h|||
-expendable|adj.|可消費的；消耗性的；可犧牲的；消耗物|84|消耗品の；使い捨ての；犠牲にしてもよい|h|||
-expertly|adv.|熟練地；巧妙地|84|巧みに；熟練して|h|||
+executor|n.|執行者|84|執行者；遺言執行人|d|She was named the executor of her uncle's will.|她被指定為叔叔遺囑的執行人。|彼女はおじの遺言の執行人に指名された。
+exorcist|n.|驅魔的人；召魂者|84|エクソシスト|b|In the movie, an exorcist visits the haunted house.|電影裡，一位驅魔師造訪了鬧鬼的房子。|映画では、エクソシストが幽霊屋敷を訪れる。
+expectant|n.|預期者；期待者；候選人；預期的|84|期待に満ちた；妊娠中の|h|The expectant crowd waited for the show to begin.|滿懷期待的群眾等著表演開始。|期待に満ちた観衆はショーの開始を待った。
+expendable|adj.|可消費的；消耗性的；可犧牲的；消耗物|84|消耗品の；使い捨ての；犠牲にしてもよい|h|The company said its old computers were expendable.|公司說那些舊電腦是可以淘汰的。|会社は古いコンピューターは処分してよいと言った。
+expertly|adv.|熟練地；巧妙地|84|巧みに；熟練して|h|The chef expertly cut the fish into thin slices.|主廚熟練地把魚切成薄片。|シェフは魚を手際よく薄切りにした。
 extravaganza|n.|狂文；鋪張華麗的表演；狂行|84|豪華なショー；壮大な催し；ぜいたくな作品|h|The Oscar ceremonies are Hollywood's biggest extravaganza.|奧斯卡頒獎典禮，是好萊塢最盛大的活動。|アカデミー授賞式は、ハリウッド最大の華やかな催しだ。
-faceted|adj.|有小面的|84|多面的な；面のある；カットされた|h|||
-fantastical|adj.|空想的；捕風捉影的|84|空想的な；奇抜な；幻想的な|h|||
-farrow|n.|一窩小豬；豬的一胎|84|子豚の一腹；一度に産まれた子|h|||
-fennel|n.|茴香|84|フェンネル；ういきょう|b|||
-fez|n.|土耳其無邊氈帽|84|フェズ|b|||
-fibrous|adj.|纖維的；纖維性的|84|繊維質の|b|||
-fieldwork|n.|野戰工事；野外工作|84|フィールドワーク|a|||
-flack|n.|高射炮；對空炮火；廣告|84|広報係；宣伝；対空砲火|h|||
-flagrant|adj.|極端明顯的；不能容忍的；惡名昭著的|84|露骨な；明白な；ひどい|h|||
+faceted|adj.|有小面的|84|多面的な；面のある；カットされた|h|The faceted glass sparkled in the light.|有多面切割的玻璃在光線下閃閃發亮。|多面にカットされたガラスが光を受けて輝いた。
+fantastical|adj.|空想的；捕風捉影的|84|空想的な；奇抜な；幻想的な|h|The book is full of fantastical creatures and strange lands.|這本書充滿了奇幻的生物與奇異的土地。|その本は幻想的な生き物や不思議な土地に満ちている。
+farrow|n.|一窩小豬；豬的一胎|84|子豚の一腹；一度に産まれた子|h|The sow gave a farrow of ten piglets.|母豬一胎生了十隻小豬。|雌豚は一度に十匹の子豚を産んだ。
+fennel|n.|茴香|84|フェンネル；ういきょう|b|She cooked the fish with fresh fennel.|她用新鮮的茴香來煮魚。|彼女は新鮮なフェンネルで魚を調理した。
+fez|n.|土耳其無邊氈帽|84|フェズ|b|The man wore a red fez at the market.|那名男子在市集戴著一頂紅色的土耳其帽。|その男性は市場で赤いトルコ帽をかぶっていた。
+fibrous|adj.|纖維的；纖維性的|84|繊維質の|b|Celery is a fibrous vegetable that is good for your health.|芹菜是一種多纖維的蔬菜，對健康有益。|セロリは繊維質の野菜で健康によい。
+fieldwork|n.|野戰工事；野外工作|84|フィールドワーク|a|The students did fieldwork at the river for their science class.|學生們為了自然課在河邊做田野調查。|生徒たちは理科の授業で川で現地調査を行った。
+flack|n.|高射炮；對空炮火；廣告|84|広報係；宣伝；対空砲火|h|The company's flack gave a short statement to the press.|公司的公關人員向媒體發表了簡短聲明。|会社の広報担当者は報道陣に短い声明を出した。
+flagrant|adj.|極端明顯的；不能容忍的；惡名昭著的|84|露骨な；明白な；ひどい|h|It was a flagrant mistake that everyone noticed.|那是一個人人都注意到的明目張膽的錯誤。|それは誰もが気づいたあからさまなミスだった。
 flamenco|n.|弗拉曼柯舞；弗拉曼柯舞曲|84|フラメンコ|a|There are also nightclubs where you dance flamenco.||フラメンコを踊るナイトクラブもある。
-flammable|adj.|易燃的；可燃性的|84|可燃性の；燃えやすい|h|||
+flammable|adj.|易燃的；可燃性的|84|可燃性の；燃えやすい|h|Keep flammable materials away from the stove.|讓易燃物遠離爐子。|可燃性のものはコンロから遠ざけてください。
 flattery|n.|諂媚；阿諛；巴結|84|お世辞；阿諛|a|There is nothing to be gained by flattery.||お世辞を言っても無駄だ。
 foolishly|adv.|愚笨地；無聊地|84|愚かにも|b|I foolishly imagined that he was going to help me.|我傻乎乎地以為他會幫助我。|私はあさはかにも彼が私を助けてくれるんだなあと思った。
 foolproof|adj.|十分簡單的；十分安全的|84|誰にでもできる；確実な；間違いのない|h|Nothing is foolproof to a talented fool.|對天才的傻瓜來說，沒有什麼是萬無一失的。|
-formaldehyde|n.|甲醛|84|ホルムアルデヒド；ホルム|b|||
-freedman|n.|自由民；被解放的奴隸|84|解放された奴隷；自由民|h|||
+formaldehyde|n.|甲醛|84|ホルムアルデヒド；ホルム|b|Formaldehyde is used to preserve specimens in labs.|甲醛被用來在實驗室保存標本。|ホルムアルデヒドは研究室で標本を保存するのに使われる。
+freedman|n.|自由民；被解放的奴隸|84|解放された奴隷；自由民|h|The freedman built a small farm after the war.|那位被釋放的奴隸在戰後建立了一座小農場。|解放奴隷は戦争の後、小さな農場を作った。
 friendliness|n.|友誼；親切；親密|84|親しみやすさ；友好；親密さ|h|What strikes me here is people's friendliness.||当地で私の心を打つ物と言えば、みんなが親切なことです。
-frothy|adj.|有泡的；起泡的；多泡的|84|泡立つ；泡だらけの；軽薄な|h|||
-fulfilment|n.|履行；結束；完成|84|実現；達成；完成|h|||
-furtive|adj.|秘密的；隱密的；偷偷摸摸的|84|こっそりした；人目を忍ぶ；盗み見るような|h|||
+frothy|adj.|有泡的；起泡的；多泡的|84|泡立つ；泡だらけの；軽薄な|h|She drank a frothy cup of cappuccino.|她喝了一杯起泡的卡布奇諾。|彼女は泡立ったカプチーノを飲んだ。
+fulfilment|n.|履行；結束；完成|84|実現；達成；完成|h|She felt a deep sense of fulfilment in her work.|她從工作中得到深深的成就感。|彼女は仕事に深い充実感を覚えた。
+furtive|adj.|秘密的；隱密的；偷偷摸摸的|84|こっそりした；人目を忍ぶ；盗み見るような|h|He cast a furtive glance at the clock.|他偷偷瞄了一眼時鐘。|彼はこっそり時計をちらっと見た。
 garter|n.|襪帶；用襪帶繫緊；授嘉德勳位|84|ガーター|b|Turns out that the house is infested with Garter snakes. They're everywhere!||その家にガーターヘビが出ることが分かった。あいつらはどこにでもいるぞ！
-geeky|adj.|書呆子氣的；宅的|84|オタクっぽい|b|||
-geriatric|adj.|老年病學的；衰老的；老年的|84|老年医学の；高齢者の；老化した|h|||
-gibberish|n.|快而不清的語；胡扯|84|意味不明な言葉；たわごと；でたらめ|h|||
-girth|n.|幹圍；周長；肚帶；圍繞|84|胴回り；周囲；腹帯|d|||
-globalisation|n.|全球化|84|グローバル化|d|||
+geeky|adj.|書呆子氣的；宅的|84|オタクっぽい|b|He is a geeky boy who loves computers.|他是個熱愛電腦的書呆子男孩。|彼はコンピューターが大好きなオタクの少年だ。
+geriatric|adj.|老年病學的；衰老的；老年的|84|老年医学の；高齢者の；老化した|h|The hospital has a new geriatric ward for older patients.|醫院為年長病人新設了一間老年病房。|その病院には高齢患者のための新しい老年科病棟がある。
+gibberish|n.|快而不清的語；胡扯|84|意味不明な言葉；たわごと；でたらめ|h|The baby spoke in gibberish and laughed.|寶寶說著聽不懂的話，還咯咯笑。|赤ちゃんは意味不明な言葉を話して笑った。
+girth|n.|幹圍；周長；肚帶；圍繞|84|胴回り；周囲；腹帯|d|The girth of the old tree was over three meters.|那棵老樹的周長超過三公尺。|その古木の幹回りは三メートルを超えていた。
+globalisation|n.|全球化|84|グローバル化|d|Globalisation has changed how companies do business.|全球化改變了公司做生意的方式。|グローバル化は企業の事業のやり方を変えた。
 goddammit|int.|<口>該死；要命|84|ちくしょう；くそっ|h|||
 goddamned|adj.|該死的；完全的；十足的|84|くそいまいましい；とんでもない|h|||
 gong|n.|銅鑼；皿形鍾；鳴鑼召喚|84|ゴング；鉦|a|The room emptied when the gong for dinner sounded.||食事のドラが鳴ると部屋はからになった。
 graduated|adj.|畢業了的；分等級的；分度的|84|段階的な；目盛りのついた；卒業した|h|Helen graduated from high school last year.|海倫去年從高中畢業了。|ヘレンは去年高校を卒業した。
-gratis|adv.|免費地；白送地；免費的|84|無料で；無償の|h|||
-guardianship|n.|監護；保護；守護|84|後見；保護|v|||
+gratis|adv.|免費地；白送地；免費的|84|無料で；無償の|h|Visitors get a free drink gratis on their first day.|訪客在第一天可以免費領一杯飲料。|訪問者は初日に無料で飲み物がもらえる。
+guardianship|n.|監護；保護；守護|84|後見；保護|v|The court gave the aunt guardianship of the child.|法院把孩子的監護權交給了阿姨。|裁判所は子どもの後見権をおばに与えた。
 guidebook|n.|指南；手冊；要覽|84|ガイドブック|a|While in England I often consulted the guidebook.|在英國的時候，我經常參考那本旅遊指南。|イギリスにいる間、私はよくそのガイドブックを参考にした。
 gummy|adj.|樹膠的；粘的|84|ねばねばした|b|Why aren't there any blue gummy bears?||なんで青いグミベアがないんだろ？
-gypsum|n.|石膏；用石膏處理|84|石膏；石膏で処理する|d|||
-habitable|adj.|適於居住的；可居住的|84|居住可能な；住める|h|||
+gypsum|n.|石膏；用石膏處理|84|石膏；石膏で処理する|d|Gypsum is used to make plaster and walls.|石膏被用來製作灰泥與牆壁。|石膏は漆喰や壁を作るのに使われる。
+habitable|adj.|適於居住的；可居住的|84|居住可能な；住める|h|Scientists are searching for a habitable planet.|科學家正在尋找適合居住的行星。|科学者たちは居住可能な惑星を探している。
 hag|n.|女巫；醜老太婆；魔女；砍|84|醜い老婆；魔女|h|One day I, too, would like to be a mean old hag.||いつか私も、意地悪ばあさんになってみたいものだわ。
-hardline|n.|強硬路線|84|強硬路線；強硬な|h|||
+hardline|n.|強硬路線|84|強硬路線；強硬な|h|The party took a hardline stance on taxes.|該黨在稅收問題上採取強硬路線。|その党は税金について強硬な立場を取った。
 headlight|n.|前燈；桅燈|84|ヘッドライト|a|I was dazzled by the headlights of an approaching car.|我被前方駛來的車的車頭燈晃得眼花。|僕は前から来る自動車のヘッドライトで目がくらんだ。
-headliner|n.|寫標題的記者|84|見出しを書く記者；人気スター；主役|h|||
-heady|adj.|頑固的；任性的；性急的|84|酔わせる；興奮させる；性急な|h|||
-hereinafter|adv.|以下；在下文中|84|以下；今後は|h|||
-hexagonal|adj.|六角形的；六邊的；底面為六角的|84|六角形の；六辺の|h|||
-honeycomb|n.|蜂巢；蜂房；蜂窩；蜂巢的|84|ハニカム|b|||
+headliner|n.|寫標題的記者|84|見出しを書く記者；人気スター；主役|h|The headliner of the festival will play last.|音樂節的壓軸主角將最後登場。|フェスのヘッドライナーが最後に演奏する。
+heady|adj.|頑固的；任性的；性急的|84|酔わせる；興奮させる；性急な|h|The heady smell of flowers filled the garden.|濃烈醉人的花香充滿了花園。|頭がくらくらするほどの花の香りが庭に満ちていた。
+hereinafter|adv.|以下；在下文中|84|以下；今後は|h|The seller, hereinafter called the owner, agrees to the terms.|賣方（以下稱業主）同意這些條款。|売主（以下、所有者という）は条件に同意する。
+hexagonal|adj.|六角形的；六邊的；底面為六角的|84|六角形の；六辺の|h|The bees build hexagonal cells in the hive.|蜜蜂在蜂巢裡築起六角形的巢室。|ミツバチは巣箱に六角形の巣房を作る。
+honeycomb|n.|蜂巢；蜂房；蜂窩；蜂巢的|84|ハニカム|b|The honeycomb was full of golden honey.|蜂巢裡滿是金黃色的蜂蜜。|ハチの巣は金色の蜜でいっぱいだった。
 honk|n.|雁鳴；汽車的喇叭聲；雁鳴叫；按汽車喇叭|84|雁の鳴き声；クラクション；クラクションを鳴らす|h|Tom honked his horn at Mary.||トムはメアリーにクラクションを鳴らした。
-hopelessness||絕望|84|絶望；希望のなさ|d|||
+hopelessness||絕望|84|絶望；希望のなさ|d|A feeling of hopelessness filled the room.|一種絕望感充滿了整個房間。|絶望感が部屋に満ちた。
 hotly|adv.|暑熱地；激烈地；熱心地|84|熱く；激しく；熱心に|h|The question was hotly disputed in the meeting.||その問題は会合で激しく論議された。
-householder|n.|一家之主；家長；戶長|84|世帯主；家長|d|||
-housemate|n.|住在同一所房子裡的人|84|同居人；同居者|d|||
-humanly|adv.|從人的角度；充滿人性地；在人力所及範圍|84|人間として；人間的に；人の力で|h|||
+householder|n.|一家之主；家長；戶長|84|世帯主；家長|d|The householder must sign the form.|戶長必須在表格上簽名。|世帯主は書類に署名しなければならない。
+housemate|n.|住在同一所房子裡的人|84|同居人；同居者|d|My housemate cooks dinner on Mondays.|我的室友每週一煮晚餐。|ルームメイトは月曜日に夕食を作る。
+humanly|adv.|從人的角度；充滿人性地；在人力所及範圍|84|人間として；人間的に；人の力で|h|We will do everything that is humanly possible to help.|我們會盡人力所能及的一切來幫忙。|私たちは人間としてできることはすべてして助ける。
 hungover|adj.|因餘醉未醒感到難受的；心裡難受的|84|二日酔いの；気分が悪い|h|Could you please speak more quietly? I'm hungover.||もう少し抑えてしゃべってもらえませんか？二日酔いなんです。
-hypothetically|adv.|假設地；假想地|84|仮に；仮説として；仮定的に|h|||
-hysterically|adv.|歇斯底里地|84|ヒステリックに；異常に|h|||
-idealized||理想化的|84|理想化された|h|||
-idiosyncratic|adj.|特質的；異質的；特殊的|84|独特の；特異な；特有の|h|||
+hypothetically|adv.|假設地；假想地|84|仮に；仮説として；仮定的に|h|Hypothetically, what would you do with a million dollars?|假設一下，你會拿一百萬美元做什麼？|仮に百万ドルあったら、あなたはどうしますか。
+hysterically|adv.|歇斯底里地|84|ヒステリックに；異常に|h|The audience laughed hysterically at the joke.|觀眾聽了笑話後笑得歇斯底里。|観客はそのジョークに大笑いした。
+idealized||理想化的|84|理想化された|h|She has an idealized view of life in the city.|她對城市生活有理想化的看法。|彼女は都会の暮らしを理想化して見ている。
+idiosyncratic|adj.|特質的；異質的；特殊的|84|独特の；特異な；特有の|h|He has an idiosyncratic way of speaking.|他有一種獨特的說話方式。|彼は独特な話し方をする。
 idly|adv.|懶惰地；空閒地|84|ぼんやりと；何もせずに|b|She was idly looking out of the window.|她無所事事地看向窗外|彼女はぼんやりと窓の外を眺めていた。
 idolize|v.|把...當偶像崇拜；極端崇拜；醉心於；崇拜偶像|84|崇拝する；心酔する|h|Is it normal that many young people these days idolize pretty boy stars?|現在很多年輕人追捧小鮮肉的現象正常嗎？|
-immunize|v.|使免疫；賦予免疫性|84|免疫を与える；予防接種する|h|||
+immunize|v.|使免疫；賦予免疫性|84|免疫を与える；予防接種する|h|The nurse will immunize the children against measles.|護理師會為孩子們接種麻疹疫苗。|看護師は子どもたちに麻疹の予防接種をする。
 impactful|adj.|有效的；有力的|84|影響力の大きい；効果的な|h|There's nothing really impactful about this commercial, but I remember it well.||このコマーシャル、インパクトないけどよく覚えてる。
 impinge|v.|撞擊；起作用；侵犯|84|影響する；侵害する；ぶつかる|h|The sudden glare impinged painfully on his eyes.||突然の強い光を受けて彼の目は痛いほどだった。
-impossibly|adv.|不可能地；難以置信地|84|信じがたいほど；ありえないほど|h|||
-impressively|adv.|令人難忘地；感人地|84|印象的に；見事に|h|||
-incursion|n.|侵入；侵略；奇襲|84|侵入；侵略；急襲|d|||
-inescapable|adj.|逃不掉的；不可避免的|84|避けられない；逃れられない|h|||
-inexcusable|adj.|沒法辯解的；不可寬赦的|84|言い訳できない；許しがたい|v|||
+impossibly|adv.|不可能地；難以置信地|84|信じがたいほど；ありえないほど|h|The line was impossibly long on opening day.|開幕日的隊伍長得不可思議。|初日の行列は信じられないほど長かった。
+impressively|adv.|令人難忘地；感人地|84|印象的に；見事に|h|The young swimmer performed impressively in the final.|這位年輕的游泳選手在決賽中表現得令人印象深刻。|その若い水泳選手は決勝で見事な泳ぎを見せた。
+incursion|n.|侵入；侵略；奇襲|84|侵入；侵略；急襲|d|The army's incursion into the area caused panic.|軍隊侵入該地區引發恐慌。|軍の侵入はその地域にパニックを起こした。
+inescapable|adj.|逃不掉的；不可避免的|84|避けられない；逃れられない|h|The conclusion was inescapable after seeing the facts.|看過事實後，這個結論是無可避免的。|事実を見た後では、その結論は避けられなかった。
+inexcusable|adj.|沒法辯解的；不可寬赦的|84|言い訳できない；許しがたい|v|Leaving without saying goodbye was inexcusable.|不告而別是不可原諒的。|別れも言わずに去るのは許しがたいことだった。
 inexperience|n.|無經驗；不熟練|84|経験不足；不慣れ|h|He is young and inexperienced, but quite enterprising.||彼は若くて未経験だがやる気満々だ。
-inhibitory|adj.|禁止的；抑制的|84|抑制する；禁止の|h|||
-inoculate|v.|接種；嫁接|84|予防接種する；植え付ける；接種する|h|||
-inquirer|n.|詢問者；探究者；調查者|84|問い合わせる人；調査者|h|||
-inscrutable|adj.|難以瞭解的；不能預測的|84|窺い知れない；不可解な；謎めいた|h|||
-integrative|adj.|綜合的；一體化的|84|統合的な；一体化の|h|||
-intently|adv.|一心一意地；心無旁物地；專心地|84|熱心に；じっと|a|||
+inhibitory|adj.|禁止的；抑制的|84|抑制する；禁止の|h|The drug has an inhibitory effect on the growth of cells.|這種藥物對細胞生長有抑制作用。|その薬は細胞の成長に抑制的な効果がある。
+inoculate|v.|接種；嫁接|84|予防接種する；植え付ける；接種する|h|The nurse will inoculate the children next week.|護理師下週將為孩子們接種疫苗。|看護師は来週、子どもたちに予防接種をする。
+inquirer|n.|詢問者；探究者；調查者|84|問い合わせる人；調査者|h|The inquirer asked for the price of the room.|詢問的人問了房間的價格。|問い合わせた人は部屋の値段を尋ねた。
+inscrutable|adj.|難以瞭解的；不能預測的|84|窺い知れない；不可解な；謎めいた|h|His inscrutable smile gave nothing away.|他那令人難以捉摸的微笑什麼也沒透露。|彼の読めない笑みは何も語らなかった。
+integrative|adj.|綜合的；一體化的|84|統合的な；一体化の|h|The school uses an integrative approach to teach science and art.|學校採用整合的方式來教自然與藝術。|その学校は理科と美術を統合的に教えている。
+intently|adv.|一心一意地；心無旁物地；專心地|84|熱心に；じっと|a|The cat watched the bird intently.|貓專注地盯著那隻鳥。|猫は鳥をじっと見つめた。
 intermission|n.|中止；中斷；停頓|84|幕間；中入り|b|It was raining all day long without intermission.||雨は途切れることなく一日中ふりつづいた。
-intoxicating|adj.|醉人的；使人興奮的|84|酔わせる；陶酔させる|h|||
-inuit|adj.|因紐特人的|84|イヌイット|b|||
+intoxicating|adj.|醉人的；使人興奮的|84|酔わせる；陶酔させる|h|The intoxicating smell of fresh bread filled the street.|剛出爐麵包的醉人香氣瀰漫整條街。|焼きたてのパンの酔わせるような香りが通りに満ちていた。
+inuit|adj.|因紐特人的|84|イヌイット|b|The inuit hunters traveled across the ice by sled.|因紐特獵人乘雪橇穿越冰面。|イヌイットの猟師たちはそりで氷の上を移動した。
 invigorating|adj.|精力充沛的；生氣勃勃的|84|元気づける；活力を与える|h|It's invigorating to breathe the brisk, fresh mountain air.||山でおいしい空気をすうと気分も爽快です。
-invisibility|n.|看不見；難覺察的；看不見的東西|84|目に見えないこと|b|||
-jaunt|n.|遠足；徒步旅遊|84|小旅行；遠出；散策|h|||
-jaunty|adj.|快活的；活潑的；輕快的|84|軽快な；陽気な；得意げな|h|||
+invisibility|n.|看不見；難覺察的；看不見的東西|84|目に見えないこと|b|The magician's trick depends on the invisibility of the thread.|魔術師的把戲取決於那條線是否看不見。|奇術師のトリックは糸が見えないことにかかっている。
+jaunt|n.|遠足；徒步旅遊|84|小旅行；遠出；散策|h|We took a short jaunt to the lake on Sunday.|週日我們到湖邊短途旅遊。|日曜日、私たちは湖まで小旅行をした。
+jaunty|adj.|快活的；活潑的；輕快的|84|軽快な；陽気な；得意げな|h|He walked with a jaunty step down the street.|他以輕快的步伐走在街上。|彼は軽快な足取りで通りを歩いた。
 jester|n.|講笑話的人；小丑|84|道化師；冗談を言う人|h|Have you met the new court jester?|你見過新來的宮廷小丑了嗎？|
-juggernaut|n.|世界主宰|84|巨大な力；圧倒的な勢力|h|||
-kazakh|n.|哈薩克人|84|カザフ人；カザフの|h|||
-kiddie|n.|小孩；小傢伙|84|子ども|b|||
+juggernaut|n.|世界主宰|84|巨大な力；圧倒的な勢力|h|The company became a juggernaut in the tech world.|這家公司成了科技界不可阻擋的巨頭。|その会社はテクノロジー業界の巨人になった。
+kazakh|n.|哈薩克人|84|カザフ人；カザフの|h|A kazakh herder rode across the wide steppe.|一位哈薩克牧人騎馬穿越遼闊的草原。|カザフ人の牧夫は広い草原を馬で駆けた。
+kiddie|n.|小孩；小傢伙|84|子ども|b|The kiddie pool was full of laughing children.|兒童泳池裡滿是歡笑的孩子。|子ども用プールは笑う子どもたちでいっぱいだった。
 kimono|n.|和服；寬大晨衣|84|着物|a|Will you put on this kimono?|你會穿這件和服嗎？|この着物を着ませんか。
-kinetics|n.|動力學|84|動力学；速度論|h|||
+kinetics|n.|動力學|84|動力学；速度論|h|Chemical kinetics studies how fast reactions happen.|化學動力學研究反應發生的速度。|化学動力学は反応がどれくらい速く起こるかを研究する。
 knickers|n.|短褲；燈籠褲|85|ニッカーズ|a|In Spain, they wear red boxers or knickers on Christmas.|在西班牙，聖誕節要穿紅內褲紅內衣。|
-knoll|n.|小山；圓丘；敲鐘|85|小丘；丸い小山；鐘を鳴らす|d|||
+knoll|n.|小山；圓丘；敲鐘|85|小丘；丸い小山；鐘を鳴らす|d|We had a picnic on a grassy knoll.|我們在一個長滿草的小丘上野餐。|私たちは草の生えた小さな丘でピクニックをした。
 lark|n.|雲雀；百靈鳥；歡樂；嬉耍|85|ヒバリ；ふざけ|b|If the sky falls we shall catch larks.||取り越し苦労はするな。
-latency|n.|潛伏；潛在|85|潜時；レイテンシー|b|||
+latency|n.|潛伏；潛在|85|潜時；レイテンシー|b|The network's latency was too high for the video call.|網路延遲太高，無法進行視訊通話。|ネットワークの遅延が大きすぎてビデオ通話ができなかった。
 libido|n.|性的衝動；性慾|85|リビドー|b|My wife has no libido since she got pregnant. What can I do?|老婆懷孕沒了性慾我該怎麼辦？|
-libra|n.|磅；天秤座|85|天秤座；ポンド|v|||
-liege|n.|君主；王侯；臣下；君主的|85|君主；主君；家臣|d|||
+libra|n.|磅；天秤座|85|天秤座；ポンド|v|Libra is the sign of the scales in the zodiac.|天秤座是星座中象徵天秤的星座。|てんびん座は星座の中で天秤を表す。
+liege|n.|君主；王侯；臣下；君主的|85|君主；主君；家臣|d|The knight swore loyalty to his liege.|騎士向他的君主宣誓效忠。|騎士は主君に忠誠を誓った。
 lightness|n.|光亮度；淺淡；輕率|85|明るさ；軽さ；軽率さ|d|Our planet moves in space with the lightness of a bird in flight.||私たちの惑星は飛ぶ鳥の気軽さで宇宙を動いている。
 likable|adj.|可愛的|85|好感の持てる；愛らしい|h|For all his faults, Sam is still a very likable person.||彼の欠点にもかかわらずサムはとても好ましい人物だ。
-lustre|n.|光彩；榮譽；光澤；有光澤|85|光沢；栄光|d|||
-macabre|adj.|以死亡為主題的；可怕的|85|死を題材とした；不気味な；恐ろしい|h|||
-magenta|n.|品紅色；洋紅|85|マゼンタ|b|||
-magnification|n.|擴大；放大率；放大的複製品|85|拡大；倍率|a|||
-mailer|n.|郵寄者；郵船；包裝郵件的東西|85|郵送者；郵送用封筒；郵送船|h|||
-marketer|n.|趕集者；市場商人|85|マーケター|b|||
-mausoleum|n.|陵墓；陰森森的大廈|85|霊廟；陵墓|v|||
-maw|n.|第四胃；嗉囊；胃|85|第四胃；胃袋|d|||
-medicated|adj.|加入藥品/藥物的；藥制的；食藥的|85|薬を含んだ；薬効のある；薬用の|h|||
-melodramatic|adj.|傳奇劇風格的；戲劇似的；誇張的|85|芝居がかった；メロドラマ風の；大げさな|h|||
-metaphorically|adv.|比喻地；隱喻地|85|比喩的に；象徴的に|h|||
-midwifery|n.|助產術；產科學|85|助産|b|||
-minster|n.|修道院附屬的教堂；大教堂|85|大聖堂；修道院付属の教会|h|||
+lustre|n.|光彩；榮譽；光澤；有光澤|85|光沢；栄光|d|Years of use had taken the lustre from the old silver.|多年使用讓這件舊銀器失去了光澤。|長年の使用で古い銀器は輝きを失った。
+macabre|adj.|以死亡為主題的；可怕的|85|死を題材とした；不気味な；恐ろしい|h|The film told a macabre story set in a graveyard.|這部電影講述了發生在墓地裡的陰森故事。|その映画は墓地を舞台にした不気味な物語を描いている。
+magenta|n.|品紅色；洋紅|85|マゼンタ|b|She chose a bright magenta for the flowers.|她為花朵選了一種亮眼的洋紅色。|彼女は花に鮮やかなマゼンタを選んだ。
+magnification|n.|擴大；放大率；放大的複製品|85|拡大；倍率|a|The microscope gives a magnification of one hundred times.|這台顯微鏡的放大倍率是一百倍。|その顕微鏡の拡大率は百倍だ。
+mailer|n.|郵寄者；郵船；包裝郵件的東西|85|郵送者；郵送用封筒；郵送船|h|The shop put a mailer in every customer's box.|這家店在每位顧客的信箱裡放了一份郵寄廣告。|その店はすべての顧客の郵便受けにダイレクトメールを入れた。
+marketer|n.|趕集者；市場商人|85|マーケター|b|The marketer planned a new campaign for spring.|行銷人員為春季規劃了新的活動。|マーケターは春の新しいキャンペーンを計画した。
+mausoleum|n.|陵墓；陰森森的大廈|85|霊廟；陵墓|v|The king's mausoleum stands on a hill outside the city.|國王的陵墓座落在城外的山丘上。|王の霊廟は街の外の丘の上に立っている。
+maw|n.|第四胃；嗉囊；胃|85|第四胃；胃袋|d|The lion opened its huge maw and roared.|獅子張開巨大的嘴巴咆哮。|ライオンは巨大な口を開けて吠えた。
+medicated|adj.|加入藥品/藥物的；藥制的；食藥的|85|薬を含んだ；薬効のある；薬用の|h|She bought a medicated cream for her dry skin.|她為乾燥的皮膚買了藥用乳霜。|彼女は乾燥肌のために薬用クリームを買った。
+melodramatic|adj.|傳奇劇風格的；戲劇似的；誇張的|85|芝居がかった；メロドラマ風の；大げさな|h|His speech was a bit melodramatic for a small meeting.|他的發言對一場小型會議來說有點太誇張戲劇化。|小さな会議にしては、彼のスピーチは少し大げさだった。
+metaphorically|adv.|比喻地；隱喻地|85|比喩的に；象徴的に|h|He was speaking metaphorically when he said his job was a jungle.|他說工作是一座叢林時，是在打比方。|仕事はジャングルだと言ったとき、彼は比喩的に話していた。
+midwifery|n.|助產術；產科學|85|助産|b|She studied midwifery to help mothers give birth.|她研讀助產學來幫助媽媽生產。|彼女は母親の出産を助けるために助産学を学んだ。
+minster|n.|修道院附屬的教堂；大教堂|85|大聖堂；修道院付属の教会|h|The minster was built almost a thousand years ago.|這座大教堂建於將近一千年前。|その大聖堂は千年近く前に建てられた。
 misread|v.|讀錯；看錯|85|読み間違える；誤解する|d|Tom, did you misread something here? Your answer doesn't match the question.||トム、ここ読み間違えたんじゃない？質問と答えが合ってないよ。
-monsignor|n.|大人；閣下；有此榮銜神職者|85|高位聖職者；猊下|h|||
+monsignor|n.|大人；閣下；有此榮銜神職者|85|高位聖職者；猊下|h|The monsignor spoke quietly with the visitors.|那位蒙席神父輕聲地與訪客交談。|モンシニョールは訪問者と静かに話した。
 moonshine|n.|月光；大話；非法釀製的酒|85|月光；たわごと；密造酒|d|That old man had been making moonshine for fifty years.||あの老人は５０年も自家製ウイスキーを作っていた。
-morbidity|n.|病態；發病；罹病率|85|罹患率；病的状態|h|||
+morbidity|n.|病態；發病；罹病率|85|罹患率；病的状態|h|The study looked at morbidity rates in older adults.|這項研究探討了老年人的罹病率。|その研究は高齢者の罹患率を調べた。
 mortify|v.|抑制；苦修；使受辱；禁慾|85|屈辱を与える；禁欲する；屈辱を感じさせる|h|He was mortified at his failure in business.||彼は事業の失敗を悔しがった。
-mortuary|n.|停屍間；太平間；喪葬的；悲哀的|85|霊安室；死体安置所；葬式の|d|||
-mousse|n.|奶油凍|85|ムース|a|||
-muffler|n.|圍巾；頭巾；無指手套|85|襟巻き；マフラー；消音器|d|||
+mortuary|n.|停屍間；太平間；喪葬的；悲哀的|85|霊安室；死体安置所；葬式の|d|The body was taken to the mortuary.|遺體被送到了太平間。|遺体は霊安室に運ばれた。
+mousse|n.|奶油凍|85|ムース|a|She made a light chocolate mousse for dessert.|她做了一道清爽的巧克力慕斯當甜點。|彼女はデザートに軽いチョコレートムースを作った。
+muffler|n.|圍巾；頭巾；無指手套|85|襟巻き；マフラー；消音器|d|He wrapped a warm muffler around his neck.|他在脖子上圍了一條暖和的圍巾。|彼は首に暖かいマフラーを巻いた。
 mull|n.|軟薄布；混亂；研磨；細想|85|熟考する；思案する|h|He's been mulling over this idea he unveiled ever since he joined.||披露したこの構想は、彼が加入してからずっと温めてきた。
 mushy|adj.|濃粥狀的；含糊不清；感傷的|85|どろどろした；感傷的な；ぐにゃぐにゃの|h|The flesh of this watermelon is too mushy.|這西瓜瓤兒太肉。|
-mutt|n.|傻子；笨蛋；狗|85|間抜け；雑種犬|h|||
-myocardial|adj.|心肌的|85|心筋の|h|||
-narcissism|n.|自我陶醉；自戀|85|ナルシシズム|b|||
-naturalized|adj.|自然化的；歸化的；接收入籍；使歸化|85|帰化した；国籍を取得した；自然になじんだ|h|||
-navel|n.|臍；肚臍；中央|85|へそ|a|||
-neophyte|n.|新入教者；新信徒|85|新参者；初心者；新信者|d|||
-nitric|adj.|氮的；含氮的；硝石的|85|窒素の；硝酸の|h|||
+mutt|n.|傻子；笨蛋；狗|85|間抜け；雑種犬|h|The friendly mutt followed us all the way home.|那隻友善的雜種狗一路跟著我們回家。|人懐っこい雑種犬が家までずっとついてきた。
+myocardial|adj.|心肌的|85|心筋の|h|The doctor explained that myocardial tissue needs a steady supply of blood.|醫生解釋說，心肌組織需要穩定的血液供應。|医師は心筋組織には安定した血液の供給が必要だと説明した。
+narcissism|n.|自我陶醉；自戀|85|ナルシシズム|b|Narcissism is the habit of loving yourself too much.|自戀就是過度愛自己的習慣。|ナルシシズムとは自分を愛しすぎる癖のことだ。
+naturalized|adj.|自然化的；歸化的；接收入籍；使歸化|85|帰化した；国籍を取得した；自然になじんだ|h|He is a naturalized citizen who moved here as a child.|他是個歸化公民，小時候就搬到這裡。|彼は子どものころにここへ移り住んだ帰化市民だ。
+navel|n.|臍；肚臍；中央|85|へそ|a|The baby's navel healed quickly after birth.|寶寶的肚臍在出生後很快就癒合了。|赤ちゃんのへそは生まれた後すぐに治った。
+neophyte|n.|新入教者；新信徒|85|新参者；初心者；新信者|d|The neophyte priest was nervous at his first service.|那位新任神父在第一次主持儀式時很緊張。|新米の司祭は初めての礼拝で緊張していた。
+nitric|adj.|氮的；含氮的；硝石的|85|窒素の；硝酸の|h|Nitric acid is a strong chemical used in labs.|硝酸是實驗室中使用的強酸。|硝酸は研究室で使われる強い薬品だ。
 nitrous|adj.|氮的；含氮的；硝石的|85|亜窒素の；亜硝酸の；硝石の|h|Nitrous oxide stopped being used as an anaesthetic a long time ago.||笑気は麻酔としてもはや使用されていない。
-normality|n.|常態|85|正常；常態；通常性|h|||
-northerly|adj.|北方的；向北的；來自北方的；向北|85|北の；北向きの；北からの|h|||
-nothingness|n.|無；微不足道；無價值|85|無；空虚；取るに足らないこと|h|||
-obstructive|adj.|引起阻塞的；阻礙的；妨礙的；妨礙物|85|妨害的な；閉塞性の|h|||
-offensively|adv.|冒犯地；討厭地|85|不快なほど；攻撃的に|h|||
-ontology|n.|存在論；本體論；實體論|85|オントロジー|b|||
-operatic|adj.|歌劇的；歌劇風格的|85|オペラの；大げさな|h|||
-ophthalmology|n.|眼科學|85|眼科|a|||
-oratory|n.|演講；雄辯術；演講術|85|弁論；雄弁術；演説術|d|||
-orbiter|n.|軌道飛行器；人造衛星|85|周回衛星；軌道探査機|h|||
-orca|n.|逆戟鯨；類逆戟鯨；魔鬼|85|しゃち；グランパス|b|||
+normality|n.|常態|85|正常；常態；通常性|h|After the storm, the town slowly returned to normality.|暴風雨過後，小鎮慢慢恢復了常態。|嵐の後、町はゆっくりと平常に戻った。
+northerly|adj.|北方的；向北的；來自北方的；向北|85|北の；北向きの；北からの|h|A northerly wind made the day colder.|北風讓這一天更冷了。|北風でその日はいっそう寒くなった。
+nothingness|n.|無；微不足道；無價值|85|無；空虚；取るに足らないこと|h|He stared into the dark and felt only nothingness.|他凝視黑暗，只感受到一片虛無。|彼は闇を見つめ、ただ虚無を感じた。
+obstructive|adj.|引起阻塞的；阻礙的；妨礙的；妨礙物|85|妨害的な；閉塞性の|h|The company was fined for obstructive behavior during the inspection.|公司因在檢查期間的阻撓行為而被罰款。|その会社は検査中の妨害行為で罰金を科された。
+offensively|adv.|冒犯地；討厭地|85|不快なほど；攻撃的に|h|He spoke so offensively that the guests left.|他說話冒犯得讓客人們都離開了。|彼があまりに無礼な話し方をしたので、客は帰ってしまった。
+ontology|n.|存在論；本體論；實體論|85|オントロジー|b|She took a class in ontology at university.|她在大學修了一門本體論的課。|彼女は大学で存在論の授業を取った。
+operatic|adj.|歌劇的；歌劇風格的|85|オペラの；大げさな|h|The singer has a strong operatic voice.|那位歌手有一副強而有力的歌劇嗓音。|その歌手は力強いオペラ的な声を持っている。
+ophthalmology|n.|眼科學|85|眼科|a|She works as a doctor in ophthalmology.|她是眼科醫師。|彼女は眼科医として働いている。
+oratory|n.|演講；雄辯術；演講術|85|弁論；雄弁術；演説術|d|The lawyer was famous for his powerful oratory.|那位律師以強而有力的演說聞名。|その弁護士は力強い弁論で有名だった。
+orbiter|n.|軌道飛行器；人造衛星|85|周回衛星；軌道探査機|h|The orbiter circled the planet for two years.|軌道探測器繞行這顆行星兩年。|周回機は二年間その惑星を回り続けた。
+orca|n.|逆戟鯨；類逆戟鯨；魔鬼|85|しゃち；グランパス|b|A pod of orca swam past the boat.|一群虎鯨從船邊游過。|シャチの群れが船のそばを泳いでいった。
 origami|n.|摺紙手工|85|折り紙|a|He told me where to buy origami.||彼は私にどこで折り紙が買えるのか教えてくれた。
-orthopaedic|adj.|整形術的；整形學的|85|整形外科の；骨の|h|||
-oscillation|n.|振動；動搖；變動|85|振動；発振|a|||
-oscillator|n.|動搖的人；擺動物；振動器|85|発振器|b|||
+orthopaedic|adj.|整形術的；整形學的|85|整形外科の；骨の|h|He visited an orthopaedic doctor for his knee.|他為了膝蓋去看骨科醫生。|彼は膝のために整形外科医を受診した。
+oscillation|n.|振動；動搖；變動|85|振動；発振|a|The oscillation of the bridge worried the engineers.|橋的擺動讓工程師們很擔心。|橋の揺れは技術者たちを心配させた。
+oscillator|n.|動搖的人；擺動物；振動器|85|発振器|b|The radio uses an oscillator to make a steady signal.|收音機利用振盪器產生穩定的訊號。|ラジオは安定した信号を作るために発振器を使っている。
 ostracize|v.|流放；放逐；排斥|85|追放する；仲間外れにする；排斥する|h|I was ostracized by everyone.||みんなが私をのけ者にしたの。
 ostrich|n.|鴕鳥|85|だちょう；オストリッチ|b|An ostrich does not fly through the air.|駝鳥不會在空中飛。|ダチョウは空中を飛ばない。
-outrun|v.|超過；逃脫|85|より速く走る；逃げ切る|b|||
-ovary|n.|卵巢；子房；果核|85|卵巣；子房|a|||
+outrun|v.|超過；逃脫|85|より速く走る；逃げ切る|b|The dog tried to outrun the boy across the field.|那隻狗試著在田野上跑得比男孩快。|犬は野原で少年より速く走ろうとした。
+ovary|n.|卵巢；子房；果核|85|卵巣；子房|a|The ovary is part of the female reproductive system.|卵巢是女性生殖系統的一部分。|卵巣は女性の生殖器官の一部だ。
 overjoyed|adj.|狂喜的；非常高興的|85|大喜びの；狂喜した|h|He was overjoyed to find out that his son had succeeded.||彼は息子が成功した事を知って狂喜した。
-overseer|n.|監督；工頭|85|監督者；現場監督；管理者|h|||
-pacemaker|n.|帶步人；標兵；起搏器|85|ペースメーカー|a|||
+overseer|n.|監督；工頭|85|監督者；現場監督；管理者|h|The overseer checked the workers' progress each hour.|監工每個小時都檢查工人的進度。|現場監督は毎時間、作業員の進み具合を確認した。
+pacemaker|n.|帶步人；標兵；起搏器|85|ペースメーカー|a|The old man had a pacemaker fitted last year.|那位老先生去年裝了心律調節器。|その老人は昨年ペースメーカーを入れた。
 panty|n.|女褲；童褲|85|パンティー；子供用パンツ|h|||
 panzer|adj.|裝甲的；裝甲車；坦克|85|装甲；戦車|h|||
 paprika|n.|紅燈籠辣椒；紅椒色|85|パプリカ；赤唐辛子|d|Add one teaspoon of paprika.||パプリカを小さじ１杯、入れて。
 parse|v.|從語法上分析|85|構文解析する；文法的に分析する|h|How do you parse this sentence?|你怎麼分析這句話？|
-patchy|adj.|補綴的；湊合的；不調和的|85|継ぎ接ぎの；むらのある；まばらな|h|||
-pathogenic|adj.|致病的；成為病原的；病原的|85|病原性の；病気を起こす|h|||
-pent|adj.|被關禁的；被關起來的；單斜頂棚|85|閉じ込められた；陸屋根の|h|||
+patchy|adj.|補綴的；湊合的；不調和的|85|継ぎ接ぎの；むらのある；まばらな|h|The weather forecast calls for patchy fog in the morning.|天氣預報說早晨會有零星的霧。|天気予報によると、朝はところどころ霧が出る。
+pathogenic|adj.|致病的；成為病原的；病原的|85|病原性の；病気を起こす|h|Some pathogenic bacteria can cause serious illness.|有些致病細菌會引起嚴重的疾病。|病原性の細菌の中には重い病気を起こすものがある。
+pent|adj.|被關禁的；被關起來的；單斜頂棚|85|閉じ込められた；陸屋根の|h|The pent-up anger finally burst out of him.|積壓已久的怒氣終於從他身上爆發出來。|抑えつけていた怒りがついに彼から噴き出した。
 perky|adj.|得意洋洋的；快活的；敏捷的|85|元気な；快活な；はつらつとした|h|You're in perky form, aren't you?||ノってるね。
-petrochemical|adj.|石化的；石化製品的；岩石化學的；石化產品|85|石油化学の；石油化学製品|h|||
-phishing||網路仿冒|85|フィッシング|b|||
-pituitary|n.|腦垂體；垂體制劑|85|脳下垂体の；脳下垂体製剤|h|||
-plasticity|n.|可塑性；柔軟性；立體感|85|可塑性|b|||
+petrochemical|adj.|石化的；石化製品的；岩石化學的；石化產品|85|石油化学の；石油化学製品|h|The region has a large petrochemical industry.|這個地區有大規模的石化工業。|その地域には大規模な石油化学産業がある。
+phishing||網路仿冒|85|フィッシング|b|Phishing emails try to trick you into giving away your password.|網路釣魚郵件試圖騙你交出密碼。|フィッシングメールはパスワードをだまし取ろうとする。
+pituitary|n.|腦垂體；垂體制劑|85|脳下垂体の；脳下垂体製剤|h|The pituitary gland controls many hormones.|腦下垂體控制許多荷爾蒙。|下垂体は多くのホルモンを調節している。
+plasticity|n.|可塑性；柔軟性；立體感|85|可塑性|b|The plasticity of the young brain helps children learn fast.|年輕大腦的可塑性幫助孩子快速學習。|若い脳の可塑性は子どもが早く学ぶのを助ける。
 playfully|adv.|開玩笑地；好遊玩地|85|ふざけて；戯れに；遊び心で|h|Tom's dog bit him playfully.|湯姆的狗鬧著玩似地咬了他一下。|トムの犬は戯れに彼を噛んだ。
 pliers|n.|鉗子|85|プライヤー|b|Put the pliers in the tool box.|把鉗子放在工具箱裡。|ペンチを道具箱に納めといて。
 plowed|v.|耕；犁耕；費力穿過|85|耕した；苦労して進んだ|h|The farmer plowed his field all day.||農場主は一日中畑を耕した。
-polyethylene|n.|聚乙烯|85|ポリエチレン|a|||
-polymerase|n.|聚合酶|85|ポリメラーゼ|b|||
+polyethylene|n.|聚乙烯|85|ポリエチレン|a|Polyethylene is used to make plastic bags.|聚乙烯被用來製作塑膠袋。|ポリエチレンはビニール袋を作るのに使われる。
+polymerase|n.|聚合酶|85|ポリメラーゼ|b|The enzyme polymerase copies DNA inside the cell.|聚合酶在細胞內複製DNA。|ポリメラーゼという酵素は細胞内でDNAを複製する。
 pomegranate|n.|石榴|85|ざくろ|b|Tom told me where I could buy pomegranates.||どこでザクロが買えるのか、トムが教えてくれたんだ。
 pomp|n.|壯麗；盛觀；誇耀|85|壮麗さ；華やかさ；誇示|h|The new community center was inaugurated yesterday with pomp and circumstance.|新的社群中心在昨天隆重落成。|
-popper|n.|發出砰的響聲的人|85|ぱちんと鳴らすもの；押しボタン|h|||
-pragmatism|n.|實用主義|85|プラグマティズム|a|||
+popper|n.|發出砰的響聲的人|85|ぱちんと鳴らすもの；押しボタン|h|He is a popper of balloons at every party.|他在每場派對上都是那個戳破氣球的人。|彼はどのパーティーでも風船を割る係だ。
+pragmatism|n.|實用主義|85|プラグマティズム|a|His pragmatism helped him find solutions quickly.|他的實用主義幫助他很快找到解決辦法。|彼の実用主義のおかげで、すぐに解決策が見つかった。
 predilection|n.|嗜好；偏愛|85|偏愛；好み；嗜好|h|I have a predilection for beef.||私の好みはどちらかというと牛肉ですね。
-pregame|adj.|比賽前的|85|試合前の|h|||
-priestess|n.|女神職人員；女祭司|85|プリーステス|b|||
+pregame|adj.|比賽前的|85|試合前の|h|The team did a short pregame warm-up on the field.|球隊在場上做了簡短的賽前熱身。|チームは試合前に短いウォームアップをグラウンドで行った。
+priestess|n.|女神職人員；女祭司|85|プリーステス|b|The priestess lit a candle at the temple.|女祭司在神殿裡點燃了一支蠟燭。|巫女は神殿でろうそくに火をともした。
 procrastination|n.|拖延；因循；耽擱|85|先延ばし；遅延；ぐずぐずすること|d|Procrastination is the thief of time.|拖延是時間小偷。|遅延は時間泥棒である。
-promiscuous|adj.|雜亂的；混雜的；混淆的|85|乱雑な；雑多な；無節操な|h|||
-proportionally||按比例地；相配合地；適當地|85|比例して；釣り合いよく|h|||
-psalm|n.|聖詩；聖歌；詩篇；唱|85|詩編；賛美歌；聖歌|d|||
-pucker|v.|使起皺；折成褶|85|しわを寄せる；ひだを作る；しわ|h|||
-pusher|n.|推者；毒販|85|押す人；麻薬の売人|b|||
-quash|v.|撤銷；平息；鎮壓|85|無効にする；鎮圧する；かき消す|h|||
-quotient|n.|商；份額|85|商|a|||
-rabies|n.|狂犬病|85|狂犬病|b|||
-raiser|n.|提高者；飼養者；招募者|85|育てる人；提起する人；募金係|h|||
-rancid|adj.|像油脂腐臭味的；腐臭的|85|腐敗した；油が悪臭を放つ|h|||
-recalcitrant|adj.|反抗的；反對的；頑抗的；反抗者|85|反抗的な；手に負えない|b|||
-recognisable|adj.|可辨認的；可認識的；可承認的|85|見分けられる；認識できる；確認できる|h|||
-recombinant|n.|重組；重組物|85|組み換えの；組み換え体|h|||
-recombination|n.|再組合.重組合；複合；再化合|85|再結合；組み換え；再化合|d|||
-rectum|n.|直腸|85|直腸|b|||
-refueling|n.|再加燃料；再加油|85|給油|a|||
-regressive|adj.|後退的；退化的；迴歸的|85|後退的な；退行性の；逆行する|h|||
+promiscuous|adj.|雜亂的；混雜的；混淆的|85|乱雑な；雑多な；無節操な|h|The novel describes a promiscuous crowd at a wild party.|這本小說描寫了一場狂歡派對上混亂的人群。|その小説は乱れたパーティーの雑多な人々を描いている。
+proportionally||按比例地；相配合地；適當地|85|比例して；釣り合いよく|h|The price rises proportionally with the size.|價格隨著尺寸按比例上升。|値段は大きさに比例して上がる。
+psalm|n.|聖詩；聖歌；詩篇；唱|85|詩編；賛美歌；聖歌|d|The choir sang a psalm at the service.|合唱團在禮拜中唱了一首聖詩。|聖歌隊は礼拝で詩篇を歌った。
+pucker|v.|使起皺；折成褶|85|しわを寄せる；ひだを作る；しわ|h|The sour lemon made him pucker his lips.|酸檸檬讓他把嘴唇縮了起來。|酸っぱいレモンに彼は唇をすぼめた。
+pusher|n.|推者；毒販|85|押す人；麻薬の売人|b|The police arrested a drug pusher near the school.|警方在學校附近逮捕了一名毒販。|警察は学校の近くで麻薬の売人を逮捕した。
+quash|v.|撤銷；平息；鎮壓|85|無効にする；鎮圧する；かき消す|h|The king sent troops to quash the revolt.|國王派兵去鎮壓叛亂。|王は反乱を鎮圧するために軍を送った。
+quotient|n.|商；份額|85|商|a|The intelligence quotient is a score on a mental test.|智商是心智測驗上的一個分數。|知能指数は知能検査の得点だ。
+rabies|n.|狂犬病|85|狂犬病|b|The vet gave the puppy a vaccine against rabies.|獸醫給小狗打了狂犬病疫苗。|獣医は子犬に狂犬病のワクチンを打った。
+raiser|n.|提高者；飼養者；招募者|85|育てる人；提起する人；募金係|h|He is a cattle raiser in the north.|他是北方的養牛戶。|彼は北部で牛を飼育している。
+rancid|adj.|像油脂腐臭味的；腐臭的|85|腐敗した；油が悪臭を放つ|h|The old butter smelled rancid and had to be thrown away.|那塊舊奶油聞起來有腐臭味，只好丟掉。|古いバターは腐った匂いがして、捨てなければならなかった。
+recalcitrant|adj.|反抗的；反對的；頑抗的；反抗者|85|反抗的な；手に負えない|b|The recalcitrant student refused to follow any rules.|那個桀驁不馴的學生拒絕遵守任何規定。|その反抗的な生徒はどんな規則にも従おうとしなかった。
+recognisable|adj.|可辨認的；可認識的；可承認的|85|見分けられる；認識できる；確認できる|h|Her voice was easily recognisable on the phone.|她的聲音在電話中很容易辨認。|電話でも彼女の声はすぐに分かった。
+recombinant|n.|重組；重組物|85|組み換えの；組み換え体|h|The scientists made a recombinant protein in the lab.|科學家在實驗室製造了一種重組蛋白質。|科学者たちは研究室で組換えタンパク質を作った。
+recombination|n.|再組合.重組合；複合；再化合|85|再結合；組み換え；再化合|d|Genetic recombination creates new gene combinations.|基因重組會產生新的基因組合。|遺伝子の組換えは新しい遺伝子の組み合わせを作る。
+rectum|n.|直腸|85|直腸|b|The doctor explained a test of the rectum.|醫生說明了直腸的檢查。|医師は直腸の検査について説明した。
+refueling|n.|再加燃料；再加油|85|給油|a|The refueling of the jet took only twenty minutes.|噴射機加油只花了二十分鐘。|ジェット機の給油にはたった二十分しかかからなかった。
+regressive|adj.|後退的；退化的；迴歸的|85|後退的な；退行性の；逆行する|h|The country introduced a regressive tax that hurt poor families.|該國推行了一項傷害貧窮家庭的累退稅。|その国は貧しい家庭に打撃を与える逆進税を導入した。
 regrettable|adj.|可悲的；可惜的；抱歉的|85|残念；遺憾|a|It is regrettable that you did not start earlier.||もっと早く出発すれば良かったのに。
-renege|v.|違例出牌；食言；毀約；否認|85|約束を破る；食言する；無効にする|d|||
-repugnant|adj.|討厭的；不愉快的；厭惡的|85|不快な；嫌悪すべき；反発的な|h|||
-repurchase|v.|再買；買回|85|買い戻し|a|||
-resell|v.|再賣；轉售|85|転売する；再販売する|h|||
-restorative|adj.|恢復健康的；滋補的；興奮藥；補藥|85|回復させる；強壮の；強壮剤|h|||
-resuscitation|n.|復生；復興|85|蘇生；復活；回復|d|||
-retractable|adj.|可縮回的；伸縮自如的；可取消的|85|格納式の；伸縮式の|b|||
-retroactively|adv.|逆動地；追溯地|85|遡及して；さかのぼって|h|||
-revocation|n.|廢止；取消；撤回|85|取り消し；撤回；廃止|d|||
-romanticism|n.|浪漫主義精神；浪漫主義|85|ロマンティシズム|b|||
+renege|v.|違例出牌；食言；毀約；否認|85|約束を破る；食言する；無効にする|d|He promised to pay, but then decided to renege.|他答應要付錢，後來卻決定食言。|彼は払うと約束したが、後で約束を破ることにした。
+repugnant|adj.|討厭的；不愉快的；厭惡的|85|不快な；嫌悪すべき；反発的な|h|The smell from the garbage was repugnant.|垃圾的氣味令人作嘔。|ごみの臭いは不快きわまりなかった。
+repurchase|v.|再買；買回|85|買い戻し|a|The firm plans to repurchase its own shares.|這家公司打算買回自家股票。|その会社は自社株を買い戻す予定だ。
+resell|v.|再賣；轉售|85|転売する；再販売する|h|You are not allowed to resell these tickets.|你不可以轉售這些票。|これらのチケットを転売してはいけない。
+restorative|adj.|恢復健康的；滋補的；興奮藥；補藥|85|回復させる；強壮の；強壮剤|h|A warm bath and a good sleep were restorative.|熱水澡和好好睡一覺讓人恢復元氣。|温かい風呂と十分な睡眠で元気を取り戻した。
+resuscitation|n.|復生；復興|85|蘇生；復活；回復|d|The nurse began resuscitation as soon as the man fell.|那名男子一倒下，護理師就開始急救。|男性が倒れるとすぐに、看護師は蘇生処置を始めた。
+retractable|adj.|可縮回的；伸縮自如的；可取消的|85|格納式の；伸縮式の|b|The pen has a retractable tip for safe storage.|這支筆有可縮回的筆尖，方便安全收納。|そのペンは収納しやすいように引っ込められる芯がついている。
+retroactively|adv.|逆動地；追溯地|85|遡及して；さかのぼって|h|The new law was applied retroactively to last year.|這項新法追溯適用到去年。|新しい法律は昨年にさかのぼって適用された。
+revocation|n.|廢止；取消；撤回|85|取り消し；撤回；廃止|d|The company announced the revocation of the old rule.|公司宣布廢止那項舊規定。|会社は古い規則の撤回を発表した。
+romanticism|n.|浪漫主義精神；浪漫主義|85|ロマンティシズム|b|Romanticism in art values emotion and nature.|藝術上的浪漫主義重視情感與自然。|芸術におけるロマン主義は感情と自然を重んじる。
 runny|adj.|鬆軟的；水分過多的；流鼻涕的|85|水っぽい；流れやすい；鼻水が出る|h|I have a runny nose.|我流鼻涕。|鼻水が出ている。
 sabbatical|adj.|安息日的；休假的|85|安息の；長期休暇の；休暇|h|The professor is in Japan on sabbatical leave.||教授は研究休暇で日本にいる。
 salaried|adj.|拿薪水的；拿薪金的；有薪金的|85|給料制の|a|I'm a company man - an ordinary salaried office worker.||私は会社勤めです。普通のサラリーマンです。
-sarcastically|adv.|諷刺地；挖苦地|85|皮肉って；嫌味たっぷりに|h|||
-scaffold|n.|腳手架；絞刑臺|85|足場；絞首台|a|||
-scalable|adj.|可攀登的；可用稱量的；可去鱗的|85|スケーラブル|b|||
-scalar|n.|數量；純量；數量的；分等級的|85|スカラー|b|||
+sarcastically|adv.|諷刺地；挖苦地|85|皮肉って；嫌味たっぷりに|h|"Great job," he said sarcastically after I dropped the tray.|我把托盤摔了之後，他挖苦地說：「幹得好。」|私がトレーを落とすと、彼は皮肉っぽく「よくやったね」と言った。
+scaffold|n.|腳手架；絞刑臺|85|足場；絞首台|a|Workers stood on the scaffold to paint the wall.|工人站在鷹架上粉刷牆壁。|作業員たちは足場に立って壁を塗った。
+scalable|adj.|可攀登的；可用稱量的；可去鱗的|85|スケーラブル|b|The new system is scalable and can serve millions of users.|新系統具備可擴充性，可以服務數百萬名使用者。|新しいシステムは拡張性があり、数百万人のユーザーに対応できる。
+scalar|n.|數量；純量；數量的；分等級的|85|スカラー|b|Temperature is a scalar quantity, not a vector.|溫度是純量，不是向量。|温度はベクトルではなくスカラー量だ。
 scammer|n.|騙子；詐騙犯|85|詐欺師；ペテン師|h|We help for free. If someone wants money from you, they are a scammer.|我們提供免費援助，如果有人想從你這得到錢，那就是騙子。|
-scepticism|n.|懷疑論；懷疑主義|85|懐疑論；懐疑主義|d|||
-schoolchildren|n.|小學生|85|学童；小学生|h|||
-scrooge|n.|守財奴|85|けちん坊|v|||
-searing|adj.|灼熱的|85|焼けるような；灼熱の|h|||
-sedation|n.|鎮靜|85|鎮静；鎮静作用|d|||
+scepticism|n.|懷疑論；懷疑主義|85|懐疑論；懐疑主義|d|She listened to the story with some scepticism.|她帶著些許懷疑聽完這個故事。|彼女は多少疑いを持ってその話を聞いた。
+schoolchildren|n.|小學生|85|学童；小学生|h|Schoolchildren lined up outside the museum.|小學生在博物館外排隊。|小学生たちは博物館の外に並んだ。
+scrooge|n.|守財奴|85|けちん坊|v|The old scrooge refused to spend a single coin.|那個老守財奴連一枚硬幣都不肯花。|その老いたけちん坊は硬貨一枚も使おうとしなかった。
+searing|adj.|灼熱的|85|焼けるような；灼熱の|h|A searing pain shot through his hand.|一陣灼痛竄過他的手。|焼けるような痛みが彼の手を走った。
+sedation|n.|鎮靜|85|鎮静；鎮静作用|d|The patient was under sedation during the test.|病人在檢查期間處於鎮靜狀態。|患者は検査中、鎮静状態だった。
 sedative|adj.|使安靜的；使鎮靜的；鎮靜劑|85|鎮静の；鎮静剤|d|How about consulting a doctor and getting sedatives prescribed?||医者に相談して鎮静剤を処方してもらうのはどうでしょうか。
-senna|n.|山扁豆；番瀉葉；輕瀉劑|85|センナ；下剤|h|||
-sensibly|adv.|容易感知地；聰明地；明顯地|85|賢明に；合理的に；目立って|h|||
-separator|n.|區分者；從事分離的人；分離器|85|分離器；区切り|b|||
-shamelessly|adv.|不知羞恥地|85|厚かましくも；恥知らずに|v|||
-shearer|n.|剪下者；剪羊毛者；剪刀工人|85|羊毛刈り；刈り取る人|h|||
-shimmering|adj.|閃閃發光的|85|きらきら光る；ゆらめく|h|||
-shoals|n.|淺灘；沙洲；魚群|85|浅瀬；砂州；魚群|h|||
-shredder|n.|切菜器；碎紙機|85|シュレッダー|a|||
-sienna|n.|黃褐色顏料；黃褐色；赭色|85|シェンナ|b|||
-simplex|adj.|簡單的；單一的|85|単純な；単一の；単純化した|h|||
-sisterhood|n.|姊妹關係；姊妹之誼；婦女團體|85|姉妹関係；女性連帯；女性団体|h|||
-sleepover|n.|就是孩子到別的小朋友家過夜。|85|お泊まり会；友達の家に泊まること|d|||
-slideshow|n.|幻燈片；幻燈片放映；播放幻燈片方式|85|スライドショー；幻灯機|h|||
-smartly|adv.|瀟灑地；火辣辣地；刺痛地|85|きびきびと；しゃれて；鋭く|v|||
+senna|n.|山扁豆；番瀉葉；輕瀉劑|85|センナ；下剤|h|The tea contains senna and helps with digestion.|這種茶含有番瀉葉，有助於消化。|そのお茶にはセンナが入っていて、消化を助ける。
+sensibly|adv.|容易感知地；聰明地；明顯地|85|賢明に；合理的に；目立って|h|She sensibly chose to stay home in the storm.|她明智地選擇在暴風雨中待在家裡。|彼女は嵐の中、賢明にも家にいることにした。
+separator|n.|區分者；從事分離的人；分離器|85|分離器；区切り|b|The oil separator removes water from the fuel.|油水分離器會把燃料中的水分去除。|油分離器は燃料から水を取り除く。
+shamelessly|adv.|不知羞恥地|85|厚かましくも；恥知らずに|v|He shamelessly cut in line in front of everyone.|他毫不知恥地在大家面前插隊。|彼はみんなの前で恥知らずにも列に割り込んだ。
+shearer|n.|剪下者；剪羊毛者；剪刀工人|85|羊毛刈り；刈り取る人|h|The shearer finished cutting the wool from fifty sheep.|剪羊毛的工人剪完了五十隻羊的毛。|羊毛刈りの職人は五十頭の羊の毛を刈り終えた。
+shimmering|adj.|閃閃發光的|85|きらきら光る；ゆらめく|h|The lake was a shimmering sheet of silver in the moonlight.|月光下的湖面像一片閃閃發亮的銀色。|月明かりの中、湖はきらきらと輝く銀の板のようだった。
+shoals|n.|淺灘；沙洲；魚群|85|浅瀬；砂州；魚群|h|The boat got stuck in the shoals near the shore.|船被困在靠近岸邊的淺灘裡。|船は岸近くの浅瀬に乗り上げた。
+shredder|n.|切菜器；碎紙機|85|シュレッダー|a|She fed the old papers into the shredder.|她把舊文件放進碎紙機。|彼女は古い書類をシュレッダーにかけた。
+sienna|n.|黃褐色顏料；黃褐色；赭色|85|シェンナ|b|The painter mixed sienna with yellow for the autumn leaves.|畫家把赭色與黃色調在一起，畫出秋天的葉子。|画家は秋の葉のためにシエナを黄色に混ぜた。
+simplex|adj.|簡單的；單一的|85|単純な；単一の；単純化した|h|The simplex method is a way to solve linear problems.|單純形法是解決線性問題的一種方法。|シンプレックス法は線形の問題を解く方法の一つだ。
+sisterhood|n.|姊妹關係；姊妹之誼；婦女團體|85|姉妹関係；女性連帯；女性団体|h|The women formed a strong sisterhood at the school.|這些女性在學校裡結成了深厚的姊妹情誼。|その女性たちは学校で強い姉妹の絆を築いた。
+sleepover|n.|就是孩子到別的小朋友家過夜。|85|お泊まり会；友達の家に泊まること|d|The girls had a sleepover at Anna's house on Friday.|週五女孩們在安娜家過夜聚會。|金曜日に少女たちはアンナの家でお泊まり会をした。
+slideshow|n.|幻燈片；幻燈片放映；播放幻燈片方式|85|スライドショー；幻灯機|h|She showed a slideshow of photos from the trip.|她放映了一場旅行照片的幻燈片。|彼女は旅行の写真のスライドショーを見せた。
+smartly|adv.|瀟灑地；火辣辣地；刺痛地|85|きびきびと；しゃれて；鋭く|v|The waiter in a black suit stepped smartly to the table.|穿黑西裝的服務生俐落地走向餐桌。|黒いスーツを着たウェイターはきびきびとテーブルに歩み寄った。
 smite|v.|重擊；打；擊敗|85|強く打つ；打ち負かす；襲う|h|They say the gods smite evil with thunderbolts.||諸神は悪を雷で打つという。
 smuggler|n.|走私者；走私船|85|密輸業者；密輸船|d|The townspeople were astonishingly naive about what the smugglers were.||町の人たちは密輸業者がしようと試みていたことに驚くほど無知だった。
 sodomy|n.|雞姦；獸姦|85|ソドミー|b|||
-solubility|n.|可溶性；溶解度；解決之可能性|85|溶解度|b|||
+solubility|n.|可溶性；溶解度；解決之可能性|85|溶解度|b|The solubility of salt in water rises with heat.|鹽在水中的溶解度隨溫度升高。|塩の水への溶解度は熱で上がる。
 soundly|adv.|完全地；健全地；堅牢地|85|ぐっすり；徹底的に；健全に|v|The baby was sleeping soundly in his mother's arms.|孩子在母親的懷中熟睡。|赤ちゃんは母親の腕の中でぐっすり眠っていた。
-spacey|adj.|迷亂的；麻木的；瘋瘋顛顛的|85|ぼんやりした；夢見心地の；常軌を逸した|h|||
-spindly|adj.|紡錘形的；細長的|85|細長い；ひょろ長い|d|||
-spitfire|n.|烈性子的人；噴火的東西|85|気性の激しい人；火を吹くもの|h|||
-splendour|n.|光輝；壯麗；顯赫|85|輝き；壮麗；華麗さ|v|||
+spacey|adj.|迷亂的；麻木的；瘋瘋顛顛的|85|ぼんやりした；夢見心地の；常軌を逸した|h|He felt spacey after staying up all night.|他熬夜後覺得恍恍惚惚。|徹夜した後、彼はぼんやりした気分だった。
+spindly|adj.|紡錘形的；細長的|85|細長い；ひょろ長い|d|A spindly colt stood on shaky legs.|一匹細腿的小馬站在發抖的腳上。|ひょろりとした子馬が震える脚で立っていた。
+spitfire|n.|烈性子的人；噴火的東西|85|気性の激しい人；火を吹くもの|h|The little girl was a real spitfire and never gave up.|那個小女孩是個火爆脾氣的人，從不放棄。|その少女は気性が激しく、決してあきらめなかった。
+splendour|n.|光輝；壯麗；顯赫|85|輝き；壮麗；華麗さ|v|Visitors were amazed by the splendour of the palace.|訪客們被宮殿的壯麗所震撼。|訪問者たちは宮殿の壮麗さに驚いた。
 splurge|n.|炫耀；誇示；賣弄|85|散財；見せびらかし；派手に使う|h|I splurged and bought myself a Nintendo Switch.||奮発してスイッチ買っちゃった。
-spotty|adj.|有斑點的；有汙點的；質量不一的|85|まだらの；むらのある；斑点のある|h|||
-spurious|adj.|假造的；偽造的；欺騙的|85|偽の；にせの；偽造の|h|||
-squelch|n.|嘎吱聲；壓碎的一堆；使對手啞口無言的話；壓碎|85|ぐちゃぐちゃという音；押しつぶす；黙らせる|h|||
-stabilizer|n.|有安定作用之物；安定裝置；水平安定面|85|スタビライザー|b|||
-staccato|adj.|斷奏的；斷續的；不連貫的；斷奏地|85|スタッカート|b|||
-steeple|n.|尖頂；尖塔；錐形體|85|尖塔；尖った塔|d|||
-stereotyping|v.|把…模式化；使成陳規|85|型にはめる；固定観念化する|h|||
+spotty|adj.|有斑點的；有汙點的；質量不一的|85|まだらの；むらのある；斑点のある|h|The phone signal is spotty in the mountains.|山裡的手機訊號時有時無。|山の中では携帯の電波が不安定だ。
+spurious|adj.|假造的；偽造的；欺騙的|85|偽の；にせの；偽造の|h|The report was based on spurious claims.|這份報告基於虛假的說法。|その報告書は根拠のない主張に基づいていた。
+squelch|n.|嘎吱聲；壓碎的一堆；使對手啞口無言的話；壓碎|85|ぐちゃぐちゃという音；押しつぶす；黙らせる|h|We heard a squelch as he stepped in the mud.|他踩進泥巴裡時，我們聽到噗嗤一聲。|彼が泥に足を踏み入れると、ぐちゃっという音がした。
+stabilizer|n.|有安定作用之物；安定裝置；水平安定面|85|スタビライザー|b|The ship uses a stabilizer to reduce rocking.|這艘船利用穩定器來減少搖晃。|その船は揺れを減らすために安定装置を使っている。
+staccato|adj.|斷奏的；斷續的；不連貫的；斷奏地|85|スタッカート|b|The piano part is played staccato and light.|鋼琴部分以斷奏輕快地演奏。|ピアノのパートはスタッカートで軽く演奏される。
+steeple|n.|尖頂；尖塔；錐形體|85|尖塔；尖った塔|d|A tall steeple rose above the village church.|一座高聳的尖塔矗立在村子教堂上方。|高い尖塔が村の教会の上にそびえていた。
+stereotyping|v.|把…模式化；使成陳規|85|型にはめる；固定観念化する|h|Stereotyping people by age is unfair.|依年齡替人貼標籤是不公平的。|年齢で人をステレオタイプに決めつけるのは不公平だ。
 stethoscope|n.|聽診器；用聽診器診斷|85|聴診器；聴診器で診る|d|The doctor placed a stethoscope on the patient's chest.||医者は患者の胸に聴診器を当てた。
-stricture|n.|狹窄；指責；束縛|85|制限；非難；狭窄|d|||
-subconsciously|adv.|潛意識地|85|無意識に；潜在意識で|h|||
-substandard|adj.|標準以下的；不合規格的|85|標準以下の|a|||
-substation|n.|變電所；分局|85|変電所；支署|b|||
+stricture|n.|狹窄；指責；束縛|85|制限；非難；狭窄|d|The article was a stricture against careless spending.|這篇文章是對隨意消費的指責。|その記事は浪費に対する批判だった。
+subconsciously|adv.|潛意識地|85|無意識に；潜在意識で|h|She subconsciously touched her necklace when she was nervous.|她緊張時會下意識地摸項鍊。|緊張すると、彼女は無意識にネックレスに触れた。
+substandard|adj.|標準以下的；不合規格的|85|標準以下の|a|The inspector rejected the substandard materials.|檢查員拒收了不合格的材料。|検査官は基準に満たない材料を拒否した。
+substation|n.|變電所；分局|85|変電所；支署|b|An electrical substation stands behind the school.|學校後面有一座變電所。|学校の裏に変電所がある。
 sufferer|n.|受難者；被害者；患者|85|苦しむ人；患者；被害者|d|We should furnish enough food for sufferers.||私たちは罹災者たちに十分な食料を供給すべきだ。
-summation|n.|總和；和；合計|85|合計；総和；要約|d|||
-sundown|n.|日落；闊邊女帽|85|日没；婦人用の大きな帽子|h|||
-suppressor|n.|抑制器；消除器；抑制柵極|85|サプレッサー|b|||
+summation|n.|總和；和；合計|85|合計；総和；要約|d|The summation of the numbers gave a total of fifty.|這些數字的總和是五十。|その数の合計は五十だった。
+sundown|n.|日落；闊邊女帽|85|日没；婦人用の大きな帽子|h|We arrived home just before sundown.|我們在日落前不久到了家。|私たちは日没の少し前に家に着いた。
+suppressor|n.|抑制器；消除器；抑制柵極|85|サプレッサー|b|The device acts as a noise suppressor on the machine.|這個裝置在機器上扮演噪音抑制器的角色。|その装置は機械の騒音を抑える役目をする。
 swastika|n.|納粹黨所用的十字記號|85|卍；ハーケンクロイツ|b|||
 sweltering|adj.|悶熱的；熱得難受的；中暑的|85|蒸し暑い；うだるような|h|Summers in Taiwan are sweltering.|臺灣的夏天很潮濕悶熱。|台湾の夏は、蒸し暑いものだ。
-sycamore|n.|西克莫；懸鈴木|85|プラタナス；シカモア|h|||
-symbolically|adv.|象徵性地|85|象徴的に|h|||
+sycamore|n.|西克莫；懸鈴木|85|プラタナス；シカモア|h|We rested in the shade of a huge sycamore.|我們在一棵巨大的懸鈴木的樹蔭下休息。|私たちは大きなプラタナスの木陰で休んだ。
+symbolically|adv.|象徵性地|85|象徴的に|h|The white dove symbolically represents peace.|白鴿象徵性地代表和平。|白いハトは象徴的に平和を表す。
 talkative|adj.|喜歡說話的；饒舌的；多嘴的|85|おしゃべりな；口数の多い|v|He is as talkative as ever.|他和以前一樣話多。|彼は相変わらずおしゃべりだ。
 talker|n.|說話的人；饒舌者；空談者|85|話し手；おしゃべりな人|h|Salesmen are usually fast talkers.|推銷員經常是語速快的人。|セールスマンって、大抵口がうまいのよ。
-taro|n.|芋頭|85|さといも；タロいも|b|||
+taro|n.|芋頭|85|さといも；タロいも|b|We had steamed taro with dinner.|我們晚餐吃了蒸芋頭。|私たちは夕食に蒸したタロイモを食べた。
 tenths|n.|第十；十分之一；第十的|85|十分の一；第十番目|h|Possession is nine-tenths of the law.||現実の占有は九分の勝ち目。
 testicular|adj.|睪丸的；睪丸狀的|85|精巣の|h|||
-thereto|adv.|往那邊；到那|85|そこへ；それに|h|||
-thermodynamic|adj.|熱力學的；使用熱動力的|85|熱力学の|h|||
+thereto|adv.|往那邊；到那|85|そこへ；それに|h|Please attach the form and all documents thereto.|請附上表格以及所有與之相關的文件。|書類と、それに付随するすべての文書を添付してください。
+thermodynamic|adj.|熱力學的；使用熱動力的|85|熱力学の|h|The engineer studied the thermodynamic limits of the engine.|工程師研究了這具引擎的熱力學極限。|技術者はそのエンジンの熱力学的な限界を調べた。
 thoughtfully|adv.|沉思地；體貼地；親切地|85|思慮深く；親切に|h|He thoughtfully gave me a helping hand.||彼が親切にも手伝ってくれた。
-tightness|n.|堅固；緊密|85|きつさ；堅固さ；逼迫|v|||
-tiller|n.|耕種者；分櫱|85|耕作者；舵柄|b|||
-timbre|n.|音色；音質|85|音色；音質|d|||
-tonnage|n.|噸位|85|トン数；積載量；総トン数|h|||
+tightness|n.|堅固；緊密|85|きつさ；堅固さ；逼迫|v|She felt a tightness in her chest before the speech.|演講前，她覺得胸口發緊。|スピーチの前、彼女は胸の締めつけを感じた。
+tiller|n.|耕種者；分櫱|85|耕作者；舵柄|b|The boat's tiller was made of strong oak.|這艘船的舵柄是用堅固的橡木做的。|その船の舵柄は丈夫なオークでできていた。
+timbre|n.|音色；音質|85|音色；音質|d|The singer's voice has a warm, deep timbre.|歌手的嗓音有溫暖而深沉的音色。|その歌手の声は温かく深い音色を持っている。
+tonnage|n.|噸位|85|トン数；積載量；総トン数|h|The ship's tonnage determines the port fees.|船的噸位決定了港口費用。|船のトン数が港の使用料を決める。
 toothless|adj.|無齒的|85|歯のない；無力な；効果のない|h|I'm not a toothless barking dog.||牙もないくせに吠えまくる犬とは違うんだ。
-topological|adj.|地誌學；拓撲學；區域性解剖學|85|トポロジカル|b|||
+topological|adj.|地誌學；拓撲學；區域性解剖學|85|トポロジカル|b|Topological maps show how the stations connect.|拓撲圖顯示各車站如何相連。|トポロジカルな地図は駅のつながりを示している。
 trombone|n.|長號|85|トロンボーン|a|I heard you bought a new trombone.||新しいトロンボーンを買ったんだって？
-trucker|n.|卡車駕駛員；從事貨車運輸業者；以物易物者|85|トラック運転手；運送業者|d|||
-tuber|n.|塊莖；突起；結節|85|芋；塊茎|a|||
-tun|n.|大酒桶；裝入大酒桶|85|大樽；大樽に入れる|h|||
-turban|n.|頭巾|85|ターバン|b|||
-turntable|n.|轉車臺；唱盤|85|ターンテーブル；転車台；レコードプレーヤー|d|||
+trucker|n.|卡車駕駛員；從事貨車運輸業者；以物易物者|85|トラック運転手；運送業者|d|The trucker drove all night to deliver the goods.|卡車司機整夜開車運送貨物。|トラック運転手は荷物を届けるために一晩中走った。
+tuber|n.|塊莖；突起；結節|85|芋；塊茎|a|A potato is a tuber that grows underground.|馬鈴薯是長在地下的塊莖。|ジャガイモは地中で育つ塊茎だ。
+tun|n.|大酒桶；裝入大酒桶|85|大樽；大樽に入れる|h|The wine was aged in an oak tun for years.|這款酒在橡木大酒桶中陳放多年。|そのワインは何年もオークの大樽で熟成された。
+turban|n.|頭巾|85|ターバン|b|The man wore a blue turban on his head.|那名男子頭上戴著一條藍色的頭巾。|その男性は頭に青いターバンを巻いていた。
+turntable|n.|轉車臺；唱盤|85|ターンテーブル；転車台；レコードプレーヤー|d|He put a record on the turntable.|他把一張唱片放在唱盤上。|彼はターンテーブルにレコードをのせた。
 tut|int.|嘖嘖；嘖嘖聲音|85|ちぇっ；やれやれ|d|Ayano tutted, making a sour face.||苦虫を噛みつぶしたような顔で、綾乃ちゃんは舌打ちした。
-tutelage|n.|守護；監護；指導|85|指導；後見；保護|h|||
+tutelage|n.|守護；監護；指導|85|指導；後見；保護|h|She grew into a fine artist under his tutelage.|她在他的指導下成長為出色的藝術家。|彼女は彼の指導のもとで優れた芸術家に育った。
 typhoid|adj.|傷寒的；傷寒|85|腸チフス|a|Typhoid is a scary disease.||腸チフスは怖い病気。
 unclaimed|adj.|無人認領的；未經要求的；無人領取的|85|引き取り手のない；請求されない|h|The unclaimed items were sold off at auction.|無人領取的物品被拍賣了。|
 unconscionable|adj.|不受良心支配的；不合理的；過度的|85|良心に反する；途方もない；法外な|h|Your views aren't unfashionable so much as unconscionable.||古臭いというより無理非道な主張なんだ。
-unending|adj.|無窮盡的；無止境的；不停的|85|終わりのない；絶え間ない|h|||
-unforgiving|adj.|不寬恕人的；不原諒人的|85|容赦のない；許さない；厳しい|h|||
-unkempt|adj.|蓬亂的；未被照管好的|85|乱れた；手入れのされていない|h|||
-unoccupied|adj.|空著的；沒人佔的；未被佔領的|85|空いている；無人の|h|||
+unending|adj.|無窮盡的；無止境的；不停的|85|終わりのない；絶え間ない|h|There seemed to be an unending line of cars on the road.|路上似乎有一條無盡的車龍。|道には車の列が果てしなく続いているように見えた。
+unforgiving|adj.|不寬恕人的；不原諒人的|85|容赦のない；許さない；厳しい|h|The desert sun was harsh and unforgiving.|沙漠的陽光嚴酷而毫不留情。|砂漠の日差しは厳しく容赦がなかった。
+unkempt|adj.|蓬亂的；未被照管好的|85|乱れた；手入れのされていない|h|He looked unkempt, with messy hair and a wrinkled shirt.|他看起來邋遢，頭髮凌亂、襯衫皺巴巴。|髪はぼさぼさでシャツはしわだらけの彼は、だらしなく見えた。
+unoccupied|adj.|空著的；沒人佔的；未被佔領的|85|空いている；無人の|h|The room has been unoccupied since last summer.|這個房間從去年夏天起就一直空著。|その部屋は去年の夏から空き部屋だ。
 unofficially|adv.|非公認地；非正式地|85|非公式に；内々に|h|The company has unofficially decided to employ me.||就職が内定した。
 unopened|adj.|沒有開的；未展開的；未啟封的|85|未開封の；開かれていない|h|He sent the letter back unopened.|他把那封信原封不動寄回去了。|彼は手紙の封を開けずに送り返した。
 unplug|v.|拔開...的塞子；拔去...的插頭；除掉...的障礙物|85|プラグを抜く；障害を取り除く|h|When I unplugged the bathroom sink, the water gushed down the drain.||洗面所の栓を抜くと、水がガバガバ流れ出した。
-unpretentious|adj.|不鋪張的；不炫耀的；不裝模作樣的|85|飾らない；控えめな；気取らない|h|||
-unproven|adj.|未被證實的|85|証明されていない；未確認の|h|||
+unpretentious|adj.|不鋪張的；不炫耀的；不裝模作樣的|85|飾らない；控えめな；気取らない|h|The restaurant is small and unpretentious but the food is great.|這家餐廳小而不做作，但食物很棒。|そのレストランは小さく気取らないが、料理は素晴らしい。
+unproven|adj.|未被證實的|85|証明されていない；未確認の|h|The method is still unproven in real conditions.|這個方法在實際條件下仍未經證實。|その方法は実際の条件ではまだ実証されていない。
 untimely|adj.|不到時候的；不合時令的；不適時的|85|時期外れの；早すぎる；不適切な|d|Those loved by many are liable to untimely death.||多くの人に愛されるものは若死にしやすい。
-unwitting|adj.|不知情的；沒有意識到的；不知不覺的|85|気づかない；知らずの；無意識の|h|||
-upholstery|n.|傢俱被覆材料；傢俱裝飾用品業|85|室内装飾；家具の張り布；内装業|h|||
-utilise|v.|利用；運用；使用|85|利用する；活用する|h|||
-vac|n.|休假；真空吸塵器|85|休暇；掃除機|h|||
-vengeful|adj.|復仇心重的；報復的|85|復讐心に燃えた；報復的な|h|||
-venous|adj.|靜脈的；在靜脈中的；有脈的|85|静脈の；静脈内の|h|||
-ventilator|n.|通風裝置；送風機；換氣扇|85|ベンチレーター；空気抜き|b|||
-ventricular|adj.|心室的；膨脹的|85|心室の；膨らんだ|h|||
-verdant|adj.|翠綠的；青翠的；無經驗的|85|青々とした；緑豊かな；未熟な|h|||
-verifiable|adj.|可核實的；可證實的|85|検証できる；確認できる|h|||
-viciously|adv.|邪惡地；敵意地|85|悪意をもって；残忍に|h|||
-vide|v.|請看；參看|85|参照；見よ|h|||
-vindictive|adj.|有報仇心的；懷恨的；懲罰的|85|復讐心の強い；執念深い；懲罰的な|d|||
-visor|n.|面甲；帽舌；面罩|85|バイザー|b|||
+unwitting|adj.|不知情的；沒有意識到的；不知不覺的|85|気づかない；知らずの；無意識の|h|He became an unwitting part of the scheme.|他不知情地成了這個計畫的一部分。|彼は知らないうちにその計画の一部になってしまった。
+upholstery|n.|傢俱被覆材料；傢俱裝飾用品業|85|室内装飾；家具の張り布；内装業|h|We chose green upholstery for the new sofa.|我們為新沙發選了綠色的椅套布料。|私たちは新しいソファに緑の張り地を選んだ。
+utilise|v.|利用；運用；使用|85|利用する；活用する|h|Teachers should utilise every tool they have.|老師應該善用手邊的每一種工具。|教師は持っているあらゆる道具を活用すべきだ。
+vac|n.|休假；真空吸塵器|85|休暇；掃除機|h|He ran the vac across the carpet.|他拿吸塵器在地毯上推過去。|彼はカーペットの上で掃除機をかけた。
+vengeful|adj.|復仇心重的；報復的|85|復讐心に燃えた；報復的な|h|The queen was a vengeful ruler who never forgot an insult.|女王是個記仇的統治者，從不忘記任何侮辱。|その女王は侮辱を決して忘れない執念深い支配者だった。
+venous|adj.|靜脈的；在靜脈中的；有脈的|85|静脈の；静脈内の|h|The nurse drew venous blood from his arm.|護理師從他的手臂抽取靜脈血。|看護師は彼の腕から静脈血を採った。
+ventilator|n.|通風裝置；送風機；換氣扇|85|ベンチレーター；空気抜き|b|The patient was placed on a ventilator in the hospital.|病人在醫院裡被接上了呼吸器。|患者は病院で人工呼吸器につながれた。
+ventricular|adj.|心室的；膨脹的|85|心室の；膨らんだ|h|The doctor looked at the ventricular wall on the scan.|醫生在掃描影像上檢視心室壁。|医師はスキャンで心室の壁を調べた。
+verdant|adj.|翠綠的；青翠的；無經驗的|85|青々とした；緑豊かな；未熟な|h|We walked through verdant hills after the spring rain.|春雨過後，我們走過青翠的山丘。|春の雨の後、私たちは緑豊かな丘を歩いた。
+verifiable|adj.|可核實的；可證實的|85|検証できる；確認できる|h|Please give only verifiable facts in your report.|報告裡請只寫可查證的事實。|報告書には検証できる事実だけを書いてください。
+viciously|adv.|邪惡地；敵意地|85|悪意をもって；残忍に|h|The dog barked viciously at the stranger.|那隻狗兇狠地對著陌生人吠叫。|犬は見知らぬ人に向かって凶暴に吠えた。
+vide|v.|請看；參看|85|参照；見よ|h|The footnote says, "Vide page ten for more details."|腳註寫著：「詳見第十頁。」|脚注には「詳しくは10ページを参照」とある。
+vindictive|adj.|有報仇心的；懷恨的；懲罰的|85|復讐心の強い；執念深い；懲罰的な|d|The vindictive manager punished anyone who disagreed with him.|報復心重的經理懲罰任何不同意他的人。|執念深い部長は、自分に反対する人をみな罰した。
+visor|n.|面甲；帽舌；面罩|85|バイザー|b|He pulled down the visor to block the sun.|他拉下遮陽板擋住陽光。|彼は日差しを遮るためにバイザーを下ろした。
 vixen|n.|雌狐；悍婦；潑婦|85|雌狐；口うるさい女|d|A vixen lives in our garden with her five puppies.|一隻母狐狸和她的五隻小狐狸住在我們的花園裡。|
-voila|int.|瞧；可不是|85|ほら；そら|h|||
+voila|int.|瞧；可不是|85|ほら；そら|h|Voila! The cake is ready.|看吧！蛋糕做好了。|ほら！ケーキができた。
 vouch|v.|擔保；保證；證明|85|保証する；請け合う；証明する|d|I vouch for his sincerity.||彼が誠実なことは私が責任を持ちます。
-wack|n.|古怪的人；怪人；朋友|85|変わり者；仲間|h|||
+wack|n.|古怪的人；怪人；朋友|85|変わり者；仲間|h|The old comedian was a bit of a wack, but everyone loved him.|那位老喜劇演員有點古怪，但大家都愛他。|その老コメディアンは少し変わり者だったが、みんなに愛されていた。
 wank|v.|手淫|85|自慰行為|h|||
-watermark|n.|水位標誌；水印；印水印於|85|透かし|b|||
-webcast|n.|網路廣播；網路廣播；網路直播|85|ウェブキャスト；ネット放送；インターネット生中継|h|||
+watermark|n.|水位標誌；水印；印水印於|85|透かし|b|The paper has a faint watermark in the corner.|這張紙的角落有淡淡的浮水印。|その紙の隅にはかすかな透かしが入っている。
+webcast|n.|網路廣播；網路廣播；網路直播|85|ウェブキャスト；ネット放送；インターネット生中継|h|The company held a webcast about its new product.|公司舉辦了一場關於新產品的網路直播。|会社は新製品についてのウェブキャストを行った。
 wickedness|n.|邪惡；不道德|85|邪悪；悪行|v|He cloaks his wickedness under a smiling face.||彼は笑顔の陰に邪悪な心を隠している。
 widget|n.|裝飾物；小機械；未定名的主要新產品|85|ウィジェット|a|It's the widget that overcomes web marketing's weaknesses.||Webマーケティングの弱点を克服するウィジェットです。
-wily|adj.|使用計謀的；有詭計的；狡猾的|85|狡猾な；策略に長けた|h|||
+wily|adj.|使用計謀的；有詭計的；狡猾的|85|狡猾な；策略に長けた|h|The wily fox escaped through a hole in the fence.|狡猾的狐狸從柵欄的洞裡逃走了。|ずる賢いキツネは柵の穴から逃げた。
 wiretap|v.|搭線竊聽；竊聽|85|盗聴する；盗聴|d|You don't need to worry about wiretapping.||盗聴の心配はない。
 wont|n.|習慣；慣常的；易於...的|85|習慣；いつもの；～しがちな|h|We were wont to meet at that pleasant spot.||われわれはあの楽しい場所で会うのが常だった。
-writ|n.|令狀；文書；檔案|85|令状；文書；法的文書|h|||
-wrongfully|adv.|不正當地；不妥地|85|不当に；不正に|h|||
+writ|n.|令狀；文書；檔案|85|令状；文書；法的文書|h|The court issued a writ ordering him to appear.|法院發出令狀，命令他出庭。|裁判所は彼に出頭を命じる令状を出した。
+wrongfully|adv.|不正當地；不妥地|85|不当に；不正に|h|He was wrongfully accused of stealing the money.|他被冤枉指控偷了那筆錢。|彼は不当にその金を盗んだと責められた。
 yap|v.|狂吠；瞎扯；責罵|85|甲高く吠える；くだらないおしゃべり|h|It makes sounds similar to a fox yapping.||それはキツネのキャンキャン鳴く声のように鳴く。
-yonder|adj.|那邊的；在那邊|85|あそこの；向こうの；あちらに|h|||
+yonder|adj.|那邊的；在那邊|85|あそこの；向こうの；あちらに|h|The farmhouse stood on the hill yonder.|農舍位於那邊的山丘上。|その農家は向こうの丘の上に立っていた。
 zap|v.|殺死；快速推動；閃電般擊中；快速移動|85|撃ち殺す；素早く動かす；電撃を打つ|h|Zap it in the microwave for thirty seconds.||30秒、レンジでチンして。
-zucchini|n.|綠皮密生西葫蘆|85|ズッキーニ|b|||
+zucchini|n.|綠皮密生西葫蘆|85|ズッキーニ|b|She sliced a zucchini and fried it with garlic.|她把櫛瓜切片，與大蒜一起煎。|彼女はズッキーニを薄く切り、ニンニクと一緒に焼いた。
 abnormality|n.|反常；畸形；變態|85|異常；奇形；異常性|d|We have detected an abnormality on your x-ray.||ｘ線写真で異状が認められます。
-addendum|n.|補遺；附加物|85|補遺；付録|b|||
-adjudicate|v.|判決；宣告；裁定|85|裁定する；判決を下す；審判する|h|||
+addendum|n.|補遺；附加物|85|補遺；付録|b|The lawyer added an addendum to the contract.|律師在合約後面加了一份補充條款。|弁護士は契約書に補遺を追加した。
+adjudicate|v.|判決；宣告；裁定|85|裁定する；判決を下す；審判する|h|A judge will adjudicate the dispute next week.|下週將由法官裁決這起糾紛。|来週、裁判官がその紛争を裁定する。
 admirably|adv.|極好地；美好地|85|見事に；立派に|v|He acquitted himself admirably at the track meet.||彼は陸上競技会で見事な成績をあげた。
-adsorption|n.|吸附|85|吸着|b|||
-afoot|adj.|徒步的；在進行中的；活動中的；徒步|85|歩いて；進行中の；活動中の|h|||
+adsorption|n.|吸附|85|吸着|b|Adsorption allows charcoal to remove odors from the air.|吸附作用讓木炭能去除空氣中的氣味。|吸着の働きで、炭は空気中の臭いを取り除く。
+afoot|adj.|徒步的；在進行中的；活動中的；徒步|85|歩いて；進行中の；活動中の|h|A plan was afoot to change the schedule.|有一項更改時程的計畫正在進行。|予定を変更する計画が進行中だった。
 aggrieved|adj.|受委屈的；權利受到不法侵害的|85|不当な扱いを受けた；恨みを抱いた|h|It aggrieved her much that she could not go.||彼女は自分が行けないことでたいそう悩んでいた。
-airman|n.|飛行員；空軍士兵|85|飛行士；空軍兵|h|||
-albatross|n.|信天翁；沉重負擔|85|アホウドリ；アルバトロス|b|||
-amity|n.|友好；親善關係|85|友好|b|||
-andean|adj.|安第斯山脈的|85|アンデスの|h|||
-antibacterial|adj.|抗菌的；抗菌劑|85|抗菌の；抗菌剤|a|||
-applicability|n.|適用性；應用性|85|適用性；応用性|d|||
-appointee|n.|被任命者|85|任命された人；被任命者|d|||
-approachable|adj.|可接近的；可親近的|85|親しみやすい；近づきやすい|h|||
-archetypal|adj.|原型的|85|原型的な；典型的な|h|||
-argumentative|adj.|好辯的；引起爭論的；論證式的|85|理屈っぽい|b|||
-artful|adj.|巧妙的；狡猾的|85|巧妙な；ずるい；技巧的な|h|||
-artsy|adj.|裝藝術的；藝術家氣派的|85|芸術家気取りの；芸術家風の|h|||
-asexual|adj.|無性的；無性生殖的|85|アセクシャル|b|||
-assay|n.|試驗；化驗；分析|85|分析；試金|b|||
-assessor|n.|輔佐人；顧問；估稅員|85|評価者；査定官；顧問|h|||
-asymmetry|n.|不勻稱；不對稱|85|非対称；アシンメトリー|b|||
-asymptomatic|adj.|無症狀的|85|無症状の|h|||
-asynchronous|adj.|不同時的；不同期的；非同步的|85|非同期の|b|||
+airman|n.|飛行員；空軍士兵|85|飛行士；空軍兵|h|The airman saluted before boarding the plane.|那名空軍士兵登機前敬了個禮。|空軍兵は飛行機に乗る前に敬礼した。
+albatross|n.|信天翁；沉重負擔|85|アホウドリ；アルバトロス|b|The sailors saw an albatross gliding over the waves.|水手們看見一隻信天翁在浪上滑翔。|船乗りたちはアホウドリが波の上を滑空するのを見た。
+amity|n.|友好；親善關係|85|友好|b|The two neighbors lived in amity for many years.|這兩位鄰居多年來和睦相處。|二人の隣人は長年仲よく暮らした。
+andean|adj.|安第斯山脈的|85|アンデスの|h|The Andean village sits high in the mountains.|那個安地斯山區的村莊位在高山之上。|アンデスの村は高い山の中にある。
+antibacterial|adj.|抗菌的；抗菌劑|85|抗菌の；抗菌剤|a|She washed her hands with an antibacterial soap.|她用抗菌肥皂洗手。|彼女は抗菌石けんで手を洗った。
+applicability|n.|適用性；應用性|85|適用性；応用性|d|The applicability of the rule to small firms is unclear.|這項規定對小公司是否適用並不明確。|その規則が小さな会社に適用できるかどうかは不明だ。
+appointee|n.|被任命者|85|任命された人；被任命者|d|The president met the new appointee in the morning.|總統在早上會見了新獲任命的官員。|大統領は朝、新しく任命された人物と会った。
+approachable|adj.|可接近的；可親近的|85|親しみやすい；近づきやすい|h|The teacher is friendly and approachable.|那位老師友善又容易親近。|その先生は親切で話しかけやすい。
+archetypal|adj.|原型的|85|原型的な；典型的な|h|The hero in the story is an archetypal brave knight.|故事裡的主角是個典型的勇敢騎士。|物語の主人公は典型的な勇敢な騎士だ。
+argumentative|adj.|好辯的；引起爭論的；論證式的|85|理屈っぽい|b|He becomes argumentative when he is tired.|他累的時候會變得愛爭辯。|疲れると彼は議論好きになる。
+artful|adj.|巧妙的；狡猾的|85|巧妙な；ずるい；技巧的な|h|The artful thief slipped away without being seen.|那名狡猾的小偷悄悄溜走，沒被人看見。|巧妙な泥棒は誰にも見られずに逃げ去った。
+artsy|adj.|裝藝術的；藝術家氣派的|85|芸術家気取りの；芸術家風の|h|They live in an artsy part of town with many cafes.|他們住在城裡一個有許多咖啡館的藝文區。|彼らは町のカフェが多い芸術家っぽい地区に住んでいる。
+asexual|adj.|無性的；無性生殖的|85|アセクシャル|b|Some plants reproduce by asexual means.|有些植物以無性方式繁殖。|無性生殖で増える植物もある。
+assay|n.|試驗；化驗；分析|85|分析；試金|b|The lab ran an assay to measure the amount of gold.|實驗室進行了一次化驗來測量黃金的含量。|研究室は金の量を測るために分析を行った。
+assessor|n.|輔佐人；顧問；估稅員|85|評価者；査定官；顧問|h|The tax assessor visited the house last week.|估稅員上週造訪了那棟房子。|税の査定官は先週その家を訪れた。
+asymmetry|n.|不勻稱；不對稱|85|非対称；アシンメトリー|b|The asymmetry of the two wings was easy to see.|兩側翅膀的不對稱很容易看出來。|二つの翼の非対称ははっきり分かった。
+asymptomatic|adj.|無症狀的|85|無症状の|h|Some patients with the virus are asymptomatic.|有些感染這種病毒的病人沒有症狀。|そのウイルスに感染しても無症状の患者もいる。
+asynchronous|adj.|不同時的；不同期的；非同步的|85|非同期の|b|The class uses asynchronous lessons that students watch anytime.|這門課使用非同步課程，學生隨時都能觀看。|その授業は、生徒がいつでも見られる非同期のレッスンを使っている。
 autocratic|adj.|獨裁的；專制的|85|独裁的な；専制的な|h|I recalled her as an energetic, autocratic personality.||彼女のエネルギッシュで独裁的な性格を思い出した。
-automata||自動機；自動控制|85|オートマタ|b|||
-baccalaureate|n.|學士學位；畢業班臨別宗教儀式|85|バカロレア；学士号|v|||
+automata||自動機；自動控制|85|オートマタ|b|The museum has a collection of old automata that move by clockwork.|博物館收藏了許多靠發條運作的古老自動機械。|その博物館にはぜんまいで動く古い自動人形のコレクションがある。
+baccalaureate|n.|學士學位；畢業班臨別宗教儀式|85|バカロレア；学士号|v|She earned a baccalaureate degree in history.|她取得了歷史學士學位。|彼女は歴史学の学士号を取得した。
 banister|n.|欄杆的支柱；樓梯的扶欄|85|手すりの支柱；階段の手すり|h|I slid down the banister.||私は階段の手すりを滑り降りた。
-bannister|n.|欄干|85|手すり；欄干|h|||
-bearable|adj.|可忍受的；支承得住的|85|耐えられる；我慢できる|h|||
+bannister|n.|欄干|85|手すり；欄干|h|The child slid down the bannister.|孩子順著欄杆滑下來。|子どもは階段の手すりを滑り降りた。
+bearable|adj.|可忍受的；支承得住的|85|耐えられる；我慢できる|h|The heat was hardly bearable at noon.|正午的熱度幾乎讓人無法忍受。|正午の暑さはほとんど耐えられないほどだった。
 beholden|adj.|負有義務的；受惠的|85|恩義を受けている；義務がある|h|You don't have to feel beholden.||君が負い目を感じる必要はないんだよ。
-beltway|n.|<美>環路；環形公路|85|環状道路；環状線|h|||
-benched|adj.|臺階形狀的；陡坎的；換下場的|85|段状の；控えに回された|h|||
+beltway|n.|<美>環路；環形公路|85|環状道路；環状線|h|We took the beltway to avoid the traffic downtown.|我們走環城公路來避開市區的車流。|私たちは市街の渋滞を避けて環状道路を使った。
+benched|adj.|臺階形狀的；陡坎的；換下場的|85|段状の；控えに回された|h|The benched seating gave the audience a clear view.|階梯式座位讓觀眾視野清楚。|ベンチ状の座席のおかげで観客はよく見えた。
 bereaved|adj.|喪失親人的|85|身内を亡くした；遺族の|h|The accident bereaved her of her husband.|事故使她失去了丈夫。|その事故で彼女は夫を失った。
 berserk|adj.|狂暴的；瘋的；狂暴地；瘋地|85|激怒した；狂暴な|b|The battle robot JA went berserk.||戦闘ロボＪＡは暴走した。
-beryl|n.|綠玉；綠寶石|85|ベリル|b|||
+beryl|n.|綠玉；綠寶石|85|ベリル|b|A pale green beryl was set in the ring.|戒指上鑲著一顆淡綠色的綠柱石。|指輪には淡い緑のベリルがはめ込まれていた。
 blasphemy|n.|褻瀆神明；褻瀆神明的言詞|85|冒涜|b|"Novels? I hate novels." Oh muse, forgive her blasphemy.|「小說啊？我就討厭看小說。」繆斯，請原諒她的褻瀆行為。|「小説？ あたし小説は嫌いですの」 おお、ミューズよ、彼女の冒涜を赦せ。
-blossoming|v.|開花；發展；長成|85|開花する；発展する|h|||
+blossoming|v.|開花；發展；長成|85|開花する；発展する|h|The garden is blossoming in the warm spring sun.|花園在溫暖的春陽下盛開。|庭は暖かい春の日差しの中で花開いている。
 bluebird|n.|藍色鳴鳥|85|ブルーバード|a|The bluebird carries the sky on his back.||瑠璃鶇が空を背負っている。
-bluish|adj.|帶藍色的|85|青っぽい|b|||
+bluish|adj.|帶藍色的|85|青っぽい|b|The sky turned a bluish gray at dawn.|黎明時，天空變成帶藍的灰色。|夜明けに空は青みがかった灰色になった。
 bodybuilder|n.|健美運動者；鍛鍊肌肉者|85|ボディビルダー|b|People who do bodybuilding are called bodybuilders.||ボディビルを行う人をボディビルダーと呼ぶ。
 boldness|n.|大膽；勇敢；冒失|85|大胆さ；勇気；厚かましさ|d|He had the boldness to ignore my advice.||彼は厚かましくも私の助言を無視した。
-bombardier|n.|投彈手；炮兵軍士|85|爆撃手；砲兵下士官|h|||
-bountiful|adj.|慷慨的；寬大的|85|豊富な；寛大な；惜しみない|h|||
-bovine|adj.|牛的；似牛的；遲鈍的|85|牛の；牛のような；鈍い|h|||
-brainstorming||自由討論；發表獨創性意見；智力爆發|85|ブレスト；ブレインストーミング|b|||
-breakage|n.|破壞；破損處；破損量|85|破損；破損箇所；破損量|d|||
+bombardier|n.|投彈手；炮兵軍士|85|爆撃手；砲兵下士官|h|The bombardier on the old plane aimed at the target.|那架老飛機上的投彈手瞄準了目標。|古い飛行機の爆撃手は目標に狙いを定めた。
+bountiful|adj.|慷慨的；寬大的|85|豊富な；寛大な；惜しみない|h|The farmers gave thanks for a bountiful harvest.|農民們感謝這場豐收。|農民たちは実り豊かな収穫に感謝した。
+bovine|adj.|牛的；似牛的；遲鈍的|85|牛の；牛のような；鈍い|h|The bovine eyes of the cow watched us calmly.|那頭牛牛一般的眼睛平靜地看著我們。|牛のような目の雌牛が静かに私たちを見ていた。
+brainstorming||自由討論；發表獨創性意見；智力爆發|85|ブレスト；ブレインストーミング|b|The team started with a brainstorming session.|團隊以一場腦力激盪會議開始。|チームはブレインストーミングから始めた。
+breakage|n.|破壞；破損處；破損量|85|破損；破損箇所；破損量|d|The store checks every box for breakage before shipping.|商店在出貨前會檢查每個箱子有無破損。|その店は出荷前にすべての箱の破損を確認する。
 breech|n.|後膛；臀部；給...裝上炮尾；給...穿上褲子|85|砲尾；臀部|h|Last time I had a breech delivery.||先回は逆子でした。
-brocade|n.|織錦|85|錦；錦織|a|||
+brocade|n.|織錦|85|錦；錦織|a|She wore a gold brocade jacket at the wedding.|她在婚禮上穿了一件金色織錦外套。|彼女は結婚式で金の錦織りのジャケットを着た。
 bronchitis|n.|支氣管炎|85|気管支炎|b|When she catches a cold, she often develops bronchitis.||風邪をひくとよく気管支炎になります。
-brotherly|adj.|兄弟的；親兄弟似的；親切的|85|兄弟のような；友愛の|h|||
-bub|n.|小弟弟；小傢伙|85|坊や；ちびっこ|h|||
-bucolic|adj.|牧民的；牧歌的；鄉下風味的；田園詩|85|牧歌的な；田舎風の；牧歌|d|||
+brotherly|adj.|兄弟的；親兄弟似的；親切的|85|兄弟のような；友愛の|h|He gave his younger sister a brotherly hug.|他給妹妹一個兄長般的擁抱。|彼は妹に兄らしい抱擁をした。
+bub|n.|小弟弟；小傢伙|85|坊や；ちびっこ|h|"Hey, bub, you dropped your hat," the man said.|男人說：「嘿，小老弟，你的帽子掉了。」|「おい、君、帽子を落としたよ」と男は言った。
+bucolic|adj.|牧民的；牧歌的；鄉下風味的；田園詩|85|牧歌的な；田舎風の；牧歌|d|The painting shows a bucolic scene of sheep on a hill.|這幅畫描繪了羊群在山丘上的田園風光。|その絵は丘の上の羊を描いた牧歌的な情景を表している。
 bulldozer|n.|推土機|85|ブルドーザー|b|A bulldozer was used to level the lane.||その土地をならすのにブルドーザーが使われた。
-buttery|n.|配膳室；塗用黃油的；諂媚的|85|食料庫；バターを塗った|h|||
-cachet|n.|公章；私人印戳；標記|85|印章；特別な魅力；品格|h|||
-cajole|v.|以甜言蜜語哄騙；勾引|85|おだてて…させる|b|||
+buttery|n.|配膳室；塗用黃油的；諂媚的|85|食料庫；バターを塗った|h|The buttery smell of fresh croissants filled the bakery.|剛出爐可頌的奶油香瀰漫整間麵包店。|焼きたてのクロワッサンのバターの香りがパン屋に満ちていた。
+cachet|n.|公章；私人印戳；標記|85|印章；特別な魅力；品格|h|The shop has a certain cachet among young designers.|這家店在年輕設計師之間有一定的聲望。|その店は若いデザイナーの間である種の格式がある。
+cajole|v.|以甜言蜜語哄騙；勾引|85|おだてて…させる|b|She tried to cajole her father into lending her the car.|她試著哄爸爸把車借給她。|彼女は父親をうまく言いくるめて車を借りようとした。
 calico|n.|印花棉布；白棉布|85|キャラコ；三毛猫|b|Tom's cat is a calico.||トムの猫って三毛猫なんだよ。
-caliph|n.|哈里發|85|カリフ|b|||
+caliph|n.|哈里發|85|カリフ|b|The caliph ruled a large empire long ago.|哈里發在很久以前統治著一個大帝國。|カリフは昔、大きな帝国を治めた。
 calligraphy|n.|筆跡；書法|85|書道；カリグラフィー|a|I know a bit about calligraphy.|我對書法略知一二。|書道は少しかじったことがある。
 calmness|n.|平靜；鎮靜；冷靜|85|冷静；落ち着き|a|His calmness is more apparent than real.||彼の平静さは本物というよりは見かけだけのものだ。
 canary|n.|金絲雀；淡黃色|85|カナリア|a|My canary was killed by a cat.|我的金絲雀被一隻貓殺死了。|私のカナリアは猫に殺された。
-capitulation|n.|投降；投降書；條約|85|降伏；投降；降伏条約|d|||
-carotid|n.|頸動脈；頸動脈的|85|頸動脈の；頸動脈|h|||
-catechism|n.|教理問答；一套問答|85|教理問答；問答集|h|||
-catharsis|n.|陶冶；淨化；導瀉|85|カタルシス|b|||
-causality|n.|因果關係|85|因果関係；因果律|d|||
-celiac|adj.|腹的；腹腔的|85|腹部の；腹腔の|h|||
+capitulation|n.|投降；投降書；條約|85|降伏；投降；降伏条約|d|The general's capitulation ended the long war.|將軍的投降結束了這場漫長的戰爭。|将軍の降伏が長い戦争を終わらせた。
+carotid|n.|頸動脈；頸動脈的|85|頸動脈の；頸動脈|h|The doctor felt the carotid artery in his neck.|醫生摸了他脖子上的頸動脈。|医師は彼の首の頸動脈に触れた。
+catechism|n.|教理問答；一套問答|85|教理問答；問答集|h|The children learned the catechism before their first communion.|孩子們在初領聖體前學習了教理問答。|子どもたちは初聖体の前に公教要理を学んだ。
+catharsis|n.|陶冶；淨化；導瀉|85|カタルシス|b|Crying brought her a sense of catharsis.|哭泣為她帶來一種宣洩的感覺。|泣くことで彼女はカタルシスを感じた。
+causality|n.|因果關係|85|因果関係；因果律|d|The study looked for causality between sleep and mood.|這項研究探討睡眠與情緒之間的因果關係。|その研究は睡眠と気分の因果関係を調べた。
+celiac|adj.|腹的；腹腔的|85|腹部の；腹腔の|h|Celiac disease means you cannot eat foods with gluten.|乳糜瀉意味著你不能吃含麩質的食物。|セリアック病はグルテンを含む食べ物が食べられないということだ。
 celibacy|n.|獨身|85|独身；禁欲；独身主義|d|Marriage has many pains, but celibacy has no pleasures.|婚姻生活固然有許多痛苦的地方，但單身也絕不是一件樂事。|結婚には多くの苦悩があるが、独身には何の喜びもない。
 centimeter|n.|釐米|85|センチ；センチメートル|a|I am almost 180 centimeters tall.|我差不多180公分高。|私はほとんど１８０センチです。
-centralization|n.|集中；中央集權化|85|中央集権化；集中|v|||
+centralization|n.|集中；中央集權化|85|中央集権化；集中|v|The centralization of power worried the local leaders.|權力集中讓地方領袖感到憂慮。|権力の集中化は地方の指導者たちを心配させた。
 chatty|adj.|饒舌的；愛講閒話的|85|おしゃべりな；くだけた|h|Cookie is a chatty cat.|曲奇是一隻很愛叫的貓。|
-chronologically|adv.|按時間的前後順序排列地|85|年代順に；時系列に|h|||
+chronologically|adv.|按時間的前後順序排列地|85|年代順に；時系列に|h|The list is arranged chronologically from oldest to newest.|這份清單依時間順序由舊到新排列。|そのリストは古いものから新しいものへ年代順に並んでいる。
 chug|n.|嘎嚓聲；發出嘎嚓聲；嘎嚓響著前進|85|ガタガタという音；ガタガタ進む|h|Anybody who shows up late has to chug!||さあ、駆けつけ三杯、威勢よくぱっといきましょう。
-chump|n.|大木塊；腰臀部的肉；傻瓜|85|まぬけ；木の塊|h|||
-churchyard|n.|教堂墓地；教堂庭院|85|教会の墓地；教会の庭|h|||
-cinematographer|n.|電影攝影技師；放映技師|85|撮影監督；映写技師|d|||
-cirrhosis|n.|肝硬化|85|肝硬変|a|||
-clapper|n.|拍手者；鈴錘；鍾錘|85|鐘の舌；拍子木|b|||
-clingy|adj.|粘住的；緊貼的|85|くっつく；べたべたした|h|||
-clipboard|n.|有紙夾的寫字板；剪貼簿|85|挟み板；クリップボード|d|||
+chump|n.|大木塊；腰臀部的肉；傻瓜|85|まぬけ；木の塊|h|He was a chump to lend him money without a contract.|沒簽合約就借錢給他，他真是個傻瓜。|契約なしに金を貸すなんて、彼はお人好しだった。
+churchyard|n.|教堂墓地；教堂庭院|85|教会の墓地；教会の庭|h|They buried the old priest in the churchyard.|他們把老神父葬在教堂墓園裡。|彼らは老司祭を教会の墓地に埋葬した。
+cinematographer|n.|電影攝影技師；放映技師|85|撮影監督；映写技師|d|The cinematographer chose soft light for the scene.|電影攝影師為這場戲選了柔和的光線。|撮影監督はその場面に柔らかい光を選んだ。
+cirrhosis|n.|肝硬化|85|肝硬変|a|Heavy drinking can lead to cirrhosis of the liver.|長期酗酒可能導致肝硬化。|大量の飲酒は肝硬変につながることがある。
+clapper|n.|拍手者；鈴錘；鍾錘|85|鐘の舌；拍子木|b|The old church bell has a heavy clapper.|那口老教堂鐘有一個沉重的鐘錘。|その古い教会の鐘には重い舌がついている。
+clingy|adj.|粘住的；緊貼的|85|くっつく；べたべたした|h|The puppy was clingy and followed her everywhere.|小狗很黏人，到哪都跟著她。|子犬は甘えん坊で、どこへでも彼女について回った。
+clipboard|n.|有紙夾的寫字板；剪貼簿|85|挟み板；クリップボード|d|The nurse wrote notes on a clipboard.|護理師在寫字板上做記錄。|看護師はクリップボードにメモを取った。
 clove|n.|丁香|85|クローブ；丁子|b|He gave me 12 cloves of garlic.|他給了我十二瓣大蒜。|
-codeine|n.|可待因|85|コデイン|b|||
-coed|n.|女大學生|85|女子学生|h|||
-coexistence|n.|共存；和平共處；並立|85|共存；共生|a|||
+codeine|n.|可待因|85|コデイン|b|The doctor prescribed a cough syrup with codeine.|醫生開了含可待因的止咳糖漿。|医師はコデイン入りの咳止めシロップを処方した。
+coed|n.|女大學生|85|女子学生|h|He attended a coed school when he was young.|他年輕時念過男女同校的學校。|彼は若いころ共学の学校に通っていた。
+coexistence|n.|共存；和平共處；並立|85|共存；共生|a|The treaty promised peaceful coexistence between the two nations.|這項條約承諾兩國和平共存。|その条約は二つの国の平和的な共存を約束した。
 cognac|n.|科捏克上等白蘭地|85|コニャック|a|You brought him some cognac?||彼にコニャックを持っていったの？
-cognizant|adj.|察知的；認識到的；有認識能力的|85|認識している；気づいている|h|||
-colitis|n.|結腸炎|85|大腸炎|d|||
-coloration|n.|著色；特色；色彩|85|着色；色合い；特徴|h|||
-columbine|adj.|鴿的；鴿似的；耬鬥菜|85|ハトのような；オダマキ|h|||
-comatose|adj.|昏睡的；昏睡狀態的|85|昏睡状態の；無気力な|h|||
-combatant|n.|爭鬥者；格鬥者|85|戦闘員；交戦者|d|||
+cognizant|adj.|察知的；認識到的；有認識能力的|85|認識している；気づいている|h|She was cognizant of the risks before she signed.|簽約前她已經意識到那些風險。|署名する前、彼女はそのリスクを認識していた。
+colitis|n.|結腸炎|85|大腸炎|d|Colitis can cause pain in the stomach.|結腸炎會引起胃部疼痛。|大腸炎は腹痛を引き起こすことがある。
+coloration|n.|著色；特色；色彩|85|着色；色合い；特徴|h|The bird's coloration helps it hide in the leaves.|這隻鳥的體色讓牠能躲在葉子間。|その鳥の色合いは葉の間に隠れるのに役立つ。
+columbine|adj.|鴿的；鴿似的；耬鬥菜|85|ハトのような；オダマキ|h|The columbine blooms in the garden each spring.|耬斗菜每年春天在花園裡盛開。|オダマキは毎年春に庭で咲く。
+comatose|adj.|昏睡的；昏睡狀態的|85|昏睡状態の；無気力な|h|The patient was comatose after the accident.|事故後，病人處於昏迷狀態。|その患者は事故の後、昏睡状態だった。
+combatant|n.|爭鬥者；格鬥者|85|戦闘員；交戦者|d|Each combatant was given a number before the match.|比賽前，每位參賽者都被分配了一個號碼。|各戦闘員は試合の前に番号を与えられた。
 combative|adj.|好鬥的；好事的|85|好戦的な；戦闘的な|h|As is usual, he is combative.||相変わらず、挑戦的ね。
 concealment|n.|隱匿；隱蔽；躲藏|85|潜伏；隠匿|a|The concealment of facts by a witness is a criminal offense.||証人が事実を隠せば刑法の罪に問われる。
 conceited|adj.|自負的；逞能的；狂想的|85|うぬぼれた；自負心の強い|h|As is often the case with teenagers, she's conceited.||１３歳から１９歳の少年少女によくあることだが彼女はうぬぼれている。
-conceptually|adv.|概念地|85|概念的に|h|||
-concourse|n.|集合；總彙；群集|85|コンコース|a|||
+conceptually|adv.|概念地|85|概念的に|h|The idea is conceptually simple but hard to build.|這個想法在概念上很簡單，卻很難實作。|その考えは概念的には単純だが、作るのは難しい。
+concourse|n.|集合；總彙；群集|85|コンコース|a|Passengers waited in the main concourse of the station.|乘客們在車站的中央大廳等候。|乗客たちは駅のメインコンコースで待っていた。
 confection|n.|糖果；蜜餞|85|菓子；砂糖菓子|b|I very much want to eat sweet confections.||無性にお菓子が食べたい。
-confessor|n.|供認者；懺悔者；懺悔神父|85|告白者；懺悔を聞く司祭|h|||
+confessor|n.|供認者；懺悔者；懺悔神父|85|告白者；懺悔を聞く司祭|h|The king confessed his secret to his confessor.|國王向他的告解神父坦白了自己的祕密。|王は聴罪司祭に秘密を打ち明けた。
 conflagration|n.|大火災；大火；衝突|85|大火災|a|A small forest fire quickly spread and became a huge conflagration.||小規模の森林火災はみるみる広がり大火災となった。
-conflate|v.|合併；異文合併|85|混同する；合体させる|h|||
-congresswoman|n.|國會女議員；眾議院女議員|85|女性国会議員；女性下院議員|v|||
-conscript|n.|被徵入伍者；徵召|85|徴兵された人；徴兵する|h|||
-consecration|n.|祭祀；奉獻；神聖化|85|奉献；聖別；神聖化|d|||
-consequential|adj.|作為結果的；隨之發生的；推論的|85|結果として生じる；重要な|h|||
-conspicuously|adv.|顯著地；超群地|85|目立って；顕著に；ひときわ|v|||
-constructor|n.|建造者；造船技師|85|建設業者；造船技師|h|||
-contemplative|adj.|沉思的；愛默想的；冥想的|85|瞑想的な；思索的な|h|||
+conflate|v.|合併；異文合併|85|混同する；合体させる|h|The article tends to conflate two very different ideas.|這篇文章傾向於把兩種截然不同的想法混為一談。|その記事は二つのまったく異なる考えをごちゃ混ぜにしがちだ。
+congresswoman|n.|國會女議員；眾議院女議員|85|女性国会議員；女性下院議員|v|The congresswoman gave a short speech to voters.|那位女議員向選民發表了簡短演說。|その女性議員は有権者に短い演説をした。
+conscript|n.|被徵入伍者；徵召|85|徴兵された人；徴兵する|h|The conscript was sent to a training camp.|那名被徵召的新兵被送往訓練營。|徴集兵は訓練所に送られた。
+consecration|n.|祭祀；奉獻；神聖化|85|奉献；聖別；神聖化|d|The consecration of the new church took place in spring.|新教堂的祝聖典禮在春天舉行。|新しい教会の奉献式は春に行われた。
+consequential|adj.|作為結果的；隨之發生的；推論的|85|結果として生じる；重要な|h|The decision was consequential for the whole town.|這項決定對整個城鎮影響重大。|その決定は町全体にとって重大な影響があった。
+conspicuously|adv.|顯著地；超群地|85|目立って；顕著に；ひときわ|v|His name was conspicuously missing from the list.|他的名字明顯地沒有出現在名單上。|彼の名前はリストから目立つほど抜けていた。
+constructor|n.|建造者；造船技師|85|建設業者；造船技師|h|The constructor built the bridge in one year.|建造者花了一年建好這座橋。|施工者は一年で橋を建設した。
+contemplative|adj.|沉思的；愛默想的；冥想的|85|瞑想的な；思索的な|h|She is a quiet, contemplative girl who loves to read.|她是個安靜、愛沉思的女孩，喜歡閱讀。|彼女は読書が好きな、静かで思慮深い少女だ。
 convergent|adj.|趨集於一點的；會聚性的；收斂的|85|収束する；一点に集まる|h|A convergent sequence is bounded.||収束する数列は有界である。
-convocation|n.|召集；集會；教士會議|85|招集；集会；教会会議|d|||
-counterattack|n.|反攻；反擊|85|反撃；逆襲|a|||
-countryman|n.|同胞；鄉下人；國民|85|同郷人；田舎者；同胞|d|||
-crinkle|n.|皺；波紋；使皺；使縮|85|しわ；しわを寄せる|h|||
-cryptography|n.|密碼使用法；密碼學|85|暗号法；暗号学|d|||
-curie|n.|居里|85|キュリー|a|||
+convocation|n.|召集；集會；教士會議|85|招集；集会；教会会議|d|The university held a convocation for new students.|大學為新生舉辦了開學典禮。|大学は新入生のための式典を開いた。
+counterattack|n.|反攻；反擊|85|反撃；逆襲|a|The army launched a counterattack at dawn.|軍隊在黎明發動了反攻。|軍は夜明けに反撃を開始した。
+countryman|n.|同胞；鄉下人；國民|85|同郷人；田舎者；同胞|d|A fellow countryman helped us in the foreign city.|一位同胞在外國城市幫了我們。|同郷の人が外国の街で私たちを助けてくれた。
+crinkle|n.|皺；波紋；使皺；使縮|85|しわ；しわを寄せる|h|The old paper began to crinkle in the rain.|那張舊紙在雨中開始起皺。|古い紙は雨の中でしわくちゃになり始めた。
+cryptography|n.|密碼使用法；密碼學|85|暗号法；暗号学|d|Cryptography keeps your messages safe online.|密碼學能保障你在網路上的訊息安全。|暗号技術はオンラインのメッセージを守っている。
+curie|n.|居里|85|キュリー|a|One curie is a unit of radioactivity.|一居里是放射性的單位。|1キュリーは放射能の単位だ。
 cuteness|n.|可愛；嬌小可愛|85|かわいらしさ；愛らしさ|h|Hatred is the other side of cuteness.||憎い憎いは可愛いの裏。
-cutout|n.|挖剪圖畫；斷流器；保險開關|85|切り欠き；カットアウト|b|||
+cutout|n.|挖剪圖畫；斷流器；保險開關|85|切り欠き；カットアウト|b|The children made a cutout of a paper star.|孩子們剪了一個紙星星。|子どもたちは紙の星の切り抜きを作った。
 dandelion|n.|藥蒲公英|85|たんぽぽ；ダンデライオン|a|Should I drink dandelion coffee while I'm pregnant?||妊娠中、たんぽぽコーヒを飲んだ方がいいですか？
 darken|v.|弄暗；使模糊；暗下來；顏色變深|85|暗くする；暗くなる；色を濃くする|h|Don't you ever darken my door again!||二度と現れるな！
-deafness|n.|聾；不聽|85|難聴；耳が聞こえないこと|b|||
+deafness|n.|聾；不聽|85|難聴；耳が聞こえないこと|b|His deafness made it hard to use the phone.|他的聽障讓使用電話變得困難。|耳が聞こえないため、彼は電話を使うのが難しかった。
 deathly|adj.|死一般的；像死一樣地|85|死のような；死人のように|h|Her deathly paleness is due to long illness.||彼女が死人のように顔色が悪いのは長患いのせいだ。
-declassified|adj.|解密的；對銷密|85|機密解除された|h|||
+declassified|adj.|解密的；對銷密|85|機密解除された|h|The government released declassified documents last year.|政府去年公開了解密的文件。|政府は昨年、機密指定を解除された文書を公開した。
 deliciously|adv.|美味地；芬香地|85|美味しく；芳しく|h|It's deliciously tender, isn't it.||やわらかくておいしいね。
-delightfully||大喜；欣然|85|楽しく；愉快に；喜ばしく|v|||
+delightfully||大喜；欣然|85|楽しく；愉快に；喜ばしく|v|The children laughed delightfully at the clown.|孩子們看著小丑開心地笑了。|子どもたちはピエロを見て楽しそうに笑った。
 demonstrator|n.|論證者；證明者；指示者|85|デモンストレーター|b|The leader dismissed the demonstrators in the park.||指導者はその公園でデモ隊を解散させた。
 dermatitis|n.|皮膚炎|85|皮膚炎|d|Atopic dermatitis has been increasing on babies recently.||最近、赤ちゃんのアトピー性皮膚炎が増えています。
-despondent|adj.|喪氣的；失望的；沒有精神的|85|落胆した；気落ちした|h|||
-destruct|n.|自毀|85|自爆；自壊|h|||
-devaluation|n.|降低價值；貶值|85|切り下げ|a|||
+despondent|adj.|喪氣的；失望的；沒有精神的|85|落胆した；気落ちした|h|He felt despondent after losing the game.|輸掉比賽後，他感到沮喪。|試合に負けた後、彼は落ち込んでいた。
+destruct|n.|自毀|85|自爆；自壊|h|The machine has a destruct button for emergencies.|這台機器有一個緊急用的自毀按鈕。|その機械には緊急用の自爆ボタンがある。
+devaluation|n.|降低價值；貶值|85|切り下げ|a|The devaluation of the currency made imports expensive.|貨幣貶值讓進口品變得昂貴。|通貨の切り下げで輸入品は高くなった。
 dexterity|n.|靈巧；機敏|85|器用さ；機敏さ|h|Playing the piano requires manual dexterity.|彈鋼琴需要手指靈活。|
-diatribe|n.|抨擊；譴責|85|痛烈な非難；罵倒|h|||
-dictatorial|adj.|獨裁者的；獨裁的；獨斷的|85|独裁者の；独断的な|h|||
-dilation|n.|膨脹；擴張術；擴張|85|拡張；膨張|b|||
-directorial|adj.|指揮的；管理的；主管的|85|監督の；指揮の|h|||
+diatribe|n.|抨擊；譴責|85|痛烈な非難；罵倒|h|He launched into a long diatribe against the new rules.|他發表了一長串抨擊新規定的言論。|彼は新しい規則に対する長い非難演説を始めた。
+dictatorial|adj.|獨裁者的；獨裁的；獨斷的|85|独裁者の；独断的な|h|The leader's dictatorial style upset many people.|領導者專制的作風讓許多人不滿。|指導者の独裁的なやり方は多くの人を怒らせた。
+dilation|n.|膨脹；擴張術；擴張|85|拡張；膨張|b|The doctor checked the dilation of her eyes.|醫生檢查了她瞳孔的放大程度。|医師は彼女の瞳孔の拡張を調べた。
+directorial|adj.|指揮的；管理的；主管的|85|監督の；指揮の|h|It was her directorial debut as a filmmaker.|那是她身為電影人的導演處女作。|それは映画制作者としての彼女の初の監督作品だった。
 dishonor|n.|不名譽；玷辱；使蒙羞|85|不名誉|b|I would rather die than live in dishonor.||屈辱を受けて生きるくらいなら死んだ方がましだ。
-disjointed|adj.|關節脫位的；脫臼的；脫節的|85|脱臼した；支離滅裂な|h|||
+disjointed|adj.|關節脫位的；脫臼的；脫節的|85|脱臼した；支離滅裂な|h|His speech was disjointed and hard to follow.|他的演講支離破碎，很難跟上。|彼の話はまとまりがなく、ついていくのが難しかった。
 dislocate|v.|脫臼；弄亂|85|脱臼させる；混乱させる|h|The country's economy was dislocated by the war.||その国の経済は戦争で混乱した。
 disoriented|adj.|無判斷力的；分不清方向或目標的|85|方向感覚を失った；混乱した|h|Tom is a little disoriented.||トムはちょっと訳が分からなくなっている。
-disparaging|adj.|蔑視的；輕視的；毀謗的|85|けなす；見下した|h|||
-disused|adj.|不用；廢棄|85|使われなくなった；廃止された|b|||
-divination|n.|占卜；卜卦；預測|85|占い；予言；予測|d|||
+disparaging|adj.|蔑視的；輕視的；毀謗的|85|けなす；見下した|h|The critic made a disparaging remark about the show.|評論家對那場表演說了貶低的話。|批評家はそのショーについて見下すような発言をした。
+disused|adj.|不用；廢棄|85|使われなくなった；廃止された|b|The old railway line has been disused for years.|那條舊鐵路線已經廢棄多年。|その古い鉄道は何年も使われていない。
+divination|n.|占卜；卜卦；預測|85|占い；予言；予測|d|In ancient times, people used divination to predict the weather.|古時候，人們用占卜來預測天氣。|古代、人々は天気を予測するために占いを使った。
 dodo|n.|渡渡鳥；留汪尼孤鴿|85|ドードー|b|The dodo is an already extinct species.|渡渡鳥是已經滅絕的物種。|
-doggo|adv.|隱秘地；躲藏地；一動也不動地|85|じっと身を潜めて；息をひそめて|h|||
-drosophila|n.|果蠅|85|ショウジョウバエ|h|||
-drywall||乾式牆|85|乾式壁；石膏ボード|d|||
-dumbfound|v.|使...驚訝得發呆|85|唖然とさせる；仰天させる|h|||
-dutiful|adj.|盡職的；忠實的；順從的|85|義務を果たす；忠実な|h|||
-eerily|adv.|怪誕地；令人毛骨悚然地|85|不気味に；奇妙に|h|||
-efficacious|adj.|有效的；靈驗的|85|効果のある；有効な|h|||
+doggo|adv.|隱秘地；躲藏地；一動也不動地|85|じっと身を潜めて；息をひそめて|h|The rabbit lay doggo in the grass until the fox left.|兔子躲在草裡一動不動，直到狐狸離開。|ウサギは、キツネが去るまで草の中でじっと身を潜めていた。
+drosophila|n.|果蠅|85|ショウジョウバエ|h|Scientists often study Drosophila because it breeds fast.|科學家常研究果蠅，因為牠繁殖快。|ショウジョウバエは繁殖が早いので、科学者によく研究される。
+drywall||乾式牆|85|乾式壁；石膏ボード|d|They put up new drywall in the basement.|他們在地下室裝了新的乾式牆。|彼らは地下室に新しい石膏ボードを張った。
+dumbfound|v.|使...驚訝得發呆|85|唖然とさせる；仰天させる|h|The news will dumbfound anyone who hears it.|這個消息會讓聽到的人都目瞪口呆。|その知らせを聞けば、誰でも唖然とするだろう。
+dutiful|adj.|盡職的；忠實的；順從的|85|義務を果たす；忠実な|h|He is a dutiful son who visits his parents every week.|他是個盡責的兒子，每週都去探望父母。|彼は毎週両親を訪ねる孝行息子だ。
+eerily|adv.|怪誕地；令人毛骨悚然地|85|不気味に；奇妙に|h|The house was eerily quiet at night.|那棟房子夜裡安靜得詭異。|その家は夜になると不気味なほど静かだった。
+efficacious|adj.|有效的；靈驗的|85|効果のある；有効な|h|The herbal tea proved efficacious against the cough.|這款草藥茶證明對咳嗽有效。|そのハーブティーは咳に効果があることが分かった。
 ejaculation|n.|突然說出；射出；射精|85|射精；叫び声|v|||
-electrochemical|adj.|電氣化學的|85|電気化学の|h|||
-elliptic|adj.|橢圓形的|85|楕円の；楕円形の|h|||
-emitter|n.|發射體；發射極|85|エミッター|b|||
-emotive|adj.|使感動的；動感情的；感情的|85|感情に訴える；感動的な|h|||
-empirically|adv.|以經驗為主地|85|経験的に；実証的に|h|||
-emporium|n.|商場；大百貨商店|85|大規模商店；百貨店|h|||
-emulsion|n.|乳狀液；乳劑|85|エマルジョン；乳剤|b|||
-enjoin|v.|吩咐；命令；囑咐|85|命じる；指示する；差し止める|h|||
-epileptic|adj.|癲癇的；癲癇性的；癲癇患者|85|てんかんの；てんかん患者|d|||
-epistemology|n.|認識論|85|認識論|d|||
-epsilon|n.|希臘語字母之第五字|85|イプシロン|d|||
-errant|adj.|周遊的；離開正道的；不定的|85|放浪する；道を外れた；誤った|h|||
-ethylene|n.|乙烯|85|エチレン|b|||
+electrochemical|adj.|電氣化學的|85|電気化学の|h|The scientist studied electrochemical reactions in a battery.|科學家研究電池中的電化學反應。|科学者は電池の中の電気化学反応を研究した。
+elliptic|adj.|橢圓形的|85|楕円の；楕円形の|h|The planet follows an elliptic path around the sun.|行星沿著橢圓軌道繞著太陽運行。|その惑星は太陽の周りを楕円の軌道で回る。
+emitter|n.|發射體；發射極|85|エミッター|b|The device acts as a light emitter.|這個裝置是一個光發射器。|その装置は光の発信源として働く。
+emotive|adj.|使感動的；動感情的；感情的|85|感情に訴える；感動的な|h|The poster used emotive words to move the readers.|海報用感性的字眼來打動讀者。|そのポスターは読者の心を動かす感情的な言葉を使った。
+empirically|adv.|以經驗為主地|85|経験的に；実証的に|h|The idea was empirically tested in many schools.|這個想法在許多學校經過實證測試。|その考えは多くの学校で経験的に検証された。
+emporium|n.|商場；大百貨商店|85|大規模商店；百貨店|h|The old emporium sells everything from clocks to coats.|那家老百貨商場什麼都賣，從時鐘到外套。|その古いデパートは時計からコートまで何でも売っている。
+emulsion|n.|乳狀液；乳劑|85|エマルジョン；乳剤|b|Mix oil and water, and you will get an emulsion.|把油和水混合，你會得到乳化液。|油と水を混ぜるとエマルションができる。
+enjoin|v.|吩咐；命令；囑咐|85|命じる；指示する；差し止める|h|The doctor will enjoin him to rest for a week.|醫生會囑咐他休息一週。|医師は彼に一週間休むよう命じるだろう。
+epileptic|adj.|癲癇的；癲癇性的；癲癇患者|85|てんかんの；てんかん患者|d|The epileptic patient took medicine every day.|那位癲癇病人每天吃藥。|そのてんかん患者は毎日薬を飲んでいた。
+epistemology|n.|認識論|85|認識論|d|Epistemology is the study of what we can know.|知識論研究的是我們能知道什麼。|認識論は私たちが何を知りうるかを研究する学問だ。
+epsilon|n.|希臘語字母之第五字|85|イプシロン|d|Epsilon is the fifth letter of the Greek alphabet.|艾普西隆是希臘字母的第五個字母。|イプシロンはギリシャ文字の五番目の文字だ。
+errant|adj.|周遊的；離開正道的；不定的|85|放浪する；道を外れた；誤った|h|The errant knight wandered from town to town.|遊俠騎士從一個城鎮流浪到另一個城鎮。|遍歴の騎士は町から町へとさまよった。
+ethylene|n.|乙烯|85|エチレン|b|Ethylene helps fruit ripen faster.|乙烯能幫助水果更快成熟。|エチレンは果物の成熟を早める。
 ewe|n.|母羊|85|雌羊|h|Ziri is trying to train his ewe to do that.|齊里正在訓練他的母羊做這個動作。|
-exorcism|n.|驅魔；驅邪所用的咒語|85|悪魔払い|b|||
-expeditionary|adj.|遠征的；考察的；探險的|85|遠征の；探検の|h|||
-exquisitely|adv.|精巧地；敏銳地|85|精巧に；絶妙に；鋭敏に|h|||
+exorcism|n.|驅魔；驅邪所用的咒語|85|悪魔払い|b|The priest was asked to perform an exorcism.|神父被要求舉行驅魔儀式。|司祭はエクソシズムを行うよう頼まれた。
+expeditionary|adj.|遠征的；考察的；探險的|85|遠征の；探検の|h|An expeditionary team set off for the pole.|一支遠征隊動身前往極地。|遠征隊が極地へ向けて出発した。
+exquisitely|adv.|精巧地；敏銳地|85|精巧に；絶妙に；鋭敏に|h|The jeweler made an exquisitely detailed ring.|珠寶匠做了一枚細緻精美的戒指。|宝石職人は細部まで見事な指輪を作った。
 extinguisher|n.|熄滅者；滅火器；消滅者|85|消火器；消す人|h|Tom used a fire extinguisher to try and put the fire out.|湯姆試著用滅火器把火撲滅。|
-fabled|adj.|寓言中的；虛構的|85|伝説上の；作り話の|h|||
-facilitator|n.|服務商；促進者|85|ファシリテーター|b|||
-fatherhood|n.|父親的身分；父性；父權|85|父親であること；父性；父権|d|||
-favourably|adv.|順利地；有利地；好意地|85|好意的に；有利に|h|||
-fawn|n.|小鹿；搖尾乞憐；奉承|85|小鹿|b|||
+fabled|adj.|寓言中的；虛構的|85|伝説上の；作り話の|h|They searched for the fabled lost city.|他們尋找傳說中的失落之城。|彼らは伝説の失われた都市を探した。
+facilitator|n.|服務商；促進者|85|ファシリテーター|b|A good facilitator helps the group share ideas.|好的主持引導者能幫助團體分享想法。|良い進行役はグループが意見を出し合うのを助ける。
+fatherhood|n.|父親的身分；父性；父權|85|父親であること；父性；父権|d|Fatherhood changed the way he saw the world.|成為父親改變了他看待世界的方式。|父親になったことで、彼の世界の見方は変わった。
+favourably|adv.|順利地；有利地；好意地|85|好意的に；有利に|h|The judge reacted favourably to the new evidence.|法官對新證據的反應是正面的。|裁判官は新しい証拠に好意的な反応を示した。
+fawn|n.|小鹿；搖尾乞憐；奉承|85|小鹿|b|A shy fawn stood in the forest.|一隻害羞的小鹿站在森林裡。|おとなしい子鹿が森の中に立っていた。
 faze|v.|打擾；折磨；使狼狽|85|動揺させる；困らせる|h|Tom certainly wasn't fazed by what Mary said.||トムはメアリーが言ったことに全く動じなかった。
-feline|adj.|貓的；貓科的；貓一樣的；貓|85|ネコの；ネコ科の；ネコ|d|||
-femoral|adj.|大腿骨的；大腿的|85|大腿骨の；大腿の|h|||
-ferocity|n.|兇猛；殘忍；狂暴的行為|85|獰猛さ；残忍さ；猛烈さ|h|||
-finalize|v.|使結束；定稿；定局|85|最終決定する；仕上げる|h|||
+feline|adj.|貓的；貓科的；貓一樣的；貓|85|ネコの；ネコ科の；ネコ|d|The cat moved with feline grace across the room.|貓以貓科動物的優雅姿態穿過房間。|猫はネコ科らしい優雅さで部屋を横切った。
+femoral|adj.|大腿骨的；大腿的|85|大腿骨の；大腿の|h|The doctor checked the femoral artery in his leg.|醫生檢查了他腿部的股動脈。|医師は彼の脚の大腿動脈を調べた。
+ferocity|n.|兇猛；殘忍；狂暴的行為|85|獰猛さ；残忍さ；猛烈さ|h|The ferocity of the storm surprised everyone.|暴風雨的猛烈程度讓所有人驚訝。|嵐の猛烈さに誰もが驚いた。
+finalize|v.|使結束；定稿；定局|85|最終決定する；仕上げる|h|We need to finalize the plan by Friday.|我們得在週五之前把計畫敲定。|金曜日までに計画を最終決定する必要がある。
 firefight|n.|交火；火戰；炮戰|85|撃ち合い；銃撃戦；砲撃戦|d|||
-firstborn|n.|初生兒；長男；長女；第一胎生的|85|長子；長男；初子|v|||
+firstborn|n.|初生兒；長男；長女；第一胎生的|85|長子；長男；初子|v|The firstborn child of the family inherited the farm.|家裡的長子繼承了農場。|その家の第一子が農場を受け継いだ。
 flatly|adv.|枯燥無味地；完全地；直截了當地|85|きっぱりと；平然と；平板に|h|You should have refused his request flatly.|你應該直接拒絕他的要求。|君は断固として彼の要求を拒絶すべきであった。
 flawlessly|adv.|無瑕地；完美地|85|完璧に；欠点なく|h|His flawlessly ordered life collapsed when his drug-addict brothers appeared.||彼の完ぺきに秩序正しい人生は麻薬中毒の兄弟が現れた時に崩壊した。
-flier|n.|飛行者；快船；快車|85|チラシ；飛行士；乗客|v|||
-flowery|adj.|多花的；絢麗的；華麗的|85|花の多い；華やかな；美辞麗句の|h|||
+flier|n.|飛行者；快船；快車|85|チラシ；飛行士；乗客|v|The flier handed out papers on the street.|傳單發放人在街上發傳單。|チラシ配りが通りで紙を配っていた。
+flowery|adj.|多花的；絢麗的；華麗的|85|花の多い；華やかな；美辞麗句の|h|She wore a flowery dress to the garden party.|她穿著一件花朵圖案的洋裝去參加園遊會。|彼女は花柄のドレスでガーデンパーティーに出かけた。
 fluently|adv.|流利地；通暢地|85|流暢に|a|I would like to speak English fluently.|我想講一口流利的英語。|英語をペラペラにしゃべりたい。
-fluidity|n.|流動性；流質；流狀|85|流動性|b|||
-fraudulently|adv.|欺騙地|85|詐欺的に；不正に|h|||
-freehold|n.|自由保有；不動產；自由保有官職|85|自由保有権；不動産権|h|||
-functionary|n.|職員；負責人員；官員；機能的|85|公務員；役人；職員|h|||
-gad|v.|閒逛；遊蕩；蔓延；用棒趕|85|ぶらつく；さまよう；棒で追い立てる|h|||
-gaggle|n.|鵝群；一群；嘎嘎叫聲；嘎嘎地叫|85|鵞鳥の群れ；がやがやしたおしゃべり|h|||
+fluidity|n.|流動性；流質；流狀|85|流動性|b|The dancer's fluidity of movement amazed the crowd.|舞者流暢的動作讓群眾驚嘆。|ダンサーの流れるような動きに観客は驚いた。
+fraudulently|adv.|欺騙地|85|詐欺的に；不正に|h|He was fraudulently charged for goods he never bought.|他被不實收取了他從未購買的商品費用。|彼は買ってもいない商品の代金を不正に請求された。
+freehold|n.|自由保有；不動產；自由保有官職|85|自由保有権；不動産権|h|They bought the freehold of the building last year.|他們去年買下了這棟大樓的完全產權。|彼らは昨年、その建物の自由保有権を買った。
+functionary|n.|職員；負責人員；官員；機能的|85|公務員；役人；職員|h|The functionary signed the paper and handed it back.|那名官員簽了文件，把它遞了回來。|その役人は書類に署名して返した。
+gad|v.|閒逛；遊蕩；蔓延；用棒趕|85|ぶらつく；さまよう；棒で追い立てる|h|He likes to gad about town on weekends.|他週末喜歡在城裡閒逛。|彼は週末に町をぶらつき回るのが好きだ。
+gaggle|n.|鵝群；一群；嘎嘎叫聲；嘎嘎地叫|85|鵞鳥の群れ；がやがやしたおしゃべり|h|A gaggle of geese crossed the road.|一群鵝穿過了馬路。|ガチョウの群れが道を横切った。
 gander|n.|雄鵝；笨人；呆子|85|雄の鵞鳥；まぬけ|h|Let's have a gander at this insolent man.||その不届きな野郎の顔を、拝ませてもらうか。
 gastric|adj.|胃的|85|胃の|h|Too much alcohol may result in gastric disease.||飲みすぎると胃の病気になるかもしれません。
-gauze|n.|薄紗；紗布；金屬網|85|ガーゼ；紗|a|||
-gavel|n.|槌|85|木槌；小槌|d|||
+gauze|n.|薄紗；紗布；金屬網|85|ガーゼ；紗|a|The nurse covered the cut with clean gauze.|護理師用乾淨的紗布蓋住傷口。|看護師は傷口を清潔なガーゼで覆った。
+gavel|n.|槌|85|木槌；小槌|d|The judge struck the gavel and called for order.|法官敲下木槌，要求肅靜。|裁判官は木槌を打って静粛を求めた。
 gecko|n.|壁虎|85|やもり|b|This is not a lizard, it's a gecko.||これはトカゲじゃなくてヤモリだよ。
-ghoul|n.|食屍鬼；餓鬼；盜墓者|85|グール|a|||
-glade|n.|林間空地；沼澤地|85|林間の空き地；湿地|h|||
-glower|v.|瞪眼；怒目而視；凝視；怒視|85|にらみつける；睨む|h|||
-glutamate|n.|穀氨酸鹽；味精；穀氨酸脂|85|グルタミン酸塩；うま味調味料|h|||
-godmother|n.|教母；女監護人|85|名付け親；代母|d|||
-gondola|n.|狹長小船；兩頭尖的平底船；吊監|85|ゴンドラ|a|||
-governorship|n.|統治者的職位/任期|85|知事の職；統治権|h|||
-grandmaster||大師|85|グランドマスター；名人|d|||
-grandstand|n.|正面看臺；觀眾|85|正面スタンド；観客席|h|||
-grapevine|n.|葡萄藤；葡萄樹；秘密情報網|85|ブドウのつる；口コミ；うわさの経路|h|||
-guacamole|n.|鱷梨醬；鱷梨色拉|85|ワカモレ|b|||
-guerilla|n.|游擊隊；游擊隊員|85|ゲリラ；ゲリラ兵|h|||
-gyro|n.|陀螺儀；迴轉儀；陀螺|85|ジャイロ|b|||
-hairless|adj.|無毛的|85|毛のない；はげの|h|||
-handsomely|adv.|漂亮地；整齊地；當心地|85|見事に；立派に；気前よく|h|||
-hapless|adj.|倒黴的；不幸的|85|不運な；ついていない|h|||
+ghoul|n.|食屍鬼；餓鬼；盜墓者|85|グール|a|In the story, a ghoul haunts the old graveyard.|故事裡，一隻食屍鬼出沒在舊墓園。|物語では、グールが古い墓地に出没する。
+glade|n.|林間空地；沼澤地|85|林間の空き地；湿地|h|We had a picnic in a sunny glade in the forest.|我們在森林裡一塊陽光普照的林間空地野餐。|私たちは森の日当たりのよい空き地でピクニックをした。
+glower|v.|瞪眼；怒目而視；凝視；怒視|85|にらみつける；睨む|h|The boy began to glower at his sister across the table.|男孩開始隔著桌子怒視他的姊姊。|少年はテーブル越しに姉をにらみつけた。
+glutamate|n.|穀氨酸鹽；味精；穀氨酸脂|85|グルタミン酸塩；うま味調味料|h|Some cooks add glutamate to make soup taste richer.|有些廚師加入麩胺酸鹽，讓湯更有味道。|スープを濃厚にするためにグルタミン酸塩を加える料理人もいる。
+godmother|n.|教母；女監護人|85|名付け親；代母|d|My godmother sent me a card every birthday.|我的教母每年生日都寄給我一張卡片。|私の名付け親は誕生日のたびにカードを送ってくれた。
+gondola|n.|狹長小船；兩頭尖的平底船；吊監|85|ゴンドラ|a|A gondola glided slowly down the canal.|一艘貢多拉緩緩滑過運河。|ゴンドラが運河をゆっくり進んでいった。
+governorship|n.|統治者的職位/任期|85|知事の職；統治権|h|Her governorship lasted for eight years.|她的州長任期持續了八年。|彼女の知事の任期は八年間続いた。
+grandmaster||大師|85|グランドマスター；名人|d|The young grandmaster won the chess tournament.|那位年輕的特級大師贏得了西洋棋錦標賽。|若いグランドマスターがチェスの大会で優勝した。
+grandstand|n.|正面看臺；觀眾|85|正面スタンド；観客席|h|We had seats in the grandstand with a perfect view of the race.|我們坐在正面看台，能完美看見比賽。|私たちはレースがよく見えるスタンド席に座った。
+grapevine|n.|葡萄藤；葡萄樹；秘密情報網|85|ブドウのつる；口コミ；うわさの経路|h|I heard the news through the grapevine.|我是透過小道消息聽到這個消息的。|私はその話を噂で聞いた。
+guacamole|n.|鱷梨醬；鱷梨色拉|85|ワカモレ|b|We ate chips with fresh guacamole.|我們吃薯片配新鮮的酪梨醬。|私たちは新鮮なワカモレと一緒にチップスを食べた。
+guerilla|n.|游擊隊；游擊隊員|85|ゲリラ；ゲリラ兵|h|The guerilla fighters hid in the mountains.|游擊隊員躲在山裡。|ゲリラの戦闘員たちは山に隠れた。
+gyro|n.|陀螺儀；迴轉儀；陀螺|85|ジャイロ|b|The plane's gyro helps the pilot keep level flight.|飛機的陀螺儀幫助飛行員保持水平飛行。|飛行機のジャイロはパイロットが水平飛行を保つのを助ける。
+hairless|adj.|無毛的|85|毛のない；はげの|h|The hairless cat felt warm and soft.|那隻無毛貓摸起來溫暖又柔軟。|毛のない猫は温かくて柔らかかった。
+handsomely|adv.|漂亮地；整齊地；當心地|85|見事に；立派に；気前よく|h|The team was handsomely rewarded for its hard work.|球隊的努力得到了豐厚的回報。|チームは努力に対して手厚く報われた。
+hapless|adj.|倒黴的；不幸的|85|不運な；ついていない|h|The hapless traveler lost his bag and his ticket.|那位倒楣的旅人把包包和車票都弄丟了。|運の悪い旅行者はかばんも切符もなくした。
 headshot||拍攝頭部|85|頭部の写真；頭部への射撃|h|||
 heartily|adv.|衷心地；真實地；熱心地|85|心から；たっぷりと|b|I heartily congratulate you on your success.||御成功を心からお喜び申し上げます。
-hellfire|n.|地獄之火；嚴酷的苦難|85|地獄の業火；激しい苦しみ|v|||
+hellfire|n.|地獄之火；嚴酷的苦難|85|地獄の業火；激しい苦しみ|v|The preacher spoke of hellfire and sin.|傳教士講到地獄之火與罪惡。|説教師は地獄の業火と罪について語った。
 hellish|adj.|地獄的；兇惡的；令人毛骨悚然的|85|地獄のような；ひどい|h|Life is more hellish than hell itself.||人生は地獄よりも地獄的である。
 helplessness|n.|無可奈何狀態；無能為力；無助的狀態|85|無力さ；どうしようもなさ|h|We will have to get over the feeling of helplessness.|我們必需克服我們所感到的無助。|我々は無力感を克服しなければならないであろう。
-hemoglobin|n.|血色素|85|ヘモグロビン|a|||
-henchman|n.|忠實追隨者；黨羽；跟蹤者|85|子分|b|||
-hermitage|n.|隱士住處；茅廬；冷落僻靜的住處|85|庵|a|||
+hemoglobin|n.|血色素|85|ヘモグロビン|a|Hemoglobin carries oxygen in the blood.|血紅素在血液中運送氧氣。|ヘモグロビンは血液中で酸素を運ぶ。
+henchman|n.|忠實追隨者；黨羽；跟蹤者|85|子分|b|The villain sent his henchman to follow the hero.|反派派他的手下去跟蹤英雄。|悪役は主人公を追わせるために手下を送った。
+hermitage|n.|隱士住處；茅廬；冷落僻靜的住處|85|庵|a|The monk lived alone in a small hermitage on the hill.|僧人獨自住在山上的小隱居處。|その僧は丘の上の小さな庵に一人で暮らした。
 hiccup|n.|打嗝|85|しゃっくり|a|What should I do to stop hiccups?||しゃっくりを止めるにはどうすればいいんだろうか。
-hidalgo|n.|西班牙貴族；紳士|85|スペインの貴族；紳士|h|||
-highlander|n.|高地人；蘇格蘭高地人|85|高地の人；スコットランド高地人|h|||
+hidalgo|n.|西班牙貴族；紳士|85|スペインの貴族；紳士|h|The hidalgo rode a tired horse down the dusty road.|那位西班牙貴族騎著疲憊的馬走在塵土飛揚的路上。|イダルゴは疲れた馬に乗って埃っぽい道を下った。
+highlander|n.|高地人；蘇格蘭高地人|85|高地の人；スコットランド高地人|h|A highlander in a kilt played the bagpipes.|一名穿著格子裙的高地人吹著風笛。|キルトを着たハイランダーがバグパイプを吹いた。
 hodgepodge|n.|雜燴菜；混雜物|85|ごった煮；寄せ集め|d|You can put anything into a hodgepodge.|什麼都可以放在一鍋雜燴裡。|
 hourglass|n.|時漏；砂漏；水漏；沙漏標|85|砂時計|a|My uncle gave me an hourglass.||伯父から砂時計をもらった。
-hurray|int.|好哇|85|フレー|b|||
-hydrophobic|adj.|恐水病的；狂犬病的；患恐水病的|85|疎水性の；恐水病の|h|||
-hydroxide|n.|氫氧化物|85|水酸化物|b|||
-hygienic|adj.|衛生學的；衛生的；促進健康的|85|健康的；衛生的|a|||
-iconography|n.|影象材料；圖示法；肖像研究|85|図像学；図像；肖像研究|d|||
-ilk|n.|等級；家族；親屬；相同的|85|種類；同種|h|||
+hurray|int.|好哇|85|フレー|b|Hurray! We won the game!|萬歲！我們贏了比賽！|やった！試合に勝ったぞ！
+hydrophobic|adj.|恐水病的；狂犬病的；患恐水病的|85|疎水性の；恐水病の|h|The hydrophobic surface makes water roll off like beads.|疏水表面讓水像珠子一樣滾落。|疎水性の表面は水を玉のように転がす。
+hydroxide|n.|氫氧化物|85|水酸化物|b|Sodium hydroxide is a strong chemical used for cleaning.|氫氧化鈉是一種用於清潔的強效化學品。|水酸化ナトリウムは洗浄に使われる強い薬品だ。
+hygienic|adj.|衛生學的；衛生的；促進健康的|85|健康的；衛生的|a|Keep the kitchen hygienic by cleaning it every day.|每天清潔廚房，保持衛生。|台所は毎日掃除して衛生的に保ちなさい。
+iconography|n.|影象材料；圖示法；肖像研究|85|図像学；図像；肖像研究|d|The iconography of the church window tells a story.|教堂窗戶上的圖像傳達了一個故事。|教会の窓の図像は物語を語っている。
+ilk|n.|等級；家族；親屬；相同的|85|種類；同種|h|He and others of his ilk always complain about the weather.|他和那類人總是在抱怨天氣。|彼やその手の連中はいつも天気に文句を言う。
 immaterial|adj.|非物質的；無形的；精神的|85|無形の；重要でない；精神的な|h|This data is immaterial to the argument.||このデータはその議論には無関係だ。
-impartiality|n.|公平；無私；不偏|85|不偏不党；中正|a|||
-imperious|adj.|專橫的；傲慢的；迫切的|85|尊大な；横柄な；差し迫った|h|||
-imposter|n.|冒名頂替者；騙子|85|詐欺師；偽物；他人を装う人|h|||
-imprecise|adj.|不嚴密的；不精確的；不明確的|85|不正確な；あいまいな|h|||
-inbred|adj.|天生的；同系繁殖的|85|生まれつきの；近親交配の|h|||
+impartiality|n.|公平；無私；不偏|85|不偏不党；中正|a|The judge is known for her impartiality.|那位法官以公正無私著稱。|その裁判官は公平さで知られている。
+imperious|adj.|專橫的；傲慢的；迫切的|85|尊大な；横柄な；差し迫った|h|The imperious queen gave orders without listening to anyone.|傲慢專橫的女王不聽任何人意見就下令。|横柄な女王は誰の話も聞かずに命令を下した。
+imposter|n.|冒名頂替者；騙子|85|詐欺師；偽物；他人を装う人|h|The police discovered that the doctor was an imposter.|警方發現那位醫生是個冒牌貨。|警察はその医者が偽者だと突き止めた。
+imprecise|adj.|不嚴密的；不精確的；不明確的|85|不正確な；あいまいな|h|His directions were imprecise, so we got lost.|他的指示不精確，所以我們迷路了。|彼の説明は不正確で、私たちは道に迷った。
+inbred|adj.|天生的；同系繁殖的|85|生まれつきの；近親交配の|h|The royal family was inbred over many generations.|這個王室家族經過許多代的近親繁殖。|その王家は何世代にもわたって近親婚を重ねた。
 incessantly|adv.|不斷地；不停地；接連不斷|85|絶え間なく|a|Three babies crying incessantly gave me a headache.||３人の赤ん坊が泣きやまなくて、頭が痛くなってきた。
-incinerate|v.|燒成灰；灰化；焚化|85|焼却する；灰にする|h|||
-incontinence|n.|無節制；荒淫；失禁|85|失禁；不節制|b|||
-incubation|n.|抱蛋；孵化；醞釀|85|孵化；孵卵|b|||
+incinerate|v.|燒成灰；灰化；焚化|85|焼却する；灰にする|h|The factory will incinerate the waste at high heat.|工廠將以高溫焚化廢棄物。|工場は廃棄物を高温で焼却する。
+incontinence|n.|無節制；荒淫；失禁|85|失禁；不節制|b|The nurse helped patients who suffered from incontinence.|護理師協助有失禁問題的病人。|看護師は失禁に悩む患者を助けた。
+incubation|n.|抱蛋；孵化；醞釀|85|孵化；孵卵|b|The incubation period for the illness is about three days.|這種疾病的潛伏期大約三天。|その病気の潜伏期間は約三日だ。
 indescribable|adj.|不能用語言表達的；不可名狀的；莫名其妙的|85|言いようがない；何とも言えない|a|She is not at all a beauty, but she has an indescribable charm.||彼女はけっして美人ではないが、何とも言えない愛敬がある。
-indoctrination|n.|教導；教化|85|教化；洗脳|d|||
-inductive|adj.|歸納的；感應的|85|帰納的な；誘導の|b|||
-inefficiency|n.|無效率；無能|85|非効率；無能|d|||
-inertial|adj.|慣性的|85|慣性の|h|||
-inevitability|n.|無法逃避之事；不可逃避；必然性|85|不可避性；必然性|d|||
-inferno|n.|地獄；地獄似的地方|85|地獄；大火災|b|||
-infighting|n.|近戰；混戰；暗鬥|85|内輪もめ；接近戦|h|||
+indoctrination|n.|教導；教化|85|教化；洗脳|d|The government denied that it was using indoctrination in schools.|政府否認在學校裡進行灌輸教育。|政府は学校で教化を行っていることを否定した。
+inductive|adj.|歸納的；感應的|85|帰納的な；誘導の|b|Inductive reasoning moves from examples to a general rule.|歸納推理是從例子推到一般規則。|帰納的推論は例から一般的な規則へ進む。
+inefficiency|n.|無效率；無能|85|非効率；無能|d|The report blamed inefficiency for the delays.|報告把延誤歸咎於效率低落。|報告書は遅れの原因を非効率だとした。
+inertial|adj.|慣性的|85|慣性の|h|An inertial guidance system helps rockets find their way.|慣性導航系統幫助火箭找到路線。|慣性誘導装置はロケットが進路を見つけるのを助ける。
+inevitability|n.|無法逃避之事；不可逃避；必然性|85|不可避性；必然性|d|She accepted the inevitability of change.|她接受了改變的必然性。|彼女は変化が避けられないことを受け入れた。
+inferno|n.|地獄；地獄似的地方|85|地獄；大火災|b|The burning forest became an inferno.|燃燒的森林變成了一片火海。|燃える森は地獄のような火の海になった。
+infighting|n.|近戰；混戰；暗鬥|85|内輪もめ；接近戦|h|Constant infighting weakened the party.|不斷的內鬥削弱了這個政黨。|絶え間ない内紛が党を弱らせた。
 inflamed|adj.|紅腫的；發炎的|85|炎症を起こした；腫れた|h|Don't scratch your mosquito bite. It'll get inflamed.||蚊に刺されたところをかいちゃだめだよ。はれちゃうから。
-inflationary|adj.|通貨膨脹的；通貨膨脹傾向的|85|インフレの；インフレ傾向の|h|||
-inflection|n.|屈曲；變調；音調變化|85|抑揚；語形変化；屈曲|d|||
-inflow|n.|流入；流入物|85|流入|a|||
-infra|adv.|在下；以後|85|下に；後に|h|||
+inflationary|adj.|通貨膨脹的；通貨膨脹傾向的|85|インフレの；インフレ傾向の|h|The country faced inflationary pressure last year.|這個國家去年面臨通貨膨脹的壓力。|その国は昨年、インフレ圧力に直面した。
+inflection|n.|屈曲；變調；音調變化|85|抑揚；語形変化；屈曲|d|The speaker's voice rose in a questioning inflection.|講者的聲音以疑問的語調上揚。|話し手の声は疑問の抑揚で上がった。
+inflow|n.|流入；流入物|85|流入|a|There is a steady inflow of tourists in summer.|夏天遊客持續湧入。|夏には観光客が絶え間なく流入する。
+infra|adv.|在下；以後|85|下に；後に|h|See the note infra for more details.|更多細節請見下文的註釋。|詳細は下記の注を参照してください。
 inhaler|n.|吸入者；吸入器；空氣過濾器|85|吸入器；吸入する人|d|Can you buy an inhaler without a prescription?||吸入器は処方箋無しで買えますか？
 inhumane|adj.|無人情味的；薄情的；殘忍的|85|非人道的な；残酷な|h|This rule is so inhumane.|這個規定太不人性化了。|
-innocently|adv.|純潔地；無罪地|85|無邪気に；潔白に|h|||
-instantaneously|adv.|即刻；立即|85|即座に；瞬時に|h|||
-intentioned|adj.|有...企圖的；出於...意向的|85|意図を持った|h|||
-inter|v.|埋葬；在中間|85|埋葬する；埋める|h|||
-interchangeably|adv.|可交換地；可交替地；可互換地|85|互換的に；入れ替えて|h|||
-intercom|n.|內部通訊聯絡系統；內部通話系統|85|インターホン|b|||
-interfaith|adj.|不同宗教信仰者的；不同宗教團體的|85|異宗教間の；諸宗教の|h|||
-interlocutor|n.|對話者；談話者|85|対話者；話し相手|d|||
+innocently|adv.|純潔地；無罪地|85|無邪気に；潔白に|h|The child looked up innocently and smiled.|孩子天真地抬頭微笑。|子どもは無邪気に顔を上げて笑った。
+instantaneously|adv.|即刻；立即|85|即座に；瞬時に|h|The light came on instantaneously when he pressed the switch.|他一按開關，燈立刻亮了。|スイッチを押すと、明かりは瞬時についた。
+intentioned|adj.|有...企圖的；出於...意向的|85|意図を持った|h|He is a well intentioned man, but he often forgets things.|他是個用心良善的人，但常常忘東忘西。|彼は善意の人だが、よく物を忘れる。
+inter|v.|埋葬；在中間|85|埋葬する；埋める|h|They plan to inter the ashes in the family plot.|他們打算把骨灰安葬在家族墓地。|彼らは遺骨を家族の墓所に埋葬するつもりだ。
+interchangeably|adv.|可交換地；可交替地；可互換地|85|互換的に；入れ替えて|h|The two words are often used interchangeably.|這兩個詞經常被交替使用。|その二つの言葉はしばしば区別なく使われる。
+intercom|n.|內部通訊聯絡系統；內部通話系統|85|インターホン|b|The guard spoke to us through the intercom.|警衛透過對講機跟我們說話。|警備員はインターホン越しに私たちに話しかけた。
+interfaith|adj.|不同宗教信仰者的；不同宗教團體的|85|異宗教間の；諸宗教の|h|The city holds an interfaith meeting each year.|這座城市每年舉辦一次跨宗教聚會。|その市は毎年、異なる宗教の人々が集う会を開く。
+interlocutor|n.|對話者；談話者|85|対話者；話し相手|d|The interlocutor asked the speaker several sharp questions.|對話者問了講者幾個尖銳的問題。|対話者は話し手に鋭い質問をいくつかした。
 intersex|n.|陰陽人；兼具兩性特徵者|85|間性；両性具有者|d|||
 introvert|v.|使內向；使內彎；內陷；個性內向者|85|内向的な人；内向させる|h|Do introverts not live as long as extroverts?||内気な人は外向的な人より短命？
-involuntarily|adv.|不知不覺地；無意識地|85|不本意に；無意識に；自動的に|h|||
-inwards|adv.|在內部；向中心；向內|85|内側へ；内部に|h|||
+involuntarily|adv.|不知不覺地；無意識地|85|不本意に；無意識に；自動的に|h|She shivered involuntarily in the cold wind.|她在寒風中不由自主地顫抖。|彼女は冷たい風の中で思わず身震いした。
+inwards|adv.|在內部；向中心；向內|85|内側へ；内部に|h|The door opens inwards, not outwards.|這扇門是往內開，不是往外開。|そのドアは外ではなく内側に開く。
 jest|n.|笑柄；笑話；講笑話；嘲笑|85|冗談；おどける；嘲笑|v|Many a true word is spoken in jest.|笑談之中有至理。|嘘から出た真実。
 jihadi||聖戰分子；聖戰的；跟聖戰有關的|85|聖戦士；聖戦の|h|||
-journeyman|n.|僱工；熟練工人；短工|85|職人；熟練工；日雇い労働者|h|||
-kaleidoscope|n.|萬花筒|85|万華鏡|b|||
+journeyman|n.|僱工；熟練工人；短工|85|職人；熟練工；日雇い労働者|h|The journeyman worked for a master carpenter for three years.|這名熟練工跟著一位木工師傅工作了三年。|その職人は親方の大工のもとで三年働いた。
+kaleidoscope|n.|萬花筒|85|万華鏡|b|The child looked at the colors through a kaleidoscope.|孩子透過萬花筒看著色彩。|子どもは万華鏡で色を眺めた。
 kilt|n.|蘇格蘭式短裙；捲起|85|キルト|b|The kilt is not a skirt.|蘇格蘭短褶裙不是裙子。|
 kindred|n.|家族；相似；親戚關係；同族的|85|親族；類似；同族の|h|I found a kindred spirit in Bob.||ボブとはすっかり意気投合した。
 knighthood|n.|騎士身分；騎士氣質；騎士|85|騎士の身分；騎士道|h|General Franks received an honorary knighthood.||フランクス陸軍大将がナイト爵位の名誉称号を授かりました。
-lacquer|n.|瓷漆；漆；漆器；塗漆|85|ラッカー|b|||
-landscaped|adj.|經過景觀美化的|85|景観を整えた；庭園化された|h|||
-larceny|n.|盜竊罪|85|窃盗罪；窃盗|d|||
-larval|adj.|幼蟲的；幼蟲狀態的|85|幼虫の；幼虫状の|h|||
-laterally|adv.|旁邊地|85|横に；側面から|h|||
-lawlessness|n.|不服從法律；不受法律制約；未實施法律|85|無法状態|a|||
-lien|n.|留置權；扣押權|85|留置権；担保権|d|||
-lire|n.|里拉|85|リラ|h|||
-litigant|adj.|訴訟的；訴訟當事人；訴訟關係人|85|訴訟の；訴訟当事者|d|||
+lacquer|n.|瓷漆；漆；漆器；塗漆|85|ラッカー|b|The craftsman covered the box with black lacquer.|工匠在盒子上塗了黑漆。|職人は箱に黒い漆を塗った。
+landscaped|adj.|經過景觀美化的|85|景観を整えた；庭園化された|h|The landscaped garden has paths and flower beds.|這座經過景觀設計的花園有小徑和花壇。|造園された庭には小道と花壇がある。
+larceny|n.|盜竊罪|85|窃盗罪；窃盗|d|He was charged with larceny after taking a bike.|他因為拿走一輛腳踏車而被控竊盜罪。|彼は自転車を盗んだとして窃盗罪で起訴された。
+larval|adj.|幼蟲的；幼蟲狀態的|85|幼虫の；幼虫状の|h|The larval stage of the insect lasts two weeks.|這種昆蟲的幼蟲期持續兩週。|その昆虫の幼虫期は二週間続く。
+laterally|adv.|旁邊地|85|横に；側面から|h|The crab moves laterally along the sand.|螃蟹沿著沙灘橫向移動。|カニは砂浜を横向きに移動する。
+lawlessness|n.|不服從法律；不受法律制約；未實施法律|85|無法状態|a|The town fell into lawlessness after the storm.|暴風雨後，小鎮陷入無法無天的狀態。|嵐の後、町は無法状態に陥った。
+lien|n.|留置權；扣押權|85|留置権；担保権|d|The bank placed a lien on the house.|銀行對這棟房子設定了留置權。|銀行はその家に先取特権を設定した。
+lire|n.|里拉|85|リラ|h|The old man kept a coin worth ten thousand lire.|那位老人留著一枚價值一萬里拉的硬幣。|老人は一万リラの硬貨を取っておいた。
+litigant|adj.|訴訟的；訴訟當事人；訴訟關係人|85|訴訟の；訴訟当事者|d|Each litigant had a chance to speak in court.|每位訴訟當事人都有機會在法庭上發言。|訴訟当事者はそれぞれ法廷で発言する機会があった。
 livid|adj.|鐵青的|85|鉛色の；激怒した|h|The section chief was really livid. What did you do?||部長カンカンになって怒ってたぞ。お前何をしたんだよ。
-localised||限局性的|85|局所的な；限局性の|h|||
-locket|n.|金屬裝飾小盒；金屬小盒|85|ロケット|b|||
+localised||限局性的|85|局所的な；限局性の|h|The doctor found a localised infection in her arm.|醫生發現她的手臂有局部感染。|医師は彼女の腕に局所的な感染を見つけた。
+locket|n.|金屬裝飾小盒；金屬小盒|85|ロケット|b|She wore a gold locket with a tiny photo inside.|她戴著一個裡面有張小照片的金色項鍊墜盒。|彼女は中に小さな写真が入った金のロケットをつけていた。
 lunacy|n.|精神失常；精神病；瘋狂愚蠢的行為|85|狂気；精神錯乱；常軌を逸した行為|h|It is little short of lunacy to try it.||それをやってみるなんて狂気に近い。
-machination|n.|陰謀；圖謀；策劃|85|陰謀；策謀|h|||
+machination|n.|陰謀；圖謀；策劃|85|陰謀；策謀|h|The film is about the machination of a clever spy.|這部電影講的是一位聰明間諜的陰謀。|その映画は賢いスパイの策略についてだ。
 madre|n.|母親|85|母；母親|h|||
-maelstrom|n.|大漩渦；極度混亂|85|大渦；大混乱|h|||
-magpie|n.|鵲；珍種家鴿；饒舌的人；鵲的|85|カササギ；おしゃべりな人|h|||
-mariner|n.|水手|85|船乗り；水夫|d|||
+maelstrom|n.|大漩渦；極度混亂|85|大渦；大混乱|h|The little boat was pulled into a maelstrom.|那艘小船被拉進了大漩渦。|小舟は大渦に引き込まれた。
+magpie|n.|鵲；珍種家鴿；饒舌的人；鵲的|85|カササギ；おしゃべりな人|h|A magpie hopped across the lawn.|一隻喜鵲在草坪上蹦跳。|カササギが芝生の上をぴょんぴょん跳ねた。
+mariner|n.|水手|85|船乗り；水夫|d|The old mariner told stories about the sea.|那位老水手講述了關於大海的故事。|老いた船乗りは海の話を聞かせてくれた。
 marksman|n.|射手；狙擊兵；神射手|85|射撃の名手；狙撃兵|h|Tom is a proficient marksman.||トムは射撃の名手だ。
 marmalade|n.|果醬|85|マーマレード|b|What's the difference between jam and marmalade?||ジャムとマーマレードってどう違うの？
-martyred|adj.|假裝可憐的；滿臉苦相的|85|殉教した；哀れっぽい|h|||
-masala|n.|馬沙拉|85|マサラ|b|||
-masterclass|n.|高階講習班|85|上級講座；マスタークラス|h|||
-matrimonial|adj.|與婚姻有關的；婚禮的|85|結婚の；婚姻の|h|||
+martyred|adj.|假裝可憐的；滿臉苦相的|85|殉教した；哀れっぽい|h|The martyred look on his face made us laugh.|他臉上那副受苦受難的樣子讓我們笑了。|彼の大げさに苦しげな表情に私たちは笑ってしまった。
+masala|n.|馬沙拉|85|マサラ|b|She cooked the chicken with garam masala.|她用馬薩拉香料來煮雞肉。|彼女はガラムマサラで鶏肉を調理した。
+masterclass|n.|高階講習班|85|上級講座；マスタークラス|h|The famous violinist gave a masterclass to young students.|那位著名小提琴家為年輕學生開了一堂大師班。|有名なバイオリニストは若い生徒たちにマスタークラスを開いた。
+matrimonial|adj.|與婚姻有關的；婚禮的|85|結婚の；婚姻の|h|The couple signed a matrimonial agreement.|這對夫妻簽了一份婚姻協議。|その夫婦は婚姻に関する合意書に署名した。
 menstruation|n.|月經；月經期間|85|月経；月のもの|a|||
 mercilessly|adv.|無情地；殘忍地|85|容赦なく|a|When I transform into a rabbit, I mercilessly hug people.||僕がウサギに変身してるときは、容赦なく人にハグするよ。
-midweek|n.|週中；星期三；週中的；星期三的|85|週の半ば；水曜日|h|||
+midweek|n.|週中；星期三；週中的；星期三的|85|週の半ば；水曜日|h|The team meets every midweek for practice.|球隊每個週中都會集合練習。|チームは毎週中ごろに練習のために集まる。
 minefield|n.|佈雷區；佈雷水域；佈雷場|85|地雷原；危険な場所|d|The objective of Minesweeper is to clear the minefield without detonating the mines.||マインスイーパの目的は地雷原から地雷を取り除くことである。
-minimalism||最低綱領；極保守行動|85|ミニマリズム|b|||
-minutia|n.|細節；瑣事|85|細部；些事|h|||
+minimalism||最低綱領；極保守行動|85|ミニマリズム|b|Minimalism in design means using fewer things and simple shapes.|設計上的極簡主義就是用較少的東西和簡單的形狀。|デザインにおけるミニマリズムとは、少ない物と単純な形を使うことだ。
+minutia|n.|細節；瑣事|85|細部；些事|h|The lawyer checked every minutia of the contract.|律師檢查了合約的每個細節。|弁護士は契約書のあらゆる細部を確認した。
 modifier|n.|修正的人；修飾語|85|修正者；修飾語|d|A "modifier" has, just as it sounds, the role of embellishing sentences.||「修飾語」は、その名前のとおり、文を飾る役目をします。
 morass|n.|沼澤；困境；亂糟糟的一堆|85|沼地；窮地；乱雑なもの|h|We were bogged down in a morass of paperwork.||私たちは書類事務の泥沼に陥っていた。
-motivator|n.|激起行為的人；促進因素；激發因素|85|動機づける人；動機付け要因|h|||
-mulch|n.|覆蓋物；護根；根籬；鋪護蓋物|85|根覆い；マルチ|b|||
+motivator|n.|激起行為的人；促進因素；激發因素|85|動機づける人；動機付け要因|h|Good coaches are great motivators for their teams.|好教練是團隊的絕佳激勵者。|良いコーチはチームにとって素晴らしい動機づけ役だ。
+mulch|n.|覆蓋物；護根；根籬；鋪護蓋物|85|根覆い；マルチ|b|The gardener spread mulch around the young trees.|園丁在小樹周圍鋪上覆蓋物。|庭師は若木の周りにマルチを敷いた。
 nappy|n.|尿布；菜盆；起毛的；多毛的|85|おむつ；ちぢれた；毛深い|d|You're already used to changing kids' nappies, aren't you?||あなた、子供のオムツ変えるの、もう手慣れたもんね。
 naturalization|n.|歸化；移入；移植|85|帰化|a|What's the difference between permanent residency status and naturalization?||永住権と帰化って、どう違うの？
-naysayer|n.|拒絕者；否認者；老是唱反調的人|85|反対者；否定的な人|h|||
-necrosis|n.|壞死；枯斑|85|壊死；ネクローシス|b|||
-nefarious|adj.|惡毒的；極壞的|85|極悪な；非道な|h|||
-nether|adj.|下面的；下方的；地下的|85|下の；下方の；地下の|h|||
-neuter|adj.|中性的；不及物的；生殖器不完全的；中性詞|85|中性の；去勢した；中性名詞|h|||
-nonpartisan|adj.|超黨派的；不支援任何黨派的；不受任何黨派影響的|85|超党派の；党派に属さない|h|||
+naysayer|n.|拒絕者；否認者；老是唱反調的人|85|反対者；否定的な人|h|Every plan has a naysayer who finds fault with it.|每個計畫都有一個挑毛病的唱反調者。|どの計画にも、欠点を指摘する反対論者がいる。
+necrosis|n.|壞死；枯斑|85|壊死；ネクローシス|b|The doctor found necrosis in the damaged tissue.|醫生在受損的組織中發現了壞死。|医師は損傷した組織に壊死を見つけた。
+nefarious|adj.|惡毒的；極壞的|85|極悪な；非道な|h|The villain had a nefarious plan to take over the town.|反派有一個接管小鎮的邪惡計畫。|悪役は町を乗っ取る邪悪な計画を持っていた。
+nether|adj.|下面的；下方的；地下的|85|下の；下方の；地下の|h|The old tales speak of the nether world below the earth.|古老的傳說談到地底下的冥界。|昔話は地下の下界について語っている。
+neuter|adj.|中性的；不及物的；生殖器不完全的；中性詞|85|中性の；去勢した；中性名詞|h|In some languages, a noun can be masculine, feminine, or neuter.|在某些語言裡，名詞可以是陽性、陰性或中性。|言語によっては、名詞は男性、女性、中性のいずれかになる。
+nonpartisan|adj.|超黨派的；不支援任何黨派的；不受任何黨派影響的|85|超党派の；党派に属さない|h|The group is nonpartisan and supports no political party.|這個團體是超黨派的，不支持任何政黨。|そのグループは超党派で、どの政党も支持しない。
 nth|adj.|第n個的；n倍的；最近的|85|n番目の|a|This is the nth time I've told you to be careful.||注意しろと何度言ったか分からないのに。
-nucleic|adj.|核的|85|核の；核酸の|h|||
+nucleic|adj.|核的|85|核の；核酸の|h|DNA is a kind of nucleic acid.|DNA是一種核酸。|DNAは核酸の一種だ。
 numbness|n.|麻木；麻痺|85|しびれ|b|I have some numbness in my left hand.||左手にしびれがあります。
-nutritionist|n.|營養學家|85|栄養士；栄養学者|d|||
-oat|n.|燕麥；燕麥田|85|オート；オーツ|b|||
-obscenity|n.|淫穢；淫穢的語言；可憎的事|85|猥褻；卑猥な言葉|b|||
-occult|adj.|神秘的；不可思議的；超自然的；掩蔽|85|オカルト；オカルティック|a|||
+nutritionist|n.|營養學家|85|栄養士；栄養学者|d|The nutritionist advised him to eat more vegetables.|營養師建議他多吃蔬菜。|栄養士は彼にもっと野菜を食べるよう勧めた。
+oat|n.|燕麥；燕麥田|85|オート；オーツ|b|He ate a bowl of oat porridge for breakfast.|他早餐吃了一碗燕麥粥。|彼は朝食にオートミールのおかゆを一杯食べた。
+obscenity|n.|淫穢；淫穢的語言；可憎的事|85|猥褻；卑猥な言葉|b|The film was banned for obscenity in some places.|這部電影在某些地方因猥褻而被禁。|その映画は一部の地域でわいせつを理由に上映禁止になった。
+occult|adj.|神秘的；不可思議的；超自然的；掩蔽|85|オカルト；オカルティック|a|The book is about occult beliefs from long ago.|這本書講的是很久以前的神祕學信仰。|その本は遠い昔のオカルトの信仰についてのものだ。
 och|int.|阿；哦；喲|85|ああ；おや；まあ|h|||
-octagon|n.|八邊形；八角形|85|八角形|b|||
-omnipresent|adj.|無所不在的；普通存在的|85|遍在する；どこにでもある|h|||
+octagon|n.|八邊形；八角形|85|八角形|b|The stop sign is shaped like an octagon.|停止標誌的形狀是八角形。|一時停止の標識は八角形をしている。
+omnipresent|adj.|無所不在的；普通存在的|85|遍在する；どこにでもある|h|Smartphones have become omnipresent in modern life.|智慧型手機在現代生活中已無所不在。|スマートフォンは現代の生活のどこにでもあるようになった。
 opiate|n.|鴉片製劑；鎮靜劑；含鴉片的；催眠的|85|アヘン剤；鎮静剤；麻薬の|d|Religion is the opiate of the masses.|宗教是人民的鴉片。|
-opus|n.|作品|85|作品；楽曲|v|||
-ordinate|n.|縱線；縱座標|85|縦座標；縦軸|d|||
-ordnance|n.|大炮；軍械；武器|85|大砲；軍需品；兵器|d|||
-originator|n.|創始人；發明者；起源|85|創始者；発案者|a|||
-outsource|v.|把…外包|85|外注する；外部委託する|h|||
-outstretched|adj.|伸開的；擴張的；延伸的|85|伸ばされた；広げられた|h|||
-pained|adj.|痛的；苦惱的；傷感情的|86|痛んだ；傷ついた；苦悩した|h|||
-panhandle|n.|鍋柄；鍋柄狀地區；狹長土地；街頭行乞|86|細長い地域；物乞いをする|h|||
-paragon|n.|傑出典範；完人；完美之物|86|模範；完全なもの；完璧な人|h|||
-parched|adj.|炒過的；焦的；乾透的|86|からからに乾いた|b|||
-pasty|adj.|麵糊似的；蒼白的；軟弱的；肉餡餅|86|青白い；パイ|h|||
-pate|n.|頭；腦袋；頭腦|86|頭；頭頂；頭脳|h|||
-patently|adv.|明顯地；公然地|86|明白に；露骨に|h|||
+opus|n.|作品|85|作品；楽曲|v|The composer finished his last opus before he died.|作曲家在去世前完成了他最後一部作品。|作曲家は亡くなる前に最後の作品を完成させた。
+ordinate|n.|縱線；縱座標|85|縦座標；縦軸|d|Plot the ordinate on the vertical axis of the graph.|在圖表的垂直軸上標出縱座標。|グラフの縦軸に縦座標を記入しなさい。
+ordnance|n.|大炮；軍械；武器|85|大砲；軍需品；兵器|d|The museum displays old ordnance from the war.|博物館展示著戰爭時期的舊軍械。|博物館には戦争時代の古い兵器が展示されている。
+originator|n.|創始人；發明者；起源|85|創始者；発案者|a|The originator of the idea received a prize.|這個想法的創始人獲得了獎項。|そのアイデアの考案者は賞を受けた。
+outsource|v.|把…外包|85|外注する；外部委託する|h|Many companies outsource their customer service to other firms.|許多公司把客服工作外包給其他公司。|多くの会社は顧客対応を他社に外注している。
+outstretched|adj.|伸開的；擴張的；延伸的|85|伸ばされた；広げられた|h|The child ran to her with outstretched arms.|孩子張開雙臂向她跑去。|子どもは両腕を広げて彼女に駆け寄った。
+pained|adj.|痛的；苦惱的；傷感情的|86|痛んだ；傷ついた；苦悩した|h|She gave him a pained look when he spoke.|他一開口，她就露出痛苦的表情看著他。|彼が話すと、彼女は苦しげな顔で彼を見た。
+panhandle|n.|鍋柄；鍋柄狀地區；狹長土地；街頭行乞|86|細長い地域；物乞いをする|h|The state's panhandle sticks out to the west.|這個州的狹長突出地帶向西延伸。|その州の細長い突出部は西へ伸びている。
+paragon|n.|傑出典範；完人；完美之物|86|模範；完全なもの；完璧な人|h|She was a paragon of kindness in the village.|她是村裡仁慈的典範。|彼女は村で優しさの手本だった。
+parched|adj.|炒過的；焦的；乾透的|86|からからに乾いた|b|The hikers were parched after hours in the sun.|健行者在太陽下待了幾個小時後口乾舌燥。|ハイカーたちは何時間も日に当たって、のどがからからだった。
+pasty|adj.|麵糊似的；蒼白的；軟弱的；肉餡餅|86|青白い；パイ|h|His face looked pasty and tired after the long night.|漫漫長夜過後，他的臉看起來蒼白又疲憊。|長い夜の後、彼の顔は青白く疲れて見えた。
+pate|n.|頭；腦袋；頭腦|86|頭；頭頂；頭脳|h|He scratched his bald pate and smiled.|他搔了搔光禿的腦袋，笑了笑。|彼は禿げた頭をかいて笑った。
+patently|adv.|明顯地；公然地|86|明白に；露骨に|h|The answer was patently wrong.|這個答案明顯是錯的。|その答えは明らかに間違っていた。
 pectoral|adj.|胸的；治療胸科病的；戴在胸前的；胸飾|86|胸の；胸部の；胸飾り|h|To work your pectoral muscles try doing thirty push-ups.||胸筋を鍛えるのに30回腕立て伏せをやってみて。
-pediatrics|n.|小兒科|86|小児科|a|||
-pejorative|adj.|貶損的；輕蔑的；輕蔑語；貶義詞|86|軽蔑的な；軽蔑語；悪い意味の語|h|||
+pediatrics|n.|小兒科|86|小児科|a|She wants to study pediatrics and care for children.|她想學小兒科，照顧孩子。|彼女は小児科を学んで子どもを診たいと思っている。
+pejorative|adj.|貶損的；輕蔑的；輕蔑語；貶義詞|86|軽蔑的な；軽蔑語；悪い意味の語|h|Calling someone "lazy" is a pejorative remark.|說某人「懶惰」是一種貶損的話。|誰かを「怠け者」と呼ぶのは侮蔑的な発言だ。
 perfectionist|n.|至善論者；過分挑剔者；追求盡善盡美者|86|完璧主義者；こだわる人|d|Perfectionists try to be perfect at everything they do.||完璧主義者はあらゆる分野で完璧になろうとする。
 perfunctory|adj.|敷衍的；隨隨便便的；得過且過的|86|おざなりな；いい加減な；形式的な|h|The inspection was quite perfunctory.||検査は全くおざなりなものだった。
-permeability|n.|滲透性；可透性；磁導率|86|透過性；浸透性；透磁率|d|||
-perpetuity|n.|永久；不朽；終身職位|86|永続；永久|b|||
+permeability|n.|滲透性；可透性；磁導率|86|透過性；浸透性；透磁率|d|The permeability of the soil affects how fast water drains.|土壤的滲透性影響排水的速度。|土の浸透性は水がどれだけ早く排水されるかに影響する。
+perpetuity|n.|永久；不朽；終身職位|86|永続；永久|b|The land was granted to the family in perpetuity.|這塊土地被永久授予給那個家族。|その土地は永久にその一家に与えられた。
 personable|adj.|風度好的；討人喜歡的；具有行為能力的|86|感じのよい；魅力的な|h|He is a personable young man. I like him.||彼は親しみやすい若人である。私は彼が好きだ。
-pesto|n.|<美>香蒜沙司；香蒜醬|86|ジェノベーゼソース|b|||
-pharmacological|adj.|藥理學的；藥物學的|86|薬理学の；薬物学の|h|||
-platelet|n.|血小板；小盤；小板|86|血小板|b|||
-playmaker|n.|場上組織進攻的隊員|86|プレーメーカー|b|||
-plunger|n.|跳水者；潛水者；活塞|86|ラバーカップ；プランジャー；飛び込む人|v|||
-pluralism|n.|多數狀態；多重性；多元論|86|多元主義|b|||
-polaroid|n.|人造偏振片|86|偏光板；ポラロイド|d|||
-polity|n.|政體；國體；政治組織|86|政体；国家；政治組織|d|||
+pesto|n.|<美>香蒜沙司；香蒜醬|86|ジェノベーゼソース|b|She tossed the pasta with fresh pesto.|她把義大利麵拌上新鮮的青醬。|彼女はパスタを新鮮なペストで和えた。
+pharmacological|adj.|藥理學的；藥物學的|86|薬理学の；薬物学の|h|The pharmacological effects of the drug were tested.|這種藥物的藥理作用接受了測試。|その薬の薬理作用が試験された。
+platelet|n.|血小板；小盤；小板|86|血小板|b|A blood platelet helps the body stop bleeding.|血小板幫助身體止血。|血小板は体が出血を止めるのを助ける。
+playmaker|n.|場上組織進攻的隊員|86|プレーメーカー|b|The playmaker passed the ball to the striker.|組織核心把球傳給了前鋒。|プレーメーカーはストライカーにパスを出した。
+plunger|n.|跳水者；潛水者；活塞|86|ラバーカップ；プランジャー；飛び込む人|v|He used a plunger to clear the blocked sink.|他用馬桶吸盤疏通堵住的水槽。|彼は詰まった流しをラバーカップで通した。
+pluralism|n.|多數狀態；多重性；多元論|86|多元主義|b|Pluralism means respecting many different views.|多元主義意味著尊重許多不同的觀點。|多元主義とは、さまざまな異なる意見を尊重することだ。
+polaroid|n.|人造偏振片|86|偏光板；ポラロイド|d|They put a polaroid of the baby on the fridge.|他們把寶寶的拍立得照片貼在冰箱上。|彼らは赤ちゃんのポラロイド写真を冷蔵庫に貼った。
+polity|n.|政體；國體；政治組織|86|政体；国家；政治組織|d|The ancient polity was ruled by a council.|這個古代政體由一個議會統治。|その古代の政治体制は評議会によって治められた。
 ponce|n.|男妓；靠妓女為生的人；為妓女拉客的人|86|ヒモ；気取った男|h|||
-poncho|n.|南美披風；雨披|86|ポンチョ|b|||
-portability|n.|可攜帶；輕便|86|ポータビリティ|b|||
-praxis|n.|習慣；慣例；練習|86|慣習；実践；訓練|d|||
-predation||掠奪行為|86|捕食；略奪|v|||
-preen|v.|用嘴整理；打扮；使得意；打扮漂亮|86|羽繕いする；着飾る；得意がる|h|||
+poncho|n.|南美披風；雨披|86|ポンチョ|b|He wore a bright red poncho in the rain.|他在雨中穿了一件鮮紅色的斗篷。|彼は雨の中、鮮やかな赤いポンチョを着ていた。
+portability|n.|可攜帶；輕便|86|ポータビリティ|b|The portability of the laptop makes it popular with students.|這台筆電的便攜性讓它受到學生歡迎。|そのノートパソコンは持ち運びやすいので学生に人気がある。
+praxis|n.|習慣；慣例；練習|86|慣習；実践；訓練|d|The coach turned theory into praxis on the field.|教練在場上把理論付諸實踐。|コーチは理論をグラウンドで実践に移した。
+predation||掠奪行為|86|捕食；略奪|v|Predation keeps the number of rabbits in balance.|捕食作用讓兔子的數量保持平衡。|捕食はウサギの数を均衡に保つ。
+preen|v.|用嘴整理；打扮；使得意；打扮漂亮|86|羽繕いする；着飾る；得意がる|h|The bird began to preen its feathers in the sun.|那隻鳥開始在陽光下梳理羽毛。|鳥は日向で羽づくろいを始めた。
 preheat|v.|預熱|86|予熱する|h|Preheat the oven to 300° Fahrenheit.|將烤箱預熱至華氏 300 度。|
-presto|adv.|趕快；轉眼間；立刻；變戲法似的|86|プレスト|b|||
-priestly|adj.|祭司的|86|司祭の；聖職者らしい|h|||
-primacy|n.|第一；首位；卓越|86|優位；首位；首座|h|||
-primrose|n.|報春花；歐洲櫻草；淡黃色；淡黃色的|86|さくらそう；プリムローズ|b|||
-princely|adj.|王子的；威嚴的；王候般的|86|王子の；威厳のある；豪華な|h|||
-printable|adj.|可印刷的；適於出版的|86|印刷可能な；掲載できる|h|||
-prosaic|adj.|散文的；散文體的；平凡的|86|散文的；平凡な|d|||
-proselytize|v.|使改變宗教信仰；勸誘改變宗教信仰|86|改宗させる；勧誘して改宗させる|h|||
-protectorate|n.|攝政職位；攝政政體|86|保護領；摂政制|d|||
-psoriasis|n.|牛皮癬|86|乾癬|b|||
-psychopathic|adj.|精神病的；精神變態的；精神變態者；精神病患者|86|精神病質の；精神病の|h|||
-psychosocial||社會心理的|86|心理社会的な|h|||
-putter|n.|置放者；推車工；輕擊棒；慢條斯理地工作|86|パター|a|||
+presto|adv.|趕快；轉眼間；立刻；變戲法似的|86|プレスト|b|He said "presto!" and a coin appeared in his hand.|他喊了一聲「變！」，手上就出現一枚硬幣。|彼が「プレスト！」と言うと、手に硬貨が現れた。
+priestly|adj.|祭司的|86|司祭の；聖職者らしい|h|The priestly robes were made of white cloth.|祭司的長袍是用白布做的。|司祭の衣は白い布でできていた。
+primacy|n.|第一；首位；卓越|86|優位；首位；首座|h|The primacy of the family is clear in their culture.|家庭的首要地位在他們的文化中很明顯。|彼らの文化では家族が第一であることは明らかだ。
+primrose|n.|報春花；歐洲櫻草；淡黃色；淡黃色的|86|さくらそう；プリムローズ|b|A pale primrose bloomed beside the path.|一朵淡色的報春花開在小徑旁。|淡いサクラソウが小道のそばに咲いた。
+princely|adj.|王子的；威嚴的；王候般的|86|王子の；威厳のある；豪華な|h|They paid a princely sum for the old painting.|他們為那幅古畫付了一筆驚人的高價。|彼らはその古い絵に莫大な金額を払った。
+printable|adj.|可印刷的；適於出版的|86|印刷可能な；掲載できる|h|The forms are printable from the website.|這些表格可以從網站上列印。|その書式はウェブサイトから印刷できる。
+prosaic|adj.|散文的；散文體的；平凡的|86|散文的；平凡な|d|He found a prosaic reason for the strange noise.|他為那個奇怪的聲音找到了平凡的原因。|彼はその奇妙な音に、ありふれた理由を見つけた。
+proselytize|v.|使改變宗教信仰；勸誘改變宗教信仰|86|改宗させる；勧誘して改宗させる|h|The group tried to proselytize in the village.|這個團體試圖在村裡傳教、勸人改信。|そのグループは村で信者を増やそうとした。
+protectorate|n.|攝政職位；攝政政體|86|保護領；摂政制|d|The island was a protectorate of a larger country.|這座島是一個較大國家的保護國。|その島は大きな国の保護領だった。
+psoriasis|n.|牛皮癬|86|乾癬|b|Psoriasis can cause red, dry patches on the skin.|牛皮癬會在皮膚上造成紅色乾燥的斑塊。|乾癬は皮膚に赤く乾いた斑点を作ることがある。
+psychopathic|adj.|精神病的；精神變態的；精神變態者；精神病患者|86|精神病質の；精神病の|h|The novel features a psychopathic villain.|這部小說有一個患有精神病態的反派。|その小説には精神病質の悪役が登場する。
+psychosocial||社會心理的|86|心理社会的な|h|The study looked at psychosocial factors in learning.|這項研究探討學習中的心理社會因素。|その研究は学習における心理社会的な要因を調べた。
+putter|n.|置放者；推車工；輕擊棒；慢條斯理地工作|86|パター|a|He hit a short putter shot to the hole.|他用推桿輕推一桿朝洞口打去。|彼はパターで短いショットをホールに打った。
 putty|n.|油灰；淡灰色；氧化錫；用油灰填塞|86|パテ|a|He stopped up the crack with putty.||彼は割れ目をパテでふさいだ。
-quarterfinal|adj.|四分之一決賽的；四分之一決賽|86|準々決勝；準々決勝の|d|||
-quill|n.|羽根；大翎毛；羽毛筆；刺穿|86|羽ペン；羽軸；針|v|||
-radiological|adj.|放射學的|86|放射線学の|h|||
-radon|n.|氡|86|ラドン|a|||
-rapprochement|n.|和解；恢復邦交；恢復友好關係|86|和解；関係修復|d|||
+quarterfinal|adj.|四分之一決賽的；四分之一決賽|86|準々決勝；準々決勝の|d|The team reached the quarterfinal of the tournament.|球隊打進了錦標賽的八強賽。|チームは大会の準々決勝に進んだ。
+quill|n.|羽根；大翎毛；羽毛筆；刺穿|86|羽ペン；羽軸；針|v|The poet wrote his letters with a quill and ink.|詩人用羽毛筆和墨水寫信。|詩人は羽根ペンとインクで手紙を書いた。
+radiological|adj.|放射學的|86|放射線学の|h|The radiological report showed no sign of damage.|放射學報告顯示沒有受損的跡象。|放射線の報告書に損傷の兆候は示されていなかった。
+radon|n.|氡|86|ラドン|a|Radon is a gas that can seep into basements.|氡是一種可能滲入地下室的氣體。|ラドンは地下室に染み込むことのある気体だ。
+rapprochement|n.|和解；恢復邦交；恢復友好關係|86|和解；関係修復|d|The two countries began a rapprochement after years of conflict.|歷經多年衝突，兩國開始和解。|二国は長年の対立の後、関係の改善を始めた。
 rationalize|v.|使合理；合理地處理；使有理化；合理地思考|86|合理化する；正当化する；合理的に考える|h|He tried to rationalize his foolish actions.||彼は自分のばかげた行為を正当化しようとした。
-reactivity|n.|反應；反動；反應性|86|反応性；反応度|d|||
-reagent|n.|試劑；反應物|86|試薬|a|||
-ream|n.|令；大量；擴；榨取|86|リーム|b|||
-recessive|adj.|後退的；逆行的；隱性的；隱性性狀|86|劣性の；潜性の；後退する|v|||
+reactivity|n.|反應；反動；反應性|86|反応性；反応度|d|The reactivity of this metal is very high.|這種金屬的反應性非常高。|この金属の反応性は非常に高い。
+reagent|n.|試劑；反應物|86|試薬|a|The chemist added a reagent to the sample.|化學家在樣本中加入了一種試劑。|化学者は試料に試薬を加えた。
+ream|n.|令；大量；擴；榨取|86|リーム|b|She bought a ream of paper for the printer.|她為印表機買了一令紙。|彼女はプリンター用に紙を一連買った。
+recessive|adj.|後退的；逆行的；隱性的；隱性性狀|86|劣性の；潜性の；後退する|v|Blue eyes are a recessive trait in many families.|藍眼睛在許多家族中是隱性特徵。|青い目は多くの家系で劣性の形質だ。
 recitation|n.|詳述；吟誦；背誦的詩|86|暗唱；朗読|a|The teacher noted several mistakes in my recitation.||先生は私の朗読にいくつかの誤りを指摘した。
-rectal|adj.|直腸的|86|直腸の|h|||
-recursive|adj.|迴圈的；遞迴的|86|再帰的な；反復的な|h|||
-redemptive|adj.|贖回的；救世的；贖身的|86|贖罪の；救いの|h|||
-reevaluate|v.|再評估；再評價|86|再評価する|h|||
-reeve|n.|地方長官；穿；穿過|86|地方長官；通り抜ける|h|||
-refinance|v.|再為...籌錢；再供...資金|86|リファイナンス|a|||
-reformist|n.|改良主義者；改革者|86|改良主義者；改革者|h|||
-refractive|adj.|折射的；有折射力的|86|屈折の；屈折力のある|h|||
-refractory|adj.|不聽話的；執拗的；難治療的|86|言うことを聞かない；頑固な；治りにくい|h|||
-refresher|n.|使清新的事物；使恢復記憶的事物；飲料|86|気分をさわやかにするもの；復習講座；清涼飲料|h|||
+rectal|adj.|直腸的|86|直腸の|h|The doctor ordered a rectal exam for the patient.|醫生為病人安排了直腸檢查。|医師は患者に直腸の検査を指示した。
+recursive|adj.|迴圈的；遞迴的|86|再帰的な；反復的な|h|A recursive function calls itself.|遞迴函式會呼叫它自己。|再帰関数は自分自身を呼び出す。
+redemptive|adj.|贖回的；救世的；贖身的|86|贖罪の；救いの|h|The story has a redemptive ending where he is forgiven.|這個故事有個救贖的結局，他得到了原諒。|その物語には彼が許される救いのある結末がある。
+reevaluate|v.|再評估；再評價|86|再評価する|h|We need to reevaluate our plan after the changes.|變動後，我們需要重新評估計畫。|変更の後、私たちは計画を見直す必要がある。
+reeve|n.|地方長官；穿；穿過|86|地方長官；通り抜ける|h|The reeve was in charge of the village court.|村長負責管理村裡的法庭。|村の長が村の法廷を担当していた。
+refinance|v.|再為...籌錢；再供...資金|86|リファイナンス|a|They decided to refinance their loan at a lower rate.|他們決定以較低利率重新融資貸款。|彼らはもっと低い金利でローンを借り換えることにした。
+reformist|n.|改良主義者；改革者|86|改良主義者；改革者|h|The reformist leader promised to change the old system.|那位改革派領袖承諾要改變舊制度。|改革派の指導者は古い制度を変えると約束した。
+refractive|adj.|折射的；有折射力的|86|屈折の；屈折力のある|h|The refractive index of glass is higher than that of air.|玻璃的折射率比空氣高。|ガラスの屈折率は空気より高い。
+refractory|adj.|不聽話的；執拗的；難治療的|86|言うことを聞かない；頑固な；治りにくい|h|The refractory child refused to put on his coat.|那個倔強的孩子不肯穿上外套。|頑固な子どもはコートを着ようとしなかった。
+refresher|n.|使清新的事物；使恢復記憶的事物；飲料|86|気分をさわやかにするもの；復習講座；清涼飲料|h|She took a refresher course to update her skills.|她上了一堂進修課來更新技能。|彼女は技術を更新するために復習講座を受けた。
 regrettably|adv.|抱歉地；遺憾地；可悲地|86|残念ながら；遺憾なことに|d|Regrettably, we have not received your reply.||残念ながら、私どもは貴社からのお返事を受け取っていません。
-relativistic|adj.|相對論的|86|相対論的な|h|||
-relaunch|v.|重新發動；重新發射；再下水；再發射|86|再発進させる；再発売する；再公開する|h|||
-remand|n.|遣回；還押；還押候審|86|差し戻し；勾留；勾留中の|h|||
-remodel|v.|改造；改型；改變|86|改造する；改築する；作り直す|h|||
+relativistic|adj.|相對論的|86|相対論的な|h|Relativistic effects become important near the speed of light.|在接近光速時，相對論效應變得很重要。|光速に近づくと相対論的効果が重要になる。
+relaunch|v.|重新發動；重新發射；再下水；再發射|86|再発進させる；再発売する；再公開する|h|The brand will relaunch the old product next spring.|這個品牌明年春天將重新推出舊產品。|そのブランドは来春、古い製品を再発売する。
+remand|n.|遣回；還押；還押候審|86|差し戻し；勾留；勾留中の|h|The suspect was held on remand until the trial.|嫌疑人被還押候審，直到開庭。|容疑者は裁判まで勾留された。
+remodel|v.|改造；改型；改變|86|改造する；改築する；作り直す|h|They plan to remodel the kitchen this summer.|他們打算今年夏天改建廚房。|彼らは今年の夏に台所を改装する予定だ。
 renown|n.|名聲；聲望；使有聲望|86|名声；高名；有名にする|d|She has international renown as a painter.||彼女は国際的に著名な画家です。
-reorganisation|n.|重組|86|再編成；組織改編|d|||
+reorganisation|n.|重組|86|再編成；組織改編|d|The reorganisation of the department took three months.|部門的重組花了三個月。|部署の再編には三か月かかった。
 repeater|n.|重複做的人；背誦者；迴圈小數|86|リピーター|a|I will be a repeater!||留年しちゃうよ！
-replaceable|adj.|可替換的；可代替的；可放在原處的|86|交換可能な；取り替えられる|h|||
+replaceable|adj.|可替換的；可代替的；可放在原處的|86|交換可能な；取り替えられる|h|Every part of the machine is easily replaceable.|這台機器的每個零件都很容易更換。|その機械のどの部品も簡単に交換できる。
 repose|n.|休息；睡眠；靜止；使休息|86|休息；安らぎ；静止；休ませる|h|His brief repose was interrupted by her arrival.||彼のつかの間の休息は彼女がきて中断された。
 rerun|n.|重新開動；再度上演|86|再放送；再上演；再実行|d|This program is a rerun.|這個節目是重播。|この番組は再放送だ。
 resound|v.|迴響；鳴響；反響；使迴響|86|響く；どよめく|a|The hall resounded with pealing bells.||会堂に鐘の音が響き渡った。
-retardation|n.|遲延；妨礙；阻止|86|遅延；妨害；知的発達の遅れ|h|||
-retroactive|adj.|反動的；追溯的；有追溯效力的|86|遡及的な；さかのぼって有効な|h|||
+retardation|n.|遲延；妨礙；阻止|86|遅延；妨害；知的発達の遅れ|h|The doctor tested the child for mental retardation.|醫生為這個孩子檢測了智能發展遲緩。|医師はその子に知的な発達の遅れがないか検査した。
+retroactive|adj.|反動的；追溯的；有追溯效力的|86|遡及的な；さかのぼって有効な|h|The retroactive pay was added to his check.|追溯補發的薪水加進了他的支票裡。|さかのぼって支払われる給与が彼の小切手に加えられた。
 reverb|v.|混響；餘響|86|リバーブ；残響|d|Those box speakers have a good reverb.||そのボックス型スピーカーは響きが良い。
 revisionist|n.|修正主義者；修正主義的|86|修正主義者；修正主義的な|h|U.S. revisionists take a hard-line approach to Japanese relations.||アメリカの修正論主義者は日本との関係について強硬な態度をとっています。
-rework|v.|重做；修訂；修改|86|作り直す；手直しする|h|||
-ribbed|adj.|有肋骨的；有稜紋的|86|畝のある；リブ付きの|h|||
-riddance|n.|擺脫；除去；驅逐|86|厄介払い；除去；追放|h|||
-ruthlessly|adv.|無情地；冷酷地；殘忍地|86|無慈悲に；冷酷に；残忍に|h|||
+rework|v.|重做；修訂；修改|86|作り直す；手直しする|h|I need to rework the report before Monday.|我必須在週一前修改這份報告。|月曜日までに報告書をやり直す必要がある。
+ribbed|adj.|有肋骨的；有稜紋的|86|畝のある；リブ付きの|h|She wore a ribbed sweater in the cold.|她在寒冷中穿了一件羅紋毛衣。|彼女は寒さの中、畝編みのセーターを着ていた。
+riddance|n.|擺脫；除去；驅逐|86|厄介払い；除去；追放|h|"Good riddance," she said when the noisy neighbors left.|吵鬧的鄰居搬走時，她說：「謝天謝地。」|うるさい隣人が出ていくと、彼女は「やれやれ、せいせいした」と言った。
+ruthlessly|adv.|無情地；冷酷地；殘忍地|86|無慈悲に；冷酷に；残忍に|h|The general ruthlessly pursued his enemies.|將軍無情地追擊他的敵人。|将軍は容赦なく敵を追いかけた。
 satchel|n.|書包；小揹包|86|通学かばん；小さなかばん|h|Give me back my satchel!|把我的書包還給我。|
-saucy|adj.|莽撞的；活潑的；漂亮的|86|生意気な；活発な；かわいらしい|h|||
-sawmill|n.|鋸木廠；鋸木機|86|製材所；製材機|d|||
-scat|int.|噓；快走；用擬聲唱法唱|86|スキャット|b|||
-scissor|v.|剪；剪取；刪除；剪刀|86|はさみで切る；削除する；はさみ|h|||
-selenium|n.|硒|86|セレン；セレニウム|b|||
-sellout|n.|脫銷；客滿；背叛|86|売り切れ；満員；裏切り|h|||
-sensitize|v.|使敏感；使具有感光性；變得敏感|86|敏感にする；感光性を持たせる|h|||
-sentinel|n.|哨兵；標記；警戒；守衛|86|歩哨；見張り；警戒する|d|||
-septum|n.|隔膜|86|セプタム；鼻柱|b|||
-servitude|n.|奴隸狀態；懲役；地役權|86|奴隷状態；隷属；地役権|d|||
-servo|n.|伺服；伺服系統|86|サーボ|b|||
-shogun|n.|<日>幕府時代的將軍|86|幕府時代の将軍|h|||
-shunt|v.|使轉軌；使分流；迴避討論；轉向一邊|86|側線に入れる；脇へ追いやる|b|||
-siphon|n.|虹吸管；用虹吸管吸出；抽取|86|サイフォン|b|||
+saucy|adj.|莽撞的；活潑的；漂亮的|86|生意気な；活発な；かわいらしい|h|The saucy waiter winked and brought our drinks.|那位俏皮的服務生眨眨眼，送上我們的飲料。|生意気なウェイターはウィンクして飲み物を持ってきた。
+sawmill|n.|鋸木廠；鋸木機|86|製材所；製材機|d|The old sawmill sat by the river.|那座老鋸木廠坐落在河邊。|古い製材所が川のそばにあった。
+scat|int.|噓；快走；用擬聲唱法唱|86|スキャット|b|The singer began to scat during the jazz solo.|歌手在爵士獨奏中開始即興哼唱。|歌手はジャズのソロでスキャットを始めた。
+scissor|v.|剪；剪取；刪除；剪刀|86|はさみで切る；削除する；はさみ|h|She used a pair of scissors to scissor the paper into shapes.|她用一把剪刀把紙剪成各種形狀。|彼女ははさみで紙をいろいろな形に切り抜いた。
+selenium|n.|硒|86|セレン；セレニウム|b|Selenium is a trace element the body needs.|硒是身體需要的微量元素。|セレンは体に必要な微量元素だ。
+sellout|n.|脫銷；客滿；背叛|86|売り切れ；満員；裏切り|h|The concert was a sellout, and every seat was taken.|這場演唱會門票售罄，所有座位都坐滿了。|そのコンサートは完売で、全席が埋まっていた。
+sensitize|v.|使敏感；使具有感光性；變得敏感|86|敏感にする；感光性を持たせる|h|The vaccine will sensitize the immune system.|疫苗會使免疫系統變得敏感。|そのワクチンは免疫系を敏感にする。
+sentinel|n.|哨兵；標記；警戒；守衛|86|歩哨；見張り；警戒する|d|A sentinel stood at the gate all night.|一名哨兵整夜站在大門口。|歩哨は一晩中門の前に立っていた。
+septum|n.|隔膜|86|セプタム；鼻柱|b|The nasal septum divides the nose into two parts.|鼻中隔把鼻子分成兩半。|鼻中隔は鼻を二つに分けている。
+servitude|n.|奴隸狀態；懲役；地役權|86|奴隷状態；隷属；地役権|d|The workers were freed from servitude after the war.|戰爭結束後，工人們脫離了奴役。|労働者たちは戦争の後、隷属から解放された。
+servo|n.|伺服；伺服系統|86|サーボ|b|The servo moves the robot's arm smoothly.|伺服機構讓機器人的手臂順暢地移動。|サーボがロボットの腕をなめらかに動かす。
+shogun|n.|<日>幕府時代的將軍|86|幕府時代の将軍|h|The shogun ruled Japan for many years in the old days.|在古代，幕府將軍統治日本許多年。|昔、将軍は何年も日本を治めた。
+shunt|v.|使轉軌；使分流；迴避討論；轉向一邊|86|側線に入れる；脇へ追いやる|b|The train will shunt the cars onto a side track.|火車會把車廂轉到側線上。|列車は車両を側線へ入れ替える。
+siphon|n.|虹吸管；用虹吸管吸出；抽取|86|サイフォン|b|He used a siphon to move water between the tanks.|他用虹吸管在水槽之間移水。|彼はサイフォンでタンクの間で水を移した。
 slasher|n.|猛砍者；亂砍者；好毆鬥者|86|切り裂き魔；乱暴者；ホラー映画|h|A mother and her two children were stabbed to death in a slasher incident.||通り魔事件で母子3人が刺殺された。
-sledgehammer|n.|大錘；極有分量的事物；強力的；手下不留情的|86|大ハンマー；強烈な|v|||
+sledgehammer|n.|大錘；極有分量的事物；強力的；手下不留情的|86|大ハンマー；強烈な|v|The workers broke the wall with a sledgehammer.|工人們用大鐵槌把牆敲碎。|作業員たちは大ハンマーで壁を壊した。
 sleeveless|adj.|無袖的|86|袖なしの|h|Mary was wearing a sleeveless summer dress.||メアリーは袖なしのサマーワンピを着てたよ。
 slurp|n.|吃的聲音；出聲地吃|86|すする|b|When you drink soup, don't make any slurping sound.||スープを飲むときスースーいう音をたててはいけない。
 snicker|n.|竊笑|86|くすくす笑い；忍び笑い|v|I couldn't keep from snickering.||くすくす笑わずにいられなかった。
-snot|n.|鼻水；鼻涕；惹人嫌的人|86|鼻水；鼻たれ；嫌なやつ|d|||
+snot|n.|鼻水；鼻涕；惹人嫌的人|86|鼻水；鼻たれ；嫌なやつ|d|The little boy wiped the snot from his nose.|小男孩擦掉鼻子上的鼻涕。|小さな男の子は鼻水をぬぐった。
 soulmate|n.|心靈伴侶；知音；夢中情人|86|ソウルメイト|b|You'll have three relationships before you meet your true soulmate.|要經歷三段感情才能遇到真命天子。|
-southerly|adj.|向南的；來自南方的；南風|86|南向きの；南からの；南風|h|||
-spectrometer|n.|分光計；譜儀|86|分光計；スペクトル計|d|||
-spiteful|adj.|懷恨的；懷有惡意的；惡意的|86|意地悪な；悪意のある|h|||
-splice|v.|接合；捻接；膠接|86|つなぎ合わせる|b|||
+southerly|adj.|向南的；來自南方的；南風|86|南向きの；南からの；南風|h|A southerly wind brought warm air to the coast.|南風為海岸帶來了暖空氣。|南風が海岸に暖かい空気を運んだ。
+spectrometer|n.|分光計；譜儀|86|分光計；スペクトル計|d|The scientist used a spectrometer to measure the light.|科學家用光譜儀測量光線。|科学者は分光計で光を測定した。
+spiteful|adj.|懷恨的；懷有惡意的；惡意的|86|意地悪な；悪意のある|h|She made a spiteful comment about her classmate.|她對同學說了一句懷有惡意的話。|彼女はクラスメートについて意地の悪い発言をした。
+splice|v.|接合；捻接；膠接|86|つなぎ合わせる|b|He learned how to splice two ropes together.|他學會了如何把兩條繩子接在一起。|彼は二本のロープをつなぎ合わせる方法を学んだ。
 spongy|adj.|海綿狀的；海綿質的；多孔的|86|スポンジ状の；多孔質の|h|Oooh, sick! What is that stuff? It's all spongy.||なんかそれ、ブヨブヨしていて気持ち悪いね。
 squalid|adj.|汙穢的；骯髒的；悲慘的|86|むさくるしい；不潔な；みじめな|v|The refugees were living in a narrow, squalid backstreet.||難民がごみごみした裏町に住んでいました。
-staid|adj.|認真的；沉著的；固定的|86|落ち着いた；堅実な；固定された|h|||
-standardised|adj.|標準化的|86|標準化された|h|||
-stasis|n.|停滯；鬱積|86|停滞；うっ滞|d|||
-stinger|n.|螫針；刺；痛擊|86|毒針；針|a|||
-stratigraphic|adj.|地層學的|86|層序学の；地層学の|h|||
+staid|adj.|認真的；沉著的；固定的|86|落ち着いた；堅実な；固定された|h|The staid old professor rarely smiled.|那位古板的老教授很少微笑。|堅苦しい老教授はめったに笑わなかった。
+standardised|adj.|標準化的|86|標準化された|h|All the parts are standardised so they can be replaced easily.|所有零件都標準化了，所以很容易更換。|部品はすべて標準化されているので、簡単に交換できる。
+stasis|n.|停滯；鬱積|86|停滞；うっ滞|d|The economy was in a state of stasis for years.|經濟多年來處於停滯狀態。|経済は何年も停滞状態にあった。
+stinger|n.|螫針；刺；痛擊|86|毒針；針|a|The bee left its stinger in his arm.|蜜蜂把牠的螫針留在他的手臂上。|ハチは針を彼の腕に残した。
+stratigraphic|adj.|地層學的|86|層序学の；地層学の|h|The stratigraphic record shows layers of rock from long ago.|地層紀錄顯示出很久以前的岩層。|層序の記録は遠い昔の岩の層を示している。
 stratosphere|n.|同溫層；最上層；尖端的學科領域|86|成層圏|a|The ozone in the stratosphere absorbs ultraviolet radiation.|平流層的臭氧會吸收紫外線。|
 stubbornly|adv.|倔強地；頑固地|86|頑として|b|He stubbornly persisted in his opinion.||彼は自分の意見を頑固に主張した。
-stucco|n.|粉飾灰泥；塗以灰泥；粉刷|86|スタッコ|b|||
-suave|adj.|柔和的；溫和的；文雅的|86|洗練された；物腰の柔らかい；穏やかな|h|||
-subsurface|adj.|表面下的|86|地表下の；地下の|h|||
-subtropical|adj.|亞熱帶的|86|亜熱帯の|h|||
-sulfide|n.|硫化物|86|硫化物|d|||
+stucco|n.|粉飾灰泥；塗以灰泥；粉刷|86|スタッコ|b|The house was covered in white stucco.|那棟房子外牆塗滿了白色灰泥。|その家は白い漆喰で覆われていた。
+suave|adj.|柔和的；溫和的；文雅的|86|洗練された；物腰の柔らかい；穏やかな|h|The suave host welcomed everyone with a smile.|那位溫文儒雅的主人微笑著歡迎每個人。|洗練された主人は笑顔でみんなを迎えた。
+subsurface|adj.|表面下的|86|地表下の；地下の|h|The subsurface water flows slowly under the field.|地下水在田野下緩緩流動。|地下の水は畑の下をゆっくり流れる。
+subtropical|adj.|亞熱帶的|86|亜熱帯の|h|The subtropical climate is warm and wet.|亞熱帶氣候溫暖而潮濕。|亜熱帯の気候は暖かく湿気が多い。
+sulfide|n.|硫化物|86|硫化物|d|Iron sulfide is a dark mineral.|硫化鐵是一種深色的礦物。|硫化鉄は黒っぽい鉱物だ。
 summarily|adv.|概要地；概略地；立刻|86|略式に；即座に；簡潔に|h|The demand was summarily rejected.||その要求はあっさり拒絶された。
-sweeper|n.|清掃夫|86|スイーパー；リベロ|a|||
+sweeper|n.|清掃夫|86|スイーパー；リベロ|a|The sweeper cleaned the street early in the morning.|清掃工人一大早就清掃街道。|清掃員は朝早く道を掃除した。
 sweetener|n.|代糖；甜料|86|甘味料|a|Certain artificial sweeteners are known to be carcinogens.||ある種の人工甘味料には発癌性があることが知られている。
-swish|n.|嗖嗖聲；發嗖嗖聲；嗖地揮動|86|ヒュッという音|b|||
-tableau|n.|生動場面；戲劇性局面|86|タブロー|b|||
+swish|n.|嗖嗖聲；發嗖嗖聲；嗖地揮動|86|ヒュッという音|b|We heard the swish of a skirt in the hall.|我們聽到走廊裡傳來裙子的窸窣聲。|廊下でスカートのさらさらいう音が聞こえた。
+tableau|n.|生動場面；戲劇性局面|86|タブロー|b|The children formed a quiet tableau of a winter scene.|孩子們靜靜地擺出一幅冬日景象的活人畫。|子どもたちは冬の情景を静かな活人画で表した。
 talisman|n.|護身符；驅邪物；法寶|86|縁起物；護符|b|Now there are charms and talismans for your pet that you can have blessed.||ペットのためにご祈祷していただける御守と御札が実現しました。
-tampon|n.|塞子；棉塞；止血棉塞；用棉塞塞|86|タンポン|b|||
-tartan|n.|格子呢；方格花紋；單桅小帆船；格子呢的|86|タータン；タータンチェック|b|||
-taxonomic|adj.|分類學的；分類的|86|分類学の；分類の|h|||
-telephony|n.|電話學；電話通訊；電話製造|86|電話技術；電話通信|d|||
-telltale|n.|搬弄是非者；跡象；指示器；搬弄是非的|86|告げ口の；兆候；指示器|h|||
-therefor|adv.|為此；因之|86|そのために；それについて|h|||
+tampon|n.|塞子；棉塞；止血棉塞；用棉塞塞|86|タンポン|b|The nurse used a tampon of cotton to stop the bleeding.|護理師用一團棉塞來止血。|看護師は出血を止めるために綿のタンポンを使った。
+tartan|n.|格子呢；方格花紋；單桅小帆船；格子呢的|86|タータン；タータンチェック|b|He wore a warm tartan scarf in winter.|他冬天圍著一條暖和的格紋圍巾。|彼は冬に暖かいタータンチェックのマフラーをしていた。
+taxonomic|adj.|分類學的；分類的|86|分類学の；分類の|h|The taxonomic system sorts plants into groups.|分類學系統把植物分成不同的類別。|分類学の体系は植物をグループに分ける。
+telephony|n.|電話學；電話通訊；電話製造|86|電話技術；電話通信|d|He studied telephony and radio at college.|他在大學研讀電話通訊與無線電。|彼は大学で電話技術と無線を学んだ。
+telltale|n.|搬弄是非者；跡象；指示器；搬弄是非的|86|告げ口の；兆候；指示器|h|A telltale smell of smoke told us something was wrong.|一股煙味透露了有些地方不對勁。|煙の臭いが何かおかしいと私たちに知らせた。
+therefor|adv.|為此；因之|86|そのために；それについて|h|He sold the house and paid the loan therefor.|他賣掉房子，並為此還清了貸款。|彼は家を売り、そのためにローンを返済した。
 threadbare|adj.|衣服磨薄了的；穿舊了的；衣著襤褸的|86|擦り切れた；みすぼらしい|h|He was wearing a threadbare suit.||彼はくたくたの背広を着ていた。
 thrower|n.|投擲者；發射器；噴射器|86|投げる人；投擲機|h|The coin's face depicts a javelin thrower.||コインの表には槍投げ選手が描かれている。
 thud|n.|砰的一聲；重擊；砰的一聲掉下；嘭的一聲|86|ドサ；ズシン|b|The demon lord finally lost consciousness and fell to the floor with a thud.|大魔王終於失去知覺，砰的一聲倒在了地上。|魔王はついに気を失ってどうと倒れた。
-tibia|n.|脛骨；脛節；羅馬古笛|86|脛骨|b|||
-tiredness|n.|疲勞；疲倦|86|疲れ|a|||
-titular|adj.|享有所有權的；名譽上的；有名無實的；只有稱號的人|86|名目上の；名義上の；名義だけの|h|||
-toffee|n.|乳脂糖；太妃糖|86|トフィー|b|||
-tomahawk|n.|戰斧；短柄小斧；用戰斧斬|86|トマホーク|a|||
-trad|adj.|傳統的|86|伝統的な；トラッド|d|||
-transactional|adj.|交易型的；事務性的；事務處理的|86|取引の；交渉の|h|||
-transcendence|n.|超越；卓越；卓絕|86|超越；超絶|a|||
-transpose|v.|調換；顛倒順序；移項；互換位置|86|置き換える；順序を入れ替える；移項する|h|||
-trotter|n.|小跑步的馬；快步走的人；豬腳|86|トロッター|b|||
+tibia|n.|脛骨；脛節；羅馬古笛|86|脛骨|b|The footballer broke his tibia in the match.|那名足球員在比賽中摔斷了脛骨。|そのサッカー選手は試合で脛骨を折った。
+tiredness|n.|疲勞；疲倦|86|疲れ|a|Tiredness made it hard for him to focus.|疲倦讓他很難專心。|疲れのせいで彼は集中しにくかった。
+titular|adj.|享有所有權的；名譽上的；有名無實的；只有稱號的人|86|名目上の；名義上の；名義だけの|h|She is the titular head of the club, but others run it.|她是俱樂部名義上的負責人，但實際上由別人經營。|彼女はクラブの名目上の長だが、実際は他の人が運営している。
+toffee|n.|乳脂糖；太妃糖|86|トフィー|b|She gave the children a piece of toffee.|她給孩子們一塊太妃糖。|彼女は子どもたちにトフィーを一つあげた。
+tomahawk|n.|戰斧；短柄小斧；用戰斧斬|86|トマホーク|a|The museum has an old tomahawk from the frontier days.|博物館有一把拓荒時代的舊戰斧。|博物館には開拓時代の古いトマホークがある。
+trad|adj.|傳統的|86|伝統的な；トラッド|d|The band plays trad jazz at the pub on Fridays.|樂團每週五在酒吧演奏傳統爵士樂。|そのバンドは毎週金曜日にパブで伝統的なジャズを演奏する。
+transactional|adj.|交易型的；事務性的；事務處理的|86|取引の；交渉の|h|It was a purely transactional relationship, based on money.|那是一段純粹以金錢為基礎的交易型關係。|それはお金だけに基づく、純粋に取引的な関係だった。
+transcendence|n.|超越；卓越；卓絕|86|超越；超絶|a|The monk spoke of the transcendence of the spirit.|僧人談到精神的超越。|僧は精神の超越について語った。
+transpose|v.|調換；顛倒順序；移項；互換位置|86|置き換える；順序を入れ替える；移項する|h|You can transpose the song into a lower key.|你可以把這首歌移調到較低的調。|その曲を低い調に移調することができる。
+trotter|n.|小跑步的馬；快步走的人；豬腳|86|トロッター|b|The old trotter pulled the cart down the lane.|那匹老快步馬拉著車沿著巷子走。|老いた速歩馬は荷車を引いて小道を進んだ。
 trowel|n.|泥鏟；泥刀；用泥鏟塗|86|こて；ごて；ごてで塗る|d|"This is ..." "Working glove and trowel. One of a gardening club's basic tools."||「これは・・・」「軍手とスコップ。園芸部基本道具のひとつだよ」
 tuner|n.|調音師；調音的人；調節器|86|チューナー|a|I used a tuner to tune the violin.||私はチューナーを使いヴァイオリンをチューニングした。
-unambiguous|adj.|不含糊的；明確的|86|あいまいでない；明確な|h|||
+unambiguous|adj.|不含糊的；明確的|86|あいまいでない；明確な|h|The rules are clear and unambiguous.|規定清楚而明確。|規則は明確で曖昧さがない。
 underpants|n.|襯褲；短襯褲|86|パンツ|a|Please take off all your clothes except your underpants and bra.|請脫去除內褲和內衣外的所有衣物。|パンツとブラジャー以外は全部脱いでください。
-underprivileged|adj.|貧困的；下層社會的；被剝奪了正當權利的|86|恵まれない；社会的弱者の|h|||
-underrepresented|adj.|未被充分代表的|86|十分に代表されていない|h|||
+underprivileged|adj.|貧困的；下層社會的；被剝奪了正當權利的|86|恵まれない；社会的弱者の|h|The program helps underprivileged children get a good education.|這個計畫幫助貧困的孩子接受良好的教育。|そのプログラムは恵まれない子どもたちが良い教育を受けるのを助ける。
+underrepresented|adj.|未被充分代表的|86|十分に代表されていない|h|Women are still underrepresented in the field.|女性在這個領域中仍然代表性不足。|女性はこの分野でいまだに十分に代表されていない。
 understated|adj.|輕描淡寫的；低調的；樸素的|86|控えめな；抑えた|h|Her dress has an understated charm.||彼女、小粋な服装してるよね。
-undetermined|adj.|未經決定的；未確定的；性質未明的|86|未決定の；不確定な|h|||
-undulating|adj.|起伏的|86|波打つ；起伏する|h|||
+undetermined|adj.|未經決定的；未確定的；性質未明的|86|未決定の；不確定な|h|The date of the meeting is still undetermined.|會議的日期仍未決定。|会議の日程はまだ決まっていない。
+undulating|adj.|起伏的|86|波打つ；起伏する|h|We hiked across the undulating hills.|我們健行穿越起伏的丘陵。|私たちは起伏のある丘をハイキングで越えた。
 undying|adj.|不死的；不滅的；不朽的|86|不滅の；永遠の；不朽の|h|From that moment on, he felt undying hatred for his oppressors.||その時以来、彼は自分を虐待するものに対して尽きる事のない憎しみを感じるようになった。
-unequivocal|adj.|不含糊的；不模稜兩可的；明確的|86|明白な；あいまいでない|h|||
-uneventful|adj.|太平無事的；平靜無事的|86|平穏な；何事もない|h|||
-unfathomable|adj.|莫測高深的；深不可測的；無底的|86|計り知れない|a|||
-unfettered|adj.|自由自在的；無拘無束的|86|拘束されない；自由な|h|||
-ungodly|adj.|不敬畏神的；不可思議的；邪惡的；可怕地|86|不信心な；とんでもない；途方もない|h|||
-unimpressed|adj.|無印記的；沒有印象的；未受感動的|86|感銘を受けていない；無関心な|h|||
-unjustly|adv.|不義地；不法地|86|不当に；不公正に|h|||
-unprofitable|adj.|無利益的；不賺錢的；不上算的|86|利益の出ない；割に合わない|h|||
-unreasonably|adv.|不合理地|86|不合理に；過度に|h|||
-unrelenting|adj.|不憐憫的；無情的；冷酷的|86|容赦ない；厳しい|h|||
+unequivocal|adj.|不含糊的；不模稜兩可的；明確的|86|明白な；あいまいでない|h|He gave an unequivocal answer: no.|他給了一個明確的答案：不行。|彼は「いいえ」というはっきりした答えを出した。
+uneventful|adj.|太平無事的；平靜無事的|86|平穏な；何事もない|h|The trip was calm and uneventful.|這趟旅行平靜又平安無事。|旅は穏やかで何事もなかった。
+unfathomable|adj.|莫測高深的；深不可測的；無底的|86|計り知れない|a|The ocean is unfathomable in its depth.|海洋深不可測。|海の深さは計り知れない。
+unfettered|adj.|自由自在的；無拘無束的|86|拘束されない；自由な|h|The birds flew with unfettered freedom.|鳥兒自由自在地飛翔。|鳥たちは何にも縛られずに自由に飛んだ。
+ungodly|adj.|不敬畏神的；不可思議的；邪惡的；可怕地|86|不信心な；とんでもない；途方もない|h|They woke at an ungodly hour to catch the first train.|他們在一個不合常理的早時辰起床趕第一班火車。|彼らは始発電車に乗るために、とんでもない早朝に起きた。
+unimpressed|adj.|無印記的；沒有印象的；未受感動的|86|感銘を受けていない；無関心な|h|The critic was unimpressed by the new film.|評論家對這部新電影沒什麼印象。|批評家は新しい映画に感心しなかった。
+unjustly|adv.|不義地；不法地|86|不当に；不公正に|h|The man felt he had been unjustly punished.|那個男人覺得自己被不公正地懲罰了。|その男は不当に罰せられたと感じた。
+unprofitable|adj.|無利益的；不賺錢的；不上算的|86|利益の出ない；割に合わない|h|The small shop was unprofitable and soon closed.|那家小店不賺錢，很快就關門了。|その小さな店は採算が取れず、まもなく閉店した。
+unreasonably|adv.|不合理地|86|不合理に；過度に|h|He was unreasonably angry about the small mistake.|他為了那個小錯誤而不合理地生氣。|彼は小さな間違いに不当なほど怒っていた。
+unrelenting|adj.|不憐憫的；無情的；冷酷的|86|容赦ない；厳しい|h|The unrelenting rain flooded the streets.|不停的大雨淹沒了街道。|容赦ない雨が通りを水浸しにした。
 unsung|adj.|未被唱頌的；未讚頌的|86|称賛されていない；知られていない|h|He is an unsung hero.||彼は縁の下の力持ちだ。
-upswing|n.|回升時期；上升；向上擺動|86|上昇；好転；上向き|h|||
-valence|n.|原子價|86|原子価；結合価|v|||
-valour|n.|英勇；剛勇；勇猛|86|勇気；勇敢さ|d|||
-vassal|n.|封臣；奴僕；臣屬的；奴僕的|86|家臣；近臣|b|||
-vegetative|adj.|植物的；蔬菜的；生長的|86|植物の；植物状態の；栄養性の|h|||
+upswing|n.|回升時期；上升；向上擺動|86|上昇；好転；上向き|h|Sales saw an upswing in the spring.|銷量在春天出現回升。|売り上げは春に上向いた。
+valence|n.|原子價|86|原子価；結合価|v|The valence of an atom shows how it bonds with others.|原子的價數顯示它如何與其他原子結合。|原子の原子価はそれが他の原子とどう結合するかを示す。
+valour|n.|英勇；剛勇；勇猛|86|勇気；勇敢さ|d|The soldier was praised for his valour in battle.|那名士兵因戰場上的英勇而受到讚揚。|その兵士は戦での勇敢さを称賛された。
+vassal|n.|封臣；奴僕；臣屬的；奴僕的|86|家臣；近臣|b|The vassal swore loyalty to his lord.|封臣向他的領主宣誓效忠。|家臣は主君に忠誠を誓った。
+vegetative|adj.|植物的；蔬菜的；生長的|86|植物の；植物状態の；栄養性の|h|The plant is in a vegetative state before it flowers.|植物在開花前處於營養生長期。|その植物は花が咲く前は栄養成長の状態にある。
 vendetta|n.|族間仇殺；世仇；宿怨|86|血讐；私闘；恨み|h|It's like a vendetta now.||これは復讐みたいなもんだ。
-visage|n.|臉；面貌；容貌|86|顔；容貌|d|||
+visage|n.|臉；面貌；容貌|86|顔；容貌|d|A look of surprise crossed his visage.|驚訝的神情掠過他的面容。|驚きの色が彼の顔をよぎった。
 wanton|n.|蕩婦；水性楊花的女人；惡意的；不負責任的|86|気まぐれな；浮気な女；無責任な|h|I was relieved that there are people more wanton than me.||私よりもっとエッチな人もいて安心しました。
-waterman|n.|船工；船家；船伕|86|船頭；水夫|h|||
-weirdness|n.|命運；不可思議；離奇|86|奇妙さ；不思議さ|h|||
-welder|n.|焊接工|86|溶接工|d|||
+waterman|n.|船工；船家；船伕|86|船頭；水夫|h|The waterman rowed us across the bay.|船夫划船載我們渡過海灣。|船頭は私たちを湾の向こうへ漕いで渡した。
+weirdness|n.|命運；不可思議；離奇|86|奇妙さ；不思議さ|h|The weirdness of the dream stayed with her all day.|那個夢的怪異讓她一整天都忘不了。|その夢の奇妙さは一日中彼女の頭から離れなかった。
+welder|n.|焊接工|86|溶接工|d|The welder joined the two pieces of steel.|焊接工把兩塊鋼板焊接在一起。|溶接工は二枚の鋼板をつなぎ合わせた。
 whiny|adj.|好發牢騷的；嘀咕不停的；煩躁的|86|愚痴っぽい；泣き言の多い|h|Huh? Don't be so whiny! And you call yourself a man!||は？グダグダ抜かすんじゃねぇ。それでもオトコか。
-whiz|n.|颼颼聲；精明的人；專家；颼颼作聲|86|ヒューという音；達人|b|||
+whiz|n.|颼颼聲；精明的人；專家；颼颼作聲|86|ヒューという音；達人|b|He is a whiz at math and solves puzzles in minutes.|他是個數學高手，幾分鐘就能解開謎題。|彼は数学の達人で、パズルを数分で解く。
 windscreen|n.|汽車的擋風玻璃|86|フロントガラス|d|Someone broke the windscreen of my new car.|有人把我新車的擋風玻璃砸碎了。|
-wingman|n.|僚機駕駛員；僚機|86|僚機；相棒|h|||
-woefully|adv.|悲傷地；不幸地；使人痛苦地|86|悲しげに；ひどく|h|||
-woodruff|n.|車葉草|86|クルマバソウ|h|||
-xenon|n.|氙|86|キセノン|b|||
-abed|adv.|在床上|86|床に；就寝して|h|||
+wingman|n.|僚機駕駛員；僚機|86|僚機；相棒|h|The pilot thanked his wingman for the help.|飛行員感謝他的僚機幫忙。|パイロットは僚機の助けに感謝した。
+woefully|adv.|悲傷地；不幸地；使人痛苦地|86|悲しげに；ひどく|h|The team was woefully unprepared for the game.|球隊對比賽毫無準備，令人遺憾。|チームは試合に対して嘆かわしいほど準備ができていなかった。
+woodruff|n.|車葉草|86|クルマバソウ|h|Woodruff is a sweet herb used in drinks.|車葉草是一種用在飲料裡的香草。|クルマバソウは飲み物に使われる甘い香りのハーブだ。
+xenon|n.|氙|86|キセノン|b|Xenon is a rare gas used in some lamps.|氙是一種用在某些燈具中的稀有氣體。|キセノンは一部のランプに使われる希少な気体だ。
+abed|adv.|在床上|86|床に；就寝して|h|The old man lay abed with a cold.|老人感冒了，臥病在床。|老人は風邪で寝込んでいた。
 abominable|adj.|討厭的；令人憎惡的|86|忌まわしい；ひどい|d|I heard that they found the footprints of an abominable snowman in the Himalayas.|我聽說他們在喜馬拉雅山脈發現了雪人的腳印。|ヒマラヤ山中で雪男の足跡が発見されたらしい。
-absolution|n.|免罪；赦免；免除|86|赦免；罪の赦し|h|||
-abstracted|adj.|心不在焉的；出神的；分離出的|86|放心した；上の空の；抽象的な|h|||
-accidently|adv.|偶然地；意外地|86|偶然に；うっかり|h|||
-adaptability|n.|適應性|86|適応性；順応性|d|||
+absolution|n.|免罪；赦免；免除|86|赦免；罪の赦し|h|The priest granted him absolution after the confession.|告解之後，神父赦免了他的罪。|司祭は告解の後、彼に罪の赦しを与えた。
+abstracted|adj.|心不在焉的；出神的；分離出的|86|放心した；上の空の；抽象的な|h|He stared out the window with an abstracted look.|他心不在焉地望著窗外。|彼はぼんやりした表情で窓の外を見つめた。
+accidently|adv.|偶然地；意外地|86|偶然に；うっかり|h|I accidently spilled coffee on the keyboard.|我不小心把咖啡灑在鍵盤上。|うっかりキーボードにコーヒーをこぼしてしまった。
+adaptability|n.|適應性|86|適応性；順応性|d|Adaptability is key when you move to a new country.|搬到新國家時，適應能力是關鍵。|新しい国へ移るときは、適応力が鍵になる。
 adieu|int.|再見；再會；告別；辭別|86|アデュー|b|He bade her adieu forever.||彼は彼女に永遠の別れを告げた。
-admissible|adj.|可進入的；可容許的|86|許容できる；認められる|h|||
-adversarial|adj.|敵手的；對手的；對抗的|86|対立的な；敵対的な|h|||
-aggie|n.|農業學校；農科大學生|86|農業学校の学生；農学部生|h|||
-agonist|n.|主動肌；促效藥；顯效藥|86|作動薬；主動筋|h|||
+admissible|adj.|可進入的；可容許的|86|許容できる；認められる|h|The evidence was not admissible in court.|這項證據在法庭上不被採納。|その証拠は法廷で採用できなかった。
+adversarial|adj.|敵手的；對手的；對抗的|86|対立的な；敵対的な|h|The two companies have an adversarial relationship.|這兩家公司是對立的關係。|その二つの会社は敵対的な関係にある。
+aggie|n.|農業學校；農科大學生|86|農業学校の学生；農学部生|h|My brother is an Aggie from the farm college.|我哥哥是農學院出身的農科大學生。|兄は農業大学出身の学生だ。
+agonist|n.|主動肌；促效藥；顯效藥|86|作動薬；主動筋|h|The drug acts as an agonist at the receptor.|這種藥物在受體上扮演促效劑。|その薬は受容体に対してアゴニストとして働く。
 aground|adv.|擱淺地；地面上|86|座礁して；陸に乗り上げて|h|Multilateral trade negotiations ran aground over import quotas.||輸入割り当て量についての多国間貿易交渉は暗礁に乗り上げてしまいました。
 ahold|n.|抓；握；迎風航駛|86|握ること；把握；風上に向かう航行|h|Please get ahold of yourself.||しっかりしてください。
-airlift|n.|空運；空中補給線；空運物資|86|空輸；空輸物資；空輸する|d|||
-airplay|n.|唱片的播送|86|ラジオでの放送；放送回数|h|||
-allegorical|adj.|寓言的；諷喻的|86|寓意的な；寓話の|h|||
-alluvial|adj.|沖積的|86|沖積の|b|||
-alternator|n.|交流發電機|86|オルタネーター|b|||
-ambulatory|adj.|步行的；走動的；流動的；迴廊|86|歩行可能な；歩行の；回廊|h|||
-amphitheatre||圓形劇場；大會堂；比賽場|86|円形劇場；大講堂|d|||
-amygdala|n.|巴旦杏；扁桃；扁桃體|86|扁桃体|d|||
-amyloid|adj.|澱粉的；含澱粉的；澱粉質食物；澱粉狀蛋白|86|アミロイド|b|||
+airlift|n.|空運；空中補給線；空運物資|86|空輸；空輸物資；空輸する|d|Planes began an airlift of food to the flooded town.|飛機開始向被淹的城鎮空運糧食。|飛行機は浸水した町への食料の空輸を始めた。
+airplay|n.|唱片的播送|86|ラジオでの放送；放送回数|h|The new song got a lot of airplay on the radio.|這首新歌在廣播上獲得大量播放。|その新曲はラジオで何度も放送された。
+allegorical|adj.|寓言的；諷喻的|86|寓意的な；寓話の|h|The poem is an allegorical story about a long journey.|這首詩是一則關於漫長旅程的寓言故事。|その詩は長い旅を描いた寓意的な物語だ。
+alluvial|adj.|沖積的|86|沖積の|b|Rich alluvial soil makes this valley good for farming.|肥沃的沖積土讓這個山谷適合耕作。|豊かな沖積土のおかげで、この谷は農業に向いている。
+alternator|n.|交流發電機|86|オルタネーター|b|The car's alternator charges the battery as you drive.|汽車的交流發電機在你開車時為電池充電。|車のオルタネーターは走行中にバッテリーを充電する。
+ambulatory|adj.|步行的；走動的；流動的；迴廊|86|歩行可能な；歩行の；回廊|h|The ambulatory patient was able to walk around the ward.|能走動的病人可以在病房裡四處走動。|歩行できる患者は病棟を歩き回ることができた。
+amphitheatre||圓形劇場；大會堂；比賽場|86|円形劇場；大講堂|d|The play was held in an ancient amphitheatre.|這齣戲在一座古老的圓形劇場裡演出。|その劇は古代の円形劇場で上演された。
+amygdala|n.|巴旦杏；扁桃；扁桃體|86|扁桃体|d|The amygdala plays a part in how we feel fear.|杏仁核在我們如何感受恐懼上扮演一個角色。|扁桃体は私たちが恐怖を感じる仕組みに関わっている。
+amyloid|adj.|澱粉的；含澱粉的；澱粉質食物；澱粉狀蛋白|86|アミロイド|b|Scientists study amyloid proteins in the brain.|科學家研究大腦中的類澱粉蛋白。|科学者は脳内のアミロイドタンパク質を研究している。
 angler|n.|釣魚者|86|釣り人|b|The angler felt a strong tug on the line.||その釣り人は釣り糸に強い引きを感じた。
-annulment|n.|廢除；取消|86|取り消し；婚姻無効|a|||
-antebellum|adj.|戰前的；南北戰爭前的|86|戦前の；南北戦争前の|h|||
-antihistamine|n.|抗組胺藥|86|抗ヒスタミン剤|b|||
-antiviral|adj.|抗病毒的|86|抗ウイルスの|h|||
-aphorism|n.|格言；警語|86|警句；アフォリズム|b|||
-apical|adj.|頂端的|86|頂点の；先端の|h|||
-argon|n.|氬|86|アルゴン|b|||
-armada|n.|艦隊|86|艦隊；大艦隊|d|||
+annulment|n.|廢除；取消|86|取り消し；婚姻無効|a|The couple asked for an annulment of the marriage.|這對夫妻申請撤銷婚姻。|その夫婦は結婚の無効を申し立てた。
+antebellum|adj.|戰前的；南北戰爭前的|86|戦前の；南北戦争前の|h|The antebellum house had tall white columns.|那棟戰前時期的房子有高大的白色圓柱。|南北戦争前の屋敷には高い白い柱があった。
+antihistamine|n.|抗組胺藥|86|抗ヒスタミン剤|b|She took an antihistamine for her allergy.|她吃了抗組織胺藥來緩解過敏。|彼女はアレルギーのために抗ヒスタミン薬を飲んだ。
+antiviral|adj.|抗病毒的|86|抗ウイルスの|h|The antiviral drug helped him recover faster.|抗病毒藥物幫助他更快康復。|抗ウイルス薬のおかげで彼は早く回復した。
+aphorism|n.|格言；警語|86|警句；アフォリズム|b|"Practice makes perfect" is a well-known aphorism.|「熟能生巧」是一句有名的格言。|「習うより慣れよ」は有名な格言だ。
+apical|adj.|頂端的|86|頂点の；先端の|h|The apical bud is at the tip of the stem.|頂芽位於莖的尖端。|頂芽は茎の先端にある。
+argon|n.|氬|86|アルゴン|b|Argon is a gas that does not react with other things.|氬是一種不與其他物質反應的氣體。|アルゴンは他の物質と反応しない気体だ。
+armada|n.|艦隊|86|艦隊；大艦隊|d|An armada of ships sailed into the harbor.|一支艦隊駛進了港口。|艦隊が港に入ってきた。
 arresting|adj.|引人注意的|86|人目を引く；印象的な|h|On what grounds are you arresting me?|你憑什麼逮捕我？|
-arrowhead|n.|箭頭；鏃；慈菇|86|矢先；鏃|a|||
-arroyo|n.|乾涸溝壑；旱谷；小河|86|涸れ川；乾いた谷|h|||
-artiste|n.|藝人；技藝家|86|芸人；芸術家|h|||
-ascendant|n.|支配地位；優勢；運星；上升的|86|優勢；支配的地位；上昇する|h|||
+arrowhead|n.|箭頭；鏃；慈菇|86|矢先；鏃|a|The boy found an old arrowhead in the field.|男孩在田裡發現了一個古老的箭頭。|少年は畑で古い矢じりを見つけた。
+arroyo|n.|乾涸溝壑；旱谷；小河|86|涸れ川；乾いた谷|h|The dry arroyo filled with water after the storm.|暴風雨後，乾涸的溪谷灌滿了水。|嵐の後、乾いた涸れ谷は水で満たされた。
+artiste|n.|藝人；技藝家|86|芸人；芸術家|h|The artiste performed a daring act at the circus.|那位藝人在馬戲團表演了一個大膽的節目。|そのアーティストはサーカスで大胆な芸を披露した。
+ascendant|n.|支配地位；優勢；運星；上升的|86|優勢；支配的地位；上昇する|h|The party was in the ascendant after the election.|選舉後，該黨處於上升的優勢地位。|選挙の後、その党は優勢だった。
 astonishingly|adv.|令人驚訝地|86|驚くほど；意外にも|d|The townspeople were astonishingly naive about what the smugglers were.||町の人たちは密輸業者がしようと試みていたことに驚くほど無知だった。
-atoll|n.|環狀珊瑚島；環礁|86|環礁|a|||
+atoll|n.|環狀珊瑚島；環礁|86|環礁|a|They sailed to a remote atoll in the Pacific.|他們航行到太平洋上一座偏遠的環礁。|彼らは太平洋の離れた環礁へ航海した。
 atrocious|adj.|殘暴的；兇惡的|86|極悪な；ひどい|a|He has atrocious table manners.||彼のテーブルマナーはひどいものだ。
-attenuate|adj.|纖細的；稀薄的；稀釋的；使減弱|86|細くする；弱める；希釈する|h|||
+attenuate|adj.|纖細的；稀薄的；稀釋的；使減弱|86|細くする；弱める；希釈する|h|The sun's rays attenuate as they pass through thick clouds.|陽光穿過厚雲時會減弱。|太陽の光は厚い雲を通り抜けるときに弱まる。
 backhand|n.|手背拍；反手抽擊；左斜手寫體|86|バックハンド|a|I have a strong backhand.||俺はバックで打つ方が得意だな。
-bankroll|n.|一卷鈔票；資金；提供資金|86|資金；札束；資金を提供する|h|||
-barrio|n.|<西> 地方行政區域|86|スペイン語圏の居住区；地区|h|||
+bankroll|n.|一卷鈔票；資金；提供資金|86|資金；札束；資金を提供する|h|The rich man agreed to bankroll the new theater.|那位富人同意資助新劇院。|その金持ちは新しい劇場に資金を出すことに同意した。
+barrio|n.|<西> 地方行政區域|86|スペイン語圏の居住区；地区|h|The barrio was full of colorful murals.|這個街區滿是色彩繽紛的壁畫。|そのバリオはカラフルな壁画でいっぱいだった。
 bearish|adj.|如熊的；粗暴的|86|弱気の；粗暴な|h|It's a bearish market now.||今は下がり相場だ。
-benzene|n.|苯|86|ベンゼン|b|||
-beryllium|n.|鈹|86|ベリリウム|b|||
+benzene|n.|苯|86|ベンゼン|b|Benzene is a chemical found in oil products.|苯是一種存在於石油產品中的化學物質。|ベンゼンは石油製品に含まれる化学物質だ。
+beryllium|n.|鈹|86|ベリリウム|b|Beryllium is a light metal used in aircraft parts.|鈹是一種用於飛機零件的輕金屬。|ベリリウムは航空機の部品に使われる軽い金属だ。
 billiard|adj.|檯球的|86|ビリヤードの|h|The Earth is smoother than a billiard ball.|地球比檯球更光滑。|
 bimbo|n.|花瓶美女；傻大姐|86|頭の軽い女性；間抜けな男|h|||
-biodegradable|adj.|能進行生物降解的|86|生分解性の|h|||
-biosynthesis|n.|生物合成|86|生合成|d|||
+biodegradable|adj.|能進行生物降解的|86|生分解性の|h|These bags are biodegradable and good for the planet.|這些袋子可生物分解，對地球很好。|これらの袋は生分解性で、地球に優しい。
+biosynthesis|n.|生物合成|86|生合成|d|Biosynthesis is how living cells make new compounds.|生物合成是活細胞製造新化合物的方式。|生合成は生きた細胞が新しい化合物を作る仕組みだ。
 blackish|adj.|帶黑色的|86|黒っぽい；やや黒い|d|His knee turned a ghastly blackish purple from the swelling.||彼の膝は腫れてぞっとするような黒紫色になってしまった。
-blasphemous|adj.|褻瀆神明的；不敬神的|86|冒涜的な；不敬な|h|||
+blasphemous|adj.|褻瀆神明的；不敬神的|86|冒涜的な；不敬な|h|The priest called the song blasphemous and left the hall.|神父說那首歌褻瀆神明，並離開了大廳。|司祭はその歌を冒涜的だと言って会場を出た。
 bloodthirsty|adj.|嗜殺的；殘忍的|86|血に飢えた；残忍な|h|Sharks are infamous for their bloodthirsty natures.||鮫はその血に飢えた残忍さで悪名高い。
 bongo|n.|邦戈羚羊；小手鼓|86|ボンゴ|b|Tom plays the bongo drums.|湯姆會打邦哥鼓。|
-bonny|adj.|漂亮的|86|美しい；かわいい|h|||
-bootstrap|n.|解靴帶|86|ブートストラップ|b|||
+bonny|adj.|漂亮的|86|美しい；かわいい|h|She was a bonny baby with rosy cheeks.|她是個臉頰紅潤的漂亮嬰兒。|彼女は頬の赤いかわいらしい赤ん坊だった。
+bootstrap|n.|解靴帶|86|ブートストラップ|b|The company grew by bootstrap methods, with no outside money.|這家公司靠自力更生的方式成長，沒有外部資金。|その会社は外部資金なしに、自力で成長した。
 brainstorm|n.|靈機一動；集體討論|86|ブレインストーム|b|He had a brainstorm when he invented that machine!||彼はすばらしい着想を得て、その機械を発明した。
-briar|n.|石南；荊棘；用石南根製成之菸斗|86|ヒース；野バラ；ブライヤーのパイプ|d|||
+briar|n.|石南；荊棘；用石南根製成之菸斗|86|ヒース；野バラ；ブライヤーのパイプ|d|A wild rose and a briar grew along the wall.|牆邊長著野玫瑰和荊棘叢。|壁沿いに野バラとイバラが生えていた。
 brisket|n.|動物的胸部；動物的胸肉|86|牛の胸肉；ブリスケット|d|She sliced the beef brisket thinly before serving it.|她在上菜前把牛胸肉切成薄片。|彼女は出す前にブリスケットを薄く切った。
 broadside|n.|猛烈的攻擊/譴責；連珠炮似的攻訐/譴責；舷側；無目標地|86|痛烈な非難；舷側；一斉射撃|d|The senator launched a broadside against his opponent.|那位參議員對他的對手發動猛烈抨擊。|その上院議員は対立候補に猛烈な攻撃を浴びせた。
 bungee|n.|橡皮筋；高空彈跳；鬆緊繩|86|ゴムひも；バンジージャンプ|h|I went bungee jumping for the first time today.||今日、初めてバンジージャンプをした。
@@ -17850,1531 +17851,1531 @@ neuropathy|n.|神經病|87|ニューロパチー|b|Diabetes can lead to nerve da
 neurosurgeon|n.|神經外科醫師|87|脳神経外科医|d|The neurosurgeon operated on his brain.|神經外科醫師為他的大腦動了手術。|脳神経外科医が彼の脳を手術した。
 newsworthy|adj.|有報導價值的|87|ニュースになる価値のある|h|The story was not considered newsworthy.|這則故事不被認為有新聞價值。|その話はニュースになる価値があるとは見なされなかった。
 nonchalant|adj.|不關心的；冷淡的；無動於衷的|87|無頓着な；冷淡な|h|He gave a nonchalant shrug and walked away.|他漫不經心地聳聳肩就走開了。|彼は無頓着に肩をすくめて立ち去った。
-nutter|n.|瘋子；拾堅果的人|87|変人；ばか者|h|||
-obelisk|n.|方尖塔；劍號；疑問記號|87|オベリスク|b|||
-obsessively|adv.|過分地；著迷地；著魔似地|87|強迫的に；取り憑かれたように|h|||
-oceanographic|adj.|海洋學|87|海洋学の|h|||
-ogle|n.|眉目傳情；挑逗地注視|87|色目を使う；じろじろ見る|v|||
-omniscient|adj.|全知的；無所不知的；無所不知者；上帝|87|全知の；すべてを知る|h|||
-orangutan||猩猩|87|オランウータン；猩々|a|||
-outlay|n.|費用；經費；支出；花費|87|支出；費用|h|||
-outpouring|n.|注出；流出；流露|87|流出；噴出；感情の発露|h|||
+nutter|n.|瘋子；拾堅果的人|87|変人；ばか者|h|Stop being such a nutter and put your shoes on.|別再像個瘋子一樣了，快把鞋子穿上。|変な行動ばかりしていないで、早く靴を履きなさい。
+obelisk|n.|方尖塔；劍號；疑問記號|87|オベリスク|b|An old stone obelisk stands in the middle of the square.|廣場中央矗立著一座古老的石造方尖碑。|広場の中央に古い石のオベリスクが立っている。
+obsessively|adv.|過分地；著迷地；著魔似地|87|強迫的に；取り憑かれたように|h|He obsessively checked his phone every few minutes.|他著迷似地每隔幾分鐘就看一次手機。|彼は数分おきに取りつかれたように携帯電話を確認した。
+oceanographic|adj.|海洋學|87|海洋学の|h|The oceanographic institute studies deep sea currents.|這間海洋學研究所研究深海洋流。|その海洋学研究所は深海の海流を研究している。
+ogle|n.|眉目傳情；挑逗地注視|87|色目を使う；じろじろ見る|v|Some people ogle the shiny cars in the showroom window.|有些人盯著展示間櫥窗裡閃亮的汽車看。|ショールームの窓の中の輝く車をじろじろ眺める人もいる。
+omniscient|adj.|全知的；無所不知的；無所不知者；上帝|87|全知の；すべてを知る|h|God is described in the text as omniscient and all-powerful.|文中將神描述為無所不知且全能的。|その文章では神は全知全能であると描かれている。
+orangutan||猩猩|87|オランウータン；猩々|a|The orangutan swung gently from branch to branch.|猩猩輕巧地在樹枝間盪來盪去。|オランウータンは枝から枝へ軽やかに移っていった。
+outlay|n.|費用；經費；支出；花費|87|支出；費用|h|The project required a large outlay of money at the start.|這個計畫一開始需要大筆經費支出。|そのプロジェクトは最初に多額の出費を必要とした。
+outpouring|n.|注出；流出；流露|87|流出；噴出；感情の発露|h|There was an outpouring of support after the flood.|洪水過後，各界湧現了大量的支持。|洪水の後、多くの支援が寄せられた。
 outrageously|adv.|兇殘地；肆無忌憚地；令人不能容忍地|87|無法に；けしからぬほどに|h|She dresses so outrageously; it looks completely ridiculous!|她打扮得妖里妖氣，一副傻樣！|
-overblown|adj.|停息的；盛開過的；浮誇的|87|盛りを過ぎた；大げさな；誇張された|h|||
-overreach|v.|擴充套件...以上；過度伸張；走過頭；伸得過遠|87|手を伸ばしすぎる；行き過ぎる；過度に広げる|h|||
+overblown|adj.|停息的；盛開過的；浮誇的|87|盛りを過ぎた；大げさな；誇張された|h|The review called the film's ending overblown and silly.|評論認為這部電影的結尾過於浮誇又可笑。|批評はその映画の結末を大げさで愚かだと評した。
+overreach|v.|擴充套件...以上；過度伸張；走過頭；伸得過遠|87|手を伸ばしすぎる；行き過ぎる；過度に広げる|h|If you overreach, you may end up losing everything.|如果你過度伸張，可能會失去一切。|欲張りすぎると、すべてを失うかもしれない。
 overreact|v.|反應過度；反作用過強|87|過剰反応する；過敏に反応する|h|Don't you think you're overreacting just a little bit?||ちょっと、大袈裟じゃない？
-oxytocin|n.|催產素|87|オキシトシン|b|||
-paganism|n.|異教徒；異教信仰；偶像崇拜|87|異教|b|||
-palatine|adj.|巴拉汀伯爵的；在領地內行使王權的；顎的；巴拉汀伯爵|87|パラティーノ伯爵の；口蓋の；伯爵|h|||
-pallid|adj.|蒼白的；暗淡的；無生氣的|87|青白い；生気のない；精彩を欠いた|d|||
-panache|n.|羽飾；誇示；假威風|87|羽飾り；派手な振る舞い；虚勢|h|||
-pandemonium|n.|魔窟；地獄；閻王殿|87|大混乱；地獄；魔殿|d|||
-parabolic|adj.|寓言的；比喻的；拋物線的|87|寓話の；比喩的な；放物線の|h|||
-parliamentarian|n.|議會法規專家；國會議員；熟悉議會法規而又有經驗的議員|87|代議士|a|||
+oxytocin|n.|催產素|87|オキシトシン|b|Oxytocin is sometimes called the bonding hormone.|催產素有時被稱為親密連結荷爾蒙。|オキシトシンは絆のホルモンと呼ばれることがある。
+paganism|n.|異教徒；異教信仰；偶像崇拜|87|異教|b|Paganism was widespread in Europe before Christianity.|基督教出現之前，異教信仰在歐洲十分普遍。|キリスト教以前のヨーロッパでは異教信仰が広まっていた。
+palatine|adj.|巴拉汀伯爵的；在領地內行使王權的；顎的；巴拉汀伯爵|87|パラティーノ伯爵の；口蓋の；伯爵|h|The palatine bone forms part of the roof of the mouth.|顎骨構成口腔頂部的一部分。|口蓋骨は口の天井の一部をなしている。
+pallid|adj.|蒼白的；暗淡的；無生氣的|87|青白い；生気のない；精彩を欠いた|d|The patient's face looked pallid and tired.|病人的臉看起來蒼白又疲倦。|患者の顔は青白く疲れて見えた。
+panache|n.|羽飾；誇示；假威風|87|羽飾り；派手な振る舞い；虚勢|h|She delivered the speech with great panache.|她以十足的風采發表了這場演說。|彼女はとても華やかに堂々とスピーチをした。
+pandemonium|n.|魔窟；地獄；閻王殿|87|大混乱；地獄；魔殿|d|Pandemonium broke out when the lights suddenly went off.|燈光突然熄滅時，現場一片混亂。|突然明かりが消えて、大混乱になった。
+parabolic|adj.|寓言的；比喻的；拋物線的|87|寓話の；比喩的な；放物線の|h|The ball followed a parabolic path through the air.|球在空中劃出一道拋物線。|ボールは空中で放物線を描いた。
+parliamentarian|n.|議會法規專家；國會議員；熟悉議會法規而又有經驗的議員|87|代議士|a|The parliamentarian explained the rules of the debate.|議會規則專家解釋了辯論的規則。|議会規則の専門家が討論のルールを説明した。
 passable|adj.|可通行的；可渡過的；尚可的|87|通行可能な；まずまずの；渡れる|h|It's passable. Nothing out of the ordinary.||及第点よ。これぐらい大したことないわ。
-pasting|n.|裱糊；塗；粘合|87|貼ること；大敗|a|||
-pathogenesis|n.|致病；發病|87|病原形成；発病|h|||
+pasting|n.|裱糊；塗；粘合|87|貼ること；大敗|a|The pasting of the posters took us all morning.|張貼那些海報花了我們一整個早上。|ポスターの貼り付けに午前中いっぱいかかった。
+pathogenesis|n.|致病；發病|87|病原形成；発病|h|Scientists are studying the pathogenesis of the disease.|科學家正在研究這種疾病的發病機制。|科学者たちはその病気の発症機構を研究している。
 peeve|v.|氣惱；焦躁；忿怒；麻煩的事物|87|いらだたせる；いらいら；厄介な事|h|Being in a room full of smokers is my pet peeve.||喫煙者でいっぱいの部屋にいるのは僕の不機嫌の種だ。
-peninsular|adj.|半島的|87|半島の|h|||
+peninsular|adj.|半島的|87|半島の|h|The peninsular climate is mild and humid.|半島地區的氣候溫和而潮濕。|半島の気候は穏やかで湿気が多い。
 peregrine|adj.|流浪的；移居的；漫遊的；寄居外國的人|87|流浪の；移住の；外国に住む人|h|The peregrine falcon is a very fast bird.||ハヤブサはとても速い鳥です。
 permafrost|n.|永久凍結帶|87|永久凍土|d|One fifth of the earth's surface is covered by permafrost.|地球表面的五分之一被凍土覆蓋了。|地球の表面の５分の１は永久凍土層に覆われている。
-pillage|n.|掠奪；搶劫；掠奪物|87|略奪|a|||
-placeholder|n.|佔位符|87|プレースホルダー|b|||
-plenary|adj.|充分的；完全的；全體出席的|87|全体会議の；全権の；完全な|h|||
-plexus|n.|叢|87|神経叢；網状組織|b|||
-polemical|adj.|好辯的；好爭論的；挑起論戰的|87|論争的な；論争好きな|h|||
-polystyrene|n.|聚苯乙烯|87|ポリスチレン|b|||
-pontiff|n.|教皇；主教；大祭司|87|教皇；司教；大祭司|h|||
-poolside|n.|游泳池邊；在游泳池邊的|87|プールサイド；プールサイドの|d|||
-potable|adj.|適於飲用的；飲料|87|飲用に適した；飲料|h|||
+pillage|n.|掠奪；搶劫；掠奪物|87|略奪|a|The villagers feared the pillage that would follow the invasion.|村民擔心入侵之後會出現掠奪。|村人たちは侵略に続く略奪を恐れていた。
+placeholder|n.|佔位符|87|プレースホルダー|b|Type a placeholder in the box until the final text is ready.|在最終文字準備好之前，先在框裡輸入佔位符。|最終的な文章ができるまで、枠にプレースホルダーを入れておいてください。
+plenary|adj.|充分的；完全的；全體出席的|87|全体会議の；全権の；完全な|h|The plenary session will begin at nine o'clock tomorrow.|全體會議將於明天九點開始。|全体会議は明日の九時に始まる。
+plexus|n.|叢|87|神経叢；網状組織|b|A plexus of nerves runs through this part of the body.|一叢神經穿過身體的這個部位。|神経叢がこの部位を通っている。
+polemical|adj.|好辯的；好爭論的；挑起論戰的|87|論争的な；論争好きな|h|His polemical essay stirred up a lively debate.|他那篇好辯的文章引發了熱烈的討論。|彼の論争的な文章は活発な議論を呼んだ。
+polystyrene|n.|聚苯乙烯|87|ポリスチレン|b|The packaging was made of white polystyrene.|包裝是用白色聚苯乙烯做的。|梱包は白いポリスチレンでできていた。
+pontiff|n.|教皇；主教；大祭司|87|教皇；司教；大祭司|h|The pontiff greeted the crowd from the balcony.|教皇在陽台上向群眾致意。|教皇はバルコニーから群衆に挨拶した。
+poolside|n.|游泳池邊；在游泳池邊的|87|プールサイド；プールサイドの|d|We spent the afternoon relaxing poolside with cold drinks.|我們整個下午在泳池邊喝著冷飲放鬆。|私たちは冷たい飲み物を手にプールサイドでくつろいで午後を過ごした。
+potable|adj.|適於飲用的；飲料|87|飲用に適した；飲料|h|The water from the well is not potable.|這口井的水不適合飲用。|その井戸の水は飲用に適さない。
 prance|n.|騰躍；昂首闊步|87|跳ね回る；いばって歩く；跳躍|h|The prancing chestnut mare whinnied as she tried to get rid of the rider.||棹立ちした栗毛の牝馬は嘶き、騎手を落とそうとした。
-predominately|adv.|佔優勢地；有影響力地；更大量地|87|主に；優勢に|h|||
-prefrontal|adj.|前額的|87|前頭前野の；前頭部の|h|||
-presbytery|n.|長老住宅；長老；區會|87|長老会；司祭館；教区|h|||
+predominately|adv.|佔優勢地；有影響力地；更大量地|87|主に；優勢に|h|The village is predominately made up of farming families.|這個村莊主要由務農家庭組成。|その村は主に農家で構成されている。
+prefrontal|adj.|前額的|87|前頭前野の；前頭部の|h|The prefrontal cortex helps us plan and make decisions.|前額葉皮質幫助我們計畫與做決定。|前頭前皮質は私たちが計画し決断するのを助ける。
+presbytery|n.|長老住宅；長老；區會|87|長老会；司祭館；教区|h|The presbytery met to choose a new minister.|長老會集會選出一位新牧師。|長老会は新しい牧師を選ぶために集まった。
 presentable|adj.|體面的；可表現的；可提出的|87|体裁の良い；人前に出せる|h|Tom is presentable, isn't he?|湯姆穿得還挺像樣的，對吧？|
-presser|n.|壓制工；壓制機|87|圧縮機；プレス工|h|||
-presumptive|adj.|根據推定的；假定的；預期的|87|推定の；推定上の；予想される|h|||
-presupposition|n.|預想；假定；預先推測|87|前提；予想；仮定|h|||
-pretender|n.|冒牌者；妄想者；覬覦王位者|87|王位僭称者；ふりをする人；偽者|d|||
-prioritise|v.|給予…優先權；按優先順序處理；出輕重緩急；把事情按優先順序排好|87|優先順位をつける；優先する|h|||
-proactively|adv.|前攝地|87|先取りして；積極的に|h|||
+presser|n.|壓制工；壓制機|87|圧縮機；プレス工|h|The presser at the factory worked quickly and carefully.|工廠裡的壓製工人動作又快又仔細。|工場のプレス工は素早く丁寧に作業した。
+presumptive|adj.|根據推定的；假定的；預期的|87|推定の；推定上の；予想される|h|The presumptive winner has not yet been officially announced.|推定的獲勝者尚未正式公布。|当選が見込まれる人はまだ正式に発表されていない。
+presupposition|n.|預想；假定；預先推測|87|前提；予想；仮定|h|His argument rests on a false presupposition.|他的論點建立在一個錯誤的預設上。|彼の主張は誤った前提に基づいている。
+pretender|n.|冒牌者；妄想者；覬覦王位者|87|王位僭称者；ふりをする人；偽者|d|The young pretender claimed the throne was rightfully his.|那位年輕的覬覦者聲稱王位本來就屬於他。|若い王位請求者は王座は正当に自分のものだと主張した。
+prioritise|v.|給予…優先權；按優先順序處理；出輕重緩急；把事情按優先順序排好|87|優先順位をつける；優先する|h|We need to prioritise the most urgent tasks first.|我們需要先把最緊急的工作排在前面。|最も緊急の作業を優先させる必要がある。
+proactively|adv.|前攝地|87|先取りして；積極的に|h|She proactively offered to help the new students.|她主動提出要幫助新同學。|彼女は新入生に自分から進んで手伝いを申し出た。
 proletarian|adj.|無產階級的；無產者|87|プロレタリア|a|The proletarians have nothing to lose but their chains.||プロレタリアートには、鉄鎖以外に失うものはない。
-prong|n.|叉狀物；耙子；刺；貫穿|87|叉；先端；突き刺す|h|||
+prong|n.|叉狀物；耙子；刺；貫穿|87|叉；先端；突き刺す|h|The fork has four sharp prongs.|這支叉子有四根尖銳的叉齒。|そのフォークには四本の鋭い先がある。
 prosthesis|n.|彌補；添字首音|87|義肢；補綴；語頭音添加|d|||
 protectionism|n.|貿易保護主義；貿易保護制|87|保護貿易主義|d|Critics are just crying wolf about protectionism.||評論家たちは、保護貿易主義について人騒がせのうそを言っています。
-provisionally|adv.|臨時地；暫時地|87|仮に；暫定的に|d|||
-psychoactive|adj.|對神經起顯著作用的；對神經起特殊作用的|87|精神作用の；向精神性の|h|||
-psychoanalytic|adj.|精神分析的|87|精神分析の|h|||
+provisionally|adv.|臨時地；暫時地|87|仮に；暫定的に|d|The bridge is provisionally open while repairs continue.|修繕期間，這座橋暫時開放通行。|修理が続く間、橋は暫定的に開通している。
+psychoactive|adj.|對神經起顯著作用的；對神經起特殊作用的|87|精神作用の；向精神性の|h|The doctor warned about the psychoactive effects of the drug.|醫生警告了這種藥物對神經的作用。|医師はその薬の精神作用について警告した。
+psychoanalytic|adj.|精神分析的|87|精神分析の|h|She read a psychoanalytic study of dreams.|她讀了一篇關於夢的精神分析研究。|彼女は夢についての精神分析的な研究を読んだ。
 purgatory|n.|滌罪；煉獄；滌罪的|87|煉獄|b|Marriage, in peace, is this world's paradise; in strife, this life's purgatory.||結婚は、睦まじければ理想郷、争い絶えねば生き地獄。
-quadrangle|n.|四角形；四邊形；四方院|87|四角形；中庭|d|||
-quickness|n.|急速；迅速；速度|87|素早さ；敏速さ；機敏さ|v|||
+quadrangle|n.|四角形；四邊形；四方院|87|四角形；中庭|d|Students relax on the grass of the old quadrangle.|學生們在古老四方院的草地上放鬆休息。|学生たちは古い中庭の芝生でくつろいでいる。
+quickness|n.|急速；迅速；速度|87|素早さ；敏速さ；機敏さ|v|The quickness of his reply surprised everyone.|他迅速的回覆讓大家都很驚訝。|彼の素早い返事に皆が驚いた。
 quilted|adj.|縫攏了的；絎縫過的|87|キルティングの；綿入れの|h|The cold soon penetrated his quilted jacket.||寒さがじきに彼のキルトの上着を貫通して体に伝わってきた。
-raceway|n.|水道；座圈|87|水路；周回路|h|||
-radiocarbon|n.|放射性碳；碳-14|87|放射性炭素；炭素14|d|||
-rambunctious|adj.|粗暴的；難控制的；喧鬧的|87|乱暴な；手に負えない；騒がしい|h|||
+raceway|n.|水道；座圈|87|水路；周回路|h|The raceway was full of fans on Sunday.|星期天賽車場裡擠滿了觀眾。|日曜日、レース場はファンでいっぱいだった。
+radiocarbon|n.|放射性碳；碳-14|87|放射性炭素；炭素14|d|Radiocarbon dating showed the bone was very old.|放射性碳定年顯示這塊骨頭非常古老。|放射性炭素年代測定により、その骨はとても古いことがわかった。
+rambunctious|adj.|粗暴的；難控制的；喧鬧的|87|乱暴な；手に負えない；騒がしい|h|The rambunctious children ran through the house.|吵鬧的孩子們在屋子裡跑來跑去。|やんちゃな子どもたちが家の中を走り回った。
 raspy|adj.|刺耳的；粗糙的；易怒的|87|耳障りな；ざらざらした；怒りっぽい|h|Your voice is raspy. Why?||声ガラガラじゃん。どうしたの？
 raunchy|adj.|不整潔的；不修邊幅的；骯髒的|87|不潔な；だらしない；下品な|h|||
-reaffirm|v.|重申；再確認|87|再確認する；再び断言する|h|||
-reassess|v.|再評價；再攤派；再課稅|87|再評価する；再課税する|h|||
-receivable|adj.|可接受的；可收到的；應收帳款|87|受け取るべき；受け取れる；売掛金|h|||
-recoverable|adj.|可回覆的；可痊癒的；可收回的|87|回収可能な；回復可能な|h|||
+reaffirm|v.|重申；再確認|87|再確認する；再び断言する|h|The president wants to reaffirm his support for the plan.|總統想重申他對這項計畫的支持。|大統領はその計画への支持を改めて表明したいと考えている。
+reassess|v.|再評價；再攤派；再課稅|87|再評価する；再課税する|h|We should reassess the risks before we continue.|繼續之前，我們應該重新評估風險。|続ける前にリスクを再評価すべきだ。
+receivable|adj.|可接受的；可收到的；應收帳款|87|受け取るべき；受け取れる；売掛金|h|The firm has a large receivable from its biggest client.|這家公司對最大客戶有一筆龐大的應收帳款。|その会社は最大の顧客に対して多額の売掛金がある。
+recoverable|adj.|可回覆的；可痊癒的；可收回的|87|回収可能な；回復可能な|h|The lost files are recoverable from the backup.|遺失的檔案可以從備份中救回。|失われたファイルはバックアップから復元できる。
 rediscover|v.|重新發現|87|再発見する|h|I'd like to leave the city and rediscover nature.||私は都会を出て自然を再発見したい。
-reinsurance|n.|再保險；再保險金額|87|再保険；再保険金額|d|||
+reinsurance|n.|再保險；再保險金額|87|再保険；再保険金額|d|The company bought reinsurance to cover large disasters.|這家公司購買再保險以應付重大災害。|その会社は大災害に備えて再保険に加入した。
 reorganize|v.|改組；再編制；改造|87|再編成する|a|We need to reorganize it in order to strengthen our business activities.||営業活動を強化するために再編成する必要があります。
-rephrase|v.|改述；改撰|87|言い換える；書き直す|d|||
-reprise|n.|年金；重演；重複|87|再演；反復；年金|h|||
-resection|n.|切除術|87|切除術|h|||
-reseller|n.|分銷商；代理銷售商|87|リセラー|b|||
-reshuffle|v.|重新洗牌；改組；撤換|87|再編成；配置転換；入れ替える|d|||
+rephrase|v.|改述；改撰|87|言い換える；書き直す|d|Could you rephrase the question more simply?|你可以把這個問題換個更簡單的說法嗎？|その質問をもっと簡単に言い換えてもらえますか。
+reprise|n.|年金；重演；重複|87|再演；反復；年金|h|The band played a short reprise of the opening song.|樂團重複演奏了開場曲的一小段。|バンドは冒頭の曲を短く再演した。
+resection|n.|切除術|87|切除術|h|The surgeon performed a resection of part of the bowel.|外科醫師切除了一部分腸道。|外科医は腸の一部を切除する手術を行った。
+reseller|n.|分銷商；代理銷售商|87|リセラー|b|The reseller offers laptops at a lower price.|這家經銷商以較低的價格販售筆記型電腦。|その販売代理店はノートパソコンを安く提供している。
+reshuffle|v.|重新洗牌；改組；撤換|87|再編成；配置転換；入れ替える|d|The manager will reshuffle the team next month.|經理下個月將改組團隊。|マネージャーは来月チームを改編する予定だ。
 resolutely|adv.|堅決地；毅然地|87|断固として|a|He resolutely pushed forward from the start, overwhelming and pushing out his off-balance opponent.||初めから果敢に前へ出て圧倒し、体勢を崩した相手を押し出した。
-resonator|n.|共鳴器；共鳴體；共振器|87|共鳴器；共振器|d|||
-respectability|n.|可敬；有社會地位；高尚|87|品行方正；社会的地位；立派さ|h|||
-resplendent|adj.|輝煌的；燦爛的|87|輝かしい；壮麗な；きらびやかな|h|||
-responder|n.|回答者；響應者；響應器|87|応答者；応答器|h|||
-restlessness|n.|坐立不安；不安定|87|落ち着きのなさ；不安|h|||
+resonator|n.|共鳴器；共鳴體；共振器|87|共鳴器；共振器|d|The wooden body of a guitar acts as a resonator.|吉他的木製琴身就像一個共鳴體。|ギターの木製ボディは共鳴体として働く。
+respectability|n.|可敬；有社會地位；高尚|87|品行方正；社会的地位；立派さ|h|He cared a great deal about his respectability in the town.|他非常在乎自己在鎮上的體面名聲。|彼は町での自分の体面をとても気にしていた。
+resplendent|adj.|輝煌的；燦爛的|87|輝かしい；壮麗な；きらびやかな|h|The queen appeared in a resplendent gown.|女王身穿燦爛華麗的禮服現身。|女王は輝くようなドレスを着て現れた。
+responder|n.|回答者；響應者；響應器|87|応答者；応答器|h|The first responder arrived within five minutes.|第一位應變人員在五分鐘內抵達。|最初の対応者は五分以内に到着した。
+restlessness|n.|坐立不安；不安定|87|落ち着きのなさ；不安|h|She felt a growing restlessness as she waited.|等待的時候，她越來越坐立不安。|待つうちに彼女はだんだん落ち着かなくなった。
 retiree|n.|退休人員；退休者|87|退職者；引退者|d|The stock market crash forced many retirees back into the job market.||株式市場の暴落で、定年退職者の多くが労働市場に戻らざるを得なかった。
-retrofit|n.|式樣翻新；vi. 式樣翻新|87|後付け改造；改良；後付けする|h|||
-retrospectively|adv.|回顧地|87|回顧的に；遡って|h|||
-revue|n.|時事劇；活報劇|87|レヴュー|b|||
+retrofit|n.|式樣翻新；vi. 式樣翻新|87|後付け改造；改良；後付けする|h|The old building needed a retrofit to meet new safety rules.|這棟老建築需要翻新改裝以符合新的安全規定。|その古い建物は新しい安全基準に合わせて改修が必要だった。
+retrospectively|adv.|回顧地|87|回顧的に；遡って|h|The law was applied retrospectively to earlier cases.|這項法律被回溯適用於先前的案件。|その法律は過去の事例にさかのぼって適用された。
+revue|n.|時事劇；活報劇|87|レヴュー|b|The theater put on a funny revue every winter.|劇院每年冬天都會上演一齣有趣的時事諷刺劇。|その劇場は毎年冬に楽しいレビューを上演していた。
 rho|n.|希臘字母的第17字|87|ロー|d|||
-rivulet|n.|小河|87|小川；細流|d|||
-roughness|n.|粗糙；凹凸不平；粗糙度|87|粗さ；でこぼこ；粗度|d|||
-royalist|n.|保皇黨員；頑固分子；保皇黨的|87|王党派；王党派の；保守派|h|||
-sanatorium|n.|療養院；療養所；靜養地|87|療養所；サナトリウム|a|||
-sanctify|v.|使神聖；奉獻給神；使成為神聖之物|87|神聖にする；聖別する；清める|h|||
-sanctum|n.|聖所；密室；私室|87|聖域；私室；書斎|h|||
-savoury|adj.|風味極佳的；可口的；味香的；開胃菜|87|風味の良い；美味しい；前菜|h|||
-scaly|adj.|有鱗的；鱗狀的；覆有鱗片的|87|鱗のある|b|||
-schilling|n.|先令|87|シリング|b|||
+rivulet|n.|小河|87|小川；細流|d|A small rivulet ran down the hillside after the rain.|雨後，一條小溪沿著山坡流下。|雨の後、小さな小川が丘の斜面を流れ落ちた。
+roughness|n.|粗糙；凹凸不平；粗糙度|87|粗さ；でこぼこ；粗度|d|The roughness of the road made the ride uncomfortable.|路面的凹凸不平讓乘坐很不舒服。|道路の凸凹のせいで乗り心地が悪かった。
+royalist|n.|保皇黨員；頑固分子；保皇黨的|87|王党派；王党派の；保守派|h|The old royalist refused to accept the new government.|那位老保皇黨員拒絕接受新政府。|その年老いた王党派は新政府を受け入れようとしなかった。
+sanatorium|n.|療養院；療養所；靜養地|87|療養所；サナトリウム|a|He spent six months in a sanatorium in the mountains.|他在山區的療養院住了六個月。|彼は山の療養所で半年を過ごした。
+sanctify|v.|使神聖；奉獻給神；使成為神聖之物|87|神聖にする；聖別する；清める|h|The priest prayed to sanctify the new church.|神父祈禱，使這座新教堂成為聖地。|司祭は新しい教会を聖別するために祈った。
+sanctum|n.|聖所；密室；私室|87|聖域；私室；書斎|h|The professor's office was his private sanctum.|教授的辦公室是他私人的聖地。|教授の研究室は彼の私的な聖域だった。
+savoury|adj.|風味極佳的；可口的；味香的；開胃菜|87|風味の良い；美味しい；前菜|h|I prefer savoury snacks to sweet ones.|比起甜食，我比較喜歡鹹味點心。|私は甘いお菓子よりも塩味のおやつの方が好きだ。
+scaly|adj.|有鱗的；鱗狀的；覆有鱗片的|87|鱗のある|b|The lizard has dry, scaly skin.|這隻蜥蜴有乾燥而布滿鱗片的皮膚。|そのトカゲは乾いてうろこ状の皮膚をしている。
+schilling|n.|先令|87|シリング|b|The old coin was worth one schilling.|這枚舊硬幣價值一先令。|その古い硬貨は一シリングの価値があった。
 scoot|v.|快跑；奔跑|87|さっと走る；急ぐ|h|Excuse me, but could you scoot over a little bit, please?||恐れ入りますが席をちょっとお詰めください。
 scratchy|adj.|潦草的；刺痛的；發癢的|87|引っかくような；ちくちくする；雑な|v|My throat feels dry and raw and scratchy.|我的喉嚨又乾又紅、又痛又癢。|喉がいがらっぽい感じがします。
-scriptural|adj.|聖經的；依據聖經的|87|聖書の；聖書に基づく|h|||
-scrolled|adj.|具有渦卷裝飾的；彎曲的|87|渦巻き模様の；巻物状の|h|||
-seedy|adj.|多種子的；結籽的；破爛的|87|みすぼらしい；うらぶれた；種の多い|v|||
-selectivity|n.|選擇性；選擇度|87|選択性；選択度|h|||
+scriptural|adj.|聖經的；依據聖經的|87|聖書の；聖書に基づく|h|The preacher quoted a scriptural passage about kindness.|傳道者引用了一段關於善良的聖經經文。|説教者は親切についての聖書の一節を引用した。
+scrolled|adj.|具有渦卷裝飾的；彎曲的|87|渦巻き模様の；巻物状の|h|The gate was decorated with a scrolled iron pattern.|大門裝飾著渦卷形的鐵製花紋。|門には渦巻き模様の鉄の飾りがついていた。
+seedy|adj.|多種子的；結籽的；破爛的|87|みすぼらしい；うらぶれた；種の多い|v|We stayed in a seedy hotel near the station.|我們住在車站附近一間破舊的旅館。|私たちは駅の近くのみすぼらしいホテルに泊まった。
+selectivity|n.|選擇性；選擇度|87|選択性；選択度|h|The test has high selectivity for this particular chemical.|這項檢驗對這種特定化學物質具有高度選擇性。|その検査はこの特定の化学物質に対して高い選択性を持つ。
 senile|adj.|高齡的；衰老的；老年期的|87|老いぼれた；老人性の|a|He had grown senile recently.||彼はこのごろ頭がぼけてきた。
 sensuality|n.|耽於聲色；淫蕩；好色|87|官能性|b|||
-sentimentality|n.|多愁善感|87|感傷；センチメンタルさ|d|||
-serenade|n.|小夜曲；唱小夜曲|87|セレナーデ；小夜曲|a|||
-serviceable|adj.|有用的；耐用的|87|役に立つ；丈夫な；使用可能な|h|||
-sherpa|n.|夏爾巴人|87|シェルパ|b|||
-sizzle|v.|發出嘶嘶聲；燒灼|87|ジュージューいう；焼ける|v|||
-sleet|n.|雨夾雪；下雨夾雪|87|みぞれ|b|||
-slippage|n.|滑移；滑動；滑程|87|滑り；ずれ；目標未達|d|||
+sentimentality|n.|多愁善感|87|感傷；センチメンタルさ|d|The film was criticized for its sentimentality.|這部電影因過度多愁善感而受到批評。|その映画は感傷的すぎると批判された。
+serenade|n.|小夜曲；唱小夜曲|87|セレナーデ；小夜曲|a|He sang a serenade beneath her window.|他在她的窗下唱了一首小夜曲。|彼は彼女の窓の下でセレナーデを歌った。
+serviceable|adj.|有用的；耐用的|87|役に立つ；丈夫な；使用可能な|h|This is a plain but serviceable coat.|這是一件樸素但耐用的外套。|これは地味だが実用的なコートだ。
+sherpa|n.|夏爾巴人|87|シェルパ|b|The sherpa carried our bags up the steep trail.|夏爾巴嚮導把我們的行李背上陡峭的山徑。|シェルパは険しい道を私たちの荷物を持って登った。
+sizzle|v.|發出嘶嘶聲；燒灼|87|ジュージューいう；焼ける|v|The sausages began to sizzle in the hot pan.|香腸在熱鍋裡開始滋滋作響。|熱いフライパンの中でソーセージがじゅうじゅうと音を立て始めた。
+sleet|n.|雨夾雪；下雨夾雪|87|みぞれ|b|Sleet fell on the road and made it slippery.|雨夾雪落在路上，讓路面變滑。|みぞれが道路に降って滑りやすくなった。
+slippage|n.|滑移；滑動；滑程|87|滑り；ずれ；目標未達|d|There was some slippage in the project schedule.|專案進度出現了一些延誤。|プロジェクトのスケジュールに多少の遅れが出た。
 slugger|n.|打擊力強的選手；重擊者|87|スラッガー|b|The center fielder shifted his position for the slugger.||その強打者に備えてセンターは守備位置を変えた。
-snarky|adj.|惡聲惡氣的；咬人的|87|意地悪な；嫌味な；かみつくような|h|||
-snoopy|adj.|愛窺探的；愛管閒事的|87|詮索好きな；お節介な|h|||
-solemnity|n.|嚴肅；一本正經|87|厳粛さ；荘厳さ|h|||
+snarky|adj.|惡聲惡氣的；咬人的|87|意地悪な；嫌味な；かみつくような|h|She made a snarky comment about his new haircut.|她對他的新髮型發表了一句尖酸的評論。|彼女は彼の新しい髪型について皮肉っぽいコメントをした。
+snoopy|adj.|愛窺探的；愛管閒事的|87|詮索好きな；お節介な|h|Our snoopy neighbor always watches us through the window.|我們愛管閒事的鄰居總是透過窗戶看著我們。|詮索好きな隣人はいつも窓から私たちを見ている。
+solemnity|n.|嚴肅；一本正經|87|厳粛さ；荘厳さ|h|The solemnity of the ceremony moved everyone.|典禮的莊嚴肅穆感動了每個人。|式典の厳粛さに皆が心を打たれた。
 sonata|n.|奏鳴曲|87|ソナタ；奏鳴曲|a|I'll play a sonata for you.|我要為你演奏一首奏鳴曲。|ソナタを一曲弾いてあげよう。
-sorghum|n.|高粱；蘆黍糖漿；甜得發膩的東西|87|もろこし|b|||
-southland|n.|南國；南部地方|87|南国；南部地方|h|||
-spacer|n.|空格杆；逆電流器；定位格架|87|スペーサー|b|||
-spaniel|n.|一種長毛垂耳狗；馬屁精|87|スパニエル|b|||
-spasm|n.|痙攣；抽搐；發作|87|けいれん|b|||
-spearhead|n.|矛尖；先鋒隊；先頭部隊；做先鋒|87|先頭；先鋒；先頭に立つ|h|||
+sorghum|n.|高粱；蘆黍糖漿；甜得發膩的東西|87|もろこし|b|Sorghum is grown in dry regions as food and animal feed.|高粱在乾燥地區種植，作為食物和飼料。|モロコシは乾燥地帯で食料や飼料として栽培される。
+southland|n.|南國；南部地方|87|南国；南部地方|h|Many people from the north move to the southland in winter.|許多北方人冬天會搬到南方地區。|冬になると多くの北部の人が南国へ移る。
+spacer|n.|空格杆；逆電流器；定位格架|87|スペーサー|b|Use a spacer to keep the two parts apart.|用一個墊片讓這兩個零件保持距離。|二つの部品を離しておくためにスペーサーを使う。
+spaniel|n.|一種長毛垂耳狗；馬屁精|87|スパニエル|b|The spaniel wagged its long ears and ran to the door.|那隻獵犬搖著長耳朵跑向門口。|スパニエルは長い耳を揺らしてドアへ走った。
+spasm|n.|痙攣；抽搐；發作|87|けいれん|b|He felt a sudden spasm in his back.|他的背部突然感到一陣痙攣。|彼は突然背中にけいれんを感じた。
+spearhead|n.|矛尖；先鋒隊；先頭部隊；做先鋒|87|先頭；先鋒；先頭に立つ|h|She will spearhead the campaign to clean the river.|她將帶頭推動清理河川的活動。|彼女は川をきれいにする運動の先頭に立つ。
 specialise|v.|特加指明；列舉；使專門化；vi. 特化|87|専門化する；特別に指定する|h|Which aspects of Chinese medicine do you specialise in?|您專攻於中醫的什麼領域？|
 speckled|adj.|有斑點的|87|斑点のある|h|I have a black and white speckled dog.|我有一隻黑白斑點狗。|
 splashy|adj.|容易濺開的；泥濘的；遍佈斑點的|87|水しぶきの上がる；ぬかるんだ；斑点だらけの|h|||
-spoof|n.|幽默的諷刺詩文；愚弄；戲弄；對...作幽默諷刺|87|パロディ；冗談；からかう|h|||
-spotter|n.|私家偵探；著彈點觀察員|87|スポッター|b|||
+spoof|n.|幽默的諷刺詩文；愚弄；戲弄；對...作幽默諷刺|87|パロディ；冗談；からかう|h|The comedy was a spoof of old detective films.|這部喜劇是對老偵探電影的諷刺模仿。|そのコメディは古い探偵映画のパロディだった。
+spotter|n.|私家偵探；著彈點觀察員|87|スポッター|b|A spotter stood behind the weightlifter for safety.|為了安全，一位保護員站在舉重選手身後。|安全のため、補助者がウエイトリフターの後ろに立った。
 squeal|n.|尖叫；抱怨；發出尖叫聲；高聲埋怨|87|悲鳴；金切り声；甲高い声をあげる|h|The machine squealed for lack of oil.||機械は油がきれてキイキイいった。
 squish|n.|咯吱聲；擠扁；把...擠扁；壓扁|87|ぐしゃっという音；押しつぶす|h|Aw man! My banana got squished in my bag.||わぁ、カバンの中でバナナが潰れてるよ。
-stealthy|adj.|秘密的；掩人耳目的；鬼鬼祟祟的|87|こっそりした；人目を忍ぶ；こそこそした|h|||
-steely|adj.|鋼的；鋼製的；鋼鐵般的|87|鋼鉄のような；鋼の|h|||
-stencil|n.|模版；蠟紙；用蠟紙印；用模版印刷|87|ステンシル；原紙|b|||
-stenosis|n.|狹窄|87|狭窄|d|||
-storybook|n.|故事書；小說|87|童話；物語の本；物語のような|h|||
-strobe|n.|閃光；頻閃儀；頻閃管|87|ストローブ|b|||
+stealthy|adj.|秘密的；掩人耳目的；鬼鬼祟祟的|87|こっそりした；人目を忍ぶ；こそこそした|h|The cat took a stealthy step toward the bird.|那隻貓悄悄地朝小鳥走近一步。|猫は鳥に向かってこっそりと一歩近づいた。
+steely|adj.|鋼的；鋼製的；鋼鐵般的|87|鋼鉄のような；鋼の|h|He looked at her with steely determination.|他以鋼鐵般的決心看著她。|彼は鋼のような決意で彼女を見つめた。
+stencil|n.|模版；蠟紙；用蠟紙印；用模版印刷|87|ステンシル；原紙|b|She used a stencil to paint letters on the sign.|她用模板在招牌上畫字母。|彼女はステンシルを使って看板に文字を描いた。
+stenosis|n.|狹窄|87|狭窄|d|The doctor explained that the artery had developed stenosis.|醫生解釋說，那條動脈出現了狹窄。|医師はその動脈に狭窄が生じていると説明した。
+storybook|n.|故事書；小說|87|童話；物語の本；物語のような|h|The storybook was full of colorful pictures.|這本故事書裡滿是色彩繽紛的圖畫。|その絵本はカラフルな絵でいっぱいだった。
+strobe|n.|閃光；頻閃儀；頻閃管|87|ストローブ|b|A strobe light flashed over the dance floor.|頻閃燈在舞池上閃爍。|ストロボライトがダンスフロアの上で点滅した。
 stunner|n.|令人震驚的事物；絕妙的東西；出色的人|87|驚くべきもの；絶品；とびきりの美人|h|Mary is more than just "cute". She's a stunner.||メアリーはかわいいっていうより美人さんだよね。
-stylus|n.|鐵筆；尖筆；唱針|87|スタイラス；鉄筆|b|||
-subcutaneous|adj.|皮下的；皮下用的|87|皮下の|b|||
-subjugate|v.|征服；使服從；抑制|87|征服する；服従させる；抑圧する|h|||
-submersible|adj.|能沉入水中的；能潛水的|87|潜水可能な；潜水艇|d|||
+stylus|n.|鐵筆；尖筆；唱針|87|スタイラス；鉄筆|b|She wrote notes on the tablet with a stylus.|她用觸控筆在平板上寫筆記。|彼女はスタイラスでタブレットにメモを書いた。
+subcutaneous|adj.|皮下的；皮下用的|87|皮下の|b|The nurse gave a subcutaneous injection.|護士打了一針皮下注射。|看護師は皮下注射をした。
+subjugate|v.|征服；使服從；抑制|87|征服する；服従させる；抑圧する|h|The empire sought to subjugate the neighboring tribes.|這個帝國企圖征服鄰近的部落。|その帝国は隣接する部族を征服しようとした。
+submersible|adj.|能沉入水中的；能潛水的|87|潜水可能な；潜水艇|d|The scientists used a submersible to explore the sea floor.|科學家們使用潛水器探索海底。|科学者たちは海底を調べるために潜水艇を使った。
 subservient|adj.|屈從的；奉承的|87|従属的な；へつらう|h|Don't be subservient to your boss.||上役にやたらにぺこぺこするな。
-subtext|n.|潛在的意思；潛臺詞|87|言外の意味；潜在的な意味|d|||
-suburbia|n.|都市的郊區；郊區居民；郊區居民所特有的風俗習慣|87|郊外；郊外住民；郊外の生活様式|h|||
+subtext|n.|潛在的意思；潛臺詞|87|言外の意味；潜在的な意味|d|The subtext of the conversation was clear to everyone.|這段對話的潛台詞每個人都聽得出來。|その会話の言外の意味は誰にもはっきりしていた。
+suburbia|n.|都市的郊區；郊區居民；郊區居民所特有的風俗習慣|87|郊外；郊外住民；郊外の生活様式|h|They moved to suburbia to get a bigger yard.|他們搬到郊區，好擁有更大的院子。|彼らはもっと広い庭を求めて郊外に引っ越した。
 succinctly|adv.|簡潔地；簡便地|87|簡潔に；手短に|h|To put it succinctly, I don't know, and I don't want to know.||要するに知らないし知りたくもない。
-suffocation|n.|窒息|87|窒息|a|||
+suffocation|n.|窒息|87|窒息|a|The firefighters saved him from suffocation.|消防員救他脫離了窒息的危險。|消防士たちは彼を窒息から救った。
 summa|n.|總結；總結性論文|87|大全；総括論文|h|||
 sundry|adj.|各式各樣的|87|様々な；諸々の|h|Finally he invited all and sundry to partake of the cake and all.||ついに彼は誰もかもみんなにケーキでも何でも食べてくださいと誘った。
-supercharged|adj.|超動力的；對…增壓|87|過給された；強力な；増圧された|h|||
+supercharged|adj.|超動力的；對…增壓|87|過給された；強力な；増圧された|h|The supercharged engine gave the car a lot of power.|增壓引擎讓這輛車動力十足。|過給エンジンのおかげでその車は力強かった。
 surety|n.|保證人；保證；擔保|87|保証人；保証；担保|d|Loan on deeds needed the joint surety.||証書貸付は連帯保証人が必要でした。
 surfboard|n.|衝浪板；用衝浪板滑水|87|サーフボード；サーフボードで波乗りする|d|He couldn't wait to try out his new surfboard.|他迫不及待地想試一下他的新衝浪板。|
-swab|n.|拖把；藥籤；擦洗；拭抹|87|スワブ|b|||
-swath|n.|刈幅；刈下的一行草；刈下的一行麥|87|刈り幅；刈り取った草の列；帯状の部分|h|||
+swab|n.|拖把；藥籤；擦洗；拭抹|87|スワブ|b|The nurse took a throat swab for the test.|護士採集了喉嚨拭子做檢驗。|看護師は検査のために喉の綿棒検体を採取した。
+swath|n.|刈幅；刈下的一行草；刈下的一行麥|87|刈り幅；刈り取った草の列；帯状の部分|h|The storm cut a wide swath through the forest.|暴風雨在森林中劃出了一條寬闊的受災帶。|嵐は森に幅広い帯状の跡を残した。
 switchboard|n.|配電盤；接線總機|87|配電盤；交換台|d|Mary was a switchboard operator when she was younger.|瑪麗年輕時是電話接線生。|
 swordsman|n.|劍術家；劍客；武士|87|剣士|a|The success of the one-armed swordsman caught a lot of attention.||隻腕剣士の活躍が注目を集めました。
-sylvan|adj.|森林的；農村的；鄉村的|87|森の；田園の；牧歌的な|h|||
-syndication|n.|企業聯合組織；辛迪加組織|87|企業連合；シンジケート|h|||
-syntactic|adj.|句法的；句法上的；按照句法規則的|87|統語的な|b|||
-tabby|n.|虎斑貓|88|トラ猫|b|||
-tamp|v.|用粘土填塞；搗固；夯實；搗棒|88|突き固める；固める；突き棒|h|||
-tawdry|adj.|廉價而俗麗的；廉價而俗麗之物|88|安っぽくけばけばしい；安っぽい物|h|||
-technicality|n.|專門性；學術性；技術的使用|88|専門性；専門的細目；技術的な手続き|h|||
-technologist|n.|工藝師；技術員|88|技術者；技師|h|||
-telecoms|n.|電信|88|電気通信|h|||
-tenfold|adj.|十倍的；十重的；十倍地；十重地|88|十倍の；十倍に|h|||
-terracotta|n.|赤土；赤陶器；赤陶|88|テラコッタ|b|||
-terrorize|v.|使驚恐；恐嚇；實施恐怖統治|88|脅す；恐怖に陥れる；恐怖政治を行う|h|||
+sylvan|adj.|森林的；農村的；鄉村的|87|森の；田園の；牧歌的な|h|We walked along a quiet sylvan path.|我們沿著一條寧靜的森林小徑散步。|私たちは静かな森の小道を歩いた。
+syndication|n.|企業聯合組織；辛迪加組織|87|企業連合；シンジケート|h|The cartoon was sold through syndication to many newspapers.|這部漫畫透過聯合發行賣給許多報紙。|その漫画は配信契約で多くの新聞社に売られた。
+syntactic|adj.|句法的；句法上的；按照句法規則的|87|統語的な|b|The teacher explained the syntactic structure of the sentence.|老師解釋了這個句子的句法結構。|先生はその文の統語構造を説明した。
+tabby|n.|虎斑貓|88|トラ猫|b|A tabby cat slept on the windowsill.|一隻虎斑貓在窗台上睡覺。|トラ猫が窓辺で眠っていた。
+tamp|v.|用粘土填塞；搗固；夯實；搗棒|88|突き固める；固める；突き棒|h|Workers tamp the soil down before laying the bricks.|工人在鋪磚之前把泥土夯實。|作業員はレンガを敷く前に土を突き固める。
+tawdry|adj.|廉價而俗麗的；廉價而俗麗之物|88|安っぽくけばけばしい；安っぽい物|h|The shop was full of tawdry souvenirs.|這家店裡擺滿了廉價又俗氣的紀念品。|その店は安っぽくけばけばしい土産物でいっぱいだった。
+technicality|n.|專門性；學術性；技術的使用|88|専門性；専門的細目；技術的な手続き|h|The case was dismissed on a technicality.|這個案子因為一個技術性細節而被駁回。|その事件は形式上の理由で却下された。
+technologist|n.|工藝師；技術員|88|技術者；技師|h|The technologist repaired the machine in an hour.|技術人員一個小時就修好了機器。|技術者は一時間で機械を修理した。
+telecoms|n.|電信|88|電気通信|h|The telecoms industry has grown quickly in the last decade.|電信產業在過去十年裡成長迅速。|通信業界はこの十年で急速に成長した。
+tenfold|adj.|十倍的；十重的；十倍地；十重地|88|十倍の；十倍に|h|Prices rose tenfold over the past twenty years.|過去二十年來價格上漲了十倍。|過去二十年で価格は十倍に上がった。
+terracotta|n.|赤土；赤陶器；赤陶|88|テラコッタ|b|Rows of terracotta pots lined the garden wall.|一排排赤陶花盆沿著花園的牆擺放。|素焼きの鉢が庭の壁に沿って並んでいた。
+terrorize|v.|使驚恐；恐嚇；實施恐怖統治|88|脅す；恐怖に陥れる；恐怖政治を行う|h|The gang tried to terrorize the whole neighborhood.|那個幫派企圖恐嚇整個社區。|そのギャングは近所じゅうを脅そうとした。
 testicle|n.|睪丸|88|睾丸；精巣|b|My hamster has a swollen testicle on one side.||ハムスターの金玉が片方肥大しています。
-theocracy|n.|神權政治；神權國|88|神政|b|||
-thorium|n.|釷|88|トリウム|a|||
+theocracy|n.|神權政治；神權國|88|神政|b|The country was a theocracy ruled by religious leaders.|這個國家是由宗教領袖統治的神權國家。|その国は宗教指導者が支配する神権国家だった。
+thorium|n.|釷|88|トリウム|a|Thorium is a weakly radioactive metal.|釷是一種具有微弱放射性的金屬。|トリウムは弱い放射性を持つ金属だ。
 thrush|n.|鶇；鵝口瘡；蹄叉腐爛|88|つぐみ|b|The thrush sings each song twice over.||ツグミは歌を２度続けて歌う。
-tiebreaker|n.|搶7決勝局；線路中斷器|88|タイブレーク；決着戦|h|||
-tinnitus|n.|耳鳴|88|耳鳴り|b|||
+tiebreaker|n.|搶7決勝局；線路中斷器|88|タイブレーク；決着戦|h|The match went to a tiebreaker after both players won a set.|兩位選手各贏一盤之後，比賽進入決勝局。|両選手が一セットずつ取った後、試合はタイブレークになった。
+tinnitus|n.|耳鳴|88|耳鳴り|b|He went to the doctor because of a constant tinnitus.|他因為持續的耳鳴去看醫生。|彼は絶え間ない耳鳴りのために医者に行った。
 tomboy|n.|似男孩的頑皮姑娘；假小子|88|おてんば；はねっかえり|b|If I were a girl, I'd be a tomboy.||僕が女の子だったら、おてんば娘だろうね。
-totalitarianism|n.|極權主義|88|全体主義|a|||
+totalitarianism|n.|極權主義|88|全体主義|a|The book describes the rise of totalitarianism in history.|這本書描述了歷史上極權主義的興起。|その本は歴史上の全体主義の台頭を描いている。
 trickery|n.|欺騙；欺詐；詭計|88|策略；ごまかし|b|This is Cao Cao's trickery.|這是曹操的奸計。|
 trifecta|n.|三連勝式|88|三連単；三重の成功|h|||
 trite|adj.|老一套的；陳腐的；用壞的|88|陳腐な；使い古された|h|The "twin tiger cubs get separated ..." story felt a bit trite.||「双子のトラの子が離れ離れになって・・・」というストーリーでちょっとありふれたような感じでした。
-tux|n.|夜小禮服；無尾夜常禮服|88|タキシード|h|||
-unaltered|adj.|未被改變的；不變的；照舊的|88|変更されていない|a|||
-unapologetic|adj.|不道歉的；不認錯的；不辯解的|88|悪びれない；謝罪しない；弁解しない|h|||
-unclassified|adj.|無類別的；不保密的|88|非機密の；未分類の|h|||
+tux|n.|夜小禮服；無尾夜常禮服|88|タキシード|h|He wore a black tux to the wedding.|他穿著一套黑色無尾禮服參加婚禮。|彼は結婚式に黒いタキシードを着ていった。
+unaltered|adj.|未被改變的；不變的；照舊的|88|変更されていない|a|The old building remained unaltered for a hundred years.|這棟老建築一百年來都沒有改變。|その古い建物は百年間変わらないままだった。
+unapologetic|adj.|不道歉的；不認錯的；不辯解的|88|悪びれない；謝罪しない；弁解しない|h|She was unapologetic about her decision.|她對自己的決定毫不道歉。|彼女は自分の決断について謝ろうとしなかった。
+unclassified|adj.|無類別的；不保密的|88|非機密の；未分類の|h|The report is unclassified, so anyone can read it.|這份報告不屬機密，任何人都可以閱讀。|その報告書は機密扱いではないので、誰でも読める。
 uncomplicated|adj.|簡單的；不復雜的|88|単純な；複雑でない|h|I found the problem uncomplicated.||その問題は複雑でないと解った。
-unconnected|adj.|不連線的；分離的；不連貫的|88|つながっていない；無関係の|b|||
-underling|n.|部下；下手；下屬|88|手下；下っ端|b|||
+unconnected|adj.|不連線的；分離的；不連貫的|88|つながっていない；無関係の|b|The two events seemed completely unconnected.|這兩件事看起來完全沒有關聯。|その二つの出来事はまったく関係がないように見えた。
+underling|n.|部下；下手；下屬|88|手下；下っ端|b|The boss blamed his underling for the mistake.|老闆把錯誤怪到他的下屬身上。|上司はそのミスを部下のせいにした。
 undersecretary|n.|次長；副部長|88|次官；副大臣|d|The undersecretary was maintained in office by the political bosses.||その次官は政界のボスたちのおかげで地位に留まることができた。
-underserved|adj.|服務不周到的；服務水平低下的|88|サービスが不十分な；恩恵を受けていない|h|||
-underweight|n.|重量不足；重量不足的|88|体重不足；重量不足の|h|||
-undetectable|adj.|無法覺察的；無法發現的|88|検出できない；見つからない|h|||
+underserved|adj.|服務不周到的；服務水平低下的|88|サービスが不十分な；恩恵を受けていない|h|The clinic serves an underserved rural community.|這間診所服務一個醫療資源不足的鄉村社區。|そのクリニックは医療が行き届いていない農村地域に奉仕している。
+underweight|n.|重量不足；重量不足的|88|体重不足；重量不足の|h|The doctor said the baby was slightly underweight.|醫生說這個寶寶體重稍微不足。|医師はその赤ちゃんは少し体重が足りないと言った。
+undetectable|adj.|無法覺察的；無法發現的|88|検出できない；見つからない|h|The virus was undetectable in the first test.|第一次檢驗時，這種病毒檢測不出來。|そのウイルスは最初の検査では検出できなかった。
 unearthly|adj.|非世間的；神秘的；怪異的|88|この世のものとは思えない；不気味な；異様な|h|Why did you call me at this unearthly hour?||どうしてこんなとんでもない時間に電話をするのだ。
 unfavourable|adj.|不適宜的；不適應的；不順利的|88|不利な；都合の悪い；好ましくない|h|The decision was unfavourable to us.||その決定は我々にとって不利だった。
-unguarded|adj.|沒有防衛的；不留神的；不小心的|88|無防備な；不用意な|h|||
-uninitiated|adj.|外行的；缺少經驗的|88|門外漢の；未経験の；未熟な|h|||
-unintelligible|adj.|無法瞭解的；難解的；莫明其妙的|88|理解不能な；わけのわからない|h|||
-unloved|adj.|不為人所愛的|88|愛されない|h|||
-unorganized|adj.|未組織起來的；沒有組織的；沒編成的|88|組織化されていない；無秩序な|h|||
+unguarded|adj.|沒有防衛的；不留神的；不小心的|88|無防備な；不用意な|h|In an unguarded moment, he told her the secret.|在一時疏忽之際，他把祕密告訴了她。|うっかりした瞬間に、彼は彼女に秘密を話した。
+uninitiated|adj.|外行的；缺少經驗的|88|門外漢の；未経験の；未熟な|h|To the uninitiated, the game can seem very confusing.|對外行人來說，這個遊戲可能顯得非常混亂。|素人には、そのゲームはとても分かりにくく見えるかもしれない。
+unintelligible|adj.|無法瞭解的；難解的；莫明其妙的|88|理解不能な；わけのわからない|h|His speech was unintelligible because of the noise.|由於噪音，他的話聽不清楚。|騒音のせいで彼の話は聞き取れなかった。
+unloved|adj.|不為人所愛的|88|愛されない|h|The stray dog looked sad and unloved.|那隻流浪狗看起來悲傷又沒人疼愛。|野良犬は悲しそうで愛されていないように見えた。
+unorganized|adj.|未組織起來的；沒有組織的；沒編成的|88|組織化されていない；無秩序な|h|The unorganized files were piled up on the desk.|沒有整理的檔案堆在桌上。|整理されていないファイルが机の上に積まれていた。
 unremarkable|adj.|不顯著的；平凡的；不值得注意的|88|特筆すべき点のない；平凡な|h|It was a small and unremarkable bakery.||こぢんまりとした何の変哲もないパン屋だった。
-unrepentant|adj.|不改悔的；不悔悟的；頑固不化的|88|悔い改めない；頑固な|h|||
-unrivalled|adj.|無敵的；無雙的；無可匹敵的|88|並ぶもののない；無双の|h|||
+unrepentant|adj.|不改悔的；不悔悟的；頑固不化的|88|悔い改めない；頑固な|h|He remained unrepentant even after the trial.|即使審判之後，他依然毫無悔意。|裁判の後でも彼は悔い改めなかった。
+unrivalled|adj.|無敵的；無雙的；無可匹敵的|88|並ぶもののない；無双の|h|Her skill as a pianist is unrivalled in this city.|她的鋼琴演奏技巧在這座城市無人能比。|ピアニストとしての彼女の腕前はこの街では並ぶ者がいない。
 unsightly|adj.|不悅目的；不雅觀的；難看的|88|見苦しい；無様|a|Eating like a dog is unsightly.||犬食いはみっともないよね。
 untrustworthy|adj.|不能信賴的；靠不住的|88|信頼できない；頼りにならない|h|You can believe him. He's not an untrustworthy person.|你可以相信他，他不是那種不守信用的人。|
 urinate|v.|小便；撒尿|88|排尿する|h|I urinate a tremendous amount at a time.||尿量がとても多いです。
-urology|n.|泌尿科學|88|泌尿器科|d|||
-verily|adv.|真正地；真實地|88|確かに；まことに|h|||
-verity|n.|真實；真理；忠誠|88|真実；真理；誠実|h|||
-vermin|n.|害蟲；歹徒|88|害虫；害獣；ゴロツキ|v|||
-vertebral|adj.|椎骨的；脊椎的；由椎骨構成的|88|椎骨の；脊椎の|h|||
-viennese|adj.|維也納的；維也納人的；維也納式的|88|ウィーンの；ウィーン人の；ウィーン風の|h|||
-vise|n.|虎鉗；鉗住|88|バイス；万力|b|||
+urology|n.|泌尿科學|88|泌尿器科|d|She decided to study urology at medical school.|她決定在醫學院研讀泌尿科學。|彼女は医学部で泌尿器科学を学ぶことに決めた。
+verily|adv.|真正地；真實地|88|確かに；まことに|h|Verily, I say unto you, the day is near.|我確實地告訴你們，那日子近了。|まことに、あなたがたに言う、その日は近い。
+verity|n.|真實；真理；忠誠|88|真実；真理；誠実|h|The verity of his claim was never proven.|他那番主張的真實性從未被證實。|彼の主張の真実性は決して証明されなかった。
+vermin|n.|害蟲；歹徒|88|害虫；害獣；ゴロツキ|v|Rats and other vermin lived in the old barn.|老鼠和其他害蟲住在舊穀倉裡。|ネズミやその他の害獣が古い納屋に住んでいた。
+vertebral|adj.|椎骨的；脊椎的；由椎骨構成的|88|椎骨の；脊椎の|h|The vertebral column protects the spinal cord.|脊柱保護著脊髓。|脊柱は脊髄を保護している。
+viennese|adj.|維也納的；維也納人的；維也納式的|88|ウィーンの；ウィーン人の；ウィーン風の|h|We enjoyed a Viennese waltz at the concert.|我們在音樂會上欣賞了一首維也納華爾滋。|私たちはコンサートでウィンナワルツを楽しんだ。
+vise|n.|虎鉗；鉗住|88|バイス；万力|b|He held the metal pipe in a vise while he cut it.|他把金屬管夾在虎鉗上再鋸斷。|彼は金属のパイプをバイスで固定して切った。
 vitae|n.|個人簡歷；血液|88|履歴書；血液|h|||
-vocally|adv.|用聲音；用口頭|88|声で；口頭で|h|||
-wadi|n.|幹河床；河道；幹谷|88|ワディ|b|||
+vocally|adv.|用聲音；用口頭|88|声で；口頭で|h|She spoke vocally in support of the new rule.|她大聲發言支持這項新規定。|彼女は新しい規則を支持して声に出して意見を述べた。
+wadi|n.|幹河床；河道；幹谷|88|ワディ|b|After the rain, the dry wadi filled with rushing water.|雨後，乾涸的河谷裡湧入了急流。|雨の後、乾いたワジに急流が流れ込んだ。
 wherefore|conj.|為此；因此|88|そのため；したがって|h|O Romeo Romeo, wherefore art thou Romeo?|羅密歐啊羅密歐，你為什麼要是羅密歐呢？|おお、ロミオ、ロミオ、なぜあなたはロミオなの。
-whisperer|n.|低語者；竊竊私語的人；傳播謠言的人|88|ささやく人；陰口を言う人；噂を広める人|h|||
-windward|adv.|向風；上風；向風的；上風的|88|風上|a|||
-wiper|n.|揩擦的人；刮水器；接觸電刷|88|拭く人；ワイパー；接触ブラシ|h|||
+whisperer|n.|低語者；竊竊私語的人；傳播謠言的人|88|ささやく人；陰口を言う人；噂を広める人|h|The horse whisperer calmed the nervous animal.|馴馬師安撫了那隻緊張的馬。|馬と心を通わせる人が、神経質な馬を落ち着かせた。
+windward|adv.|向風；上風；向風的；上風的|88|風上|a|The ship sailed windward to avoid the rocks.|船向上風處航行以避開礁石。|船は岩を避けるために風上へ進んだ。
+wiper|n.|揩擦的人；刮水器；接觸電刷|88|拭く人；ワイパー；接触ブラシ|h|The wiper on the left side of the car is broken.|這輛車左側的雨刷壞了。|車の左側のワイパーが壊れている。
 wok|n.|鍋；炒菜鍋|88|中華鍋；炒め鍋|d|4. Heat the sesame oil in the wok and melt the butter.||４．中華鍋にごま油を熱してバターを溶かす。
-workhouse|n.|貧民習藝所；濟貧院；感化院|88|救貧院；感化院；労役場|d|||
-worshiping|v.|崇拜；尊崇；做禮拜|88|崇拝する；礼拝する|h|||
+workhouse|n.|貧民習藝所；濟貧院；感化院|88|救貧院；感化院；労役場|d|In the old days, poor people were sent to the workhouse.|以前貧窮的人會被送進濟貧院。|昔は貧しい人々が救貧院に送られた。
+worshiping|v.|崇拜；尊崇；做禮拜|88|崇拝する；礼拝する|h|The villagers were worshiping at the small temple.|村民們正在小廟裡禮拜。|村人たちは小さな寺で礼拝していた。
 wrangle|v.|爭論；口角；辯駁；放牧|88|口論する|h|The two scholars wrangled over the meaning of an obscure Tibetan phrase.|兩位學者為一句意思含糊的藏文句子爭論了一番。|
 wretch|n.|可憐的人；卑鄙的人；傢伙|88|哀れな人；卑劣な人；やつ|h|What now, you wretch? You thinking of protecting her?||何だ、貴様は。庇い立てする気か。
-yip|n.|犬吠聲；叫喊聲；尖聲狂吠；尖聲叫喊|88|犬の吠え声；叫び声；甲高く吠える|h|||
+yip|n.|犬吠聲；叫喊聲；尖聲狂吠；尖聲叫喊|88|犬の吠え声；叫び声；甲高く吠える|h|The puppy let out a happy yip when it saw her.|小狗看到她時發出一聲開心的尖叫。|子犬は彼女を見ると嬉しそうにキャンと鳴いた。
 abb|n.|等外羊毛；緯紗|88|緯糸；等外羊毛|h|||
-ablation|n.|腐蝕；切除；燒蝕|88|アブレーション|b|||
-abrogate|v.|廢除；取消|88|廃止する；取り消す|h|||
-acceptor|n.|接受者；承兌人；接收器|88|受け手；承認者；受信機|h|||
+ablation|n.|腐蝕；切除；燒蝕|88|アブレーション|b|Doctors used surgery for the ablation of the tumor.|醫生用手術切除了腫瘤。|医師は腫瘍を切除するために手術を行った。
+abrogate|v.|廢除；取消|88|廃止する；取り消す|h|The government voted to abrogate the old law.|政府投票決定廢除這項舊法律。|政府はその古い法律を廃止することを票決した。
+acceptor|n.|接受者；承兌人；接收器|88|受け手；承認者；受信機|h|The acceptor of the bill must pay it on time.|匯票的承兌人必須準時付款。|手形の引受人は期日通りに支払わなければならない。
 acclimate|v.|使適應；使服水土；服水土；適應新環境|88|慣らす；順応させる；風土に慣れる|h|He was soon acclimated to his new job.||彼はまもなく新しい仕事に慣れた。
-actuator|n.|開動者；激勵者；致動器|88|アクチュエータ|b|||
-adjudication|n.|判決；裁定；宣告|88|判決；裁定；宣告|h|||
-adrenalin|n.|腎上腺素|88|アドレナリン|a|||
-agave|n.|龍舌蘭|88|りゅうぜつらん；アガベ|b|||
-aggravation|n.|惡化；加重；惱怒|88|悪化；増大；苛立ち|d|||
-aggregator|n.|聚合器；整合者；彙集者|88|集約者；統合者；集計器|h|||
+actuator|n.|開動者；激勵者；致動器|88|アクチュエータ|b|The actuator opens the valve when the signal arrives.|訊號一到，致動器就會打開閥門。|信号が届くと、アクチュエーターがバルブを開く。
+adjudication|n.|判決；裁定；宣告|88|判決；裁定；宣告|h|The adjudication of the dispute took several months.|這場爭議的裁決花了好幾個月。|その紛争の裁定には数か月かかった。
+adrenalin|n.|腎上腺素|88|アドレナリン|a|Adrenalin rushed through him as the race began.|比賽開始時，腎上腺素在他體內奔湧。|レースが始まると、アドレナリンが彼の体を駆け巡った。
+agave|n.|龍舌蘭|88|りゅうぜつらん；アガベ|b|Tequila is made from the juice of the agave plant.|龍舌蘭酒是用龍舌蘭植物的汁液製成的。|テキーラはリュウゼツランの汁から作られる。
+aggravation|n.|惡化；加重；惱怒|88|悪化；増大；苛立ち|d|The noise was a constant aggravation to the neighbors.|這噪音一直讓鄰居們感到惱怒。|その騒音は隣人たちにとって絶え間ない悩みの種だった。
+aggregator|n.|聚合器；整合者；彙集者|88|集約者；統合者；集計器|h|The news aggregator collects stories from many sites.|這個新聞聚合器從許多網站蒐集報導。|そのニュースアグリゲーターは多くのサイトから記事を集める。
 agribusiness|n.|農業綜合經營|88|農業関連事業；農業総合経営|h|Overseas food exports are one of the mainstays of agribusiness.||海外向け食品の輸出は農業関連産業の柱の一つです。
-alias|n.|別名；化名；以化名為人所知|88|別名；偽名|a|||
+alias|n.|別名；化名；以化名為人所知|88|別名；偽名|a|The writer used an alias to hide her real name.|這位作家使用化名來隱藏真名。|その作家は本名を隠すために偽名を使った。
 alleyway|n.|小巷；窄街；走廊|88|路地；狭い通り；廊下|d|I turned into a small alleyway.|我在小巷子裡轉向了。|
-amok|adv.|亂砍亂殺；殺氣騰騰地橫衝直撞|88|見境なく；狂ったように暴れまわって|h|||
+amok|adv.|亂砍亂殺；殺氣騰騰地橫衝直撞|88|見境なく；狂ったように暴れまわって|h|The crowd ran amok in the streets after the game.|比賽結束後，群眾在街上橫衝直撞。|試合の後、群衆は通りで暴れ回った。
 amorous|adj.|多情的；表示愛情的；戀愛的|88|好色な；恋愛の|b|||
-anabolic|adj.|合成代謝的|88|同化作用の；合成代謝の|h|||
-androgen|n.|雄激素|88|アンドロゲン|b|||
+anabolic|adj.|合成代謝的|88|同化作用の；合成代謝の|h|Some athletes were banned for using anabolic steroids.|有些運動員因使用合成代謝類固醇而被禁賽。|一部の選手は同化ステロイドを使用して出場停止になった。
+androgen|n.|雄激素|88|アンドロゲン|b|Androgen is a hormone found in both men and women.|雄激素是男性與女性體內都有的荷爾蒙。|アンドロゲンは男性にも女性にもあるホルモンだ。
 angina|n.|咽痛；絞痛|88|狭心症；咽頭痛|h|I had an angina attack.||狭心症の発作が起きました。
 anima|n.|生命；靈魂|88|アニマ|b|||
-animus|n.|基本態度；敵意；意向|88|敵意；基本的な態度；意図|h|||
-anticipatory|adj.|期待著的；先行的；提早發生的|88|期待している；先取りの；予期的な|h|||
-aplomb|n.|沉著；泰然自若；垂直|88|冷静さ；落ち着き；垂直|h|||
-apolitical|adj.|不關心政治的|88|政治に無関心な；非政治的な|h|||
-apologist|n.|辯護者；教義辯護文作者|88|擁護者；弁護論者|h|||
+animus|n.|基本態度；敵意；意向|88|敵意；基本的な態度；意図|h|There was no animus between the two old rivals.|這兩位老對手之間沒有敵意。|二人の古いライバルの間に敵意はなかった。
+anticipatory|adj.|期待著的；先行的；提早發生的|88|期待している；先取りの；予期的な|h|The crowd waited in anticipatory silence.|群眾帶著期待的沉默等待著。|群衆は期待に満ちた沈黙の中で待っていた。
+aplomb|n.|沉著；泰然自若；垂直|88|冷静さ；落ち着き；垂直|h|She answered every question with calm aplomb.|她沉著自若地回答每個問題。|彼女はあらゆる質問に落ち着き払って答えた。
+apolitical|adj.|不關心政治的|88|政治に無関心な；非政治的な|h|He is apolitical and rarely talks about elections.|他對政治不感興趣，很少談論選舉。|彼は政治に無関心で、選挙のことはめったに話さない。
+apologist|n.|辯護者；教義辯護文作者|88|擁護者；弁護論者|h|The apologist wrote a long defense of the old tradition.|那位辯護者寫了一篇長文來捍衛這項古老傳統。|その擁護者は古い伝統を守る長い文章を書いた。
 apothecary|n.|藥劑師；藥房|88|薬剤師；薬局|h|Julius Gustav Neubronner was a German apothecary and inventor.||ユリウス・グスタフ・ノイブロナーは、ドイツの薬剤師兼発明家でした。
 appendicitis|n.|闌尾炎|88|虫垂炎|b|"How did it go?" "They said it was acute appendicitis."||「どうだった？」「急性虫垂炎だって」
-arboretum|n.|樹木園；植物園|88|樹木園；植物園|d|||
+arboretum|n.|樹木園；植物園|88|樹木園；植物園|d|We walked through the arboretum and named the trees.|我們漫步穿過植物園並說出每棵樹的名字。|私たちは樹木園を歩き、木々の名前を言い合った。
 arian|adj.|信奉阿里烏斯教的；阿里烏斯派的|88|アリウス派の；アリウス派の信徒|h|||
-armistice|n.|休戰；停戰|88|停戦|a|||
+armistice|n.|休戰；停戰|88|停戦|a|The armistice ended the fighting after four long years.|停戰協定在漫長的四年之後結束了戰鬥。|停戦協定は長い四年の後に戦闘を終わらせた。
 astrological|adj.|占星學的；占星術的|88|占星術の；星占いの|h|What is your astrological sign?||星座は何ですか？
 astrology|n.|占星術；占星學|88|星占い；占星|a|What's the difference between astronomy and astrology?|「astronomy」和「astrology」有什麼區別？|天文学と占星学とは何が違うでしょう？
-asymmetric|adj.|不對稱的；偏位的|88|非対称の；不均衡な|h|||
+asymmetric|adj.|不對稱的；偏位的|88|非対称の；不均衡な|h|The building has an asymmetric design.|這棟建築有著不對稱的設計。|その建物は非対称のデザインをしている。
 autumnal|adj.|秋的；秋天的|88|秋の；秋らしい|h|The hill glows with autumnal colors.||丘は紅葉が美しい。
-avenging|adj.|復仇的|88|復讐の；報復する|h|||
-awash|adj.|與水面齊平的；被浪衝打的|88|水に浸かった；水浸しの；あふれる|h|||
-backcountry|n.|偏僻地區；邊遠地區；窮鄉僻壤；偏僻地區的|88|僻地；奥地；辺境の|d|||
+avenging|adj.|復仇的|88|復讐の；報復する|h|The avenging hero returned to the village.|復仇的英雄回到了村莊。|復讐に燃える英雄は村に戻った。
+awash|adj.|與水面齊平的；被浪衝打的|88|水に浸かった；水浸しの；あふれる|h|The streets were awash with rainwater.|街道上滿是雨水。|通りは雨水であふれていた。
+backcountry|n.|偏僻地區；邊遠地區；窮鄉僻壤；偏僻地區的|88|僻地；奥地；辺境の|d|They went hiking in the backcountry for a week.|他們到偏遠地區健行了一個星期。|彼らは一週間、奥地をハイキングした。
 backstreet|n.|后街小巷；偷偷摸摸的；非法的|88|裏通り；ひそかな；非合法の|h|She was born and brought up on the backstreets.||彼女は下町で生まれ育った。
 balsamic|adj.|香膏質的；如香油的；鎮靜的|88|バルサミコ|b|Tom bought a bottle of balsamic vinegar in Modena.||トムはモデナでバルサミコを買ったよ。
 bandana|n.|大手帕|88|バンダナ|b|Tom is wearing a blue bandana on his head.||トムは頭に青いバンダナをしている。
-bane|n.|禍根；毒藥；滅亡的原因|88|災いの種；毒；破滅の原因|h|||
-banishment|n.|放逐；驅逐|88|追放；流刑|v|||
+bane|n.|禍根；毒藥；滅亡的原因|88|災いの種；毒；破滅の原因|h|Mosquitoes are the bane of summer camping.|蚊子是夏季露營的禍害。|蚊は夏のキャンプの悩みの種だ。
+banishment|n.|放逐；驅逐|88|追放；流刑|v|The king ordered the banishment of the traitor.|國王下令放逐那名叛徒。|王は裏切り者の追放を命じた。
 barbarism|n.|野蠻；未開化|88|野蛮；未開|h|Each man calls barbarism whatever is not his own practice.||己の慣習でないものを、人は野蛮と呼ぶ。
-bareback|adj.|不用鞍的；不用馬鞍地|88|鞍なしの；鞍なしで|h|||
-barf|v.|嘔吐|88|吐く；嘔吐|h|||
+bareback|adj.|不用鞍的；不用馬鞍地|88|鞍なしの；鞍なしで|h|The boy loves riding bareback on his grandfather's horse.|男孩喜歡不用馬鞍騎爺爺的馬。|少年は祖父の馬に鞍なしで乗るのが大好きだ。
+barf|v.|嘔吐|88|吐く；嘔吐|h|The little girl felt sick and began to barf.|小女孩覺得不舒服，開始嘔吐。|少女は気分が悪くなり、吐き始めた。
 bate|v.|減弱；減少；降低；鷹的躁動|88|弱める；減らす；鷹が羽ばたく|h|I watched what was unfolding in front of my eyes with bated breath.|我屏氣觀看眼前光景。|
-batten|n.|板條；木板|88|板条；板材|h|||
+batten|n.|板條；木板|88|板条；板材|h|Workers nailed a batten across the boards to hold them.|工人在木板上釘了一根板條來固定它們。|作業員は板を固定するために板に桟を打ち付けた。
 bawdy|adj.|淫穢的；言語猥褻的|88|みだらな；猥褻な|h|||
-beachfront|n.|海濱地區；靠海濱的|88|海浜地域；海辺の|h|||
-beastly|adj.|野獸的；殘忍的；令人厭憎的|88|獣のような；残忍な；ひどく不快な|h|||
-beefy|adj.|多肉的；象牛肉的；粗壯的|88|肉付きの良い；牛肉のような；がっしりした|h|||
+beachfront|n.|海濱地區；靠海濱的|88|海浜地域；海辺の|h|They rented a small house on the beachfront.|他們租了一間海濱的小房子。|彼らは海辺沿いの小さな家を借りた。
+beastly|adj.|野獸的；殘忍的；令人厭憎的|88|獣のような；残忍な；ひどく不快な|h|The weather has been beastly all week.|這一整週天氣都糟糕透了。|今週はずっとひどい天気だった。
+beefy|adj.|多肉的；象牛肉的；粗壯的|88|肉付きの良い；牛肉のような；がっしりした|h|The beefy guard stood at the door.|壯碩的守衛站在門口。|がっしりした警備員がドアの前に立っていた。
 billet|n.|兵舍；軍營；木柴|88|ビレット|b|Every bullet has its billet.||鉄砲玉に当たるも当たらぬもみな運命だ。
-blissfully|adv.|幸福地；充滿喜悅地|88|幸福に；喜びに満ちて|h|||
-bloodied|adj.|血跡斑斑的|88|血まみれの|h|||
-bluster|v.|風狂吹；咆哮；洶湧；咆哮著說出|88|吹きすさぶ；怒鳴る；荒々しく言う|h|||
-boggle|v.|猶豫；躊躇；吃驚；搞壞|88|ためらう；驚く；失敗する|h|||
+blissfully|adv.|幸福地；充滿喜悅地|88|幸福に；喜びに満ちて|h|The baby slept blissfully in her mother's arms.|寶寶幸福地睡在媽媽的懷裡。|赤ちゃんは母親の腕の中で幸せそうに眠っていた。
+bloodied|adj.|血跡斑斑的|88|血まみれの|h|The bloodied soldier was carried to the hospital.|渾身是血的士兵被送到醫院。|血まみれの兵士は病院に運ばれた。
+bluster|v.|風狂吹；咆哮；洶湧；咆哮著說出|88|吹きすさぶ；怒鳴る；荒々しく言う|h|The wind began to bluster against the windows.|風開始猛烈地吹打著窗戶。|風が窓に激しく吹きつけ始めた。
+boggle|v.|猶豫；躊躇；吃驚；搞壞|88|ためらう；驚く；失敗する|h|The size of the number is enough to boggle the mind.|這個數字之大足以讓人目瞪口呆。|その数の大きさは人を驚かせるほどだ。
 bombard|v.|炮擊；攻擊；轟擊；射石炮|88|砲撃する；攻撃する；衝撃を与える|h|Sorry for bombarding you with so many questions.||根掘り葉掘り聞いてごめん。
-boneless|adj.|無骨的|88|骨なし|b|||
-boson|n.|玻色子|88|ボソン|b|||
-brackish|adj.|有鹽味的；令人不快的|88|塩気のある；不快な|h|||
-brainchild|n.|腦力勞動的產物|88|発案；知恵の産物|h|||
-brainless|adj.|無頭腦的；愚笨的|88|無思慮な；愚かな|h|||
-brassy|adj.|似黃銅的；厚臉皮的；銅頭高爾夫球棍|88|黄銅色の；厚かましい；ウッド型ゴルフクラブ|h|||
-brawn|n.|發達的肌肉；膂力；體力|88|筋肉；腕力；体力|h|||
+boneless|adj.|無骨的|88|骨なし|b|I ordered boneless chicken for dinner.|我晚餐點了去骨雞肉。|私は夕食に骨なしチキンを注文した。
+boson|n.|玻色子|88|ボソン|b|The boson is a type of particle in physics.|玻色子是物理學中的一種粒子。|ボソンは物理学における粒子の一種だ。
+brackish|adj.|有鹽味的；令人不快的|88|塩気のある；不快な|h|The river water turns brackish near the sea.|靠近海的地方，河水會變得帶有鹹味。|川の水は海の近くで汽水になる。
+brainchild|n.|腦力勞動的產物|88|発案；知恵の産物|h|The new park was the brainchild of a local teacher.|這座新公園是一位當地老師的點子。|その新しい公園は地元の先生の発案だった。
+brainless|adj.|無頭腦的；愚笨的|88|無思慮な；愚かな|h|That brainless plan will never work.|那個愚蠢的計畫絕對行不通。|あの愚かな計画は絶対にうまくいかない。
+brassy|adj.|似黃銅的；厚臉皮的；銅頭高爾夫球棍|88|黄銅色の；厚かましい；ウッド型ゴルフクラブ|h|The singer had a loud, brassy voice.|那位歌手的嗓音響亮而尖銳。|その歌手は大きくて金属的な声をしていた。
+brawn|n.|發達的肌肉；膂力；體力|88|筋肉；腕力；体力|h|You need more than brawn to win this game.|要贏這場比賽，光靠蠻力是不夠的。|この試合に勝つには力だけでは足りない。
 breathable|adj.|可以吸入的；適宜於吸入的|88|呼吸できる；通気性のある|h|These underwear are made from a smooth, breathable fabric.||この下着は、さらっとした通気性のよい生地を使用しています。
-bromide|n.|溴化物；庸俗的人|88|臭化物|b|||
-brusque|adj.|唐突的；直率的|88|ぶっきらぼうな；率直な|h|||
-bulkhead|n.|隔壁；防水壁|88|隔壁；防水壁|d|||
-bulwark|n.|保障；壁壘；防波堤|88|防壁；とりで|b|||
-bur|n.|刺果；粘附物|88|いがの実；くっつくもの|h|||
-camcorder|n.|攝錄影機；行動式攝像機|88|カムコーダー|b|||
-candidly|adv.|率直地；坦白地|88|率直に；正直に|h|||
-carpool|v.|合夥使用汽車|88|相乗りする；車を共同利用する|h|||
+bromide|n.|溴化物；庸俗的人|88|臭化物|b|His advice was just a bromide we had heard many times.|他的建議只是我們聽過許多次的老生常談。|彼の助言は私たちが何度も聞いた陳腐な言葉にすぎなかった。
+brusque|adj.|唐突的；直率的|88|ぶっきらぼうな；率直な|h|The clerk gave us a brusque answer and walked away.|店員簡慢地回答了我們就走開了。|店員はそっけない返事をして立ち去った。
+bulkhead|n.|隔壁；防水壁|88|隔壁；防水壁|d|The sailors closed the watertight bulkhead.|水手們關上了防水隔板。|船員たちは水密隔壁を閉じた。
+bulwark|n.|保障；壁壘；防波堤|88|防壁；とりで|b|The old wall was a bulwark against the sea.|這道舊牆是抵擋海水的屏障。|その古い壁は海に対する防壁だった。
+bur|n.|刺果；粘附物|88|いがの実；くっつくもの|h|A bur stuck to the dog's fur.|一顆刺果黏在狗的毛上。|イガが犬の毛にくっついた。
+camcorder|n.|攝錄影機；行動式攝像機|88|カムコーダー|b|He filmed the birthday party with a camcorder.|他用攝影機拍攝了生日派對。|彼はビデオカメラで誕生日パーティーを撮影した。
+candidly|adv.|率直地；坦白地|88|率直に；正直に|h|She candidly admitted that she had made a mistake.|她坦白地承認自己犯了錯。|彼女は自分が間違えたことを率直に認めた。
+carpool|v.|合夥使用汽車|88|相乗りする；車を共同利用する|h|We decided to carpool to work to save money.|我們決定共乘上班以節省開銷。|私たちはお金を節約するために相乗りで通勤することにした。
 cashew|n.|腰果樹；腰果|88|カシュー|b|I want cashews, not almonds.||アーモンドじゃなくて、カシューナッツが欲しいんだ。
-cavernous|adj.|似巨穴的|88|洞窟のような；がらんとした|h|||
+cavernous|adj.|似巨穴的|88|洞窟のような；がらんとした|h|The singer's voice echoed in the cavernous hall.|歌手的聲音在洞穴般的大廳裡迴盪。|歌手の声は洞窟のような広間に響いた。
 chaff|n.|穀殼；糠；揶揄；開玩笑|88|もみ殻；からかい|b|You really are the chaff of humanity.||ほんとお前人間のクズだな。
-chaperone|n.|年長女伴；伴護|88|付き添い|b|||
+chaperone|n.|年長女伴；伴護|88|付き添い|b|A teacher came along as a chaperone on the school trip.|一位老師隨行擔任校外教學的監護人。|先生が遠足の付き添いとして同行した。
 charlatan|n.|庸醫|88|ペテン師；やぶ医者|h|He's just a bluffing charlatan.||かれは空威張りしてる、ただの香具師です。
-chimera|n.|客邁拉；假想的妖怪；妄想|88|キメラ；キマイラ|a|||
+chimera|n.|客邁拉；假想的妖怪；妄想|88|キメラ；キマイラ|a|Her dream of flying without wings was just a chimera.|她想不靠翅膀飛行的夢想只是一個幻想。|翼なしで飛ぶという彼女の夢は幻にすぎなかった。
 chorizo|n.|西班牙加調料的口利左香腸|88|チョリソ|b|"What's chorizo?" "It's a type of meat. It's like a spicy sausage."||「チョリソーってなに？」「一種の肉だね。辛いソーセージだよ」
-chortle|v.|咯咯笑；咯咯的歡笑|88|くすくす笑う；くすくす笑い|h|||
-chroma|n.|色品；色品度|88|彩度；色度|d|||
-chutney|n.|酸辣醬；一種酸辣調味品|88|チャツネ|b|||
-cistern|n.|貯水器；水塘；水箱|88|貯水槽；水槽；タンク|d|||
-claret|n.|紅葡萄酒；深紫紅色；深紫紅色的|88|赤ワイン；濃い紫紅色；濃い紫紅色の|h|||
-cochlear|adj.|耳蝸的|88|蝸牛の；内耳の|h|||
-colonoscopy|n.|結腸鏡檢查|88|大腸内視鏡検査|d|||
-comically|adv.|滑稽地；詼諧地|88|滑稽に；こっけいに|h|||
-conciliation|n.|說服；安撫；撫慰|88|和解；調停；なだめること|d|||
-condensate|n.|聚合物；冷凝物；冷凝液|88|凝縮物；凝結液|d|||
-congeal|v.|凍結；凝結|88|凝固する|b|||
-conjoin|v.|結合；連結；聯合|88|結合する；連結する；提携する|h|||
-conjugal|adj.|婚姻的；配偶的|88|夫婦の；婚姻の|h|||
+chortle|v.|咯咯笑；咯咯的歡笑|88|くすくす笑う；くすくす笑い|h|The old man began to chortle at the joke.|老人聽了笑話後開始咯咯地笑。|老人はその冗談を聞いてくすくす笑い始めた。
+chroma|n.|色品；色品度|88|彩度；色度|d|The screen shows the chroma of each color in detail.|螢幕詳細顯示了每種顏色的色度。|画面は各色の彩度を細かく表示している。
+chutney|n.|酸辣醬；一種酸辣調味品|88|チャツネ|b|We ate the grilled meat with mango chutney.|我們配著芒果酸辣醬吃烤肉。|私たちは焼いた肉をマンゴーチャツネと一緒に食べた。
+cistern|n.|貯水器；水塘；水箱|88|貯水槽；水槽；タンク|d|Rainwater collects in a cistern behind the house.|雨水匯集在房子後面的蓄水槽裡。|雨水は家の裏の貯水槽にたまる。
+claret|n.|紅葡萄酒；深紫紅色；深紫紅色的|88|赤ワイン；濃い紫紅色；濃い紫紅色の|h|He poured a glass of claret to go with the meal.|他倒了一杯紅葡萄酒來配餐。|彼は食事に合わせてクラレットをグラスに注いだ。
+cochlear|adj.|耳蝸的|88|蝸牛の；内耳の|h|The cochlear implant helped him hear again.|人工耳蝸幫助他重新聽見聲音。|人工内耳のおかげで彼は再び聞こえるようになった。
+colonoscopy|n.|結腸鏡檢查|88|大腸内視鏡検査|d|The doctor suggested a colonoscopy after the age of fifty.|醫生建議五十歲之後做結腸鏡檢查。|医師は五十歳を過ぎたら大腸内視鏡検査を受けるよう勧めた。
+comically|adv.|滑稽地；詼諧地|88|滑稽に；こっけいに|h|The clown walked comically across the stage.|小丑滑稽地走過舞台。|ピエロはこっけいな歩き方で舞台を横切った。
+conciliation|n.|說服；安撫；撫慰|88|和解；調停；なだめること|d|The two sides agreed to a process of conciliation.|雙方同意進行調解的程序。|双方は和解の手続きに同意した。
+condensate|n.|聚合物；冷凝物；冷凝液|88|凝縮物；凝結液|d|Steam turns into condensate on the cold pipes.|蒸氣在冰冷的管子上變成冷凝液。|蒸気は冷たい管の上で凝縮水になる。
+congeal|v.|凍結；凝結|88|凝固する|b|The soup began to congeal as it cooled.|湯冷卻之後開始凝固。|スープは冷めるにつれて固まり始めた。
+conjoin|v.|結合；連結；聯合|88|結合する；連結する；提携する|h|The two companies plan to conjoin their efforts.|這兩家公司計畫結合彼此的力量。|その二つの会社は力を合わせる計画だ。
+conjugal|adj.|婚姻的；配偶的|88|夫婦の；婚姻の|h|They enjoyed a happy conjugal life for fifty years.|他們度過了五十年幸福的婚姻生活。|二人は五十年間、幸せな結婚生活を送った。
 conjugation|n.|結合；配合；動詞的詞形變化|88|活用；語形変化；接合|v|In the Russian language, conjugation is very complex.|在俄語中，動詞變化非常複雜。|ロシア語では、動詞の活用がとても複雑です。
-controversially|adv.|頗有爭議地；引起爭議地|88|物議を醸して；論争を呼んで|h|||
-convening|v.|召開；召集|88|召集する|a|||
-cornucopia|n.|豐盛|88|豊富；豊穣の角|d|||
-corollary|n.|必然的結果；系；推論|88|必然的な結果；系；推論|d|||
-correspondingly|adv.|相應地；相對地|88|相応して；それに応じて|h|||
-crag|n.|峭壁；危巖|88|岩壁；険しい岩|h|||
-creationism|n.|創造宇宙說；特別創造說|88|創造論；特別創造説|d|||
+controversially|adv.|頗有爭議地；引起爭議地|88|物議を醸して；論争を呼んで|h|The mayor controversially closed the old library.|市長引發爭議地關閉了那座老圖書館。|市長は物議を醸しながら古い図書館を閉鎖した。
+convening|v.|召開；召集|88|召集する|a|The committee is convening to discuss the budget.|委員會正在召開會議討論預算。|委員会は予算を話し合うために会合を開いている。
+cornucopia|n.|豐盛|88|豊富；豊穣の角|d|The market was a cornucopia of fruit and vegetables.|這個市場裡的水果和蔬菜應有盡有。|その市場は果物や野菜があふれる豊かな場所だった。
+corollary|n.|必然的結果；系；推論|88|必然的な結果；系；推論|d|Higher prices are a corollary of rising costs.|價格上漲是成本上升的必然結果。|価格の上昇はコスト増の当然の結果だ。
+correspondingly|adv.|相應地；相對地|88|相応して；それに応じて|h|The workload grew, and the staff grew correspondingly.|工作量增加了，人員也相應地增加。|仕事量が増え、それに応じて人員も増えた。
+crag|n.|峭壁；危巖|88|岩壁；険しい岩|h|An eagle sat on the high crag above the valley.|一隻老鷹停在山谷上方的高聳峭壁上。|ワシが谷の上の高い岩山に止まっていた。
+creationism|n.|創造宇宙說；特別創造說|88|創造論；特別創造説|d|The school debated whether to teach creationism.|學校討論是否要教授創造論。|学校は創造論を教えるべきかどうか議論した。
 crit|n.|批評；暴擊|88|批評；クリティカル|h|||
-critter|n.|家畜；馬；牛|88|家畜；生き物|h|||
-crump|v.|轟地一聲爆炸；炸彈；嘎吱聲|88|ドンと爆発する；爆弾の爆発音；ギシギシ鳴る音|h|||
+critter|n.|家畜；馬；牛|88|家畜；生き物|h|A small critter ran across the path.|一隻小動物跑過小徑。|小さな生き物が道を横切った。
+crump|v.|轟地一聲爆炸；炸彈；嘎吱聲|88|ドンと爆発する；爆弾の爆発音；ギシギシ鳴る音|h|The shell landed with a loud crump in the distance.|砲彈在遠處轟的一聲落地。|砲弾は遠くでドスンと大きな音を立てて落ちた。
 crybaby|n.|愛哭的人；軟弱容易哭的人|88|泣き虫|b|He's a crybaby, just like always.||彼は相変わらず泣き虫だ。
-culpability|n.|可責；有罪性；有過失|88|有罪性；過失；責任|h|||
-cyberpunk|n.|計算機科幻小說；網路駭客|88|サイバーパンク|b|||
-cytochrome|n.|細胞色素|88|シトクロム|b|||
-cytoplasm|n.|細胞質|88|細胞質|d|||
-dappled|adj.|斑紋的；花斑的|88|まだら模様の；斑点のある|h|||
-deadbeat|n.|賴債不還的人；遊手好閒的人；落魄者；直進式的|88|借金を踏み倒す人；ごくつぶし；落ちぶれた人|d|||
-declassify|v.|解密；從機密表刪除|88|機密を解除する；機密リストから外す|h|||
-defray|v.|支付；支出|88|支払う；負担する|h|||
-democratization|n.|民主化|88|民主化|d|||
-dendritic|adj.|樹枝狀的|88|樹枝状の|h|||
-denier|n.|丹尼（纖度單位）；否認者|88|デニール|a|||
-desecration|n.|褻瀆神聖；汙辱神物|88|冒涜；神聖なものを汚すこと|d|||
-deservedly|adv.|應得報酬地；理所當然地|88|当然の報いとして；当然ながら|h|||
-determinism|n.|決定論|88|決定論|d|||
-diffuser|n.|漫射體；噴霧器；揚聲器紙盆|88|ディフューザー|b|||
-diminution|n.|減少；縮小；減低|88|減少；縮小；低下|h|||
+culpability|n.|可責；有罪性；有過失|88|有罪性；過失；責任|h|The report found no culpability on the part of the driver.|報告認定司機沒有過失責任。|報告書は運転手に過失はなかったと結論づけた。
+cyberpunk|n.|計算機科幻小說；網路駭客|88|サイバーパンク|b|He loves reading cyberpunk stories about a future city.|他喜歡閱讀描寫未來城市的賽博龐克小說。|彼は未来都市を描いたサイバーパンクの物語を読むのが好きだ。
+cytochrome|n.|細胞色素|88|シトクロム|b|Cytochrome is a protein involved in energy production.|細胞色素是參與能量產生的一種蛋白質。|シトクロムはエネルギー生産に関わるタンパク質だ。
+cytoplasm|n.|細胞質|88|細胞質|d|The cytoplasm fills the space inside the cell.|細胞質填滿細胞內部的空間。|細胞質は細胞の内部を満たしている。
+dappled|adj.|斑紋的；花斑的|88|まだら模様の；斑点のある|h|Dappled sunlight fell through the leaves.|斑駁的陽光透過樹葉灑下。|木漏れ日が葉の間から差し込んだ。
+deadbeat|n.|賴債不還的人；遊手好閒的人；落魄者；直進式的|88|借金を踏み倒す人；ごくつぶし；落ちぶれた人|d|The landlord was tired of a deadbeat tenant who never paid.|房東受夠了那個從不付租的賴帳房客。|大家は家賃を決して払わない滞納者にうんざりしていた。
+declassify|v.|解密；從機密表刪除|88|機密を解除する；機密リストから外す|h|The government decided to declassify the old documents.|政府決定解密這些舊文件。|政府はその古い文書を機密解除することにした。
+defray|v.|支付；支出|88|支払う；負担する|h|The fund will help defray the cost of travel.|這筆基金將有助於支付旅費。|その基金は旅費の負担に役立つ。
+democratization|n.|民主化|88|民主化|d|The article discusses the democratization of education.|這篇文章討論教育的民主化。|その記事は教育の民主化について論じている。
+dendritic|adj.|樹枝狀的|88|樹枝状の|h|A dendritic pattern of ice formed on the window.|窗上結出了樹枝狀的冰花。|窓に樹枝状の氷の模様ができた。
+denier|n.|丹尼（纖度單位）；否認者|88|デニール|a|He is a denier of the facts in this case.|他是這個案子中事實的否認者。|彼はこの件の事実を否定する人だ。
+desecration|n.|褻瀆神聖；汙辱神物|88|冒涜；神聖なものを汚すこと|d|The desecration of the old graveyard shocked the town.|對古老墓地的褻瀆讓全鎮震驚。|古い墓地への冒涜は町に衝撃を与えた。
+deservedly|adv.|應得報酬地；理所當然地|88|当然の報いとして；当然ながら|h|The team was deservedly proud of its victory.|這支隊伍理所當然地為勝利感到驕傲。|そのチームは当然のことながら勝利を誇りに思っていた。
+determinism|n.|決定論|88|決定論|d|The philosopher argued for determinism over free will.|這位哲學家主張決定論勝過自由意志。|その哲学者は自由意志より決定論を主張した。
+diffuser|n.|漫射體；噴霧器；揚聲器紙盆|88|ディフューザー|b|The diffuser spreads the light evenly across the room.|擴散器讓光線均勻地散布在房間裡。|ディフューザーは光を部屋全体に均一に広げる。
+diminution|n.|減少；縮小；減低|88|減少；縮小；低下|h|There was a slight diminution in the noise.|噪音稍微減少了一些。|騒音がわずかに減った。
 disaffected|adj.|不滿的；不忠的；疏遠的|88|不満を抱いた；忠誠心を失った；疎遠になった|h|The soldiers were disaffected toward the government.||その兵士達は政府に不平を抱いていた。
-discus|n.|鐵餅；擲鐵餅比賽|88|円盤；円盤投げ|d|||
-disentangle|v.|解開糾結；鬆開；解決；解開|88|解きほぐす；ほぐす|a|||
-disheveled|adj.|凌亂的；不整潔的|88|乱れた；だらしない|h|||
+discus|n.|鐵餅；擲鐵餅比賽|88|円盤；円盤投げ|d|The athlete threw the discus farther than ever.|運動員把鐵餅擲得比以往都遠。|その選手は円盤をこれまでより遠くへ投げた。
+disentangle|v.|解開糾結；鬆開；解決；解開|88|解きほぐす；ほぐす|a|She tried to disentangle the knotted string.|她試著解開打結的細繩。|彼女は絡まったひもをほどこうとした。
+disheveled|adj.|凌亂的；不整潔的|88|乱れた；だらしない|h|He arrived at the meeting looking disheveled.|他看起來衣衫凌亂地來到會議。|彼は乱れた格好で会議に着いた。
 dissociate|v.|把...分開；分離；遊離|88|分離する；切り離す；解離する|h|After the summit, President Mitterand said that he dissociated himself from the statement.||サミットが終わって、ミッテラン大統領は、その声明に自分は反対であると言った。
-ditty|n.|小調；小曲|88|短い歌；小曲|h|||
+ditty|n.|小調；小曲|88|短い歌；小曲|h|The children sang a cheerful ditty on the bus.|孩子們在公車上唱了一首愉快的小調。|子どもたちはバスの中で陽気な小唄を歌った。
 domicile|n.|住所；住宅；定居|88|住所；居住地|a|The company moved its corporate domicile to Hong Kong for tax purposes.||会社は税金上の目的で本社所在地を香港に移した。
-doodle|v.|塗鴉；混時間；傻子|88|落書きする；ぼんやり描く；ばか者|h|||
+doodle|v.|塗鴉；混時間；傻子|88|落書きする；ぼんやり描く；ばか者|h|I tend to doodle on my notebook during long meetings.|開長會的時候，我常在筆記本上塗鴉。|長い会議の間、私はノートに落書きしがちだ。
 doting|adj.|偏愛的；溺愛的|88|溺愛する|b|He is not your common doting parent.||彼はいわゆるありふれた親ばかではない。
-drape|n.|布簾；褶皺；用布簾覆蓋；披上|88|ドレープ|b|||
-dreamland|n.|夢境；夢鄉；睡眠|88|夢の国；夢心地；睡眠|v|||
+drape|n.|布簾；褶皺；用布簾覆蓋；披上|88|ドレープ|b|She pulled the heavy drape across the window.|她把厚重的窗簾拉過窗戶。|彼女は重いカーテンを窓の前に引いた。
+dreamland|n.|夢境；夢鄉；睡眠|88|夢の国；夢心地；睡眠|v|The child drifted off into dreamland.|孩子漸漸進入了夢鄉。|子どもは夢の国へと漂っていった。
 drunkard|n.|酒鬼|88|酔いどれ；飲んだくれ|b|Tom noticed a drunkard lying in the street.||トムは、酔っぱらいが道に横になってるのに気付いた。
 duckling|n.|小鴨子|88|子ガモ|d|An ugly duckling became a graceful swan.||醜いアヒルの子は優雅な白鳥となった。
-duster|n.|撣子；打掃灰塵的人|88|はたき；ダスター|a|||
-dynastic|adj.|王朝的|88|王朝の|h|||
-egotistical|adj.|自我本位的；自負的|88|自己中心的な；うぬぼれた|h|||
+duster|n.|撣子；打掃灰塵的人|88|はたき；ダスター|a|She used a feather duster on the shelves.|她用雞毛撢子打掃架子上的灰塵。|彼女は羽根のはたきで棚のほこりを払った。
+dynastic|adj.|王朝的|88|王朝の|h|The dynastic rule lasted for three hundred years.|這個王朝的統治持續了三百年。|その王朝の支配は三百年続いた。
+egotistical|adj.|自我本位的；自負的|88|自己中心的な；うぬぼれた|h|His egotistical behavior annoyed his coworkers.|他自我中心的行為惹惱了同事。|彼の自己中心的な態度は同僚をいらだたせた。
 elan|n.|<法>銳氣；熱忱|88|気迫；熱意|h|||
-electronica|n.|電子樂；電子音樂|88|エレクトロニカ；電子音楽|h|||
-embarrassingly|adv.|使人尷尬地；使人為難地；使人難堪地|88|恥ずかしいほど|b|||
-embattled|adj.|處於交戰中的；受圍攻的；嚴陣以待的；列陣|88|交戦中の；包囲された；防備を固めた|h|||
-embolism|n.|閏日；栓塞|88|塞栓症；閏日|v|||
-emirate|n.|埃米爾的地位；酋長國|88|首長国；首長の地位|d|||
-enabler|n.|使能器；使能者；促成者|88|可能にするもの；促進者|h|||
+electronica|n.|電子樂；電子音樂|88|エレクトロニカ；電子音楽|h|He listens to electronica when he works.|他工作時聽電子音樂。|彼は仕事中にエレクトロニカを聴く。
+embarrassingly|adv.|使人尷尬地；使人為難地；使人難堪地|88|恥ずかしいほど|b|The room was embarrassingly quiet after his joke.|他說完笑話後，房間裡安靜得令人尷尬。|彼の冗談の後、部屋は気まずいほど静かだった。
+embattled|adj.|處於交戰中的；受圍攻的；嚴陣以待的；列陣|88|交戦中の；包囲された；防備を固めた|h|The embattled mayor refused to resign.|陷入四面楚歌的市長拒絕辭職。|窮地に立たされた市長は辞任を拒否した。
+embolism|n.|閏日；栓塞|88|塞栓症；閏日|v|The patient was treated for an embolism in the lung.|病人因肺部栓塞接受了治療。|患者は肺の塞栓症の治療を受けた。
+emirate|n.|埃米爾的地位；酋長國|88|首長国；首長の地位|d|The emirate is known for its tall buildings and desert.|這個酋長國以高樓和沙漠聞名。|その首長国は高層ビルと砂漠で知られている。
+enabler|n.|使能器；使能者；促成者|88|可能にするもの；促進者|h|She felt that her friend was an enabler of his bad habits.|她覺得她的朋友是在縱容他的壞習慣。|彼女は友人が彼の悪い習慣を助長していると感じた。
 enamored|adj.|傾心於...的；被迷住的；迷戀的|88|夢中になった；惚れ込んだ|h|He was enamored of the girl.|我迷上一個女孩。|彼はその娘にほれこんだ。
-encephalitis|n.|腦炎|88|脳炎|d|||
-energetically|adv.|精力充沛地；積極地|88|精力的に|a|||
-ensign|n.|旗；海軍少尉；徽章|88|旗；海軍少尉；記章|h|||
-entreaty|n.|懇求；乞求|88|嘆願；懇願|a|||
-entree|n.|入場許可；主菜|88|入場許可；主菜|h|||
+encephalitis|n.|腦炎|88|脳炎|d|Encephalitis is a dangerous swelling of the brain.|腦炎是一種危險的腦部腫脹。|脳炎は脳が腫れる危険な病気だ。
+energetically|adv.|精力充沛地；積極地|88|精力的に|a|The children worked energetically to clean the yard.|孩子們精力充沛地打掃院子。|子どもたちは元気いっぱいに庭を掃除した。
+ensign|n.|旗；海軍少尉；徽章|88|旗；海軍少尉；記章|h|The young ensign saluted the captain.|年輕的海軍少尉向艦長敬禮。|若い少尉は艦長に敬礼した。
+entreaty|n.|懇求；乞求|88|嘆願；懇願|a|She ignored his entreaty and left the room.|她無視他的懇求，離開了房間。|彼女は彼の懇願を無視して部屋を出ていった。
+entree|n.|入場許可；主菜|88|入場許可；主菜|h|For the entree, I ordered grilled fish.|主菜我點了烤魚。|メインディッシュに私は焼き魚を注文した。
 enzymatic|adj.|酶的|88|酵素の|h|Antibiotics are commonly enzymatic inhibitors.||抗生物質は一般的に酵素の阻害剤である。
-epilogue|n.|結語；尾聲；收場白|88|跋；エピローグ|b|||
-epithelium|n.|上皮|88|上皮|d|||
-erasure|n.|擦除；抹掉|88|消去；抹消|a|||
-ergonomics|n.|工效學；人類工程學|88|エルゴノミクス|b|||
-esophageal|adj.|食管|88|食道の|h|||
+epilogue|n.|結語；尾聲；收場白|88|跋；エピローグ|b|The epilogue tells what happened to the characters years later.|尾聲交代了角色們多年後的下場。|エピローグは数年後に登場人物がどうなったかを語っている。
+epithelium|n.|上皮|88|上皮|d|The epithelium lines the inside of the stomach.|上皮組織覆蓋在胃的內壁。|上皮は胃の内側を覆っている。
+erasure|n.|擦除；抹掉|88|消去；抹消|a|The erasure of the old files took a few minutes.|刪除舊檔案花了幾分鐘。|古いファイルの消去には数分かかった。
+ergonomics|n.|工效學；人類工程學|88|エルゴノミクス|b|The company hired an expert in ergonomics to improve the office chairs.|這家公司聘請人體工學專家來改良辦公椅。|その会社は事務椅子を改良するために人間工学の専門家を雇った。
+esophageal|adj.|食管|88|食道の|h|The doctor checked for esophageal damage.|醫生檢查了食道是否受損。|医師は食道の損傷がないか調べた。
 esplanade|n.|平坦空地；廣場|88|エスプラネード|b|It is a lovely riverside esplanade.||それは川沿いの美しい遊歩道です。
-estimator|n.|估計者|88|見積もり者；推定量|h|||
-eukaryotic|adj.|真核狀態的|88|真核生物の|h|||
+estimator|n.|估計者|88|見積もり者；推定量|h|The estimator calculated the cost of the repairs.|估價員計算了修繕的費用。|見積もり担当者は修理の費用を計算した。
+eukaryotic|adj.|真核狀態的|88|真核生物の|h|Eukaryotic cells have a nucleus.|真核細胞有細胞核。|真核細胞には核がある。
 excellently|adv.|極好地；優異地|88|すばらしく；見事に|h|She’s a foreigner, but speaks Chinese excellently.|她是外國人，不過她中文說得非常好。|
-expunge|v.|擦掉；刪掉；除去|88|消す；削除する；取り除く|h|||
-extrusion|n.|擠出；推出；趕出|88|押し出し；追い出し|d|||
+expunge|v.|擦掉；刪掉；除去|88|消す；削除する；取り除く|h|The editor decided to expunge the rude comments.|編輯決定刪除那些無禮的評論。|編集者は無礼なコメントを削除することにした。
+extrusion|n.|擠出；推出；趕出|88|押し出し；追い出し|d|The extrusion of plastic through the machine made long tubes.|塑膠經機器擠出，做成了長長的管子。|機械でプラスチックを押し出して長い管を作った。
 fervently|adv.|熱烈地；熱情地；強烈地|88|熱烈に；熱心に|h|I'm so happy that my call has been so fervently welcomed.||私の呼びかけが、これほどまでに熱烈に歓迎されて、うれしく思います。
 fervour|n.|熾熱；熱誠；熱情|88|熱意；熱情；白熱|v|Thanks to Haruna's "weather mode" Kaori's fervour was greatly dampened.||すっかり春奈のお天気モードのおかげで香の気勢が殺げているな。
-feudalism|n.|封建主義；封建制度|88|封建主義；封建|a|||
-flirtation|n.|調情；挑逗；調戲|88|ちょっかい；ふざけた恋愛；いちゃつき|h|||
-flirtatious|adj.|愛調戲的；輕浮的|88|色目を使う；軽薄な|h|||
-flue|n.|煙洞；煙道；暖氣管|88|煙道；煙突；暖房管|d|||
-flywheel|n.|飛輪；慣性輪|88|フライホイール|a|||
+feudalism|n.|封建主義；封建制度|88|封建主義；封建|a|Feudalism was common in medieval Europe.|封建制度在中世紀歐洲相當普遍。|封建制度は中世ヨーロッパでは一般的だった。
+flirtation|n.|調情；挑逗；調戲|88|ちょっかい；ふざけた恋愛；いちゃつき|h|Their harmless flirtation began at the office party.|他們無傷大雅的調情始於公司派對。|二人の他愛ない戯れの恋は会社のパーティーで始まった。
+flirtatious|adj.|愛調戲的；輕浮的|88|色目を使う；軽薄な|h|She gave him a flirtatious smile across the room.|她隔著房間朝他露出一抹調皮的微笑。|彼女は部屋の向こうから彼に色っぽい笑みを向けた。
+flue|n.|煙洞；煙道；暖氣管|88|煙道；煙突；暖房管|d|Smoke rose slowly through the flue of the old stove.|煙從舊爐子的煙道慢慢往上升。|古いストーブの煙突から煙がゆっくり立ち上った。
+flywheel|n.|飛輪；慣性輪|88|フライホイール|a|The heavy flywheel keeps the engine running smoothly.|沉重的飛輪讓引擎運轉得很平穩。|重いはずみ車がエンジンを滑らかに回し続ける。
 foetus|n.|胚胎；胎兒|88|胎児；胎芽|d|The role of the placenta is to nourish the foetus.|胎盤的角色是滋養胎兒。|
-formulaic|adj.|公式的；用俗套話堆砌成的；刻板的|88|型にはまった；定型的な|v|||
+formulaic|adj.|公式的；用俗套話堆砌成的；刻板的|88|型にはまった；定型的な|v|The movie follows a formulaic plot we have seen before.|這部電影的劇情刻板老套，我們以前看過。|その映画は以前見たような型どおりの筋書きだ。
 fortnightly|adj.|每兩星期一次的；隔週發行的；雙週刊|88|隔週の；隔週刊の；隔週刊誌|h|This magazine is out fortnightly on Wednesdays.||この雑誌の発売日は、隔週水曜日です。
-foursome|n.|四人的一組；四人對抗賽；四人做的；由四組成的|88|四人組；四人対抗戦|d|||
+foursome|n.|四人的一組；四人對抗賽；四人做的；由四組成的|88|四人組；四人対抗戦|d|We played golf as a friendly foursome.|我們四個人友好地組成一組打高爾夫球。|私たちは気の合う四人組でゴルフをした。
 francophone|n.|操法語者；講法語的人|88|フランス語話者；フランス語圏の人|h|Are there francophones in Canada?|在加拿大有人說法語嗎？|
-froth|n.|泡；泡沫；瑣物；使生泡沫|88|泡；泡沫；くだらない物；泡立てる|d|||
-funnily|adv.|滑稽可笑地|88|おかしく；滑稽に|h|||
-furlough|n.|休假；放假；暫時解僱；准假|88|一時帰休；休暇|b|||
-gallic|adj.|高盧的；法國的|88|ガリアの；フランスの|h|||
+froth|n.|泡；泡沫；瑣物；使生泡沫|88|泡；泡沫；くだらない物；泡立てる|d|Froth formed on top of the hot milk.|熱牛奶上面形成了一層泡沫。|温かい牛乳の上に泡ができた。
+funnily|adv.|滑稽可笑地|88|おかしく；滑稽に|h|Funnily enough, we both chose the same gift.|說來好笑，我們兩個挑了同一份禮物。|おかしなことに、私たちは二人とも同じ贈り物を選んだ。
+furlough|n.|休假；放假；暫時解僱；准假|88|一時帰休；休暇|b|The workers were sent on furlough for two weeks.|工人們被安排暫時休假兩週。|従業員たちは二週間の一時帰休になった。
+gallic|adj.|高盧的；法國的|88|ガリアの；フランスの|h|He has the charm of a Gallic poet.|他有一種法國詩人般的魅力。|彼にはフランスの詩人のような魅力がある。
 gam|n.|鯨魚群；社交；腿|88|クジラの群れ；社交；脚|h|||
-gatherer|n.|採集者；收集器|88|採集者；収集器|h|||
-gelato|n.|冰淇淋|88|ジェラート|b|||
-generative|adj.|生殖的；生產的；有生殖力的|88|生殖の；生成的な；生産的な|h|||
+gatherer|n.|採集者；收集器|88|採集者；収集器|h|The gatherer filled his basket with wild berries.|採集者把野莓裝滿了籃子。|採集者は野生のベリーでかごをいっぱいにした。
+gelato|n.|冰淇淋|88|ジェラート|b|We shared a cup of lemon gelato by the river.|我們在河邊分享了一杯檸檬義式冰淇淋。|私たちは川辺でレモンのジェラートを分け合った。
+generative|adj.|生殖的；生產的；有生殖力的|88|生殖の；生成的な；生産的な|h|The study looks at generative processes in living cells.|這項研究探討活細胞中的生成過程。|その研究は生きた細胞の生成過程を調べている。
 gentleness|n.|溫順；柔和；親切|88|優しさ；穏やかさ；親切|h|He had a gentleness that was attractive to women.||彼は女性に魅力的なある優しさを持っていた。
-ginseng|n.|人參；西洋參|88|朝鮮人参；高麗人参|h|||
-gleefully|adv.|高興地|88|嬉しそうに；陽気に|h|||
-glycogen|n.|糖原|88|グリコーゲン|a|||
-gnarly|adj.|多瘤的；粗糙的|88|節だらけの；ごつごつした；すごい|h|||
-godsend|n.|意外的幸運機會；意外地來得正好的事物；天賜|88|たなぼた；天与|b|||
-gradation|n.|逐漸變化；分等級；階級|88|グラデーション；差等|a|||
-grimy|adj.|汙穢的；骯髒的|88|汚れた；薄汚い|h|||
-grubby|adj.|汙穢的；骯髒的；生蛆的|88|汚い；薄汚れた；虫のわいた|h|||
-guesswork|n.|臆測；猜測；憑猜測所作之工作|88|推測；当て推量；推量の仕事|d|||
-gulch|n.|地溝；沖溝|88|峡谷；浸食溝|h|||
-guzzle|v.|狂飲；暴食；喝酒化掉|88|がぶ飲みする；むさぼり食う；大酒を飲む|h|||
+ginseng|n.|人參；西洋參|88|朝鮮人参；高麗人参|h|My grandmother drinks ginseng tea every morning.|我奶奶每天早上都喝人參茶。|祖母は毎朝高麗人参茶を飲む。
+gleefully|adv.|高興地|88|嬉しそうに；陽気に|h|The children gleefully splashed in the puddles.|孩子們歡天喜地地在水坑裡玩水。|子どもたちは大喜びで水たまりの中で水しぶきを上げた。
+glycogen|n.|糖原|88|グリコーゲン|a|The body stores glycogen in the liver and muscles.|身體把糖原儲存在肝臟和肌肉中。|体はグリコーゲンを肝臓と筋肉に蓄える。
+gnarly|adj.|多瘤的；粗糙的|88|節だらけの；ごつごつした；すごい|h|The old tree had a thick, gnarly trunk.|那棵老樹有著粗大而多節瘤的樹幹。|その老木には太くてごつごつした幹があった。
+godsend|n.|意外的幸運機會；意外地來得正好的事物；天賜|88|たなぼた；天与|b|The free ticket was a real godsend for us.|那張免費門票對我們來說真是天賜良機。|その無料チケットは私たちにとってまさに天の恵みだった。
+gradation|n.|逐漸變化；分等級；階級|88|グラデーション；差等|a|The painting shows a gradation from light to dark blue.|這幅畫呈現出由淺藍到深藍的漸層。|その絵は薄い青から濃い青へのグラデーションを見せている。
+grimy|adj.|汙穢的；骯髒的|88|汚れた；薄汚い|h|His hands were grimy after fixing the car.|修完車之後，他的手髒兮兮的。|車を修理した後、彼の手は汚れていた。
+grubby|adj.|汙穢的；骯髒的；生蛆的|88|汚い；薄汚れた；虫のわいた|h|The boy came home with grubby knees and a big smile.|男孩帶著髒兮兮的膝蓋和大大的笑容回到家。|少年は泥だらけの膝と満面の笑みで帰ってきた。
+guesswork|n.|臆測；猜測；憑猜測所作之工作|88|推測；当て推量；推量の仕事|d|The answer was based on guesswork rather than facts.|這個答案是根據猜測，而不是事實。|その答えは事実ではなく当て推量に基づいていた。
+gulch|n.|地溝；沖溝|88|峡谷；浸食溝|h|The path led down into a narrow gulch.|小路往下通向一條狹窄的溝谷。|小道は狭い峡谷へと下っていた。
+guzzle|v.|狂飲；暴食；喝酒化掉|88|がぶ飲みする；むさぼり食う；大酒を飲む|h|The boys guzzle soda whenever they come home.|男孩們一回到家就狂灌汽水。|男の子たちは帰宅するたびにソーダをがぶ飲みする。
 gynecologist|n.|婦科醫生|88|婦人科医|d|"Once is like never," implied the young lady. Yet the gynecologist implied: "twins."|"一次就像是從未有，" 年輕的姑娘暗示。然而，婦科醫生暗示："雙胞胎。"|
 haemorrhage|n.|出血；溢血|88|出血；大量出血|d|I lost my father to a subarachnoid haemorrhage when I was fourteen.|我十四歲的時候，父親死於蛛網膜下出血。|私は１４歳のときに、父をくも膜下出血で亡くした。
 hairpin|n.|簪；束髮夾；夾髮針|88|ヘアピン|b|She unlocked the car door by means of a hairpin.||彼女はヘアピンで車のドアを開けた。
-hallo|int.|嘿；喂；哈羅|88|おい；もしもし；やあ|h|||
+hallo|int.|嘿；喂；哈羅|88|おい；もしもし；やあ|h|Hallo, is anyone there?|喂，有人在嗎？|もしもし、誰かいますか。
 hardball|n.|硬式棒球；強硬手段；刀劍搏殺|88|硬球；強硬な手段；容赦ない戦い|h|He likes to play hardball with people.||彼は手加減をしない人です。
-harpoon|n.|魚叉；用魚叉叉；用魚叉捕獲|88|ハープーン|b|||
-hatter|n.|帽子製造者；帽商|88|帽子職人；帽子商|h|||
+harpoon|n.|魚叉；用魚叉叉；用魚叉捕獲|88|ハープーン|b|The sailor threw a harpoon at the whale.|水手朝鯨魚投出一支魚叉。|船乗りはクジラに向かって銛を投げた。
+hatter|n.|帽子製造者；帽商|88|帽子職人；帽子商|h|The old hatter made hats for the whole town.|那位老帽匠為全鎮的人製作帽子。|年老いた帽子屋は町じゅうの人の帽子を作った。
 hazelnut|n.|榛實|88|ヘーゼルナッツ；ノワゼット|b|The squirrel closed its eyes and began to count hazelnuts.||リスは目を閉じ、ヘーゼルナッツを数え始めました。
-heft|n.|重量；影響；重要性；舉起試重量|88|重さ；重要性；持ち上げて重さを量る|h|||
+heft|n.|重量；影響；重要性；舉起試重量|88|重さ；重要性；持ち上げて重さを量る|h|The bag had a surprising heft for its small size.|這個袋子雖小，拿起來卻出乎意料地沉。|その袋は小さいわりに意外なほどの重みがあった。
 hetero|adj.|<>異性戀的；非同性戀的；異性戀者|88|異性愛の；異性愛者|h|"Are you hetero or lesbian?" "I am hetero."|”你是異性戀還是女同？“”我是異性戀。“|
-heterogeneity|n.|異種；異質；不同成分|88|異質性；多様性；混在|d|||
+heterogeneity|n.|異種；異質；不同成分|88|異質性；多様性；混在|d|The heterogeneity of the group made the discussion lively.|這個團體的成員背景多元，讓討論十分熱烈。|そのグループの多様性が議論を活気あるものにした。
 hideaway|n.|隱匿處；潛伏處；退隱處|88|隠れ家；潜伏場所；隠れ場所|d|It took us a week to locate their hideaway.||彼らの隠れ家を突き止めるのに１週間かかった。
-hob|n.|滾刀；鐵架；捉弄人的精靈|88|ホブ|b|||
-homeostasis|n.|體內平衡；內環境穩定|88|ホメオスタシス|b|||
+hob|n.|滾刀；鐵架；捉弄人的精靈|88|ホブ|b|She put the pot on the hob to boil.|她把鍋子放在爐子上煮。|彼女は鍋をコンロにかけて煮立てた。
+homeostasis|n.|體內平衡；內環境穩定|88|ホメオスタシス|b|Sweating helps the body maintain homeostasis.|流汗有助於身體維持體內恆定。|汗をかくことは体がホメオスタシスを保つのに役立つ。
 homey|adj.|家庭似的；自在的；舒適的|88|家庭的な；くつろげる；居心地の良い|h|The hotel has a homey atmosphere.||あの旅館は家庭的だ。
-homologous|adj.|相應的；同源的；一致的|88|相同の；同源の；一致する|h|||
+homologous|adj.|相應的；同源的；一致的|88|相同の；同源の；一致する|h|The wing of a bird and the arm of a human are homologous structures.|鳥的翅膀和人的手臂是同源構造。|鳥の翼と人間の腕は相同な構造だ。
 hummer|n.|發哼哼聲的人；發嗡嗡聲的東西；蜂鳴器|88|ハミングする人；ブンブン鳴るもの；ブザー|h|||
-hyperactive|adj.|活動過度的|88|多動の；過度に活発な|h|||
-hypersensitivity|n.|過敏症；高靈敏度|88|過敏症；過敏性；高感度|d|||
-hysterectomy|n.|子宮切除|88|子宮摘出術|h|||
-icky|adj.|過粘的；過甜的；討厭的；令人討厭的人|88|ねばねばした；甘ったるい；嫌な|h|||
-iconoclastic|adj.|反對偶象崇拜的；打破舊習的|88|偶像破壊的な；因習を打破する|h|||
-identically|adv.|同一；同樣|88|同一に；同様に|d|||
+hyperactive|adj.|活動過度的|88|多動の；過度に活発な|h|The hyperactive puppy would not sit still.|那隻過動的小狗一刻也靜不下來。|活発すぎる子犬はじっとしていなかった。
+hypersensitivity|n.|過敏症；高靈敏度|88|過敏症；過敏性；高感度|d|Hypersensitivity to dust can cause sneezing.|對灰塵的過敏可能導致打噴嚏。|ほこりへの過敏症はくしゃみを引き起こすことがある。
+hysterectomy|n.|子宮切除|88|子宮摘出術|h|She recovered well after the hysterectomy.|她在子宮切除手術後恢復得很好。|彼女は子宮摘出手術の後、順調に回復した。
+icky|adj.|過粘的；過甜的；討厭的；令人討厭的人|88|ねばねばした；甘ったるい；嫌な|h|The wet floor felt icky under my bare feet.|濕濕的地板踩在光腳上感覺黏黏的很噁心。|濡れた床は素足にべたべたして気持ち悪かった。
+iconoclastic|adj.|反對偶象崇拜的；打破舊習的|88|偶像破壊的な；因習を打破する|h|The artist was known for his iconoclastic ideas.|這位藝術家以打破傳統的想法聞名。|その芸術家は因習を打ち破る考えで知られていた。
+identically|adv.|同一；同樣|88|同一に；同様に|d|The twins were dressed identically for the party.|雙胞胎為了派對穿著一模一樣的衣服。|双子はパーティーのために全く同じ服を着ていた。
 iffy|adj.|富於偶然性的；可懷疑的；未確定的|88|不確かな；疑わしい；条件次第の|h|It's kind of iffy, don't you think?||なんか微妙でしょ？
-immediacy|n.|直接；目前；迫切需要的事物|88|直接性；即時性；緊急性|h|||
-immovable|adj.|固定的；不動的；不改變的|88|動かせない；不動の|a|||
-immunotherapy|n.|免疫療法|88|免疫療法|d|||
-impassable|adj.|不能通行的；不可逾越的|88|通行不能な；越えられない|h|||
+immediacy|n.|直接；目前；迫切需要的事物|88|直接性；即時性；緊急性|h|Live news has a sense of immediacy that print lacks.|現場新聞有一種紙本所缺少的即時感。|生中継のニュースには印刷物にはない臨場感がある。
+immovable|adj.|固定的；不動的；不改變的|88|動かせない；不動の|a|The big rock was immovable, no matter how hard we pushed.|不管我們怎麼用力推，那塊大石頭都紋風不動。|その大きな岩はどんなに押しても動かなかった。
+immunotherapy|n.|免疫療法|88|免疫療法|d|Immunotherapy helps the body fight cancer cells.|免疫療法幫助身體對抗癌細胞。|免疫療法は体ががん細胞と戦うのを助ける。
+impassable|adj.|不能通行的；不可逾越的|88|通行不能な；越えられない|h|Heavy snow made the mountain road impassable.|大雪使山路無法通行。|大雪のせいで山道は通れなくなった。
 impostor|n.|冒名頂替者；騙子；冒牌|88|詐欺師；偽者|b|His father is an impostor.|他爸爸是個騙子。|彼の父は偽者です。
-inaccuracy|n.|錯誤|88|不正確さ；誤り|h|||
-inactivation|n.|滅活；失效|88|不活性化；失活|d|||
-inadmissible|adj.|不許可的；不能承認的|88|許容できない；認められない|h|||
-inane|adj.|空虛的；愚蠢的；空洞的；空洞乏物|88|愚かな；無意味な；空虚な|h|||
-inbreeding|n.|同系繁殖；近親交配|88|近親交配|b|||
-incinerator|n.|焚燒裝置；焚燒爐；焚屍爐|88|焼却炉；焼却装置|d|||
-incompatibility|n.|互不相容的東西；不相容|88|不適合；相容れないこと|h|||
-inconspicuous|adj.|不顯眼的；不引人注意的|88|目立たない；人目につかない|d|||
+inaccuracy|n.|錯誤|88|不正確さ；誤り|h|The teacher pointed out an inaccuracy in my report.|老師指出了我報告中的一處錯誤。|先生は私のレポートの不正確な点を指摘した。
+inactivation|n.|滅活；失效|88|不活性化；失活|d|Heat can cause the inactivation of the enzyme.|高溫可能使這種酵素失去活性。|熱は酵素の不活性化を引き起こすことがある。
+inadmissible|adj.|不許可的；不能承認的|88|許容できない；認められない|h|The evidence was ruled inadmissible in court.|這項證據被法庭裁定不得採用。|その証拠は法廷で証拠能力がないと判断された。
+inane|adj.|空虛的；愚蠢的；空洞的；空洞乏物|88|愚かな；無意味な；空虚な|h|His inane remarks made everyone roll their eyes.|他那些愚蠢的話讓每個人都翻白眼。|彼のくだらない発言に皆が目を白黒させた。
+inbreeding|n.|同系繁殖；近親交配|88|近親交配|b|Inbreeding can make animals more likely to get sick.|近親繁殖會讓動物更容易生病。|近親交配は動物が病気にかかりやすくなる原因になる。
+incinerator|n.|焚燒裝置；焚燒爐；焚屍爐|88|焼却炉；焼却装置|d|Waste from the hospital is burned in an incinerator.|醫院的廢棄物在焚化爐中燃燒。|病院の廃棄物は焼却炉で燃やされる。
+incompatibility|n.|互不相容的東西；不相容|88|不適合；相容れないこと|h|They divorced because of an incompatibility of character.|他們因個性不合而離婚。|彼らは性格の不一致で離婚した。
+inconspicuous|adj.|不顯眼的；不引人注意的|88|目立たない；人目につかない|d|The spy wore an inconspicuous gray coat.|間諜穿著一件不起眼的灰色外套。|スパイは目立たない灰色のコートを着ていた。
 indecision|n.|優柔寡斷|88|優柔不断|h|His indecision sowed the seeds of future trouble.||彼の優柔不断が将来の災いの種をまいた。
 individualistic|adj.|個人主義的；獨特的|88|個人主義的な；独自の|h|The artist has an individualistic style of painting.||その画家は独特なスタイルをもっている。
-indoctrinate|v.|教訓；教導；灌輸|88|教え込む；洗脳する；教化する|h|||
-ineffable|adj.|無法形容的；不可言喻的；避諱的|88|言葉で表せない；言い表せない|h|||
+indoctrinate|v.|教訓；教導；灌輸|88|教え込む；洗脳する；教化する|h|The group tried to indoctrinate young people with its views.|這個團體試圖向年輕人灌輸它的觀點。|そのグループは若者に自分たちの考えを教え込もうとした。
+ineffable|adj.|無法形容的；不可言喻的；避諱的|88|言葉で表せない；言い表せない|h|The view from the top gave her an ineffable joy.|從山頂看到的景色給了她無法言喻的喜悅。|頂上からの眺めは彼女に言葉にできない喜びを与えた。
 infatuated|adj.|迷戀著的；昏頭昏腦的|88|夢中になった；のぼせ上がった|h|He is infatuated with girls who have cat ears.||彼は猫耳少女にご執心だ。
-infidel|adj.|不信神的；無信仰的；異端的；無信仰者|88|不信心な；異教徒の；異端者|h|||
-infirm|adj.|弱的；虛弱的；柔弱的|88|弱い；虚弱な；もろい|h|||
-inhospitable|adj.|冷淡的；不適於居住的；不相容的|88|不親切な；住みにくい；相容れない|h|||
-inoperable|adj.|不能動手術的|88|手術できない；手術不能の|h|||
+infidel|adj.|不信神的；無信仰的；異端的；無信仰者|88|不信心な；異教徒の；異端者|h|In the old story, the knights fought against the infidel army.|在那個古老的故事裡，騎士們對抗異教徒軍隊。|その古い物語では、騎士たちは異教徒の軍と戦った。
+infirm|adj.|弱的；虛弱的；柔弱的|88|弱い；虚弱な；もろい|h|The infirm old man needed help to climb the stairs.|體弱的老人需要幫忙才能爬樓梯。|体の弱った老人は階段を上るのに手助けが必要だった。
+inhospitable|adj.|冷淡的；不適於居住的；不相容的|88|不親切な；住みにくい；相容れない|h|The desert is an inhospitable place to live.|沙漠是個不適合居住的地方。|砂漠は住むのに適さない場所だ。
+inoperable|adj.|不能動手術的|88|手術できない；手術不能の|h|Doctors said the tumor was inoperable.|醫生說那顆腫瘤無法動手術。|医師はその腫瘍は手術できないと言った。
 insemination|n.|播種；受胎；授精|88|授精；受精；種まき|d|I had an artificial insemination by donor.||非配偶者間人工授精を受けました。
 insoluble|adj.|不能溶解的；不能解決的|88|不溶性の；解決できない|b|This is insoluble in water.||これは水に溶けないよ。
-insufficiently|adv.|不夠地；不能勝任地|88|不十分に；能力不足に|h|||
-intercession|n.|仲裁；調解；說情|88|仲裁；とりなし；嘆願|d|||
-interferon|n.|干擾素|88|インターフェロン|b|||
-interment|n.|埋葬；土葬|88|埋葬；土葬|v|||
-interstitial|adj.|空隙的；裂縫的；有空隙的|88|隙間の；間質の|h|||
-inverter|n.|倒轉者；換流器；反相器|88|インバーター|a|||
+insufficiently|adv.|不夠地；不能勝任地|88|不十分に；能力不足に|h|The soup was insufficiently salted.|這碗湯鹽放得不夠。|そのスープは塩が足りなかった。
+intercession|n.|仲裁；調解；說情|88|仲裁；とりなし；嘆願|d|The child was saved through the intercession of a kind neighbor.|孩子在一位善心鄰居的說情之下得救了。|親切な隣人の取りなしで、その子は助かった。
+interferon|n.|干擾素|88|インターフェロン|b|Interferon is a protein that helps the body fight viruses.|干擾素是幫助身體對抗病毒的一種蛋白質。|インターフェロンは体がウイルスと戦うのを助けるタンパク質だ。
+interment|n.|埋葬；土葬|88|埋葬；土葬|v|The interment took place in the village cemetery.|安葬儀式在村裡的墓園舉行。|埋葬は村の墓地で行われた。
+interstitial|adj.|空隙的；裂縫的；有空隙的|88|隙間の；間質の|h|Water collected in the interstitial spaces between the rocks.|水積聚在岩石之間的縫隙裡。|水は岩と岩の間の隙間にたまった。
+inverter|n.|倒轉者；換流器；反相器|88|インバーター|a|The solar panels are connected to an inverter.|太陽能板連接著一台逆變器。|ソーラーパネルはインバーターにつながっている。
 iridium|n.|銥|88|イリジウム|b|Iridium is one of the rarest elements.||イリジウムは最も希少な元素のひとつだ。
-irreducible|adj.|不能復歸的；不能削減的；不可約的|88|還元できない；縮約できない|h|||
+irreducible|adj.|不能復歸的；不能削減的；不可約的|88|還元できない；縮約できない|h|The problem is irreducible to a simple question.|這個問題無法簡化成一個簡單的問題。|その問題は単純な質問に還元することができない。
 irrefutable|adj.|不能反駁的；不能駁倒的|88|反論できない；論破できない|h|You have to be crazy to keep denying such an irrefutable truth!||この否定すべくもない真実をまだ認めようとしないなんて、頭がどうかしているよ！
-irrevocably|adv.|不能取消地；不能撤回地|88|取り消せないほど；取り返しのつかないほどに|h|||
-irritability|n.|易怒；刺激物；興奮性|88|怒りっぽさ；刺激性；興奮性|d|||
-islet|n.|小島|88|小島；小さな島|d|||
+irrevocably|adv.|不能取消地；不能撤回地|88|取り消せないほど；取り返しのつかないほどに|h|The accident irrevocably changed his life.|那場意外永遠地改變了他的人生。|その事故は彼の人生を取り返しのつかない形で変えた。
+irritability|n.|易怒；刺激物；興奮性|88|怒りっぽさ；刺激性；興奮性|d|Lack of sleep leads to irritability.|缺乏睡眠會導致易怒。|睡眠不足はいらだちやすさにつながる。
+islet|n.|小島|88|小島；小さな島|d|A tiny islet lay just off the coast.|一座小島就位在離海岸不遠處。|小さな島が海岸のすぐ沖にあった。
 israelite|adj.|以色列人的；猶太人的|88|イスラエル人の；ユダヤ人の|h|Here is a true Israelite, in whom there is nothing false.||これこそ、本当のイスラエル人だ。彼の内には偽りがない。
 jezebel|n.|無恥放蕩的女人|88|ふしだらな女；悪女|h|||
-jugular|adj.|咽喉的；頸部的；頸靜脈的；頸靜脈|88|頸静脈の；頸部の|h|||
-jurisdictional|adj.|司法權的；裁決權的；管轄權的|88|司法権の；管轄の|h|||
+jugular|adj.|咽喉的；頸部的；頸靜脈的；頸靜脈|88|頸静脈の；頸部の|h|The animal was injured near the jugular vein.|那隻動物在頸靜脈附近受了傷。|その動物は頸静脈の近くを負傷した。
+jurisdictional|adj.|司法權的；裁決權的；管轄權的|88|司法権の；管轄の|h|The two cities argued over a jurisdictional matter.|兩個城市為了管轄權問題爭執不休。|二つの市は管轄権の問題で争った。
 kidnapper|n.|柺子；綁架者|88|誘拐犯|b|The kidnappers showed no sign of giving up.|這些綁匪沒有放棄的跡象。|誘拐犯は降参する気配を見せなかった。
-kingship|n.|君主身分；王位；王權|88|王位；王権；君主の身分|h|||
-knockdown|adj.|擊倒的；可拆卸的；廉價的；壓倒|88|ノックダウン|a|||
-krypton|n.|氪|88|クリプトン|b|||
-laceration|n.|劃破；割破；裂傷撕碎|88|裂傷|b|||
-latterly|adv.|近來；最近|88|近頃；最近|h|||
+kingship|n.|君主身分；王位；王權|88|王位；王権；君主の身分|h|The prince was not ready for kingship.|王子還沒有準備好擔任國王。|王子はまだ王位につく準備ができていなかった。
+knockdown|adj.|擊倒的；可拆卸的；廉價的；壓倒|88|ノックダウン|a|The store sells knockdown furniture that you assemble yourself.|這家店賣的是需要自己組裝的可拆卸家具。|その店では自分で組み立てる組み立て式の家具を売っている。
+krypton|n.|氪|88|クリプトン|b|Krypton is a colorless gas used in some lamps.|氪是一種無色氣體，用於某些燈具。|クリプトンは一部のランプに使われる無色の気体だ。
+laceration|n.|劃破；割破；裂傷撕碎|88|裂傷|b|The nurse cleaned the laceration on his arm.|護士清理了他手臂上的撕裂傷。|看護師は彼の腕の裂傷を消毒した。
+latterly|adv.|近來；最近|88|近頃；最近|h|Latterly, the town has seen many new shops open.|最近這個小鎮開了許多新店。|最近、その町には多くの新しい店がオープンした。
 launder|v.|洗（衣）；洗（錢）|88|洗濯する；資金洗浄する|h|The property was purchased with laundered political money.||その土地はローンダリングした政治資金で購入されました。
-legitimize|v.|使…合法；立為嫡嗣|88|合法化する；正当化する|h|||
-lemma|n.|輔助定理；論點；引理|88|補題|b|||
-lexical|adj.|字典的；詞彙的|88|辞書の；語彙の|h|||
-liberator|n.|解放者；釋放者|88|解放者；釈放者|h|||
-licensure|n.|發給許可證|88|免許の交付；認可|h|||
+legitimize|v.|使…合法；立為嫡嗣|88|合法化する；正当化する|h|The new law helps legitimize small farms.|這項新法律有助於讓小型農場合法化。|その新しい法律は小規模農家を正当と認めるのに役立つ。
+lemma|n.|輔助定理；論點；引理|88|補題|b|The student proved the lemma before the main theorem.|學生在證明主要定理之前先證明了引理。|学生は主定理の前に補題を証明した。
+lexical|adj.|字典的；詞彙的|88|辞書の；語彙の|h|The dictionary lists the lexical meaning of each word.|字典列出了每個單字的詞彙意義。|辞書は各単語の語彙的な意味を載せている。
+liberator|n.|解放者；釋放者|88|解放者；釈放者|h|The people welcomed the liberator as a hero.|人民把這位解放者當作英雄來歡迎。|人々は解放者を英雄として迎えた。
+licensure|n.|發給許可證|88|免許の交付；認可|h|Nurses must pass an exam to receive licensure.|護理師必須通過考試才能取得執照。|看護師は免許を得るために試験に合格しなければならない。
 lifelike|adj.|栩栩如生的；逼真的；酷象實物的|88|生き生きとした；本物そっくりの|h|The robot was so lifelike that it was creepy.||そのロボットはあまりにも真に迫りすぎて気持ち悪かった。
-ligature|n.|繩；索；縛帶；縛|88|リガチャー|b|||
+ligature|n.|繩；索；縛帶；縛|88|リガチャー|b|The surgeon tied the vessel with a ligature.|外科醫師用結紮線綁住了血管。|外科医は血管を結紮糸で縛った。
 lingua|n.|舌|88|舌；言語|h|||
-lint|n.|繃帶用麻布；皮棉|88|糸くず；リント布|b|||
-litmus|n.|石蕊|88|リトマス|b|||
-loin|n.|腰部；腰肉|88|腰；ヒレ肉|h|||
-loony|adj.|發狂的；極蠢的；瘋子|88|気の狂った；ばかげた；狂人|h|||
-loveable|adj.|可愛的；惹人愛的|88|愛らしい；かわいい|h|||
-machinist|n.|機械師；機械安裝修理工；機械工|88|機械工；機械修理工|d|||
+lint|n.|繃帶用麻布；皮棉|88|糸くず；リント布|b|I brushed the lint off my sweater.|我把毛衣上的棉絮刷掉。|私はセーターから糸くずを払い落とした。
+litmus|n.|石蕊|88|リトマス|b|A litmus test turns red in acid.|石蕊試紙遇酸會變紅。|リトマス試験紙は酸に触れると赤くなる。
+loin|n.|腰部；腰肉|88|腰；ヒレ肉|h|The chef served the pork loin with apples.|廚師端上搭配蘋果的豬里肌。|シェフはリンゴを添えた豚のロース肉を出した。
+loony|adj.|發狂的；極蠢的；瘋子|88|気の狂った；ばかげた；狂人|h|Everyone thought the idea was a bit loony.|大家都覺得這個點子有點瘋狂。|皆がその考えは少しばかげていると思った。
+loveable|adj.|可愛的；惹人愛的|88|愛らしい；かわいい|h|The shy little puppy was loveable.|那隻害羞的小狗十分惹人愛。|その内気な子犬はとても愛らしかった。
+machinist|n.|機械師；機械安裝修理工；機械工|88|機械工；機械修理工|d|The machinist cut the metal with great care.|機械工小心翼翼地切割金屬。|機械工は注意深く金属を切った。
 maggot|n.|狂想；空想；蛆|88|うじ；蛆虫|b|He's a rich man and a real maggot.|他是一位腦滿腸肥的人物。|
-magnificently|adv.|壯麗地；宏偉地；極好地|88|壮麗に；見事に；すばらしく|h|||
-maleficent|adj.|有害的；做壞事的；犯罪的|88|有害な；悪事を働く|h|||
-mambo|n.|曼博舞；曼博音樂；跳曼博舞|88|マンボ|a|||
-mandala|n.|曼荼羅；壇場|88|まんだら|b|||
-mandible|n.|顎；上顎；嘴的上部|88|下顎骨；顎|d|||
+magnificently|adv.|壯麗地；宏偉地；極好地|88|壮麗に；見事に；すばらしく|h|The sun set magnificently over the mountains.|太陽壯麗地沉落在群山之後。|太陽は山の向こうに壮大に沈んでいった。
+maleficent|adj.|有害的；做壞事的；犯罪的|88|有害な；悪事を働く|h|The story is about a maleficent witch who casts a spell.|這個故事講述一個施咒的邪惡女巫。|その物語は呪いをかける邪悪な魔女についてのものだ。
+mambo|n.|曼博舞；曼博音樂；跳曼博舞|88|マンボ|a|They danced a lively mambo at the party.|他們在派對上跳了一支活潑的曼波舞。|彼らはパーティーで陽気なマンボを踊った。
+mandala|n.|曼荼羅；壇場|88|まんだら|b|The monk drew a colorful mandala on the floor.|僧人在地上畫了一幅彩色的曼荼羅。|僧侶は床に色とりどりの曼荼羅を描いた。
+mandible|n.|顎；上顎；嘴的上部|88|下顎骨；顎|d|The mandible is the lower bone of the jaw.|下顎骨是顎部下方的骨頭。|下顎骨は顎の下側の骨だ。
 manhole|n.|人孔|88|マンホール|a|Manholes are round because that way they won't accidentally fall through the hole.|人孔是圓的，因為這樣人孔蓋就不會意外地掉進洞裡。|
 marigold|n.|萬壽菊；金盞花|88|マリーゴールド|b|The marigold rises with the sun.||マリーゴールドは太陽とともに起きる。
-marinade|n.|醃泡汁；醃泡|88|マリネ|b|||
-maul|v.|打傷；粗手粗腳地擺弄；抨擊；大槌|88|打ちのめす；大槌；襲う|v|||
-mediaeval|adj.|中古的；中世紀的|88|中世の；中古の|h|||
-medicate|v.|用藥治療|88|薬で治療する；投薬する|h|||
-megaphone|n.|擴音器|88|メガホン|a|||
-melancholic|adj.|憂鬱的|88|憂鬱な|b|||
-meniscus|n.|新月形物；半月板|88|三日月形のもの；半月板|d|||
-menthol|n.|薄荷醇|88|メンソール；メントール|b|||
-mercurial|adj.|水星的；敏捷的；活潑的；汞劑|88|水星の；機敏な；活発な|h|||
-merlot|n.|墨爾樂；墨爾樂紅葡萄酒|88|メルロー|b|||
-midge|n.|蠓；侏儒|88|ユスリカ；ぶよ；小人|h|||
-mightily|adv.|強烈地；非常地|88|強く；非常に|h|||
-militarism|n.|軍國主義；尚武精神；好戰精神|88|軍国主義；尚武|a|||
-mineralogy|n.|礦物學|88|鉱物学|d|||
-misfit|n.|不適合；不適合的東西；不適應環境的人；對...不合身|88|不適応者；合わないもの；体に合わない服|h|||
+marinade|n.|醃泡汁；醃泡|88|マリネ|b|Leave the chicken in the marinade for an hour.|把雞肉泡在醃汁裡一個小時。|鶏肉をマリネ液に一時間漬けておいてください。
+maul|v.|打傷；粗手粗腳地擺弄；抨擊；大槌|88|打ちのめす；大槌；襲う|v|The wild dogs could maul a person badly.|野狗可能會把人咬得很重。|野犬は人にひどい傷を負わせることがある。
+mediaeval|adj.|中古的；中世紀的|88|中世の；中古の|h|We visited a mediaeval castle on our trip.|我們旅行時參觀了一座中世紀的城堡。|旅行で私たちは中世の城を訪れた。
+medicate|v.|用藥治療|88|薬で治療する；投薬する|h|The nurse will medicate the patient twice a day.|護士一天會給病人用藥兩次。|看護師は一日に二回患者に薬を与える。
+megaphone|n.|擴音器|88|メガホン|a|The coach shouted through a megaphone.|教練對著擴音器大喊。|コーチはメガホンを通して叫んだ。
+melancholic|adj.|憂鬱的|88|憂鬱な|b|The old song had a melancholic tune.|那首老歌有一段憂鬱的旋律。|その古い歌は物悲しい旋律だった。
+meniscus|n.|新月形物；半月板|88|三日月形のもの；半月板|d|He tore the meniscus in his knee playing soccer.|他踢足球時撕裂了膝蓋的半月板。|彼はサッカーをしていて膝の半月板を痛めた。
+menthol|n.|薄荷醇|88|メンソール；メントール|b|The candy tasted of cool menthol.|這顆糖有清涼薄荷醇的味道。|そのキャンディーは冷たいメントールの味がした。
+mercurial|adj.|水星的；敏捷的；活潑的；汞劑|88|水星の；機敏な；活発な|h|He had a mercurial temper that changed by the hour.|他的脾氣反覆無常，一個鐘頭一變。|彼は一時間ごとに変わる気まぐれな気性の持ち主だった。
+merlot|n.|墨爾樂；墨爾樂紅葡萄酒|88|メルロー|b|We drank a glass of merlot with dinner.|我們晚餐配了一杯梅洛紅酒。|私たちは夕食にメルローを一杯飲んだ。
+midge|n.|蠓；侏儒|88|ユスリカ；ぶよ；小人|h|A swarm of midge flew over the pond.|一群蠓飛過池塘。|ブヨの群れが池の上を飛んだ。
+mightily|adv.|強烈地；非常地|88|強く；非常に|h|The team struggled mightily against the strong wind.|隊伍奮力對抗強風。|チームは強い風に懸命に立ち向かった。
+militarism|n.|軍國主義；尚武精神；好戰精神|88|軍国主義；尚武|a|The country feared the rise of militarism.|這個國家擔心軍國主義的抬頭。|その国は軍国主義の台頭を恐れた。
+mineralogy|n.|礦物學|88|鉱物学|d|She studied mineralogy at university.|她在大學主修礦物學。|彼女は大学で鉱物学を学んだ。
+misfit|n.|不適合；不適合的東西；不適應環境的人；對...不合身|88|不適応者；合わないもの；体に合わない服|h|He felt like a misfit at his new school.|他在新學校覺得自己格格不入。|彼は新しい学校で場違いな存在だと感じた。
 miso|n.|味噌|88|味噌|a|This miso soup is too hot to drink.||この味噌汁は熱くて飲めないよ。
-missus|n.|太太|88|奥さん；妻|h|||
-modulus|n.|標準；係數；模數|88|係数；率；モジュラス|d|||
+missus|n.|太太|88|奥さん；妻|h|The missus will be home by six.|我太太六點會到家。|うちの奥さんは六時までに帰ってくる。
+modulus|n.|標準；係數；模數|88|係数；率；モジュラス|d|The modulus of the metal shows how stiff it is.|金屬的模數顯示它有多硬。|その金属の弾性率はどれだけ硬いかを示している。
 moisturizing|adj.|保濕的|88|保湿の|h|Savlon is a moisturizing skin cream.||サブロンは肌に潤いを与えるクリームです。
 molar|n.|臼齒|88|臼歯|b|My upper-right molar has been throbbing since yesterday.||昨日から右の上の奥歯がうずくんです。
 moldy|adj.|發黴的；腐臭的|88|カビの生えた；腐った|h|A moldy loaf of bread lay on the table.|臺子上有個發黴的麵包。|
-molybdenum|n.|鉬|88|モリブデン|b|||
+molybdenum|n.|鉬|88|モリブデン|b|Molybdenum is added to steel to make it stronger.|鉬被加入鋼中使它更堅固。|モリブデンは鋼をより強くするために加えられる。
 monstrosity|n.|畸形；奇怪；怪異|88|怪物；異形；ひどいもの|h|Many architectural monstrosities are seen in Tokyo.||東京には醜悪な建築物がたくさん見られる。
-morose|adj.|鬱悶的；孤僻的|88|陰気な；気難しい|h|||
-mortally|adv.|致命地；極；非常|88|致命的に；極めて|h|||
+morose|adj.|鬱悶的；孤僻的|88|陰気な；気難しい|h|He sat in a morose silence all evening.|他整個晚上都悶悶不樂地沉默著。|彼は一晩中、不機嫌に黙り込んでいた。
+mortally|adv.|致命地；極；非常|88|致命的に；極めて|h|The soldier was mortally wounded in the battle.|那名士兵在戰鬥中受了致命傷。|その兵士は戦いで致命傷を負った。
 mountaineer|n.|登山家；山地人；登山|88|登山家；山岳民|d|Tom is interested in mountaineering.|湯姆對登山很感興趣。|トムは登山に興味がある。
-moveable|adj.|可移動的|88|動かせる|h|||
+moveable|adj.|可移動的|88|動かせる|h|The table has moveable shelves.|這張桌子有可移動的層架。|そのテーブルには動かせる棚がついている。
 muggy|adj.|悶熱的|88|蒸し暑い；じめじめした|h|It is less muggy today than it was yesterday.|今天不比昨天悶熱。|今日は昨日ほど蒸し暑くない。
-multiplex|adj.|多重的；多廳影城|88|多重の；シネコン|b|||
-musculoskeletal|adj.|肌與骨骼的|88|筋骨格系の|h|||
-mussel|n.|貽貝；珠蚌|88|ムール貝|b|||
-myeloma|n.|骨髓瘤|88|骨髄腫|b|||
-nationalized|adj.|國有化的；國營的；國有的|88|国有化された；国営の|h|||
-natty|adj.|整潔的；帥的；清楚的|88|きちんとした；粋な；はっきりした|h|||
-nonchalance|n.|不關心；冷淡；無動於衷|88|無関心；平然；無頓着な|v|||
+multiplex|adj.|多重的；多廳影城|88|多重の；シネコン|b|We watched a movie at the new multiplex.|我們在新的多廳影城看了一部電影。|私たちは新しいシネコンで映画を見た。
+musculoskeletal|adj.|肌與骨骼的|88|筋骨格系の|h|Regular exercise keeps your musculoskeletal system healthy.|規律運動能讓你的肌肉骨骼系統保持健康。|定期的な運動は筋骨格系を健康に保つ。
+mussel|n.|貽貝；珠蚌|88|ムール貝|b|We cooked mussel in white wine and garlic.|我們用白酒和大蒜烹煮了淡菜。|私たちはムール貝を白ワインとニンニクで調理した。
+myeloma|n.|骨髓瘤|88|骨髄腫|b|The patient began treatment for myeloma last month.|病人上個月開始治療骨髓瘤。|患者は先月、骨髄腫の治療を始めた。
+nationalized|adj.|國有化的；國營的；國有的|88|国有化された；国営の|h|The nationalized railway is run by the government.|這條國有化的鐵路由政府經營。|国有化された鉄道は政府が運営している。
+natty|adj.|整潔的；帥的；清楚的|88|きちんとした；粋な；はっきりした|h|He looked natty in his new suit.|他穿著新西裝顯得整潔又帥氣。|新しいスーツを着た彼はこざっぱりして見えた。
+nonchalance|n.|不關心；冷淡；無動於衷|88|無関心；平然；無頓着な|v|She shrugged with nonchalance and walked away.|她若無其事地聳聳肩走開了。|彼女は平然と肩をすくめて立ち去った。
 nostril|n.|鼻孔|88|鼻孔|b|There's a pea in my right nostril.|我右鼻孔裡有豌豆。|右の鼻に豆が入ってしまいました。
 numeral|n.|數字；數；數字的；表示數字的|88|数字；数表示|a|Do you understand Roman numerals?||ローマ数字わかる？
-occlusion|n.|閉塞；咬合；包藏|88|咬合；噛み合わせ|b|||
+occlusion|n.|閉塞；咬合；包藏|88|咬合；噛み合わせ|b|The dentist checked the occlusion of his teeth.|牙醫檢查了他的牙齒咬合。|歯科医は彼の歯の噛み合わせを調べた。
 oddball|adj.|古怪的；奇怪的；古怪的人|88|風変わりな；奇妙な；変わり者|d|What an oddball he is!||あいつはなんて変わり者だ。
-oddity|n.|奇異；奇特；怪人|88|奇妙さ；変人；珍品|v|||
+oddity|n.|奇異；奇特；怪人|88|奇妙さ；変人；珍品|v|The old clock was a strange oddity in the room.|那個舊時鐘是房間裡一件奇特的物品。|その古い時計は部屋の中で奇妙な珍品だった。
 odious|adj.|可憎的；可厭的；醜惡的|88|憎らしい；憎たらしい|a|That man is an odious person!||あの男性は憎らしい人だよ！
-offload|v.|卸下；卸貨|88|荷降ろしする；押しつける|h|||
-oligarchy|n.|寡頭政治；寡頭政治的政府|88|寡頭政治|b|||
-oncologist|n.|腫瘤學家；腫瘤醫師|88|腫瘍専門医；腫瘍学者|h|||
-opportunist|n.|機會主義者；投機取巧者|88|日和見主義者；便乗者|h|||
+offload|v.|卸下；卸貨|88|荷降ろしする；押しつける|h|The workers began to offload the boxes from the truck.|工人開始從卡車上卸下箱子。|作業員たちはトラックから箱を降ろし始めた。
+oligarchy|n.|寡頭政治；寡頭政治的政府|88|寡頭政治|b|In an oligarchy, a small group holds all the power.|在寡頭政治中，掌握所有權力的是一小群人。|寡頭政治では少数のグループがすべての権力を握る。
+oncologist|n.|腫瘤學家；腫瘤醫師|88|腫瘍専門医；腫瘍学者|h|The oncologist explained the treatment plan.|腫瘤科醫師說明了治療計畫。|腫瘍医は治療計画を説明した。
+opportunist|n.|機會主義者；投機取巧者|88|日和見主義者；便乗者|h|The opportunist took advantage of the confusion.|那個投機者趁著混亂占便宜。|その日和見主義者は混乱につけ込んだ。
 oppressor|n.|壓迫者；壓制者|88|圧制者；抑圧者|d|He will avenge the people on their oppressor.||彼は迫害者を懲らしめて人民たちのあだを討つだろう。
-optimally|adv.|最佳|88|最適に|h|||
-optionally|adv.|隨意地|88|任意で；随意に|h|||
-orchestration|n.|協調的結合；管絃樂編曲|88|オーケストレーション|b|||
-osteoarthritis|n.|骨關節炎|88|変形性関節症；骨関節炎|d|||
-outcrop|n.|露出；露頭；爆發；露出地表|88|露頭；露出；表面化する|h|||
-outlander|n.|外國人；外地人|88|よそ者；外国人|h|||
-pah|int.|呸；哼|88|ちぇっ；ふん|h|||
+optimally|adv.|最佳|88|最適に|h|The plant grows optimally in warm, damp soil.|這種植物在溫暖潮濕的土壤中生長得最好。|その植物は暖かく湿った土で最もよく育つ。
+optionally|adv.|隨意地|88|任意で；随意に|h|You can optionally add a photo to your profile.|你可以選擇性地在個人檔案中加入一張照片。|プロフィールに写真を任意で追加できる。
+orchestration|n.|協調的結合；管絃樂編曲|88|オーケストレーション|b|The orchestration of the piece features many violins.|這首曲子的管弦樂編曲用了許多小提琴。|その曲の編曲にはたくさんのバイオリンが使われている。
+osteoarthritis|n.|骨關節炎|88|変形性関節症；骨関節炎|d|Osteoarthritis often causes pain in the knees.|骨關節炎常會造成膝蓋疼痛。|変形性関節症はよく膝に痛みを引き起こす。
+outcrop|n.|露出；露頭；爆發；露出地表|88|露頭；露出；表面化する|h|A rocky outcrop stood above the green fields.|一處裸露的岩層矗立在綠色田野之上。|緑の野原の上に岩の露頭がそびえていた。
+outlander|n.|外國人；外地人|88|よそ者；外国人|h|The outlander felt lost in the small village.|那位外地人在小村莊裡覺得很迷惘。|その余所者は小さな村で心細く感じた。
+pah|int.|呸；哼|88|ちぇっ；ふん|h|Pah, I don't believe a word of it.|哼，我一個字都不信。|ふん、そんな話は一言も信じないよ。
 pansy|n.|圓三色堇|88|パンジー|a|She planted some pansies in the flower bed.||彼女はパンジーを何株か花壇に植えた。
-parapet|n.|欄杆；扶手；女兒牆|88|パラペット|b|||
-parietal|adj.|周壁的；體壁的；頂骨的；頂骨|88|壁の；頭頂の；頭頂骨|h|||
+parapet|n.|欄杆；扶手；女兒牆|88|パラペット|b|The children leaned over the parapet to see the river.|孩子們倚著矮牆往下看河水。|子どもたちは川を見ようと胸壁から身を乗り出した。
+parietal|adj.|周壁的；體壁的；頂骨的；頂骨|88|壁の；頭頂の；頭頂骨|h|The parietal bone is part of the skull.|頂骨是頭骨的一部分。|頭頂骨は頭蓋骨の一部だ。
 parti|n.|理想配偶；合適的婚姻物件|88|理想的な結婚相手；好ましい相手|h|||
-patrimony|n.|祖傳的財物；繼承物|88|相続財産；遺産|h|||
+patrimony|n.|祖傳的財物；繼承物|88|相続財産；遺産|h|The farm was the patrimony of the family for generations.|這座農場是這個家族世代相傳的祖產。|その農場は何代にもわたって一族の世襲財産だった。
 patter|n.|急速拍打聲；輕快腳步聲；行話；急速地說|88|パタパタという音；早口；話術|h|Rain was pattering on the roof.||屋根には雨がぱらぱら落ちていた。
-peerage|n.|貴族；貴族頭銜；貴族地位|88|貴族階級；爵位|b|||
-philosophically|adv.|哲學上；賢明地|88|哲学的に；悟って|h|||
-phoenix|n.|鳳凰；不死鳥；死而復生的人|88|フェニックス；不死鳥|a|||
+peerage|n.|貴族；貴族頭銜；貴族地位|88|貴族階級；爵位|b|He was given a peerage for his service.|他因其貢獻被授予貴族頭銜。|彼は功績により貴族の称号を与えられた。
+philosophically|adv.|哲學上；賢明地|88|哲学的に；悟って|h|She looked at the problem philosophically and stayed calm.|她以哲學的態度看待這個問題，保持冷靜。|彼女は達観してその問題を見つめ、落ち着いていた。
+phoenix|n.|鳳凰；不死鳥；死而復生的人|88|フェニックス；不死鳥|a|Like a phoenix, the city rose again after the fire.|那座城市像鳳凰一樣，在大火之後重生。|不死鳥のように、その街は火事の後によみがえった。
 phonograph|n.|留聲機；電唱機；用留聲機灌音；用留聲機放音|88|蓄音機；レコードプレーヤー；録音する|d|Compact discs have entirely taken the place of phonograph records.|CD已經完全取代了膠木唱片。|ＣＤはすっかりレコードに取って代わった。
 piggyback|adj.|揹著的；在背肩上的；揹著；在背肩上|88|おんぶの；背負われた；おんぶする|h|Daddy, I can't walk any more. Could you give me a piggyback ride?||パパ、もう歩けないよ！ねえ、おんぶして！
-pippin|n.|用種子栽培的蘋果；點心蘋果；籽|88|種から育てたりんご；デザート用のりんご；種|h|||
-piranha|n.|水虎魚|88|ピラニア|a|||
+pippin|n.|用種子栽培的蘋果；點心蘋果；籽|88|種から育てたりんご；デザート用のりんご；種|h|She picked a pippin from the orchard.|她從果園裡摘了一顆皮平蘋果。|彼女は果樹園からピピン種のリンゴを摘んだ。
+piranha|n.|水虎魚|88|ピラニア|a|A school of piranha swam under the boat.|一群食人魚在船底游過。|ピラニアの群れが船の下を泳いでいった。
 pistachio|n.|阿月渾子樹；阿月渾子果實；淡草綠色|88|ピスタチオ|b|I bought two packets of pistachios.|買了兩包開心果。|
-pithy|adj.|有髓的；由髓組成的；簡潔有力的|88|簡潔で力強い；髄の；要点を突いた|h|||
+pithy|adj.|有髓的；由髓組成的；簡潔有力的|88|簡潔で力強い；髄の；要点を突いた|h|She gave a pithy answer in just five words.|她只用了五個字就給出簡潔有力的回答。|彼女はたった五語で簡潔な答えを返した。
 pleat|n.|褶；褶狀物；打褶；把...編成辮|88|プリーツ；ひだ；ひだをつける|v|I bought a white, pleated skirt.||白いプリーツのスカートを買ったんだ。
-plebiscite|n.|公民投票；平民表決|88|住民投票；国民投票|d|||
-polygraph|n.|多種波動記錄儀；複寫器；多產作家|88|ポリグラフ；嘘発見器；多作家|d|||
-polyurethane|n.|聚氨酯|88|ポリウレタン|b|||
+plebiscite|n.|公民投票；平民表決|88|住民投票；国民投票|d|The country held a plebiscite on the new flag.|這個國家就新國旗舉行了公民投票。|その国は新しい国旗について国民投票を行った。
+polygraph|n.|多種波動記錄儀；複寫器；多產作家|88|ポリグラフ；嘘発見器；多作家|d|The suspect agreed to take a polygraph test.|嫌疑人同意接受測謊。|容疑者はポリグラフ検査を受けることに同意した。
+polyurethane|n.|聚氨酯|88|ポリウレタン|b|The chair was covered with a soft polyurethane foam.|椅子覆蓋著柔軟的聚氨酯泡棉。|その椅子は柔らかいポリウレタンフォームで覆われていた。
 postmortem|adj.|死後的；事後的；屍體檢查；驗屍|88|死後の；事後の；検死；検死する|h|The postmortem showed that she had been strangled.||死体解剖の結果、絞殺と判明しました。
-postsecondary|adj.|中學後的；高等教育的|88|高等教育の|h|||
-potpourri|n.|混合物；雜曲；混成曲|88|ポプリ|a|||
-powdery|adj.|粉的；粉狀的|88|粉状の|b|||
+postsecondary|adj.|中學後的；高等教育的|88|高等教育の|h|Many students plan to enter postsecondary education.|許多學生打算接受高等教育。|多くの学生が高等教育に進むことを考えている。
+potpourri|n.|混合物；雜曲；混成曲|88|ポプリ|a|The shop sells a potpourri of dried flowers.|這家店販售乾燥花草香氛。|その店はドライフラワーのポプリを売っている。
+powdery|adj.|粉的；粉狀的|88|粉状の|b|Her hands were covered with powdery flour.|她的雙手沾滿了粉狀的麵粉。|彼女の手は粉のような小麦粉で覆われていた。
 pram|n.|嬰兒車；平底船；手推車|88|乳母車；平底船；手押し車|d|My wife bought a new pram.|我太太買了一臺新的嬰兒車。|
-prehistory|n.|史前學；史前史；歷史背景|88|先史；前史|b|||
-premarital|adj.|婚前的|88|婚前の|b|||
-prescriptive|adj.|規定的；指定的；規範的|88|規範的な；規定の；指示的な|h|||
+prehistory|n.|史前學；史前史；歷史背景|88|先史；前史|b|The museum shows tools from prehistory.|博物館展示了史前時代的工具。|その博物館は先史時代の道具を展示している。
+premarital|adj.|婚前的|88|婚前の|b|They attended a premarital class before the wedding.|婚禮前他們參加了婚前課程。|彼らは結婚式の前に婚前講座に出席した。
+prescriptive|adj.|規定的；指定的；規範的|88|規範的な；規定の；指示的な|h|The book gives prescriptive advice on how to speak.|這本書提供了關於如何說話的規範性建議。|その本は話し方について規範的な助言を与えている。
 prickle|n.|刺；刺痛；柳條籃子|88|とげ；ちくちく感；柳細工のかご|d|I have a prickling sensation in my left eye.||左目がチクチクします。
-principality|n.|公國；封色；侯國|88|公国；侯国|d|||
-prismatic|adj.|稜柱的；折射光的；燦爛的|88|角柱状の；光を分散させる；色鮮やかな|h|||
-procreation|n.|生產；生殖|88|生殖；出産|h|||
-projective|adj.|射影的；投影的；凸出的|88|投影の；射影の；突出した|h|||
-pronged|adj.|尖端分叉的|88|先端が割れた；二股の|h|||
+principality|n.|公國；封色；侯國|88|公国；侯国|d|Monaco is a small principality by the sea.|摩納哥是海邊的一個小公國。|モナコは海辺にある小さな公国だ。
+prismatic|adj.|稜柱的；折射光的；燦爛的|88|角柱状の；光を分散させる；色鮮やかな|h|Light passed through the prismatic glass and made a rainbow.|光穿過稜鏡般的玻璃，形成了一道彩虹。|光はプリズムのようなガラスを通って虹を作った。
+procreation|n.|生產；生殖|88|生殖；出産|h|The article discusses the procreation of animals in the wild.|這篇文章討論野生動物的繁殖。|その記事は野生動物の繁殖について論じている。
+projective|adj.|射影的；投影的；凸出的|88|投影の；射影の；突出した|h|The map uses a projective method to show the earth.|這張地圖用投影法來呈現地球。|その地図は投影法を使って地球を表している。
+pronged|adj.|尖端分叉的|88|先端が割れた；二股の|h|The farmer used a three-pronged fork to turn the hay.|農夫用三叉的耙子翻動乾草。|農夫は三つ又のフォークで干し草をひっくり返した。
 prostrate|adj.|拜倒的；降伏的；俯臥的；弄倒|88|ひれ伏した；屈服した；仰向けの；打ち倒す|h|He lay prostrate, ready to ambush the invaders.||彼はうつ伏せになって侵入者を待ちかまえた。
-protease|n.|朊酶；蛋白酶|88|プロテアーゼ|b|||
-proteus|n.|普羅透斯；多變的人|88|プロテウス；変幻自在な人|h|||
-proximate|adj.|最近的；將臨的；近似的|88|最も近い；直近の；近似の|h|||
-puja|n.|（印度教）禮拜|88|礼拝；プージャー|h|||
-punchline|n.|結尾警語；妙語如珠|88|オチ；決め台詞|h|||
-punchy|adj.|有力的；生氣勃勃的|88|力強い；活気のある|h|||
+protease|n.|朊酶；蛋白酶|88|プロテアーゼ|b|A protease breaks down proteins in food.|蛋白酶會分解食物中的蛋白質。|プロテアーゼは食べ物の中のタンパク質を分解する。
+proteus|n.|普羅透斯；多變的人|88|プロテウス；変幻自在な人|h|He was as changeable as Proteus, never the same twice.|他像普羅透斯一樣善變，沒有兩次是一樣的。|彼はプロテウスのように変わりやすく、二度と同じではなかった。
+proximate|adj.|最近的；將臨的；近似的|88|最も近い；直近の；近似の|h|The proximate cause of the fire was a broken wire.|這場火災的直接原因是一條斷掉的電線。|火事の直接の原因は切れた電線だった。
+puja|n.|（印度教）禮拜|88|礼拝；プージャー|h|The family held a puja at home for the festival.|這家人為了節慶在家中舉行了禮拜儀式。|その家族は祭りのために自宅でプージャを行った。
+punchline|n.|結尾警語；妙語如珠|88|オチ；決め台詞|h|He forgot the punchline of the joke.|他忘了那個笑話的笑點。|彼は冗談のオチを忘れてしまった。
+punchy|adj.|有力的；生氣勃勃的|88|力強い；活気のある|h|The speaker gave a short, punchy talk.|講者做了一場簡短而有力的演講。|話し手は短く力強いスピーチをした。
 purr|v.|呼嚕呼嚕叫；發出喉音；呼嚕呼嚕聲|88|ゴロゴロ鳴く；低い音を立てる；ゴロゴロという音|h|When do cats make that purring noise in their throats?||猫はどんな時に喉をゴロゴロと鳴らすのだろう。
-pylon|n.|標塔；路標塔|88|送電鉄塔；標識塔|h|||
-pyramidal|adj.|金字塔形的；角錐狀的；錐體的；三角骨|88|ピラミッド形の；角錐状の；錐体の|h|||
-quickie|adj.|簡短的；迅速的；突發的；匆匆做成的事|88|手早く済ませたもの；即席のもの；手短な|h|||
-quixotic|adj.|堂吉訶德式的；愚俠的；狂熱而俠義的|88|ドン・キホーテ的な；空想的で理想主義の|h|||
+pylon|n.|標塔；路標塔|88|送電鉄塔；標識塔|h|A tall pylon carries electric wires across the valley.|一座高大的鐵塔把電線拉過山谷。|高い鉄塔が谷を越えて電線を運んでいる。
+pyramidal|adj.|金字塔形的；角錐狀的；錐體的；三角骨|88|ピラミッド形の；角錐状の；錐体の|h|The roof had a pyramidal shape.|屋頂呈角錐形。|その屋根はピラミッド型をしていた。
+quickie|adj.|簡短的；迅速的；突發的；匆匆做成的事|88|手早く済ませたもの；即席のもの；手短な|h|We had a quickie meeting before lunch.|午餐前我們開了一個簡短的會議。|昼食の前にさっと簡単な会議をした。
+quixotic|adj.|堂吉訶德式的；愚俠的；狂熱而俠義的|88|ドン・キホーテ的な；空想的で理想主義の|h|His quixotic plan to cross the ocean in a tiny boat failed.|他駕著小船橫渡大洋的不切實際計畫失敗了。|小さな舟で大洋を渡るという彼の無謀な計画は失敗した。
 raff|n.|大量；許多；大批|88|大量；多数；群れ|h|||
 raffle|n.|抽獎（募款）|88|福引き；抽選|h|Have you bought a raffle ticket yet?|你買抽獎券了嗎？|
-rapporteur|n.|做報告者；大會報告起草人|88|報告者；報告書起草者|d|||
-readability|n.|易讀；可讀性|88|可読性|b|||
-reclusive|adj.|隱遁的；隱居的|88|引きこもりの；隠遁した|h|||
-redeemable|adj.|可贖回的；可挽救的；可償還的|88|償還可能な；取り戻せる|h|||
+rapporteur|n.|做報告者；大會報告起草人|88|報告者；報告書起草者|d|The rapporteur summarized the discussion for the committee.|報告人為委員會總結了討論內容。|報告者は委員会のために議論をまとめた。
+readability|n.|易讀；可讀性|88|可読性|b|The editor improved the readability of the article.|編輯提高了這篇文章的可讀性。|編集者は記事の読みやすさを高めた。
+reclusive|adj.|隱遁的；隱居的|88|引きこもりの；隠遁した|h|The reclusive author rarely left his house.|那位隱居的作家很少出門。|隠遁した作家はめったに家から出なかった。
+redeemable|adj.|可贖回的；可挽救的；可償還的|88|償還可能な；取り戻せる|h|These tickets are redeemable for a free drink.|這些票券可以兌換一杯免費飲料。|このチケットは無料のドリンクと引き換えできる。
 redistribute|v.|重新分配；再分發|88|再分配する；再配布する|h|It is OK to redistribute the unregistered trial version.||登録の必要のない試用版は配ってもかまいません。
-redolent|adj.|芬芳的；有...香味的；令人想起...的|88|香りの；…を思わせる|h|||
-redox|n.|氧化還原作用|88|酸化還元|h|||
-reductive|adj.|減少的；還原論的；還原劑|88|還元の；単純化する；還元剤|h|||
-refundable|adj.|可償還的；可歸還的|88|返還可能な；払い戻し可能な|h|||
+redolent|adj.|芬芳的；有...香味的；令人想起...的|88|香りの；…を思わせる|h|The air was redolent of fresh bread.|空氣中飄著新鮮麵包的香味。|空気には焼きたてのパンの香りが漂っていた。
+redox|n.|氧化還原作用|88|酸化還元|h|The experiment studied a redox reaction in water.|這個實驗研究水中的氧化還原反應。|その実験は水中の酸化還元反応を調べた。
+reductive|adj.|減少的；還原論的；還原劑|88|還元の；単純化する；還元剤|h|Critics called his view of history overly reductive.|評論家說他的歷史觀過於簡化。|批評家たちは彼の歴史観を単純化しすぎだと言った。
+refundable|adj.|可償還的；可歸還的|88|返還可能な；払い戻し可能な|h|The ticket is fully refundable until Friday.|這張票在星期五之前都可以全額退費。|そのチケットは金曜日まで全額払い戻しできる。
 reinstall|v.|使從新正式就職；重新設定；重新安裝|88|再インストールする；再び就任させる|h|Tom asked Mary to help him reinstall Windows.|湯姆要瑪麗幫他重灌Windows系統。|
 renter|n.|承租人；佃戶；出租人|88|借り手；賃借人；貸主|h|It'll be easy to find a renter for this house.||この家はすぐ借り手が見つかるでしょう。
-resold|v.|再賣；轉售|88|転売された；再販売した|h|||
+resold|v.|再賣；轉售|88|転売された；再販売した|h|The tickets were resold at a much higher price.|這些票被以高得多的價格轉售。|そのチケットははるかに高い値段で転売された。
 restful|adj.|給人休息的；素雅的；安靜的|88|くつろげる；静かで落ち着いた|h|Air travel is fast; sea travel is, however, restful.||空の旅は早いが海はおちつく。
-restive|adj.|不願向前走的；倔強的；難駕御的|88|落ち着かない；反抗的な；扱いにくい|h|||
-restock|v.|重新進貨；再儲存|88|補充する；再び在庫を入れる|h|||
+restive|adj.|不願向前走的；倔強的；難駕御的|88|落ち着かない；反抗的な；扱いにくい|h|The restive crowd began to shout.|焦躁不安的群眾開始大喊。|落ち着きのない群衆は叫び始めた。
+restock|v.|重新進貨；再儲存|88|補充する；再び在庫を入れる|h|The store will restock the shelves tomorrow.|商店明天會補貨上架。|その店は明日、棚に商品を補充する。
 rewrote|v.|改寫；重寫|88|書き直した；書き換えた|h|He rewrote the story into a completely different one.||彼はその話を書き換えてまったく別のものにした。
-ricochet|n.|跳飛；跳彈|88|跳弾|b|||
-ringside|adj.|緊靠比賽場的；比賽場的外圍；比賽場的前緣|88|リングサイド|a|||
-riparian|adj.|河岸的；生於河岸的；河岸土地所有人|88|川岸の；河岸に生息する；河岸の土地所有者|h|||
-riverfront|n.|河邊地區；河邊陸地|88|川沿いの地域；河岸の土地|h|||
+ricochet|n.|跳飛；跳彈|88|跳弾|b|The bullet ricochet off the wall and hit the floor.|子彈從牆上彈飛，打在地板上。|弾は壁に当たって跳ね返り、床に当たった。
+ringside|adj.|緊靠比賽場的；比賽場的外圍；比賽場的前緣|88|リングサイド|a|We had ringside seats at the boxing match.|我們在拳擊賽中坐在場邊的座位。|私たちはボクシングの試合でリングサイドの席に座った。
+riparian|adj.|河岸的；生於河岸的；河岸土地所有人|88|川岸の；河岸に生息する；河岸の土地所有者|h|The riparian zone supports many plants and animals.|河岸地帶孕育著許多動植物。|河畔の地域は多くの動植物を育んでいる。
+riverfront|n.|河邊地區；河邊陸地|88|川沿いの地域；河岸の土地|h|We took a walk along the riverfront in the evening.|傍晚我們沿著河濱散步。|私たちは夕方に川沿いを散歩した。
 rosebud|n.|薔薇花蕾；妙齡少女|88|バラのつぼみ；若く美しい少女|d|Gather ye rosebuds while ye may.||バラのつぼみは摘めるうちに摘め。
-rosette|n.|薔薇結；薔薇花飾；裝飾圓窗|88|バラ飾り；ロゼット；円形の装飾窓|d|||
-rotunda|n.|圓形建築；圓形大廳|88|ロタンダ|b|||
-roundhouse|n.|圓形機車庫；拘留所；大掄拳|88|扇形機関庫；留置場；大振りのパンチ|h|||
-rubric|n.|紅字標題；紅色印刷；題目|88|見出し；朱書き；題目|h|||
-ruck|v.|弄皺；變皺|88|しわ；群衆；ラック|v|||
-rue|n.|懊悔；後悔；芸香|88|後悔；悔恨；ヘンルーダ|h|||
-salamander|n.|火蜥蜴；火怪；耐火的人|88|サラマンダー；サンショウウオ|b|||
-salve|n.|油膏；藥膏；安慰；塗油膏於|88|軟膏；慰め；軟膏を塗る|d|||
-satirize|v.|諷刺；挖苦；寫諷刺作品|88|風刺する；皮肉る|d|||
+rosette|n.|薔薇結；薔薇花飾；裝飾圓窗|88|バラ飾り；ロゼット；円形の装飾窓|d|The winner was given a blue rosette.|獲勝者得到一枚藍色的玫瑰形徽章。|優勝者は青いロゼットをもらった。
+rotunda|n.|圓形建築；圓形大廳|88|ロタンダ|b|The rotunda was decorated with marble columns.|圓形大廳裝飾著大理石柱。|円形ホールは大理石の柱で飾られていた。
+roundhouse|n.|圓形機車庫；拘留所；大掄拳|88|扇形機関庫；留置場；大振りのパンチ|h|The railway engines were kept in the old roundhouse.|火車頭停放在舊的圓形車庫裡。|機関車は古い扇形車庫に置かれていた。
+rubric|n.|紅字標題；紅色印刷；題目|88|見出し；朱書き；題目|h|The teacher handed out a rubric for grading the essay.|老師發下了作文評分標準。|先生は作文の採点基準を配った。
+ruck|v.|弄皺；變皺|88|しわ；群衆；ラック|v|His shirt began to ruck up under his jacket.|他的襯衫在夾克底下開始皺起來。|彼のシャツは上着の下でしわになり始めた。
+rue|n.|懊悔；後悔；芸香|88|後悔；悔恨；ヘンルーダ|h|You will rue the day you made that choice.|你會為做出那個選擇的那天感到後悔。|その選択をした日をきっと後悔するだろう。
+salamander|n.|火蜥蜴；火怪；耐火的人|88|サラマンダー；サンショウウオ|b|A bright salamander crawled across the wet rock.|一隻鮮豔的蠑螈爬過濕潤的岩石。|鮮やかなサンショウウオが濡れた岩の上を這っていった。
+salve|n.|油膏；藥膏；安慰；塗油膏於|88|軟膏；慰め；軟膏を塗る|d|She applied a soothing salve to the burn.|她在燙傷處塗上舒緩的藥膏。|彼女はやけどに痛みを和らげる軟膏を塗った。
+satirize|v.|諷刺；挖苦；寫諷刺作品|88|風刺する；皮肉る|d|The comedian likes to satirize politicians.|這位喜劇演員喜歡諷刺政治人物。|そのコメディアンは政治家を風刺するのが好きだ。
 savagely|adv.|野蠻地；殘忍地|88|野蛮に；残忍に|h|He attacked more savagely than a tiger.||彼は虎よりも残酷に攻撃した。
-savant|n.|學者；專家|88|学者；専門家|h|||
-savour|v.|品味；滋味|88|味わう；風味|h|||
+savant|n.|學者；專家|88|学者；専門家|h|The old savant knew a great deal about history.|那位老學者對歷史知之甚詳。|その老学者は歴史についてとても詳しかった。
+savour|v.|品味；滋味|88|味わう；風味|h|She likes to savour each bite slowly.|她喜歡慢慢品味每一口。|彼女は一口ずつゆっくり味わうのが好きだ。
 saxophonist|n.|薩克斯管吹奏者|88|サックス奏者|h|Saxophonists often double on flutes, which have similar fingerings to their primary instruments.|薩克斯管吹奏者常常兼演奏長笛，因為長笛的指法和薩克斯管類似。|
 scallop|n.|扇貝；用扇貝狀碟烘烤|88|ホタテ貝|b|Scallops are on sale today.||今日はホタテ貝がお値打ちですよ。
-scarab|n.|金龜子科甲蟲；聖甲蟲；雕刻成聖甲蟲形狀的寶石|88|スカラベ|b|||
+scarab|n.|金龜子科甲蟲；聖甲蟲；雕刻成聖甲蟲形狀的寶石|88|スカラベ|b|The museum has a stone scarab from ancient Egypt.|博物館藏有一枚古埃及的石製聖甲蟲。|その博物館には古代エジプトの石のスカラベがある。
 schoolmaster|n.|男教師；男校長；教導者|88|男性教師；校長；指導者|h|One father is more than a hundred schoolmasters.||一人の父親は百人の学校長に優る。
 schoolwork|n.|學校作業；家庭作業|88|学業；宿題|b|Apart from schoolwork, I write poetry.||私は学校での勉強とは別に、詩を書いている。
 scorching|adj.|灼熱的；激烈的|88|焼けつくような|b|In the scorching heat, the cat is spread out lethargically on the ground.|在炎熱的天氣裡，貓咪沒精神地攤在地上。|あまりの暑さに、猫が床にぐったりと寝そべっている。
-scoreline|n.|分數欄|88|得点欄；スコア|h|||
+scoreline|n.|分數欄|88|得点欄；スコア|h|The final scoreline was three to one.|最終比分是三比一。|最終スコアは三対一だった。
 scoundrel|n.|惡棍；無賴|88|悪党；ならず者|b|You see in this world there are only scoundrels and hypocrites.||だってこの世には悪者と偽善者しかいないのよ。
-scraper|n.|刮刀；刮的人；守財奴|88|へら；スクレーパー|b|||
+scraper|n.|刮刀；刮的人；守財奴|88|へら；スクレーパー|b|He used a scraper to take the paint off the wall.|他用刮刀把牆上的油漆刮掉。|彼はスクレーパーで壁のペンキをはがした。
 seamstress|n.|女裁縫；做針線活的婦女|88|お針子；針子|b|Mary is a good seamstress.||メアリーは腕のいいお針子です。
-sepia|n.|烏賊；烏賊墨顏料；深褐色；烏賊墨色的|88|セピア|a|||
+sepia|n.|烏賊；烏賊墨顏料；深褐色；烏賊墨色的|88|セピア|a|The old photos had turned a soft sepia color.|那些老照片已經變成柔和的深褐色。|古い写真は柔らかなセピア色に変わっていた。
 shat|v.|大便；拉屎；拉屎弄髒|88|排便する；糞をもらす|h|||
-shifty|adj.|狡詐的；鬼鬼祟祟的|88|変わりやすい；ずるい；うろたえた|h|||
-shim|n.|填片；萬能開鎖片；用填片填|88|薄い詰め物；シム；詰め物をする|h|||
-shirk|v.|溜掉；逃避；推卸|88|怠ける；回避する；責任逃れをする|h|||
-showman|n.|演出主持人；玩雜耍的人|88|ショーマン|b|||
-shrew|n.|鼩鼱；潑婦|88|トガリネズミ；じゃじゃ馬|v|||
-shush|int.|噓；噓聲|88|しーっ；静かにという声|h|||
-signor|n.|紳士；男人；先生|88|紳士；男性；～さん|h|||
-silencer|n.|使沉默的人；消音器；消音裝置|88|黙らせる人；消音器；マフラー|d|||
+shifty|adj.|狡詐的；鬼鬼祟祟的|88|変わりやすい；ずるい；うろたえた|h|The shifty salesman would not look us in the eye.|那個閃爍其詞的業務員不敢直視我們的眼睛。|その怪しげなセールスマンは私たちの目を見ようとしなかった。
+shim|n.|填片；萬能開鎖片；用填片填|88|薄い詰め物；シム；詰め物をする|h|He put a thin shim under the table leg to stop it from rocking.|他在桌腳下墊了一片薄墊片，防止桌子搖晃。|彼はテーブルのぐらつきを止めるために脚の下に薄いシムを入れた。
+shirk|v.|溜掉；逃避；推卸|88|怠ける；回避する；責任逃れをする|h|He tried to shirk his share of the housework.|他試圖逃避自己該分擔的家事。|彼は自分の分の家事をさぼろうとした。
+showman|n.|演出主持人；玩雜耍的人|88|ショーマン|b|The circus showman welcomed the crowd with a loud voice.|馬戲團的表演主持人大聲歡迎觀眾。|サーカスの興行師は大きな声で観客を迎えた。
+shrew|n.|鼩鼱；潑婦|88|トガリネズミ；じゃじゃ馬|v|A tiny shrew ran across the garden path.|一隻小小的鼩鼱跑過花園小徑。|小さなトガリネズミが庭の小道を走っていった。
+shush|int.|噓；噓聲|88|しーっ；静かにという声|h|The librarian said, "Shush," and pointed to the sign.|圖書館員說了一聲「噓」，並指向告示牌。|司書は「しーっ」と言って張り紙を指差した。
+signor|n.|紳士；男人；先生|88|紳士；男性；～さん|h|The old signor greeted us at the door of his villa.|那位老先生在別墅門口迎接我們。|年配のシニョールは別荘の入り口で私たちを迎えた。
+silencer|n.|使沉默的人；消音器；消音裝置|88|黙らせる人；消音器；マフラー|d|He fitted a silencer to the engine to reduce the noise.|他在引擎上裝了消音器以降低噪音。|彼は騒音を減らすためにエンジンにサイレンサーを取り付けた。
 singularly|adv.|少見地；不可思議地；異常地|88|特に；きわめて；際立って|h|Our attitude toward plants is singularly narrow.||植物に対する私たちの態度は、極めて狭量だ。
-sinkhole|n.|陰溝口；汙水坑|88|陥没穴；汚水溜まり|h|||
-sketchbook|n.|寫生簿；素描簿；短文集|88|スケッチブック；スケブ|a|||
+sinkhole|n.|陰溝口；汙水坑|88|陥没穴；汚水溜まり|h|A sinkhole suddenly opened in the middle of the road.|路中央突然出現了一個天坑。|道路の真ん中に突然陥没穴が開いた。
+sketchbook|n.|寫生簿；素描簿；短文集|88|スケッチブック；スケブ|a|She drew the garden in her sketchbook.|她把花園畫在她的素描本裡。|彼女はスケッチブックに庭を描いた。
 sledge|n.|雪橇；大錘；用雪橇搬運|88|そり；大ハンマー；そりで運ぶ|d|I bought the new sledge for my son.||息子に新しいソリを買ってやったんだ。
 slob|n.|泥；軟泥；粗俗平庸的人|88|ぐうたら；だらしない人|h|I'm lazy about my hair, so I tend to look like a slob.|我懶得整理我的頭髮，所以我看起來就像個懶漢。|
-slough|n.|泥沼；沼澤；蛻下的皮；使陷入泥沼|88|泥沼；沼地；脱皮した皮；泥沼にはまらせる|h|||
+slough|n.|泥沼；沼澤；蛻下的皮；使陷入泥沼|88|泥沼；沼地；脱皮した皮；泥沼にはまらせる|h|The cattle crossed the muddy slough carefully.|牛群小心地穿過泥濘的沼澤。|牛たちはぬかるんだ沼を慎重に渡った。
 smoldering|adj.|悶燒的|88|くすぶっている|h|The smoldering firewood burst into flame.||くすぶっていた薪が突然燃え上がった。
 soapy|adj.|塗著肥皂的；諂媚的；圓滑的|88|石けんの付いた；お世辞の；ずるい|h|Don't touch me with your soapy hands.||せっけんだらけの手で私にさわらないで。
-sorceress|n.|女巫女術士；女魔術師|88|魔女；女魔法使い|v|||
+sorceress|n.|女巫女術士；女魔術師|88|魔女；女魔法使い|v|In the story, the sorceress turned the prince into a frog.|故事裡，女巫把王子變成了青蛙。|物語の中で、魔女は王子をカエルに変えた。
 southernmost|adj.|最南的|88|最南端の|b|Okinawa is the southernmost island in Japan.||日本で一番南にある島は沖縄です。
 sparring|n.|對打；夾條板；保護條|88|スパーリング|a|However not attacking your partner in sparring is not a kindness!||だが、組み手で手を出さないのは優しさではない！！
-spectroscopic|adj.|分光鏡的；光譜學的|88|分光の；分光学の|h|||
-speedily|adv.|趕緊；快快地|88|速やかに；急いで|h|||
+spectroscopic|adj.|分光鏡的；光譜學的|88|分光の；分光学の|h|The scientists made a spectroscopic study of the star.|科學家對那顆星進行了光譜分析研究。|科学者たちはその星の分光学的な研究を行った。
+speedily|adv.|趕緊；快快地|88|速やかに；急いで|h|Please reply speedily so we can make plans.|請儘速回覆，這樣我們才能做計畫。|計画を立てられるよう、至急ご返信ください。
 spender|n.|揮霍者；揮金如土的人|88|浪費家；散財する人|h|Japanese tourists abroad are big spenders.||海外の日本人観光客は大金を使う。
-splatter|v.|使水等飛濺；結結巴巴地講；發濺潑聲；說話結巴|88|飛び散る；はねかける|v|||
-splint|n.|薄木片；細木梗；夾板；用夾板固定|88|スプリント；副子|b|||
-squirm|v.|蠕動；輾轉不安|88|身をよじる；もぞもぞ動く；落ち着かない|h|||
-starchy|adj.|澱粉的；漿糊的；漿糊狀的|88|でんぷん質の；のりのような|h|||
-stepdaughter|n.|妻與前夫所生的女兒；夫與前妻所生的女兒|88|継娘|d|||
-sternum|n.|胸骨；胸片；胸板|88|胸骨|d|||
+splatter|v.|使水等飛濺；結結巴巴地講；發濺潑聲；說話結巴|88|飛び散る；はねかける|v|Rain began to splatter against the windshield.|雨開始啪嗒啪嗒地打在擋風玻璃上。|雨がフロントガラスにぱらぱらと当たり始めた。
+splint|n.|薄木片；細木梗；夾板；用夾板固定|88|スプリント；副子|b|The doctor put a splint on his broken finger.|醫生在他斷掉的手指上綁了夾板。|医師は彼の折れた指に副木を当てた。
+squirm|v.|蠕動；輾轉不安|88|身をよじる；もぞもぞ動く；落ち着かない|h|The little boy began to squirm in his seat.|小男孩在座位上開始扭來扭去。|小さな男の子は席でもじもじ動き始めた。
+starchy|adj.|澱粉的；漿糊的；漿糊狀的|88|でんぷん質の；のりのような|h|Potatoes and rice are starchy foods.|馬鈴薯和米飯是富含澱粉的食物。|ジャガイモとご飯はでんぷん質の食べ物だ。
+stepdaughter|n.|妻與前夫所生的女兒；夫與前妻所生的女兒|88|継娘|d|She baked a cake for her stepdaughter's birthday.|她為繼女的生日烤了一個蛋糕。|彼女は継娘の誕生日にケーキを焼いた。
+sternum|n.|胸骨；胸片；胸板|88|胸骨|d|The sternum protects the heart and lungs.|胸骨保護著心臟和肺。|胸骨は心臓と肺を守っている。
 stillborn|adj.|生下來已死的；死產的|88|死産の；生まれた時から死んでいる|h|I had a stillborn baby three years ago.||３年前死産しました。
-stoney|adj.|多石的；堅硬如石的；鋪著石塊的|88|石の多い；石のように硬い|h|||
+stoney|adj.|多石的；堅硬如石的；鋪著石塊的|88|石の多い；石のように硬い|h|We walked up a stoney path to the top of the hill.|我們沿著一條多石的小路走到山頂。|私たちは石の多い道を丘の頂上まで歩いた。
 straddle|v.|跨坐；騎牆|88|またがる|d|The construction straddled two centuries.|工程橫跨了兩個世紀才完成，|
-strangulation|n.|勒殺；絞死；壓縮|88|絞殺|b|||
-stratification|n.|層化；階層的形成；成層|88|成層；層別|b|||
-stratified|adj.|分層的；形成階層的；分為不同等級的|88|層状の；階層化された|b|||
+strangulation|n.|勒殺；絞死；壓縮|88|絞殺|b|The crime of strangulation is treated very seriously.|勒斃罪被視為非常嚴重的犯罪。|絞殺の罪は非常に重く扱われる。
+stratification|n.|層化；階層的形成；成層|88|成層；層別|b|The cliff shows clear stratification of different rock layers.|懸崖呈現出不同岩層清楚的分層。|その崖にはさまざまな岩の層がはっきりと見える。
+stratified|adj.|分層的；形成階層的；分為不同等級的|88|層状の；階層化された|b|Soil is a stratified material with several distinct layers.|土壤是一種分成多個明顯層次的物質。|土は、いくつかのはっきりした層に分かれた物質だ。
 stretchy|adj.|可延伸的；有彈性的；易延伸過長的|88|伸縮性のある；よく伸びる|h|The cheese is very stretchy.|起司非常能伸展。|
-strikeout|n.|三擊未中出局；失敗|88|三振；ストラックアウト|a|||
+strikeout|n.|三擊未中出局；失敗|88|三振；ストラックアウト|a|The pitcher ended the inning with a strikeout.|投手以三振結束了這一局。|投手は三振でその回を終えた。
 stupendous|adj.|驚人的；巨大的|88|驚異的な；莫大な；すばらしい|h|It is a stupendous project.||それは気が遠くなるような計画だ。
-subprime|adj.|準一流的；近乎頭等的；準最低貸款利率的|88|準優良の；サブプライムの|h|||
-subterfuge|n.|遁辭；藉口；託辭|88|逃げ口上；口実；ごまかし|d|||
-sucrose|n.|蔗糖|88|スクロース；ショ糖|b|||
+subprime|adj.|準一流的；近乎頭等的；準最低貸款利率的|88|準優良の；サブプライムの|h|Many families lost their homes during the subprime crisis.|在次級房貸危機期間，許多家庭失去了住所。|サブプライム危機の間に多くの家庭が家を失った。
+subterfuge|n.|遁辭；藉口；託辭|88|逃げ口上；口実；ごまかし|d|He used subterfuge to avoid answering the question.|他用搪塞的手段來避免回答這個問題。|彼は質問に答えるのを避けるためにごまかしを使った。
+sucrose|n.|蔗糖|88|スクロース；ショ糖|b|Sucrose is the sugar we put in tea.|蔗糖就是我們加在茶裡的糖。|スクロースは私たちが紅茶に入れる砂糖だ。
 sulfuric|adj.|硫磺的；含多量硫磺的；含硫的|88|硫黄の；硫酸の|h|Tom fell into a vat of sulfuric acid.|Tom 摔倒進一桶硫酸中|
-sunroof|n.|汽車頂上可開啟的遮陽篷頂|88|サンルーフ|a|||
-supine|adj.|仰臥的；掌心向上的；懶散的|88|仰向けの；手のひらを上に向けた；怠惰な|h|||
-surrealism|n.|超現實主義|88|シュルレアリスム|a|||
-suspenseful|adj.|懸疑的；令人緊張的|88|サスペンスに満ちた；はらはらさせる|h|||
+sunroof|n.|汽車頂上可開啟的遮陽篷頂|88|サンルーフ|a|She opened the sunroof to enjoy the warm air.|她打開天窗享受溫暖的空氣。|彼女は暖かい空気を楽しむためにサンルーフを開けた。
+supine|adj.|仰臥的；掌心向上的；懶散的|88|仰向けの；手のひらを上に向けた；怠惰な|h|He lay supine on the grass and looked at the clouds.|他仰躺在草地上看著雲。|彼は芝生の上に仰向けに寝て雲を見た。
+surrealism|n.|超現實主義|88|シュルレアリスム|a|The museum has a room full of surrealism paintings.|博物館有一個展示超現實主義畫作的房間。|その美術館にはシュルレアリスムの絵画でいっぱいの部屋がある。
+suspenseful|adj.|懸疑的；令人緊張的|88|サスペンスに満ちた；はらはらさせる|h|The film was long but suspenseful until the end.|這部電影很長，但直到最後都充滿懸疑。|その映画は長かったが、最後までハラハラした。
 swindle|n.|騙取；欺詐；騙局|88|詐欺|b|Be careful. He's not an easy one to swindle.|要留神，他不容易受騙。|
 swinger|n.|趕時髦的人；擺動的人；擺動的物|88|流行を追う人；ブランコ；揺れ動くもの|h|||
-synapse|n.|突觸；神經鍵|88|シナプス|b|||
-tabor|n.|單面小鼓；敲小鼓|88|タボア小太鼓；小太鼓を叩く|h|||
-tawny|adj.|黃褐色的；茶色的；黃褐色|88|黄褐色の；茶色の；黄褐色|h|||
-teenaged|adj.|青少年的；十幾歲的少年的|88|十代の；ティーンエイジャーの|h|||
-telepathic|adj.|傳心術的|88|テレパシーの；精神感応の|h|||
-telescopic|adj.|望遠鏡的；用望遠鏡看到的；套管式的|88|望遠鏡の；望遠鏡で見える；伸縮式の|h|||
+synapse|n.|突觸；神經鍵|88|シナプス|b|A signal passes across the synapse between two nerve cells.|訊號會經過兩個神經細胞之間的突觸。|信号は二つの神経細胞の間のシナプスを渡る。
+tabor|n.|單面小鼓；敲小鼓|88|タボア小太鼓；小太鼓を叩く|h|The musician beat a small tabor during the parade.|樂手在遊行中敲著一面小鼓。|音楽家はパレードの間、小さなタボールを叩いた。
+tawny|adj.|黃褐色的；茶色的；黃褐色|88|黄褐色の；茶色の；黄褐色|h|The lion's tawny coat blended with the dry grass.|獅子黃褐色的毛皮與乾草融為一體。|ライオンの黄褐色の毛は乾いた草に溶け込んでいた。
+teenaged|adj.|青少年的；十幾歲的少年的|88|十代の；ティーンエイジャーの|h|He is a teenaged boy who loves football.|他是一個熱愛足球的十幾歲少年。|彼はサッカーが大好きな十代の少年だ。
+telepathic|adj.|傳心術的|88|テレパシーの；精神感応の|h|The twins seemed to have a telepathic bond.|這對雙胞胎似乎有一種心電感應般的連結。|その双子には心で通じ合うような絆があるようだった。
+telescopic|adj.|望遠鏡的；用望遠鏡看到的；套管式的|88|望遠鏡の；望遠鏡で見える；伸縮式の|h|The tool has a telescopic handle that can extend.|這個工具有可以伸長的伸縮把手。|その道具には伸ばせる伸縮式の柄がついている。
 tempest|n.|暴風雨；騷動；使受大風暴影響；使騷動|88|暴風雨；騒動；嵐を起こす|h|Mother-in-law and daughter-in-law are a tempest and hailstorm.|婆婆和媳婦就像是暴風雨和冰雹。|嫁と姑の仲は大嵐。
 tenderly|adv.|溫和地；體貼地；柔和地|88|優しく；思いやりをもって|h|The nurse cared for the patient very tenderly.||その看護婦は病人をとても優しく世話した。
-thematically|adv.|主題上；主題方面|88|主題的に；テーマの面で|h|||
-thereon|adv.|在那上面；...之後立即|88|その上に；その直後に|h|||
-throwaway|n.|免費散發的傳單；脫口而出的話；一次性使用的物品|88|使い捨て；使い切り|a|||
+thematically|adv.|主題上；主題方面|88|主題的に；テーマの面で|h|The two stories are thematically linked.|這兩個故事在主題上有所關聯。|その二つの物語は主題の面でつながっている。
+thereon|adv.|在那上面；...之後立即|88|その上に；その直後に|h|The rules are listed in the document, and the date appears thereon.|規則列在文件中，日期也寫在上面。|規則は文書に記載されており、日付もそこに書かれている。
+throwaway|n.|免費散發的傳單；脫口而出的話；一次性使用的物品|88|使い捨て；使い切り|a|It was just a throwaway comment, not meant seriously.|那只是隨口說的一句話，並非認真的。|それは何気なく言った一言で、本気ではなかった。
 thunderous|adj.|將要打雷的；像打雷的|88|雷のような；とどろく|h|The lion gives a thunderous roar.||ライオンはとどろくようなうなり声を上げる。
-timescale|n.|時間表；時標；時間量程|88|時間の尺度；時間軸；時間的範囲|h|||
+timescale|n.|時間表；時標；時間量程|88|時間の尺度；時間軸；時間的範囲|h|The change will take place on a long timescale.|這項改變將在很長的時間尺度上發生。|その変化は長い時間をかけて起こる。
 toke|n.|食物；一口煙；賭場小費|88|一服；ひと吸い；チップ|h|||
 traceable|adj.|可追蹤的；可描繪的|88|追跡可能な；さかのぼれる|h|The call was traceable to an address in south Detroit.||その電話は南デトロイトからであると辿ることができた。
-trademarked|adj.|有註冊商標的|88|商標登録された|h|||
-traditionalist|n.|傳統主義者；因循守舊者|88|伝統主義者；保守主義者|d|||
-tranquillity|n.|心神穩定|88|平穏；静けさ|h|||
-transcriptional|adj.|轉錄的|88|転写の|h|||
-transgenic|adj.|基因改造的；基因被改變的|88|トランスジェニック|b|||
+trademarked|adj.|有註冊商標的|88|商標登録された|h|The shop has many trademarked designs on sale.|店裡販售許多註冊過商標的設計。|その店では商標登録されたデザインがたくさん売られている。
+traditionalist|n.|傳統主義者；因循守舊者|88|伝統主義者；保守主義者|d|As a traditionalist, he prefers old customs.|身為傳統主義者，他偏好舊習俗。|伝統主義者として、彼は昔からの習慣を好む。
+tranquillity|n.|心神穩定|88|平穏；静けさ|h|The lake gave the cabin a sense of tranquillity.|湖水為這間小屋帶來了寧靜的感覺。|湖はその小屋に静けさをもたらしていた。
+transcriptional|adj.|轉錄的|88|転写の|h|Transcriptional changes can alter how a gene works.|轉錄層面的變化可能改變基因的運作方式。|転写の変化は遺伝子の働き方を変えることがある。
+transgenic|adj.|基因改造的；基因被改變的|88|トランスジェニック|b|The lab studies transgenic mice.|這間實驗室研究基因轉殖小鼠。|その研究室は遺伝子導入マウスを研究している。
 transitive|adj.|及物的；及物動詞|88|他動詞の；推移的な|h|This verb can be either transitive or intransitive.||この動詞は、他動詞にも自動詞にもなる。
-tripartite|adj.|三重的；分成三部分的|88|三者間の；三つに分かれた|h|||
+tripartite|adj.|三重的；分成三部分的|88|三者間の；三つに分かれた|h|The three countries signed a tripartite agreement.|三個國家簽訂了三方協議。|三か国は三者間協定に署名した。
 tupperware|n.|塔珀家用塑膠製品|88|タッパーウェア|d|||
-twit|v.|責難；愚弄；嘲笑；譴責|88|責める；からかう；ばか者|h|||
-typhus|n.|斑疹傷寒|88|発疹チフス|h|||
+twit|v.|責難；愚弄；嘲笑；譴責|88|責める；からかう；ばか者|h|Don't twit him about his old mistakes.|別拿他過去的錯誤來取笑他。|彼の昔の失敗をからかってはいけない。
+typhus|n.|斑疹傷寒|88|発疹チフス|h|Typhus spread quickly in the crowded camp.|斑疹傷寒在擁擠的營地裡迅速蔓延。|発疹チフスは混雑した収容所で急速に広がった。
 typographical|adj.|印刷上的；活版印刷的|88|印刷上の；活字の|h|He did not look over a few typographical errors.||彼は２、３の誤植も見逃さなかった。
 ulterior|adj.|隱秘不明的；在特定界限以外的；將來的|88|隠された；裏の；将来の|h|Tom is unusually kind today. I wonder if he has ulterior motives.||今日はトムがやけに親切だけど、何か魂胆でもあるのかしら。
-unaffiliated|adj.|無黨派；無組織的|88|無所属の；提携していない|h|||
-unchained|adj.|解開鎖鏈的|88|鎖から解かれた|h|||
+unaffiliated|adj.|無黨派；無組織的|88|無所属の；提携していない|h|He is an unaffiliated voter with no party.|他是不屬於任何政黨的無黨派選民。|彼はどの政党にも属さない無所属の有権者だ。
+unchained|adj.|解開鎖鏈的|88|鎖から解かれた|h|The unchained dog ran happily across the yard.|沒有拴鏈子的狗開心地跑過院子。|鎖につながれていない犬は嬉しそうに庭を駆けていった。
 unconcerned|adj.|漠不關心的|88|無関心な；気にしない|h|I can't be unconcerned about your future.||私は君の将来について無関心でおれない。
-underbelly|n.|下腹部；薄弱部分|88|下腹部；弱点|h|||
-underfunded|adj.|資金不足的|88|資金不足の|h|||
-undiagnosed|adj.|未確診的；尚未找出原因的|88|診断されていない；原因不明の|h|||
-unedited|adj.|未編輯的；未刊行的；未經檢查的|88|未編集の；未校閲の|h|||
-unelected|adj.|未經選舉的|88|選挙で選ばれていない|h|||
-unflattering|adj.|不奉承的；不恭維的；指出缺點的|88|お世辞のない；引き立たない|v|||
-unionized|adj.|組織成工會的；未電離的|88|労働組合に加入した；イオン化していない|h|||
-unlisted|adj.|未編入冊的；未上市的|88|非掲載の；未上場の|h|||
-unpredictability|n.|不可預測性；不可預知性|88|予測不能性|h|||
-unscientific|adj.|不科學的；不符合科學原理的|88|非科学的な|h|||
-unsound|adj.|不健全的；有病的；腐爛的|88|健全でない；不確かな；腐った|h|||
+underbelly|n.|下腹部；薄弱部分|88|下腹部；弱点|h|The report exposed the dark underbelly of the city.|這份報告揭露了這座城市的陰暗面。|その報告書は街の暗い裏側を暴いた。
+underfunded|adj.|資金不足的|88|資金不足の|h|Many underfunded schools lack basic books.|許多經費不足的學校缺乏基本書籍。|資金不足の学校の多くは基本的な本さえ足りない。
+undiagnosed|adj.|未確診的；尚未找出原因的|88|診断されていない；原因不明の|h|The undiagnosed illness worried her family.|那個尚未確診的疾病讓她的家人很擔心。|まだ診断されていない病気が家族を心配させた。
+unedited|adj.|未編輯的；未刊行的；未經檢查的|88|未編集の；未校閲の|h|The unedited video was more than two hours long.|這支未經剪輯的影片超過兩小時。|編集されていない映像は二時間以上あった。
+unelected|adj.|未經選舉的|88|選挙で選ばれていない|h|The unelected board makes many important decisions.|這個非民選的委員會做出許多重要決定。|選挙で選ばれていない委員会が多くの重要な決定を下す。
+unflattering|adj.|不奉承的；不恭維的；指出缺點的|88|お世辞のない；引き立たない|v|He disliked the unflattering photo of himself.|他不喜歡那張把自己拍得不好看的照片。|彼は自分の写りが悪い写真が好きではなかった。
+unionized|adj.|組織成工會的；未電離的|88|労働組合に加入した；イオン化していない|h|The unionized workers voted to go on strike.|加入工會的工人們投票決定罷工。|労働組合に加入した労働者たちはストライキを決議した。
+unlisted|adj.|未編入冊的；未上市的|88|非掲載の；未上場の|h|His phone number is unlisted.|他的電話號碼沒有登記在電話簿上。|彼の電話番号は電話帳に載っていない。
+unpredictability|n.|不可預測性；不可預知性|88|予測不能性|h|The unpredictability of the weather made planning hard.|天氣的不可預測性讓計畫很難安排。|天気の予測のつかなさが計画を難しくした。
+unscientific|adj.|不科學的；不符合科學原理的|88|非科学的な|h|The claim was dismissed as unscientific.|這個說法被認為不科學而遭到駁回。|その主張は非科学的だとして退けられた。
+unsound|adj.|不健全的；有病的；腐爛的|88|健全でない；不確かな；腐った|h|The bridge was found to be structurally unsound.|這座橋被發現結構上不穩固。|その橋は構造的に不健全だと分かった。
 unstructured|adj.|無特定結構的；非系統組成的|88|構造化されていない；非定型の|h|It seems to be unstructured.|它好像是非結構性的。|
-upstanding|adj.|直立的；姿勢筆直的；正直的|88|まっすぐ立った；正直な|h|||
+upstanding|adj.|直立的；姿勢筆直的；正直的|88|まっすぐ立った；正直な|h|He is an upstanding citizen who helps his neighbors.|他是個會幫助鄰居的正直公民。|彼は隣人を助ける立派な市民だ。
 urinal|n.|尿壺；小便處|88|小便器；尿瓶|d|I'm not really shy about using urinals.||小便器を使うとあんまり恥ずかしくないんだ。
-utilisation|n.|利用；使用|88|利用；活用|d|||
+utilisation|n.|利用；使用|88|利用；活用|d|The utilisation of solar power has increased.|太陽能的利用率提高了。|太陽光発電の利用が増えた。
 vaseline|n.|凡士林|89|ワセリン|b|||
-ventricle|n.|室；腦室；心室|89|心室|b|||
-vermilion|n.|硃紅；硃砂；硃紅色；硃紅的|89|朱色；銀朱|b|||
-vertebra|n.|脊椎；椎骨|89|椎骨|b|||
-verve|n.|熱情；氣魄；神韻|89|熱意；活力；才気|h|||
+ventricle|n.|室；腦室；心室|89|心室|b|Blood flows from the left ventricle to the rest of the body.|血液從左心室流向身體其他部位。|血液は左心室から体のほかの部分へ流れる。
+vermilion|n.|硃紅；硃砂；硃紅色；硃紅的|89|朱色；銀朱|b|She painted the door a bright vermilion color.|她把門漆成鮮豔的朱紅色。|彼女はドアを鮮やかな朱色に塗った。
+vertebra|n.|脊椎；椎骨|89|椎骨|b|The doctor pointed to a vertebra on the X-ray.|醫生指著X光片上的一節椎骨。|医師はレントゲン写真の椎骨の一つを指した。
+verve|n.|熱情；氣魄；神韻|89|熱意；活力；才気|h|She sang the song with great verve.|她充滿活力地演唱了這首歌。|彼女は大きな活気をもって歌を歌った。
 vicar|n.|教區牧師；教堂主持；代理人|89|教区牧師；代理人|h|The vicar often refers to the Bible in his sermon.||教区牧師は法話の時しばしば聖書に言及する。
 vicissitude|n.|變化無常；變遷；榮枯|89|移り変わり；変遷；浮き沈み|h|Perhaps due to his experience of the team's vicissitudes, the long-time veteran was unperturbed.||生え抜きのベテラン選手はチームの浮き沈みを経験しているせいか落ちついてる。
-vino|n.|酒；廉價葡萄酒|89|ワイン；安いワイン|h|||
-vivacious|adj.|活潑的；快活的；多年生的|89|快活な；活発な|h|||
+vino|n.|酒；廉價葡萄酒|89|ワイン；安いワイン|h|They drank a bottle of cheap vino with dinner.|他們晚餐配著一瓶便宜的葡萄酒。|彼らは夕食に安いワインを一本飲んだ。
+vivacious|adj.|活潑的；快活的；多年生的|89|快活な；活発な|h|The vivacious young woman made everyone laugh.|那位活潑的年輕女子逗得大家都笑了。|快活な若い女性は皆を笑わせた。
 voiceless|adj.|無聲的|89|声のない；無言の|h|It seems appropriate to apply these rules to the voiceless consonants.||無声子音にこれらの規則を適用することは適切だと思われる。
 vulva|n.|外陰；陰戶|89|外陰部|b|||
-waistband|n.|腰帶；束腰帶|89|ベルト；ウエストバンド|h|||
-warbler|n.|女歌手；刺嘴鶯|89|鳴き鳥；ムシクイ|h|||
-warhammer|n.|戰錘|89|戦鎚；戦闘用ハンマー|h|||
+waistband|n.|腰帶；束腰帶|89|ベルト；ウエストバンド|h|The elastic waistband made the pants comfortable.|鬆緊的腰帶讓這條褲子很舒服。|ゴムのウエストバンドのおかげでそのズボンは楽だった。
+warbler|n.|女歌手；刺嘴鶯|89|鳴き鳥；ムシクイ|h|A tiny warbler sang from the top of the tree.|一隻小小的鶯鳥在樹梢上歌唱。|小さなムシクイが木のてっぺんで歌っていた。
+warhammer|n.|戰錘|89|戦鎚；戦闘用ハンマー|h|The knight carried a heavy warhammer into battle.|騎士帶著一把沉重的戰錘上戰場。|騎士は重い戦鎚を持って戦いに臨んだ。
 wart|n.|疣；瘤|89|いぼ|b|I'm troubled by this wart.||このいぼに悩まされています。
 wasabi|n.|山葵|89|わさび；さび|a|Excuse me, can you make the sushi without wasabi?||すいません、サビ抜きでお願いします。
-waterworks|n.|供水系統；自來水廠；噴泉|89|水道設備；浄水場|b|||
-wham|n.|重打聲；重打|89|ドンという衝撃音；強打|h|||
-whammy|n.|厄運；打擊|89|不運；凶兆|h|||
-whoosh|n.|飛快移動；嗖嗖地飛快移動|89|シャー；ぶわっ|b|||
-whosoever|pron.|不管是誰；無論是誰|89|誰であれ；誰でも|h|||
-wile|n.|詭計；狡猾；引誘；誘騙|89|策略；ずるさ；誘惑する|h|||
-winless|adj.|未獲勝的；未贏的；每次交戰皆輸的|89|勝利のない；負け続きの|h|||
-winnow|v.|簸（穀）；篩選|89|ふるい分ける|b|||
-wipeout|n.|全部覆滅；被浪打翻；倒臺|89|全滅；波にさらわれること；失敗|h|||
+waterworks|n.|供水系統；自來水廠；噴泉|89|水道設備；浄水場|b|The city waterworks supplies clean water to every home.|市立自來水廠把乾淨的水供應給每一戶人家。|市の水道施設はすべての家庭にきれいな水を供給している。
+wham|n.|重打聲；重打|89|ドンという衝撃音；強打|h|The ball hit the wall with a wham.|球砰的一聲撞上牆。|ボールはどんと壁にぶつかった。
+whammy|n.|厄運；打擊|89|不運；凶兆|h|The flood was a double whammy for the farmers.|這場洪水對農民來說是雙重打擊。|その洪水は農家にとってダブルパンチだった。
+whoosh|n.|飛快移動；嗖嗖地飛快移動|89|シャー；ぶわっ|b|A fast train went by with a loud whoosh.|一列快車呼嘯而過。|高速列車がびゅんと音を立てて通り過ぎた。
+whosoever|pron.|不管是誰；無論是誰|89|誰であれ；誰でも|h|Whosoever finds the key may keep the treasure.|不管是誰找到鑰匙，都可以保有寶藏。|鍵を見つけた者は誰でも宝を持ってよい。
+wile|n.|詭計；狡猾；引誘；誘騙|89|策略；ずるさ；誘惑する|h|The fox used all its wile to escape the trap.|狐狸用盡所有狡計逃出了陷阱。|キツネは罠から逃れるためにあらゆる策略を使った。
+winless|adj.|未獲勝的；未贏的；每次交戰皆輸的|89|勝利のない；負け続きの|h|The winless team hoped for victory in the last game.|未嘗勝績的球隊希望在最後一場比賽中獲勝。|勝ちのないチームは最後の試合での勝利を願っていた。
+winnow|v.|簸（穀）；篩選|89|ふるい分ける|b|Farmers used to winnow the wheat by hand.|農夫過去用手簸去麥子的殼。|農夫たちは昔は手で小麦をふるい分けた。
+wipeout|n.|全部覆滅；被浪打翻；倒臺|89|全滅；波にさらわれること；失敗|h|The tourists had a wipeout on the big wave.|遊客們被大浪打翻了。|観光客たちは大きな波に飲まれて転倒した。
 wizardry|n.|巫術|89|魔法；魔術；妙技|v|His handling of the ball borders on wizardry.||彼のボールさばきは魔術に近い。
-woodcut|n.|木刻；木刻印版|89|木版画；木刻|v|||
-woodman|n.|樵夫；林區人|89|きこり；森林の住人|h|||
-wordplay|n.|文字遊戲；俏皮話；雙關語|89|言葉遊び；だじゃれ|v|||
+woodcut|n.|木刻；木刻印版|89|木版画；木刻|v|The book included a woodcut of an old ship.|書中附有一幅古老船隻的木刻版畫。|その本には古い船の木版画が入っていた。
+woodman|n.|樵夫；林區人|89|きこり；森林の住人|h|The woodman cut down the dead tree.|樵夫砍倒了那棵枯樹。|木こりは枯れ木を切り倒した。
+wordplay|n.|文字遊戲；俏皮話；雙關語|89|言葉遊び；だじゃれ|v|The comedian is famous for his clever wordplay.|這位喜劇演員以機智的文字遊戲聞名。|そのコメディアンは巧みな言葉遊びで有名だ。
 wye|n.|Y字形物|89|Y字形のもの|g|||
-xenophobia|n.|無端畏懼和憎恨外國人/陌生人；對外國人的畏懼和憎恨|89|外国人嫌い|b|||
-yardage|n.|碼數|89|ヤード数|h|||
-zeitgeist|n.|時代精神；時代思潮|89|時代精神；時代思潮|d|||
-abatement|n.|減少；減輕；緩和|89|軽減；弱まり|a|||
-absorber|n.|吸收器|89|アブソーバー|b|||
-accumulator|n.|積聚者；蓄能器；蓄電池|89|蓄積装置；蓄電池；蓄積者|h|||
+xenophobia|n.|無端畏懼和憎恨外國人/陌生人；對外國人的畏懼和憎恨|89|外国人嫌い|b|Xenophobia can cause fear of people from other lands.|仇外心理可能造成對外國人的恐懼。|外国人嫌悪は他国の人々への恐怖を生むことがある。
+yardage|n.|碼數|89|ヤード数|h|The team gained a lot of yardage in the last quarter.|球隊在最後一節推進了很多碼數。|チームは最終クォーターで多くのヤードを稼いだ。
+zeitgeist|n.|時代精神；時代思潮|89|時代精神；時代思潮|d|The film captures the zeitgeist of the 1960s.|這部電影捕捉了一九六〇年代的時代精神。|その映画は一九六〇年代の時代精神をとらえている。
+abatement|n.|減少；減輕；緩和|89|軽減；弱まり|a|The city announced a noise abatement plan.|市政府公布了一項降低噪音的計畫。|市は騒音を減らす計画を発表した。
+absorber|n.|吸收器|89|アブソーバー|b|The foam acts as a shock absorber for the package.|這塊泡棉為包裹發揮了緩衝吸震的作用。|その発泡材は荷物の衝撃吸収材として働く。
+accumulator|n.|積聚者；蓄能器；蓄電池|89|蓄積装置；蓄電池；蓄積者|h|The accumulator stores energy for later use.|蓄能器儲存能量以便日後使用。|アキュムレーターは後で使うためにエネルギーを蓄える。
 acetaminophen|n.|乙醯；退熱淨；氨基酚|89|アセトアミノフェン|b|The doctor prescribed two acetaminophen‑caffeine tablets for me.|醫生給我開了兩粒酚咖片。|
-acetyl|n.|乙醯|89|アセチル|b|||
-acidification|n.|使發酸；酸化；成酸性|89|酸性化；酸化|d|||
-adamantly|adv.|堅硬無比地；堅強地；固執地|89|頑なに；断固として|h|||
-adaption|n.|適應；改編本；適應性的變化|89|適応；翻案；適応的変化|h|||
-adder|n.|蝰蛇；豬鼻蛇；加法器|89|クサリヘビ；加算器|d|||
-administratively|adv.|管理地；行政地|89|行政上；管理上|h|||
+acetyl|n.|乙醯|89|アセチル|b|Acetyl is used in many chemical reactions in the body.|乙醯基參與體內許多化學反應。|アセチルは体内の多くの化学反応に使われる。
+acidification|n.|使發酸；酸化；成酸性|89|酸性化；酸化|d|Ocean acidification is harming coral reefs around the world.|海洋酸化正在危害世界各地的珊瑚礁。|海洋酸性化は世界中のサンゴ礁に害を与えている。
+adamantly|adv.|堅硬無比地；堅強地；固執地|89|頑なに；断固として|h|She adamantly refused to change her mind.|她固執地拒絕改變心意。|彼女は頑として考えを変えようとしなかった。
+adaption|n.|適應；改編本；適應性的變化|89|適応；翻案；適応的変化|h|The adaption of the novel for television took two years.|把這部小說改編成電視劇花了兩年時間。|その小説のテレビ化には二年かかった。
+adder|n.|蝰蛇；豬鼻蛇；加法器|89|クサリヘビ；加算器|d|An adder lay curled up in the sun.|一條蝰蛇盤起身子躺在陽光下。|クサリヘビがとぐろを巻いて日なたにいた。
+administratively|adv.|管理地；行政地|89|行政上；管理上|h|The office is administratively separate from the main school.|這間辦公室在行政上與主校區是分開的。|その事務所は事務的には本校とは別になっている。
 affectation|n.|假裝；做作；矯情|89|気取り；見せかけ|a|They laughed at the affectations in his speech.||彼らは彼のきざな話し方を笑った。
-ageless|adj.|不老的；永恆的|89|不老の；永遠の|b|||
-ahoy|int.|喂|89|おーい；やあ|h|||
-alabaster|n.|雪花石膏；雪花石膏制的|89|アラバスター|b|||
-allegro|adv.|急速地；快速的|89|アレグロ|b|||
+ageless|adj.|不老的；永恆的|89|不老の；永遠の|b|The old photograph seemed ageless and calm.|那張老照片看起來永恆而平靜。|その古い写真は年を取らないかのように静かに見えた。
+ahoy|int.|喂|89|おーい；やあ|h|"Ship ahoy!" shouted the sailor from the mast.|水手在桅杆上大喊：「前方有船！」|「おーい、船だ！」と船乗りがマストから叫んだ。
+alabaster|n.|雪花石膏；雪花石膏制的|89|アラバスター|b|The statue was carved from white alabaster.|這座雕像是用白色雪花石膏雕成的。|その像は白い雪花石膏から彫られた。
+allegro|adv.|急速地；快速的|89|アレグロ|b|The orchestra played the final movement allegro.|樂團以快板演奏了最後一個樂章。|オーケストラは最終楽章をアレグロで演奏した。
 alms|n.|施捨；救濟金；救濟品|89|施し；施し物；救済金|d|Zen priests beg for alms near Shinjuku station.||禅僧は新宿駅のあたりで托鉢しています。
-alumina|n.|礬土|89|アルミナ|b|||
+alumina|n.|礬土|89|アルミナ|b|Alumina is the main material used to make aluminum.|氧化鋁是製造鋁的主要原料。|アルミナはアルミニウムを作る主な原料だ。
 amicably|adv.|友善地|89|友好的に；円満に|h|I'm glad that the matter was settled amicably.||丸くおさまってよかった。
-amoral|adj.|不屬於道德範疇的；無從區分是非的|89|道徳の範囲外の；善悪の区別がない|h|||
-amputee|n.|被截肢者|89|切断手術を受けた人；手足を失った人|h|||
+amoral|adj.|不屬於道德範疇的；無從區分是非的|89|道徳の範囲外の；善悪の区別がない|h|The villain in the film is cold and amoral.|電影中的反派冷酷而毫無道德觀念。|映画の悪役は冷たく道徳心がない。
+amputee|n.|被截肢者|89|切断手術を受けた人；手足を失った人|h|The amputee ran the race with a special leg.|那位截肢者裝著特製義肢參加跑步比賽。|その切断者は特別な義足でレースを走った。
 anaesthesia|n.|麻木；麻醉|89|麻酔|a|The injured person wailed with pain after recovering from the anaesthesia.||けが人は麻酔から覚めた後痛みで泣きわめいた。
-anatomically|adv.|解剖；結構上；解剖學上|89|解剖学的に；構造上|h|||
+anatomically|adv.|解剖；結構上；解剖學上|89|解剖学的に；構造上|h|The drawing is anatomically correct.|這幅圖在解剖學上是正確的。|その絵は解剖学的に正確だ。
 androgynous|adj.|雌雄同體的；雌雄同序的；兩性畸形的|89|両性具有の；中性的な|h|Androgynous-looking people are often the subject of discussion and discrimination.|看起來不男不女的人常常受到議論和歧視。|
-anion|n.|陰離子|89|アニオン|b|||
-annoyingly|adv.|惱人地；討厭地|89|いらいらさせるほど；うるさく|h|||
+anion|n.|陰離子|89|アニオン|b|An anion has a negative electric charge.|陰離子帶有負電荷。|陰イオンは負の電気を帯びている。
+annoyingly|adv.|惱人地；討厭地|89|いらいらさせるほど；うるさく|h|The phone rang annoyingly loudly during the movie.|電影放映時，手機響得吵人地大聲。|映画の最中、携帯電話が迷惑なほど大きな音で鳴った。
 anorexic|adj.|患神經性厭食症的；食慾缺乏的；厭食的；患厭食症的人|89|拒食症の；食欲のない；拒食症患者|h|Tom became anorexic when he was in high school.||トムは高校生のころ拒食症になった。
 answerable|adj.|有責任的；可回答的|89|責任がある；答えられる|h|I am not answerable to you for anything.||私はあなたから責任を問われることは何も無い。
-anthropomorphic|adj.|被賦於人形的|89|擬人化された；人の形をした|h|||
+anthropomorphic|adj.|被賦於人形的|89|擬人化された；人の形をした|h|The cartoon has many anthropomorphic animals.|這部卡通有許多擬人化的動物。|その漫画には擬人化された動物がたくさん出てくる。
 apprise|v.|通知|89|知らせる；通知する|h|He should be apprised of our intentions.||彼は我々の意図を知っているべきだ。
-archdeacon|n.|領班神父；會吏總|89|大助祭；副司教|h|||
+archdeacon|n.|領班神父；會吏總|89|大助祭；副司教|h|The archdeacon led the service in the old church.|會吏長在古老的教堂主持了禮拜。|大執事は古い教会で礼拝を司った。
 arf|int.|汪|89|わんわん|d|||
-armadillo|n.|犰狳|89|アルマジロ|b|||
-armoury|n.|軍械庫；兵工廠|89|武器庫；兵器工場|d|||
-arrhythmia|n.|心律不齊|89|不整脈；結滞|a|||
-artefact|n.|人工製品；製造物；人為現象|89|人工物；加工品；人為的な現象|d|||
-artichoke|n.|朝鮮薊|89|アーティチョーク|b|||
-assembler|n.|裝配工|89|アセンブラ|b|||
+armadillo|n.|犰狳|89|アルマジロ|b|An armadillo rolled into a ball to protect itself.|犰狳把自己捲成一顆球來保護自己。|アルマジロは身を守るために丸くなった。
+armoury|n.|軍械庫；兵工廠|89|武器庫；兵器工場|d|The soldiers locked their weapons in the armoury.|士兵們把武器鎖進軍械庫。|兵士たちは武器を武器庫に鍵をかけて保管した。
+arrhythmia|n.|心律不齊|89|不整脈；結滞|a|The doctor found an arrhythmia in his heartbeat.|醫生發現他的心跳有心律不整。|医師は彼の心拍に不整脈を見つけた。
+artefact|n.|人工製品；製造物；人為現象|89|人工物；加工品；人為的な現象|d|The museum displays artefact from ancient Rome.|博物館展出古羅馬的人造文物。|その博物館は古代ローマの出土品を展示している。
+artichoke|n.|朝鮮薊|89|アーティチョーク|b|She served grilled artichoke with lemon butter.|她端上了搭配檸檬奶油的烤朝鮮薊。|彼女はレモンバターを添えた焼きアーティチョークを出した。
+assembler|n.|裝配工|89|アセンブラ|b|The assembler put the parts together on the line.|裝配工在生產線上把零件組合起來。|組立工は生産ラインで部品を組み立てた。
 atone|v.|補償；彌補|89|償う；埋め合わせをする|h|He committed suicide to atone for his sin.||彼は死んで罪を償った。
-augmentation|n.|增加；增長；增加物|89|増加；増大；増加分|h|||
-autocracy|n.|獨裁統治；獨裁統治的國家|89|独裁政治|b|||
-autonomic|adj.|自治的；自主的|89|自律的な；自律神経の|h|||
-aver|v.|斷言；堅稱|89|断言する；主張する|h|||
-bacillus|n.|桿菌；細菌|89|桿菌；バチルス|b|||
-backtrack|v.|返回；退走；撤退|89|後戻りする；撤回する|b|||
+augmentation|n.|增加；增長；增加物|89|増加；増大；増加分|h|The company announced an augmentation of its staff.|公司宣布增加人手。|会社は人員の増強を発表した。
+autocracy|n.|獨裁統治；獨裁統治的國家|89|独裁政治|b|The country was ruled by an autocracy for decades.|這個國家被獨裁政權統治了幾十年。|その国は数十年にわたり独裁制のもとにあった。
+autonomic|adj.|自治的；自主的|89|自律的な；自律神経の|h|The autonomic nervous system controls our heartbeat.|自主神經系統控制我們的心跳。|自律神経系は私たちの心拍を調節している。
+aver|v.|斷言；堅稱|89|断言する；主張する|h|He continued to aver that he was innocent.|他持續堅稱自己是清白的。|彼は自分が無実だと言い張り続けた。
+bacillus|n.|桿菌；細菌|89|桿菌；バチルス|b|A bacillus is a rod-shaped type of bacteria.|桿菌是一種棒狀的細菌。|桿菌は棒状の細菌の一種だ。
+backtrack|v.|返回；退走；撤退|89|後戻りする；撤回する|b|We had to backtrack when the path ended at a cliff.|小路在懸崖前中斷，我們只得折返。|道が崖で終わっていたので、私たちは引き返さなければならなかった。
 balled|adj.|揉成團的|89|丸めた|v|||
-ballgame|n.|棒球運動|89|野球；球技|h|||
+ballgame|n.|棒球運動|89|野球；球技|h|We watched the ballgame on the big screen.|我們在大螢幕上看了棒球比賽。|私たちは大画面で野球の試合を見た。
 bally|adj.|非常；極；非常地|89|非常な；とても；すごく|h|||
 barbeque|n.|烤肉野餐；烤肉架；烤肉；用調料烤|89|バーベキュー；バーベキュー用の網；バーベキューにする|d|It seems that most people only barbeque in the summer.|人們似乎只在夏天烤肉。|
 barium|n.|鋇|89|バリウム|a|First, swallow one dose of barium.||バリウムをまず一口飲んでください。
-bauxite|n.|鋁礬土；鋁土礦|89|ボーキサイト|b|||
-bedlam|n.|混亂；喧鬧；瘋人院|89|大混乱；騒ぎ；精神病院|h|||
+bauxite|n.|鋁礬土；鋁土礦|89|ボーキサイト|b|Bauxite is the main ore of aluminum.|鋁土礦是鋁的主要礦石。|ボーキサイトはアルミニウムの主要な鉱石だ。
+bedlam|n.|混亂；喧鬧；瘋人院|89|大混乱；騒ぎ；精神病院|h|There was bedlam in the classroom when the teacher left.|老師一離開，教室裡就一片混亂。|先生が出ていくと、教室は大騒ぎになった。
 befall|v.|降臨|89|降りかかる；起こる|d|Alas, what ill luck has befallen me!||ああ、私はなんて不幸にみまわれたんだ。
 behead|v.|斬首；砍頭|89|斬首する；首をはねる|v|||
 behoove|v.|理應；應該；理所當然|89|当然…すべきである；～にふさわしい|h|It behooves us to do our best.||我々はベストを尽くさなければならない。
-beleaguered|adj.|圍攻；圍困的；包圍的|89|包囲された；苦境にある|h|||
-beluga|n.|大白鰉；白鯨|89|シロイルカ；ベルーガ|d|||
+beleaguered|adj.|圍攻；圍困的；包圍的|89|包囲された；苦境にある|h|The beleaguered manager faced complaints from every side.|那位四面受敵的經理面對各方的抱怨。|窮地に立たされたマネージャーはあらゆる方面から苦情を受けた。
+beluga|n.|大白鰉；白鯨|89|シロイルカ；ベルーガ|d|A beluga swam slowly past the glass wall of the aquarium.|一頭白鯨從水族館的玻璃牆前緩緩游過。|シロイルカが水族館のガラス壁の前をゆっくり泳いでいった。
 bento|n.|盒飯|89|弁当；お弁当|a|Today, too, will be a nori bento day.||今日ものり弁。
-bibliographic|adj.|書目有關的；書目的|89|書誌学の；文献目録の|h|||
+bibliographic|adj.|書目有關的；書目的|89|書誌学の；文献目録の|h|The book includes a long bibliographic list at the end.|這本書的結尾附有一份很長的書目清單。|その本の最後には長い書誌リストがついている。
 bicarbonate|n.|重碳酸鹽|89|重炭酸塩；炭酸水素塩|d|Sodium bicarbonate is commonly known as baking soda.|碳酸氫鈉通常被稱為小蘇打。|
-binomial|adj.|包含兩個名詞；二項式的；雙名的；二項式|89|二項の；二名の；二項式|d|||
-bloodhound|n.|偵探犬|89|ブラッドハウンド|b|||
-bloodless|adj.|無血色的；不流血的；沒精神的|89|無血の；血の気のない|b|||
+binomial|adj.|包含兩個名詞；二項式的；雙名的；二項式|89|二項の；二名の；二項式|d|A binomial name has two parts, such as Homo sapiens.|雙名法的學名有兩個部分，例如Homo sapiens。|二名法の学名は Homo sapiens のように二つの部分からなる。
+bloodhound|n.|偵探犬|89|ブラッドハウンド|b|The bloodhound followed the scent for miles.|偵探犬循著氣味追蹤了好幾英里。|ブラッドハウンドは何マイルも臭いをたどった。
+bloodless|adj.|無血色的；不流血的；沒精神的|89|無血の；血の気のない|b|He looked pale and bloodless after the long illness.|久病之後，他看起來蒼白而沒有血色。|長い病気の後、彼は青白く血の気がなかった。
 booger|n.|鼻屎|89|鼻くそ|h|||
-boreal|adj.|北的|89|北方の；北半球の|h|||
-bracing|adj.|新鮮的；涼爽的；爽快的；聯條|89|爽快な；ひんやりした；補強材|h|||
-braised|adj.|燉熟的；燜熟的；用文火燉到全熟的；燉|89|蒸し煮にした；煮込んだ；蒸し煮にする|h|||
-bray|n.|驢叫聲；喇叭聲；叫；嘶叫|89|ロバの鳴き声；ラッパの音；いななく|h|||
-bream|n.|歐鯿屬淡水魚；鯛科海魚；打掃|89|ブリーム；タイ科の魚|v|||
-brickwork|n.|磚建築物；砌磚|89|れんが造りの建物；れんが積み|h|||
+boreal|adj.|北的|89|北方の；北半球の|h|The boreal forest stretches across northern Canada.|北方針葉林綿延橫跨加拿大北部。|北方林はカナダ北部に広がっている。
+bracing|adj.|新鮮的；涼爽的；爽快的；聯條|89|爽快な；ひんやりした；補強材|h|We went for a bracing walk along the cold beach.|我們沿著寒冷的海灘做了一次令人神清氣爽的散步。|私たちは寒い浜辺を爽快な気分で散歩した。
+braised|adj.|燉熟的；燜熟的；用文火燉到全熟的；燉|89|蒸し煮にした；煮込んだ；蒸し煮にする|h|The braised beef was soft and full of flavor.|燉牛肉軟嫩又入味。|煮込んだ牛肉は柔らかく風味豊かだった。
+bray|n.|驢叫聲；喇叭聲；叫；嘶叫|89|ロバの鳴き声；ラッパの音；いななく|h|The donkey let out a loud bray in the field.|驢子在田裡發出一聲響亮的叫聲。|ロバは野原で大きな鳴き声を上げた。
+bream|n.|歐鯿屬淡水魚；鯛科海魚；打掃|89|ブリーム；タイ科の魚|v|He caught a large bream from the lake.|他從湖裡釣到一條大鯛魚。|彼は湖から大きなブリームを釣り上げた。
+brickwork|n.|磚建築物；砌磚|89|れんが造りの建物；れんが積み|h|The old brickwork of the wall was covered in ivy.|舊牆的磚砌部分爬滿了常春藤。|壁の古いレンガ積みはツタに覆われていた。
 bulimia|n.|食慾過盛|89|過食症|h|||
-bumble|v.|結結巴巴地說；犯大錯；踉蹌|89|しどろもどろに話す；へまをする；よろめく|h|||
-bungle|v.|拙劣地工作；粗製濫造；把...搞糟；粗劣|89|へたに仕事をする；台無しにする；ずさんな仕事|h|||
-burlap|n.|粗麻布|89|麻布；ズック|d|||
-buyback|n.|回購；回買協議|89|買い戻し；自社株買い|h|||
-byline|n.|署名（作者欄）|89|署名欄|h|||
-cantilever|n.|懸臂|89|カンチレバー|b|||
-canto|n.|長詩的篇章；曲調|89|長編詩の一篇；曲調|h|||
+bumble|v.|結結巴巴地說；犯大錯；踉蹌|89|しどろもどろに話す；へまをする；よろめく|h|He began to bumble through his speech.|他開始結結巴巴地講他的演講。|彼はスピーチでもごもごと話し始めた。
+bungle|v.|拙劣地工作；粗製濫造；把...搞糟；粗劣|89|へたに仕事をする；台無しにする；ずさんな仕事|h|Don't bungle the job by rushing.|別因為趕時間而把工作搞砸。|急いで仕事を台無しにしないでください。
+burlap|n.|粗麻布|89|麻布；ズック|d|The potatoes were stored in a burlap sack.|馬鈴薯被裝在一個粗麻布袋裡。|ジャガイモは麻袋に入れて保管された。
+buyback|n.|回購；回買協議|89|買い戻し；自社株買い|h|The company announced a share buyback.|公司宣布了股票回購計畫。|その会社は自社株買いを発表した。
+byline|n.|署名（作者欄）|89|署名欄|h|The article had her byline at the top.|這篇文章的最上方署有她的名字。|その記事の冒頭には彼女の署名があった。
+cantilever|n.|懸臂|89|カンチレバー|b|The balcony was built as a cantilever over the garden.|陽台以懸臂的方式伸出在花園上方。|バルコニーは庭の上に張り出す片持ち梁として作られた。
+canto|n.|長詩的篇章；曲調|89|長編詩の一篇；曲調|h|The poet read the first canto aloud.|詩人大聲朗讀了第一篇章。|詩人は第一歌を声に出して読んだ。
 capitalise|v.|用大寫字母寫；用大寫字母印；投資於；利用|89|大文字で書く；出資する；利用する|h|She capitalised on her father's connections in getting her present job.||今の職を得るのに彼女は父親のコネを利用した。
-capo|n.|品柱；分支頭目|89|カポ；カポタスト|b|||
+capo|n.|品柱；分支頭目|89|カポ；カポタスト|b|Place the capo on the second fret to raise the pitch.|把移調夾夾在第二格上，音高就會升高。|音を上げるにはカポを二フレットに付けてください。
 carnation|n.|康乃馨；粉紅色|89|カーネーション|a|I gave my mother carnations on Mother's Day.|我在母親節送給我的媽媽一束康乃馨。|母の日にお母さんにカーネーションをあげた。
-carpal|adj.|腕的；腕骨|89|手首の；手根骨|d|||
-carpeting|n.|地毯料；地毯|89|カーペット地；カーペット|h|||
-catalysis|n.|刺激作用；催化作用|89|触媒作用；刺激作用|d|||
-caterer|n.|備辦食物者；備辦宴席者|89|仕出し業者；宴会の世話役|h|||
-cay|n.|沙礁；珊瑚礁；沙洲|89|砂州；小島；珊瑚礁|h|||
-certitude|n.|確實性；確信|89|確実性；確信|h|||
-chard|n.|可供食用的甜菜|89|フダンソウ；食用ビート|h|||
-charmer|n.|巫士；可愛的人|89|魅力的な人；魔法使い|h|||
-chauvinism|n.|盲目的愛國主義；沙文主義|89|排外的愛国主義；男性優位主義|h|||
-chipset|n.|晶片組|89|チップセット|h|||
+carpal|adj.|腕的；腕骨|89|手首の；手根骨|d|She wore a brace for her carpal tunnel pain.|她因腕隧道疼痛而戴著護腕。|彼女は手根管の痛みのためにサポーターをつけていた。
+carpeting|n.|地毯料；地毯|89|カーペット地；カーペット|h|We chose a soft gray carpeting for the bedroom.|我們為臥室選了柔和的灰色地毯。|私たちは寝室に柔らかな灰色のカーペットを選んだ。
+catalysis|n.|刺激作用；催化作用|89|触媒作用；刺激作用|d|Catalysis speeds up a chemical reaction without being used up.|催化作用能加速化學反應，而自身不被消耗。|触媒作用は自分自身は消費されずに化学反応を速める。
+caterer|n.|備辦食物者；備辦宴席者|89|仕出し業者；宴会の世話役|h|The caterer prepared food for two hundred guests.|外燴業者為兩百位賓客準備了餐點。|ケータリング業者は二百人の客のために料理を用意した。
+cay|n.|沙礁；珊瑚礁；沙洲|89|砂州；小島；珊瑚礁|h|The boat anchored near a tiny cay in the sea.|船停泊在海中一座小沙洲附近。|船は海の小さな砂州の近くに停泊した。
+certitude|n.|確實性；確信|89|確実性；確信|h|He spoke with a certitude that surprised us.|他說話時的篤定讓我們感到驚訝。|彼は私たちが驚くほどの確信をもって話した。
+chard|n.|可供食用的甜菜|89|フダンソウ；食用ビート|h|She sautéed the chard with garlic and olive oil.|她用大蒜和橄欖油炒了瑞士甜菜。|彼女はフダンソウをニンニクとオリーブオイルで炒めた。
+charmer|n.|巫士；可愛的人|89|魅力的な人；魔法使い|h|The little boy was a real charmer with his smile.|那個小男孩的笑容真迷人，是個討人喜歡的孩子。|その少年は笑顔がとても魅力的な人気者だった。
+chauvinism|n.|盲目的愛國主義；沙文主義|89|排外的愛国主義；男性優位主義|h|His chauvinism made it hard to discuss other cultures.|他的盲目愛國主義讓人很難與他討論其他文化。|彼の排外的な愛国主義のせいで、他の文化について話しにくかった。
+chipset|n.|晶片組|89|チップセット|h|The new chipset makes the laptop faster.|新的晶片組讓這台筆電更快。|新しいチップセットでそのノートパソコンは速くなった。
 chiseled|adj.|鑿刻的；輪廓分明的；鑿；雕|89|彫刻された；くっきりした輪郭の；のみで彫る|h|She was a girl with finely chiseled features.||彼女は彫りの深い顔立ちの女の子でした。
-chronicler|n.|年代史編者；記錄者|89|年代記作者；記録者|b|||
-chuffed|adj.|高興的；開心的|89|喜んだ；嬉しい|h|||
-cine|n.|電影；電影院|89|映画；映画館|h|||
-citric|adj.|檸檬的；取自檸檬的|89|レモンの；クエン酸の|h|||
-cloying|adj.|厭煩的；倒胃口的；因過量而厭煩的|89|胸焼けのする；しつこい；飽き飽きする|h|||
-coagulation|n.|凝結；凝結物|89|凝固|a|||
-coastguard|n.|海岸警備隊；海岸警備隊隊員|89|沿岸警備隊；沿岸警備隊員|h|||
-cobble|n.|圓石；鵝卵石；鋪鵝卵石；修|89|丸石；小石；丸石を敷く；修理する|d|||
-cobblestone|n.|圓石；鵝卵石|89|丸石；玉石|h|||
-coder|n.|編碼器|89|符号化器；コーダー|h|||
-colloquially|adv.|用口語；用通俗語|89|口語で；くだけた言い方で|h|||
-colonisation|n.|定殖；殖民地化；叢集現象|89|植民地化；集団形成|d|||
-commonality|n.|共同特性；平民百姓|89|共通性|b|||
-compacted|adj.|壓緊的；緊緊連在一起的；壓實的|89|圧縮された；密集した|h|||
-condescension|n.|屈尊；傲慢態度|89|見下し；横柄な態度|h|||
+chronicler|n.|年代史編者；記錄者|89|年代記作者；記録者|b|The chronicler wrote down the events of the war.|編年史家記錄了戰爭的經過。|年代記作者は戦争の出来事を書き留めた。
+chuffed|adj.|高興的；開心的|89|喜んだ；嬉しい|h|I was chuffed to hear that I had passed the exam.|聽到我考試通過，我非常開心。|試験に合格したと聞いてとても嬉しかった。
+cine|n.|電影；電影院|89|映画；映画館|h|The old cine on the corner showed black-and-white films.|街角的老電影院放映黑白電影。|角の古い映画館は白黒映画を上映していた。
+citric|adj.|檸檬的；取自檸檬的|89|レモンの；クエン酸の|h|Citric acid gives lemons their sour taste.|檸檬酸讓檸檬有酸味。|クエン酸はレモンに酸っぱさを与える。
+cloying|adj.|厭煩的；倒胃口的；因過量而厭煩的|89|胸焼けのする；しつこい；飽き飽きする|h|The dessert was so sweet that it became cloying.|這道甜點太甜了，吃多了讓人膩。|そのデザートは甘すぎてくどく感じられた。
+coagulation|n.|凝結；凝結物|89|凝固|a|Vitamin K helps with blood coagulation.|維生素K有助於血液凝固。|ビタミンKは血液の凝固を助ける。
+coastguard|n.|海岸警備隊；海岸警備隊隊員|89|沿岸警備隊；沿岸警備隊員|h|The coastguard rescued the sailors from the storm.|海岸防衛隊在暴風雨中救出了水手。|沿岸警備隊は嵐の中から船乗りたちを救助した。
+cobble|n.|圓石；鵝卵石；鋪鵝卵石；修|89|丸石；小石；丸石を敷く；修理する|d|A cobble in the road made the cart shake.|路上的一塊圓石讓推車晃動。|道の丸い敷石で荷車が揺れた。
+cobblestone|n.|圓石；鵝卵石|89|丸石；玉石|h|We walked down a narrow cobblestone street.|我們走在一條狹窄的鵝卵石街道上。|私たちは狭い石畳の通りを歩いた。
+coder|n.|編碼器|89|符号化器；コーダー|h|The coder worked late to fix the bug.|程式設計師加班修復了這個錯誤。|プログラマーはバグを直すために遅くまで働いた。
+colloquially|adv.|用口語；用通俗語|89|口語で；くだけた言い方で|h|In English, people colloquially say "gonna" for "going to".|在英文裡，人們口語上會把「going to」說成「gonna」。|英語では、話し言葉で "going to" を "gonna" と言う。
+colonisation|n.|定殖；殖民地化；叢集現象|89|植民地化；集団形成|d|The colonisation of the island began in the 1600s.|這座島嶼的殖民始於一六〇〇年代。|その島の植民地化は一六〇〇年代に始まった。
+commonality|n.|共同特性；平民百姓|89|共通性|b|The two groups found a commonality in their goals.|這兩個團體發現彼此的目標有共同之處。|二つのグループは目標に共通点を見つけた。
+compacted|adj.|壓緊的；緊緊連在一起的；壓實的|89|圧縮された；密集した|h|The soil was compacted by heavy trucks.|土壤被重型卡車壓實了。|土は重いトラックに踏み固められた。
+condescension|n.|屈尊；傲慢態度|89|見下し；横柄な態度|h|She spoke to the children with kind condescension.|她以一種和氣的屈尊態度對孩子們說話。|彼女は優しい上から目線で子どもたちに話しかけた。
 congratulatory|adj.|慶祝的；祝賀的|89|祝いの；祝賀の|h|When the counter value reaches the assigned 'lucky-number' it displays a congratulatory message.|當計數器的數值達到預設的「幸運號碼」時，就會顯示一則恭喜訊息。|カウンターの値が指定の「キリ番」になったら記念メッセージを表示させます。
-continuance|n.|繼續；停留；持續|89|継続|a|||
-contributory|adj.|有貢獻的；促成的|89|寄与する|h|||
-convective|adj.|傳送性的；對流的|89|対流の；伝導の|h|||
+continuance|n.|繼續；停留；持續|89|継続|a|We hope for the continuance of the project.|我們希望這個計畫能夠持續下去。|私たちはそのプロジェクトが続くことを願っている。
+contributory|adj.|有貢獻的；促成的|89|寄与する|h|Poor sleep was a contributory factor in the accident.|睡眠不足是這起事故的促成因素之一。|睡眠不足がその事故の一因となった。
+convective|adj.|傳送性的；對流的|89|対流の；伝導の|h|Convective heat moves through the air in warm currents.|對流熱透過暖氣流在空氣中傳遞。|対流熱は暖かい気流となって空気中を移動する。
 corkscrew|n.|拔塞鑽；螺旋形的|89|コークスクリュー；栓抜き；らせん状の|v|I wonder where the corkscrew is.||コルク抜きどこだろう？
-corroboration|n.|確實；確證；確證的事實|89|裏付け；確証；確証となる事実|d|||
-coterie|n.|同人；圈內人；小集團|89|仲間内；小集団；派閥|h|||
-counterintuitive|adj.|違反直覺的|89|直感に反する|h|||
-countrywide|adj.|全國範圍的|89|全国的な|h|||
-coursing|n.|追趕；賓士；攜帶獵犬狩獵|89|追跡；疾走；猟犬による狩り|h|||
-creamer|n.|分離奶油的器具；盛奶油的器皿；撇奶油用的薄盆子|89|クリーム入れ；乳脂分離器；クリーマー|d|||
+corroboration|n.|確實；確證；確證的事實|89|裏付け；確証；確証となる事実|d|The police needed corroboration of his story.|警方需要證實他的說法。|警察は彼の話の裏付けを必要としていた。
+coterie|n.|同人；圈內人；小集團|89|仲間内；小集団；派閥|h|He belonged to a small coterie of artists.|他屬於一個小小的藝術家圈子。|彼は芸術家の小さな仲間うちに属していた。
+counterintuitive|adj.|違反直覺的|89|直感に反する|h|The result was counterintuitive, but it was correct.|這個結果違反直覺，但它是正確的。|その結果は直感に反していたが、正しかった。
+countrywide|adj.|全國範圍的|89|全国的な|h|The company launched a countrywide campaign.|公司推出了一項全國性的活動。|その会社は全国的なキャンペーンを開始した。
+coursing|n.|追趕；賓士；攜帶獵犬狩獵|89|追跡；疾走；猟犬による狩り|h|The coursing of blood through the body is controlled by the heart.|血液在體內的奔流由心臟控制。|体の中を駆け巡る血液は心臓によって制御されている。
+creamer|n.|分離奶油的器具；盛奶油的器皿；撇奶油用的薄盆子|89|クリーム入れ；乳脂分離器；クリーマー|d|She poured cream from the small creamer into her coffee.|她把小奶盅裡的奶精倒進咖啡。|彼女は小さなクリーマーからコーヒーにクリームを注いだ。
 crony|n.|密友；親密夥伴；好朋友|89|親友；仲間；取り巻き|d|The minister appointed one of his cronies to a key position.||その大臣は気心の知れた仲間を重要な地位につけました。
 croquet|n.|槌球遊戲；貼擊對方的球|89|クロッケー|b|Croquet players must wear white clothing during play.||クロケットの選手は試合中白いウェアを着なければならない。
 crowbar|n.|鐵挺；起貨鉤；撬棍|89|バール|a|He pried open the locked door with a crowbar.||彼は鉄の棒で鍵のかかったドアを抉じ開けた。
 crucify|v.|十字架上釘死|89|十字架にかける；激しく非難する|h|The two lovers who eloped were crucified.||駆け落ちをした二人は磔になってしまったんです。
-crudely|adv.|照自然狀態；未成熟地；粗雜地|89|粗雑に；露骨に|h|||
-cryptographic|adj.|關於暗號的；用密碼寫的|89|暗号の；暗号化された|h|||
+crudely|adv.|照自然狀態；未成熟地；粗雜地|89|粗雑に；露骨に|h|The boy crudely drew a house with a pencil.|男孩用鉛筆粗略地畫了一棟房子。|少年は鉛筆で粗く家を描いた。
+cryptographic|adj.|關於暗號的；用密碼寫的|89|暗号の；暗号化された|h|The cryptographic key protects the data.|密碼金鑰保護著資料。|暗号鍵がデータを守っている。
 cursive|adj.|草書的；草書體的；草書；草書原稿|89|草書の；筆記体の；筆記体|h|I can't read cursive, so could you write in block letters, please?||筆記体は読めないので、ブロック体で書いてもらえませんか？
-curveball|n.|曲球；出乎意料的事|89|カーブボール；不意打ち|h|||
+curveball|n.|曲球；出乎意料的事|89|カーブボール；不意打ち|h|The new rules threw us a curveball.|新規定讓我們措手不及。|新しい規則は私たちにとって予想外の出来事だった。
 cutlery|n.|餐具（刀叉）|89|カトラリー|b|This restaurant is particular about cutlery.|這家飯館的餐具很講究|
-cyan|n.|藍綠色；青色|89|シアン|a|||
-cytoplasmic|adj.|細胞質的|89|細胞質の|h|||
-daft|adj.|愚笨的；癲狂的；狂鬧的|89|愚かな；ばかげた；狂ったような|h|||
-daredevil|n.|鋌而走險的人；蠻勇的人；蠻勇的；不怕死的|89|向こう見ずな人|b|||
+cyan|n.|藍綠色；青色|89|シアン|a|The printer uses cyan, magenta, and yellow ink.|這台印表機使用青色、洋紅色和黃色墨水。|そのプリンターはシアン、マゼンタ、イエローのインクを使う。
+cytoplasmic|adj.|細胞質的|89|細胞質の|h|The cytoplasmic fluid fills the cell.|細胞質液體充滿細胞。|細胞質の液が細胞を満たしている。
+daft|adj.|愚笨的；癲狂的；狂鬧的|89|愚かな；ばかげた；狂ったような|h|Don't be daft, of course I will help you.|別傻了，我當然會幫你。|馬鹿なこと言わないで、もちろん手伝うよ。
+daredevil|n.|鋌而走險的人；蠻勇的人；蠻勇的；不怕死的|89|向こう見ずな人|b|The daredevil jumped his bike over a row of cars.|那位冒險家騎著腳踏車飛越一排汽車。|命知らずの男は自転車で車の列を飛び越えた。
 deactivate|v.|撤消遣散；復員；使無效|89|無効にする；解除する；除隊させる|h|How can I deactivate my account on this site?|我要怎麼停用我在這個網站上的帳戶？|
 deaden|v.|使減弱；使麻木；減弱|89|弱める；鈍らせる；感覚をなくす|h|The noise was deadened by the insulation.||音は防音装置で十分小さくなった。
-deadwood|n.|枯枝；朽木；無用人員|89|枯れ木；役立たずの人員|h|||
+deadwood|n.|枯枝；朽木；無用人員|89|枯れ木；役立たずの人員|h|The gardener cleared the deadwood from the old tree.|園丁清除了老樹上的枯枝。|庭師は古い木から枯れ枝を取り除いた。
 debase|v.|貶低；降低|89|品位を落とす；低くする|h|You will debase yourself with such behavior.||そんなふるまいをすると安く見られますよ。
-deceleration|n.|減速|89|減速|a|||
-declination|n.|下傾；傾斜；衰微|89|傾斜；偏角；衰退|d|||
+deceleration|n.|減速|89|減速|a|The driver felt the deceleration as the train came into the station.|火車進站時，司機感覺到速度減緩。|電車が駅に入ると、運転手は減速を感じた。
+declination|n.|下傾；傾斜；衰微|89|傾斜；偏角；衰退|d|The declination of the compass needle varies from place to place.|羅盤指針的偏角因地而異。|方位磁針の偏角は場所によって異なる。
 degas|v.|除去瓦斯|89|ガスを抜く|h|||
-delft|n.|代夫特陶器|89|デルフト焼き|h|||
+delft|n.|代夫特陶器|89|デルフト焼き|h|She bought a blue and white delft vase.|她買了一個藍白相間的代爾夫特花瓶。|彼女は青と白のデルフト焼きの花瓶を買った。
 demotion|n.|降級；降職；降等|89|降格；左遷|a|He's quite philosophical about his demotion.||彼は降格されたことを達観している。
-denouement|n.|結局；終場|89|大団円|b|||
-desecrate|v.|供俗用；褻瀆；輕蔑地對待|89|冒涜する；神聖さを汚す；粗末に扱う|h|||
-despotic|adj.|專制的；專橫的；暴虐的|89|専制的な；暴虐な|h|||
+denouement|n.|結局；終場|89|大団円|b|The denouement of the play surprised the audience.|這齣戲的結局讓觀眾大吃一驚。|その劇の結末は観客を驚かせた。
+desecrate|v.|供俗用；褻瀆；輕蔑地對待|89|冒涜する；神聖さを汚す；粗末に扱う|h|Vandals tried to desecrate the old church.|破壞者企圖褻瀆那座古老的教堂。|破壊者たちは古い教会を冒涜しようとした。
+despotic|adj.|專制的；專橫的；暴虐的|89|専制的な；暴虐な|h|The people suffered under a despotic ruler.|人民在暴虐的統治者之下受苦。|人々は専制的な支配者のもとで苦しんだ。
 deva|n.|提婆；天神|89|神；天神|h|||
-dialectic|n.|辯證法|89|弁証法|b|||
+dialectic|n.|辯證法|89|弁証法|b|The philosopher used dialectic to test the idea.|哲學家運用辯證法來檢驗這個想法。|哲学者は考えを検証するために弁証法を用いた。
 dicky|adj.|站不穩的；靠不住的；軟弱的；小孩圍涎|89|ぐらぐらする；頼りにならない；胸当て|h|||
 dint|n.|凹痕；作用；打擊出凹痕|89|へこみ；力；へこませる|h|By dint of long practice he became most skillful.||長く練習したおかげで彼はとても熟達した。
-disbursement|n.|支付；支出|89|支払い；支出|d|||
-disengagement|n.|分開；空閒；解脫|89|解放；離脱；ひま|h|||
-disorientation|n.|迷向；迷惑|89|方向感覚の喪失；混乱|h|||
-dissociation|n.|分解；分離；脫離關係|89|解離|b|||
-dissociative|adj.|分離的；遊離的|89|解離性の；分離の|h|||
-diurnal|adj.|每日的；一日間的；白天的|89|日中の；昼行性の；毎日の|h|||
+disbursement|n.|支付；支出|89|支払い；支出|d|The disbursement of the funds took two weeks.|這筆款項的撥付花了兩週時間。|資金の支払いには二週間かかった。
+disengagement|n.|分開；空閒；解脫|89|解放；離脱；ひま|h|The army began the disengagement from the border.|軍隊開始從邊境撤離。|軍は国境からの撤退を始めた。
+disorientation|n.|迷向；迷惑|89|方向感覚の喪失；混乱|h|After the long flight, he felt some disorientation.|長途飛行之後，他有些失去方向感。|長いフライトの後、彼は少し方向感覚を失った。
+dissociation|n.|分解；分離；脫離關係|89|解離|b|The dissociation of salt in water produces ions.|鹽在水中解離會產生離子。|塩が水に溶けて解離するとイオンができる。
+dissociative|adj.|分離的；遊離的|89|解離性の；分離の|h|Dissociative symptoms can make a person feel detached from reality.|分離性症狀可能讓人覺得與現實脫節。|解離性の症状は現実から切り離されたような感覚を生むことがある。
+diurnal|adj.|每日的；一日間的；白天的|89|日中の；昼行性の；毎日の|h|Owls are nocturnal, but hawks are diurnal.|貓頭鷹是夜行性的，鷹則是日行性的。|フクロウは夜行性だが、タカは昼行性だ。
 divinely|adv.|象神一樣地；憑神的力量；極度地|89|神のように；神の力で；すばらしく|h|The crown is adorned with dozens of divinely lustrous gemstones.|王冠上鑲嵌著數十顆光彩奪目的寶石。|
 divisible|adj.|可分的；可分割的；除得盡的|89|割り切れる；分割できる|v|Among the divisors of 90, how many numbers are not divisible by 9?||９０の約数のうち、９でわり切れない数は何個あるでしょうか。
-dockyard|n.|造船廠；海軍工廠|89|造船所；軍港の工場|h|||
-domineering|adj.|盛氣凌人的；跋扈的；專橫的|89|横柄な；威圧的な；専横な|h|||
-dorky|adj.|愚蠢的；無能的；不稱職的|89|ださい；間抜けな；役立たずの|h|||
-dormer|n.|老虎窗；屋頂採光窗|89|ドーマー|b|||
-dregs|n.|少量；渣滓；沉澱物|89|おり；かす|b|||
-drivel|v.|淌口水；說傻話；胡說|89|よだれを垂らす；たわ言；たわ言を言う|h|||
+dockyard|n.|造船廠；海軍工廠|89|造船所；軍港の工場|h|Workers repaired the ship at the dockyard.|工人們在造船廠修理船隻。|作業員たちは造船所で船を修理した。
+domineering|adj.|盛氣凌人的；跋扈的；專橫的|89|横柄な；威圧的な；専横な|h|His domineering manner made the team nervous.|他盛氣凌人的態度讓團隊很緊張。|彼の横柄な態度はチームを緊張させた。
+dorky|adj.|愚蠢的；無能的；不稱職的|89|ださい；間抜けな；役立たずの|h|He wore a dorky hat to the party.|他戴著一頂土氣的帽子去派對。|彼はパーティーにダサい帽子をかぶっていった。
+dormer|n.|老虎窗；屋頂採光窗|89|ドーマー|b|The attic room had a small dormer window.|閣樓房間有一扇小小的屋頂窗。|屋根裏部屋には小さな屋根窓があった。
+dregs|n.|少量；渣滓；沉澱物|89|おり；かす|b|She drank the last dregs of her tea.|她喝掉了杯中茶的最後一點殘渣。|彼女は紅茶の最後のおりを飲み干した。
+drivel|v.|淌口水；說傻話；胡說|89|よだれを垂らす；たわ言；たわ言を言う|h|Stop talking drivel and listen to me.|別再胡說八道，聽我說。|くだらないことを言うのはやめて、私の話を聞いて。
 duffel|n.|粗呢；露營用具|89|ダッフル；粗い毛織物；キャンプ用具|v|I can't find my duffel bag.||私のダッフルバッグがみつからないのです。
-dyslexic|n.|誦讀困難者；誦讀困難的|89|読字障害の；読字障害者|h|||
-dystopia|n.|非理想化的地方|89|ディストピア|b|||
+dyslexic|n.|誦讀困難者；誦讀困難的|89|読字障害の；読字障害者|h|The dyslexic student reads with the help of special tools.|那位有閱讀障礙的學生藉助特殊工具閱讀。|読字障害のある生徒は特別な道具を使って読む。
+dystopia|n.|非理想化的地方|89|ディストピア|b|The novel describes a dark dystopia in the future.|這部小說描寫了未來一個黑暗的反烏托邦。|その小説は未来の暗いディストピアを描いている。
 earpiece|n.|耳機；護耳片；眼鏡腳|89|イヤーピース|b|The bodyguard was wearing an earpiece.|保鏢戴著耳機。|ボディーガードは、イヤホンをしていた。
 earplug|n.|耳塞|89|耳栓|d|I'd like to buy some earplugs.||耳栓を買いたいのですが。
 effeminate|adj.|柔弱的；女人氣的|89|女々しい|b|Everybody says that he's an effeminate guy.||彼は女々しい男だとみなが言う。
-electrolysis|n.|電分解；電解；以電針除痣|89|電解|b|||
-emcee|n.|司儀；主持人；擔任...主持人；主持|89|司会者；進行役；司会をする|h|||
-emotionless|adj.|不露情感的；沒有情感的|89|感情のない；無表情の|h|||
-emphysema|n.|肺氣腫|89|肺気腫|h|||
-engraver|n.|雕刻師；雕工|89|彫刻師；彫版工|d|||
-ensnare|v.|以陷阱捕捉；誘入圈套；誘捕|89|わなにかける；誘惑する|h|||
-entomologist|n.|昆蟲學者|89|昆虫学者|d|||
-environmentalism|n.|環境保護論；環境論|89|環境保護主義；環境主義|d|||
-epinephrine|n.|腎上腺素|89|エピネフリン|b|||
-equalization|n.|均等；同等化；平等化|89|均等化|b|||
-equanimity|n.|平靜；鎮定；沉著|89|平静；落ち着き|b|||
+electrolysis|n.|電分解；電解；以電針除痣|89|電解|b|Electrolysis splits water into hydrogen and oxygen.|電解將水分解成氫和氧。|電気分解は水を水素と酸素に分ける。
+emcee|n.|司儀；主持人；擔任...主持人；主持|89|司会者；進行役；司会をする|h|The emcee introduced each singer to the crowd.|主持人向觀眾介紹每一位歌手。|司会者は一人ひとりの歌手を観客に紹介した。
+emotionless|adj.|不露情感的；沒有情感的|89|感情のない；無表情の|h|He spoke in an emotionless voice.|他用毫無感情的聲音說話。|彼は感情のない声で話した。
+emphysema|n.|肺氣腫|89|肺気腫|h|The disease emphysema damages the lungs.|肺氣腫這種疾病會損傷肺部。|肺気腫は肺を傷める病気だ。
+engraver|n.|雕刻師；雕工|89|彫刻師；彫版工|d|The engraver carved fine lines into the metal plate.|雕刻師在金屬板上刻出細緻的線條。|彫刻師は金属板に細かい線を彫った。
+ensnare|v.|以陷阱捕捉；誘入圈套；誘捕|89|わなにかける；誘惑する|h|The hunters set a net to ensnare the bird.|獵人設了一張網來誘捕這隻鳥。|猟師は鳥を捕まえるために網を仕掛けた。
+entomologist|n.|昆蟲學者|89|昆虫学者|d|The entomologist studied the beetles in the forest.|昆蟲學家研究森林裡的甲蟲。|昆虫学者は森の甲虫を研究した。
+environmentalism|n.|環境保護論；環境論|89|環境保護主義；環境主義|d|Environmentalism has become important to many young people.|環境保護主義對許多年輕人而言變得很重要。|環境保護主義は多くの若者にとって重要になった。
+epinephrine|n.|腎上腺素|89|エピネフリン|b|Epinephrine is used to treat severe allergic reactions.|腎上腺素用於治療嚴重的過敏反應。|エピネフリンは重いアレルギー反応の治療に使われる。
+equalization|n.|均等；同等化；平等化|89|均等化|b|The law aims at the equalization of pay between men and women.|這項法律旨在實現男女薪資的均等。|その法律は男女の賃金の平等化を目指している。
+equanimity|n.|平靜；鎮定；沉著|89|平静；落ち着き|b|She faced the bad news with calm equanimity.|她以平靜沉著的態度面對壞消息。|彼女は落ち着いた平静さで悪い知らせに向き合った。
 ergonomic|adj.|人類環境改造學的|89|人間工学的な|b|This design is very ergonomic.|這個設計很人性化。|
-ersatz|n.|代用品|89|代用品；まがい物|h|||
-especial|adj.|特別的；特殊的|89|特別の；格別の|h|||
-etcetera|n.|等等；額外的人|89|など；その他|h|||
+ersatz|n.|代用品|89|代用品；まがい物|h|The cafe served an ersatz coffee made from roasted barley.|咖啡館供應用烘烤大麥做成的代用咖啡。|そのカフェは焙煎した大麦で作った代用コーヒーを出した。
+especial|adj.|特別的；特殊的|89|特別の；格別の|h|Please take especial care with this old vase.|請特別小心這個舊花瓶。|この古い花瓶には特に注意してください。
+etcetera|n.|等等；額外的人|89|など；その他|h|He listed apples, oranges, bananas, etcetera.|他列出了蘋果、橘子、香蕉等等。|彼はリンゴ、オレンジ、バナナなどを挙げた。
 etymology|n.|語源；語源學|89|語源；語源学|d|Do you know its etymology?||それの語源って知ってる？
-excavator|n.|開鑿者；開鑿機；挖土機|89|掘削機；掘削者；ショベルカー|d|||
-excision|n.|切除；刪除；切除之物|89|切除；削除；切除された部分|h|||
+excavator|n.|開鑿者；開鑿機；挖土機|89|掘削機；掘削者；ショベルカー|d|An excavator dug a deep hole for the foundation.|一台挖土機為地基挖了一個深洞。|ショベルカーが基礎のために深い穴を掘った。
+excision|n.|切除；刪除；切除之物|89|切除；削除；切除された部分|h|The surgeon planned the excision of the small growth.|外科醫師計畫切除那個小腫塊。|外科医は小さな腫れ物の切除を計画した。
 exclusionary|adj.|<正>排斥的；排除在外的|89|排除的な；排他的な|h|During the colonial period, the place was rather exclusionary, admitting only foreign residents.||植民地時代には、外国人居住者に限定されたかなり排他的な場所でした。
-excommunication|n.|開除教籍；逐出教會|89|破門；除名|d|||
+excommunication|n.|開除教籍；逐出教會|89|破門；除名|d|The excommunication of the king shocked all of Europe.|國王被開除教籍，震驚了整個歐洲。|王の破門はヨーロッパ中に衝撃を与えた。
 excoriate|v.|剝皮；擦破皮膚；嚴厲的責難|89|皮をむく；激しく非難する|h|||
-exogenous|adj.|外生的|89|外因性の|h|||
-expandable|adj.|可張開的；可膨脹的|89|拡張可能な；膨張する|h|||
-extractor|n.|抽出器；拔取的人；抽出者|89|抽出器；抜き取る人|h|||
+exogenous|adj.|外生的|89|外因性の|h|Exogenous factors such as weather can affect crop prices.|天氣等外生因素會影響農作物價格。|天候のような外的要因は作物の価格に影響を与えることがある。
+expandable|adj.|可張開的；可膨脹的|89|拡張可能な；膨張する|h|The expandable bag can hold more clothes.|這個可擴充的包包能裝更多衣服。|その拡張できるバッグはもっと多くの服が入る。
+extractor|n.|抽出器；拔取的人；抽出者|89|抽出器；抜き取る人|h|The extractor fan removes cooking smells from the kitchen.|抽油煙機把烹飪的味道從廚房排出去。|換気扇は台所から料理のにおいを外へ出す。
 fabulously|adv.|非常|89|途方もなく；すばらしく|h|A snow-clad Mt. Fuji is fabulously beautiful.||富士山の雪化粧がすばらしくきれいだね。
-faerie|n.|仙子；仙境；仙女的；幻想的|89|妖精の国；妖精；幻想的な|h|||
-fairing|n.|集市上賣的禮物；減阻裝置；整流罩|89|流線型のカバー；整流覆い；縁日の贈り物|h|||
-faithless|adj.|無信的；不忠實的|89|不誠実な；不忠実な；信仰心のない|h|||
-falsetto|n.|假音；假聲歌手|89|裏声；仮声|b|||
+faerie|n.|仙子；仙境；仙女的；幻想的|89|妖精の国；妖精；幻想的な|h|The children read a book about a faerie in the woods.|孩子們讀了一本關於森林仙子的書。|子どもたちは森の妖精についての本を読んだ。
+fairing|n.|集市上賣的禮物；減阻裝置；整流罩|89|流線型のカバー；整流覆い；縁日の贈り物|h|The racing bike has a smooth fairing at the front.|這輛競速自行車前方有一個光滑的整流罩。|そのレース用バイクの前部には滑らかなカウルがある。
+faithless|adj.|無信的；不忠實的|89|不誠実な；不忠実な；信仰心のない|h|The knight was punished for his faithless behavior.|騎士因不忠的行為而受到懲罰。|その騎士は不誠実な行いのために罰せられた。
+falsetto|n.|假音；假聲歌手|89|裏声；仮声|b|The singer reached a high falsetto at the end of the song.|歌手在歌曲結尾唱到了高亢的假聲。|歌手は曲の終わりで高いファルセットに達した。
 fatwa|n.|法學家的裁決|89|ファトワ|b|||
-feller|n.|伐木工；傢伙|89|木こり；やつ|h|||
+feller|n.|伐木工；傢伙|89|木こり；やつ|h|The old feller sat on the porch and smiled at us.|那位老先生坐在門廊上對我們微笑。|その老人はポーチに座って私たちに微笑んだ。
 filial|adj.|子女的；當做子女的；孝順的|89|子としての；孝行な|h|When one would be filial, one's parents are gone.||孝行したいときに親はなし。
 firecracker|n.|爆竹；鞭炮|89|爆竹|a|The firecrackers for New Year's Eve are similar to the firecrackers for weddings.||除夜の爆竹は、結婚式の爆竹のようである。
 fireside|n.|爐邊；家庭；家庭生活；在火爐邊的|89|炉端；炉辺|b|After he had finished his work, he would read and study by the fireside.||彼は仕事を終えると、炉辺で本を読み勉強したものだった。
 fisted|adj.|有拳頭的；握成拳頭的|89|拳を握った；こぶしのある|h|||
-fiver|n.|五鎊；票面為五鎊的鈔票；票面為五元的鈔票|89|五ポンド紙幣；五ドル紙幣|h|||
+fiver|n.|五鎊；票面為五鎊的鈔票；票面為五元的鈔票|89|五ポンド紙幣；五ドル紙幣|h|He handed the cashier a fiver for the sandwich.|他拿了一張五英鎊鈔票給收銀員買三明治。|彼は店員にサンドイッチの代金として五ポンド札を渡した。
 flabbergasted|adj.|目瞪口呆；驚愕|89|唖然とした；仰天した|h|Everyone was just flabbergasted that she was able to get pregnant at 48.|她48歲懷上了孩子，所有人都目瞪口呆。|
-flanker|n.|側面堡壘；側面部隊；側衝|89|側面陣地；側面部隊；側面攻撃|h|||
-flog|v.|鞭打；鞭策；嚴厲的批評|89|鞭で打つ；厳しく批判する|h|||
-fluorine|n.|氟|89|フッ素|b|||
-forbearance|n.|節制；自制；忍耐|89|忍耐；自制|b|||
-forehand|n.|正打；正擊；正打的|89|フォアハンド；フォア|a|||
+flanker|n.|側面堡壘；側面部隊；側衝|89|側面陣地；側面部隊；側面攻撃|h|The flanker ran fast down the side of the field.|邊鋒沿著球場邊線快速奔跑。|フランカーはフィールドの側面を速く走った。
+flog|v.|鞭打；鞭策；嚴厲的批評|89|鞭で打つ；厳しく批判する|h|The shop tried to flog old goods at a big discount.|商店試圖以大折扣兜售舊貨。|その店は古い品物を大幅に値引きして売りさばこうとした。
+fluorine|n.|氟|89|フッ素|b|Fluorine is added to some toothpaste to protect teeth.|有些牙膏會添加氟來保護牙齒。|一部の歯磨き粉には歯を守るためにフッ素が加えられている。
+forbearance|n.|節制；自制；忍耐|89|忍耐；自制|b|The teacher showed great forbearance with the noisy class.|老師對吵鬧的班級展現了極大的忍耐。|先生は騒がしいクラスに対してとても寛容だった。
+forehand|n.|正打；正擊；正打的|89|フォアハンド；フォア|a|She hit a strong forehand across the court.|她打出一記強勁的正手拍穿越球場。|彼女はコートの向こうへ強いフォアハンドを打った。
 foreskin|n.|包皮|89|包皮|b|||
 fornication|n.|私通；通姦|89|姦淫；私通|b|||
-foursquare|adj.|正方形的；直爽的；堅定的；正方形地|89|正方形の；率直な；堅固な|h|||
-frailty|n.|弱點；脆弱；意志薄弱|89|もろさ；弱点；意志の弱さ|h|||
-freemasonry|n.|同病相憐；共濟會的組織會員|89|フリーメイソン|b|||
+foursquare|adj.|正方形的；直爽的；堅定的；正方形地|89|正方形の；率直な；堅固な|h|The old house was foursquare and solid.|那棟老房子方方正正，非常堅固。|その古い家は四角くてがっしりしていた。
+frailty|n.|弱點；脆弱；意志薄弱|89|もろさ；弱点；意志の弱さ|h|The play explores human frailty and forgiveness.|這齣戲探討人性的脆弱與寬恕。|その劇は人間の弱さと許しを描いている。
+freemasonry|n.|同病相憐；共濟會的組織會員|89|フリーメイソン|b|There is a sense of freemasonry among the old sailors.|老水手之間有一種同伴情誼。|年老いた船乗りたちの間には仲間意識がある。
 frisk|v.|搜身；嬉戲|89|ボディチェックする；はしゃぐ|h|I don't like frisk searches.|我討厭搜身檢查。|ボディチェックが嫌い。
 fuchsia|n.|倒掛金鐘屬植物|89|フクシア|b|Your kite's four colors: pink, red, fuchsia, and purple.||きみの凧は４色だ。ピンク、赤、フューシャ、紫。
-fugue|n.|賦格曲；神遊；譜賦格曲|89|フーガ|a|||
-fungicide|n.|殺真菌劑|89|殺菌剤|h|||
-futurist|n.|未來派畫家；未來主義者|89|未来派の画家；未来主義者|h|||
+fugue|n.|賦格曲；神遊；譜賦格曲|89|フーガ|a|The organist played a fugue by Bach.|管風琴手演奏了一首巴哈的賦格曲。|オルガン奏者はバッハのフーガを演奏した。
+fungicide|n.|殺真菌劑|89|殺菌剤|h|The farmer sprayed a fungicide on the grapes.|農夫在葡萄上噴灑了殺菌劑。|農家はブドウに殺菌剤を散布した。
+futurist|n.|未來派畫家；未來主義者|89|未来派の画家；未来主義者|h|The futurist painter loved speed and machines.|這位未來派畫家熱愛速度與機器。|未来派の画家はスピードと機械を愛した。
 ganja|n.|大麻；大麻雌花頂部|89|大麻；大麻の花穂|h|||
-garbled|adj.|斷章取義的；曲解的；篡改的|89|意図を歪めた；改ざんされた|h|||
-gazebo|n.|眺望臺；陽臺|89|ガゼボ|b|||
-gelding|n.|閹割的動物；太監；去勢的人|89|去勢された動物；去勢馬|h|||
+garbled|adj.|斷章取義的；曲解的；篡改的|89|意図を歪めた；改ざんされた|h|The message was garbled by a bad phone line.|電話線路不良，使訊息變得混亂難懂。|電話線が悪くてメッセージが混乱して聞き取れなかった。
+gazebo|n.|眺望臺；陽臺|89|ガゼボ|b|We had tea in a white gazebo in the garden.|我們在花園裡的白色涼亭喝茶。|私たちは庭の白いあずまやでお茶を飲んだ。
+gelding|n.|閹割的動物；太監；去勢的人|89|去勢された動物；去勢馬|h|The farmer rode a gelding across the field.|農夫騎著一匹閹馬穿過田野。|農夫は去勢された馬に乗って野原を横切った。
 gladiator|n.|鬥士；鬥劍者；爭論者|89|グラディエーター|b|Gladiators fought in the Colosseum.|角鬥士在羅馬競技場中搏鬥。|
-glittery|adj.|閃光的；閃爍的|89|きらきら光る；きらびやかな|h|||
-globular|adj.|球狀的；小球狀的；由小球形成的|89|球状の；小球状の|h|||
-gnome|n.|格言；箴言；侏儒|89|ノーム；小人；格言|v|||
-goalless|adj.|零比零的|89|無得点の；零対零の|h|||
+glittery|adj.|閃光的；閃爍的|89|きらきら光る；きらびやかな|h|She wore a dress with glittery stars on it.|她穿了一件上面有閃亮星星的洋裝。|彼女はきらきらした星のついたドレスを着ていた。
+globular|adj.|球狀的；小球狀的；由小球形成的|89|球状の；小球状の|h|The scientist studied the globular shape of the cells.|科學家研究了細胞的球狀形態。|科学者は細胞の球状の形を調べた。
+gnome|n.|格言；箴言；侏儒|89|ノーム；小人；格言|v|A garden gnome stood beside the pond.|一尊花園小矮人立在池塘旁。|庭の小人の置物が池のそばに立っていた。
+goalless|adj.|零比零的|89|無得点の；零対零の|h|The match ended in a goalless draw.|比賽以零比零平手收場。|試合は無得点引き分けに終わった。
 gob|n.|凝塊；水兵；吐；啐|89|塊；水兵；唾|h|||
 goddam|adj.|詛咒的；討厭的|89|くそったれの；いまいましい|h|||
-golly|int.|呀；天哪；發誓；神|89|おやまあ；なんてこった|h|||
+golly|int.|呀；天哪；發誓；神|89|おやまあ；なんてこった|h|"Golly, that was a huge fish!" the boy shouted.|「哇，那條魚真大！」男孩喊道。|「うわあ、なんて大きな魚だ！」と少年は叫んだ。
 gonorrhea|n.|淋病|89|淋病|b|||
-gossamer|n.|小蜘蛛網；蛛絲；薄紗；薄弱的|89|蜘蛛の糸；薄い布；はかない|h|||
+gossamer|n.|小蜘蛛網；蛛絲；薄紗；薄弱的|89|蜘蛛の糸；薄い布；はかない|h|A thin gossamer web shimmered in the morning light.|一張輕薄的蛛絲網在晨光中閃爍。|薄いクモの糸が朝の光の中できらめいた。
 grammatically|adv.|符合語法規則地|89|文法的に|h|Strictly speaking, this sentence is grammatically incorrect.|嚴格地講,這句話語法上有錯誤。|厳密に言うと、この文は文法的に正しくない。
 gratefully|adv.|感激地|89|感謝して|h|Any comments will be gratefully appreciated.||どんなご意見でもありがたく承ります。
-gunnery|n.|火炮製造與射擊學；射擊；炮擊|89|砲術|b|||
+gunnery|n.|火炮製造與射擊學；射擊；炮擊|89|砲術|b|The soldier studied gunnery at the military academy.|那名士兵在軍校學習砲術。|その兵士は士官学校で砲術を学んだ。
 gutsy|adj.|有勇氣的；有力量的|89|度胸のある；気骨のある|h|People are cool when they're gutsy, doesn't matter if they're men or women.||男でも女でも腹が据わっているってのはカッコいいですよね。
-hairdo|n.|束髮；髮式；作頭髮|89|髪型|b|||
-handiwork|n.|手工；手工藝|89|手仕事；細工|d|||
-harrier|n.|越野賽馬者；搶劫者；蹂躪者|89|ハリアー|b|||
-haulage|n.|拖曳；運費；牽引量|89|運搬；運送料；牽引力|h|||
-headland|n.|陸岬；未耕地|89|岬；休耕地|d|||
-heckle|v.|詰問；以麻梳梳理；激烈質問；針排|89|野次を飛ばす；問い詰める|d|||
+hairdo|n.|束髮；髮式；作頭髮|89|髪型|b|She spent an hour on her hairdo before the wedding.|婚禮前她花了一個小時整理髮型。|彼女は結婚式の前に髪型に一時間かけた。
+handiwork|n.|手工；手工藝|89|手仕事；細工|d|The quilt was the handiwork of my grandmother.|這條被子是我外婆的手工製品。|そのキルトは祖母の手仕事だった。
+harrier|n.|越野賽馬者；搶劫者；蹂躪者|89|ハリアー|b|A harrier flew low over the empty field.|一隻鷂飛過空曠的田野上空。|チュウヒが何もない畑の上を低く飛んだ。
+haulage|n.|拖曳；運費；牽引量|89|運搬；運送料；牽引力|h|The haulage of goods by road costs more than by sea.|陸路貨運比海運花費更多。|陸路での貨物輸送は海上輸送より費用がかかる。
+headland|n.|陸岬；未耕地|89|岬；休耕地|d|The lighthouse stands on a rocky headland.|燈塔矗立在多岩石的岬角上。|灯台は岩の多い岬に立っている。
+heckle|v.|詰問；以麻梳梳理；激烈質問；針排|89|野次を飛ばす；問い詰める|d|The audience began to heckle the speaker.|觀眾開始對演講者起鬨。|聴衆は講演者にやじを飛ばし始めた。
 hedgehog|n.|豪豬；刺蝟；難交朋友的人|89|はりねずみ；ヘッジホッグ|b|She says that she's never seen hedgehogs with ears.|她說她從未見過有耳朵的刺蝟。|
-heuristic|adj.|啟發式的；探索的；啟發式教育法|89|ヒューリスティック|b|||
-hick|n.|鄉下人；土頭土腦的人；反應遲鈍的人|89|田舎者；野暮な人；反応の鈍い人|d|||
-highbrow|n.|文化修養高的人；賣弄知識的人；自炫博學的；知識分子的|89|知識人の；インテリぶった；教養の高い|v|||
-hombre|n.|男人；傢伙；西班牙系的人|89|男；やつ；スペイン系の男|h|||
-homeward|adj.|在歸途上的；向家的；在歸途上；向家地|89|帰途の；家路につく；家へ向かって|h|||
+heuristic|adj.|啟發式的；探索的；啟發式教育法|89|ヒューリスティック|b|She used a heuristic method to solve the puzzle.|她用啟發式方法解開了這道謎題。|彼女はパズルを解くために発見的な方法を使った。
+hick|n.|鄉下人；土頭土腦的人；反應遲鈍的人|89|田舎者；野暮な人；反応の鈍い人|d|The city boy felt out of place in the small hick town.|那個城市男孩在偏僻的鄉下小鎮覺得格格不入。|都会育ちの少年は田舎の小さな町で場違いに感じた。
+highbrow|n.|文化修養高的人；賣弄知識的人；自炫博學的；知識分子的|89|知識人の；インテリぶった；教養の高い|v|He enjoys highbrow music like opera and classical piano.|他喜歡歌劇和古典鋼琴這類高雅的音樂。|彼はオペラやクラシックピアノのような高尚な音楽を楽しむ。
+hombre|n.|男人；傢伙；西班牙系的人|89|男；やつ；スペイン系の男|h|The old hombre tipped his hat and walked on.|那位老先生舉了舉帽子便繼續往前走。|年配の男は帽子に手をやり、歩き続けた。
+homeward|adj.|在歸途上的；向家的；在歸途上；向家地|89|帰途の；家路につく；家へ向かって|h|The tired workers took the homeward road at sunset.|疲憊的工人們在日落時踏上了回家的路。|疲れた労働者たちは夕暮れに家路についた。
 homicidal|adj.|殺人的|89|殺人の；殺人を犯しそうな|h|||
-homology|n.|相同；異體同形；同族關係|89|ホモロジー|b|||
-hooligan|n.|小流氓|89|フーリガン|b|||
-humerus|n.|肱骨|89|上腕骨|d|||
-humongous|adj.|<俚>極大的；其大無比的|89|巨大な；とてつもない|h|||
+homology|n.|相同；異體同形；同族關係|89|ホモロジー|b|The homology between the two species shows a common ancestor.|這兩個物種之間的同源性顯示它們有共同的祖先。|二つの種の相同性は共通の祖先を示している。
+hooligan|n.|小流氓|89|フーリガン|b|The hooligan broke a window and ran away.|那個小混混打破一扇窗戶就跑了。|そのフーリガンは窓を割って逃げた。
+humerus|n.|肱骨|89|上腕骨|d|The humerus is the long bone in the upper arm.|肱骨是上臂的長骨。|上腕骨は上腕にある長い骨だ。
+humongous|adj.|<俚>極大的；其大無比的|89|巨大な；とてつもない|h|They ordered a humongous pizza for the whole team.|他們為整個團隊訂了一個超大的披薩。|彼らはチーム全員のためにとても大きなピザを注文した。
 hunchback|n.|駝背|89|猫背の人|b|||
 hunky|adj.|健壯性感的|89|たくましい|h|||
 hyacinth|n.|風信子；風信子石；紅鋯石|89|ヒヤシンス|b|A hyacinth bloomed in the flowerpot.||鉢植えのヒヤシンスが花を咲かせた。
-hydroxyl|n.|氫氧根|89|水酸基|h|||
-hypertrophy|n.|肥大；過度增大；過度膨脹|89|肥大；過度の増大|d|||
-ibid|adv.|如上；同前|89|同上；同書|d|||
-iceman|n.|零售冰的人；製冰的人|89|氷売り；製氷業者|h|||
-immunodeficiency|n.|免疫缺陷；免疫缺損|89|免疫不全；免疫欠乏|d|||
-impersonator|n.|演員；模擬藝人|89|物まね芸人；演技者|h|||
-impugn|v.|責難；抨擊；攻擊|89|非難する；疑問視する；攻撃する|h|||
+hydroxyl|n.|氫氧根|89|水酸基|h|A hydroxyl group is made of one oxygen and one hydrogen.|羥基由一個氧和一個氫組成。|水酸基は酸素一つと水素一つからできている。
+hypertrophy|n.|肥大；過度增大；過度膨脹|89|肥大；過度の増大|d|Muscle hypertrophy happens when you train regularly.|規律訓練時，肌肉會出現肥大。|定期的に鍛えると筋肉の肥大が起こる。
+ibid|adv.|如上；同前|89|同上；同書|d|The footnote read "ibid., page 45."|腳註寫著「同上，第四十五頁」。|脚注には「同書、四十五ページ」とあった。
+iceman|n.|零售冰的人；製冰的人|89|氷売り；製氷業者|h|The iceman delivered large blocks of ice to the houses.|送冰的人把大塊冰送到各家各戶。|氷屋は大きな氷の塊を各家庭に届けた。
+immunodeficiency|n.|免疫缺陷；免疫缺損|89|免疫不全；免疫欠乏|d|The disease causes immunodeficiency and makes people sick often.|這種疾病會造成免疫缺陷，使人常常生病。|その病気は免疫不全を引き起こし、人をよく病気にする。
+impersonator|n.|演員；模擬藝人|89|物まね芸人；演技者|h|The impersonator sang just like the famous singer.|那位模仿藝人唱得跟那位著名歌手一模一樣。|ものまね芸人は有名な歌手そっくりに歌った。
+impugn|v.|責難；抨擊；攻擊|89|非難する；疑問視する；攻撃する|h|Critics tried to impugn the judge's honesty.|批評者試圖質疑法官的誠信。|批判者たちは裁判官の誠実さを疑問視しようとした。
 incestuous|adj.|近親相姦的；亂倫的|89|近親相姦の；閉鎖的な|h|||
-incrementally|adv.|逐漸地|89|段階的に；少しずつ|h|||
-indecipherable|adj.|辨讀不出的；破譯不出的；無法解釋的|89|判読できない；解読不能な|h|||
-infinitesimal|adj.|極小的；極微的；無限小的；極小量|89|極めて小さい；無限小の；極小量|h|||
-iniquity|n.|不公正；不公正行為|89|不正；邪悪|b|||
-initiator|n.|創始者；首倡者；引爆藥|89|開始者；発起人；起爆薬|v|||
-inlaid|adj.|嵌入的；鑲嵌的；鑲飾的|89|象嵌の；はめ込まれた|h|||
-innkeeper|n.|小旅館老闆；客棧老闆|89|旅館の主人；宿屋の主人|h|||
-inshore|adj.|近海岸的；向陸的；近海岸；向陸地|89|沿岸の；岸に寄った；沿岸へ|h|||
+incrementally|adv.|逐漸地|89|段階的に；少しずつ|h|The system improved incrementally over several years.|這個系統在好幾年間逐步改進。|そのシステムは数年にわたって少しずつ改善された。
+indecipherable|adj.|辨讀不出的；破譯不出的；無法解釋的|89|判読できない；解読不能な|h|His handwriting was indecipherable to everyone.|他的字跡對每個人來說都無法辨認。|彼の字は誰にも読み取れなかった。
+infinitesimal|adj.|極小的；極微的；無限小的；極小量|89|極めて小さい；無限小の；極小量|h|The difference between the two numbers is infinitesimal.|這兩個數字之間的差異微乎其微。|二つの数の差はごくわずかだ。
+iniquity|n.|不公正；不公正行為|89|不正；邪悪|b|The preacher spoke about the iniquity of greed.|傳道者談到貪婪的不義。|説教者は強欲の不正について語った。
+initiator|n.|創始者；首倡者；引爆藥|89|開始者；発起人；起爆薬|v|The initiator of the plan was a young engineer.|這項計畫的發起人是一位年輕的工程師。|その計画の発案者は若い技術者だった。
+inlaid|adj.|嵌入的；鑲嵌的；鑲飾的|89|象嵌の；はめ込まれた|h|The table was inlaid with pieces of white shell.|桌面上鑲嵌著白色貝殼片。|そのテーブルには白い貝殻の破片がはめ込まれていた。
+innkeeper|n.|小旅館老闆；客棧老闆|89|旅館の主人；宿屋の主人|h|The innkeeper welcomed the travelers with warm soup.|旅館老闆用熱湯迎接旅客們。|宿屋の主人は温かいスープで旅人たちを迎えた。
+inshore|adj.|近海岸的；向陸的；近海岸；向陸地|89|沿岸の；岸に寄った；沿岸へ|h|Small fishing boats stayed in the inshore waters.|小漁船停留在近岸水域。|小さな漁船は沿岸の海域にとどまっていた。
 insufficiency|n.|不充分；不足；不適當|89|不足|a|The drought led to an insufficiency of food.||旱魃は食糧不足を招いた。
-interagency|adj.|跨部門的|89|省庁間の；機関間の|h|||
-intergenerational|adj.|兩代人之間的|89|世代間の|h|||
-intermingle|v.|混入；滲入；摻雜；使混合|89|混じり合う；混ぜ合わせる|d|||
-interrelated|adj.|相關的|89|相互に関連した|h|||
+interagency|adj.|跨部門的|89|省庁間の；機関間の|h|An interagency team handled the emergency.|一個跨機構的小組處理了這起緊急事件。|省庁間のチームがその緊急事態に対処した。
+intergenerational|adj.|兩代人之間的|89|世代間の|h|The book looks at intergenerational relationships in families.|這本書探討家庭中跨世代的關係。|その本は家族の世代間の関係を扱っている。
+intermingle|v.|混入；滲入；摻雜；使混合|89|混じり合う；混ぜ合わせる|d|At the festival, people from many countries intermingle freely.|在慶典上，來自許多國家的人自在地交流往來。|その祭りでは多くの国の人々が自由に入り混じる。
+interrelated|adj.|相關的|89|相互に関連した|h|The two problems are closely interrelated.|這兩個問題密切相關。|その二つの問題は密接に関連している。
 intifada|n.|以色列佔領區的巴勒斯坦人暴動|89|インティファーダ|b|||
-intracranial|adj.|顱內的|89|頭蓋内の|h|||
-invective|n.|惡言漫罵；臭罵；漫罵的；非難的|89|罵詈雑言；痛罵|d|||
-inwardly|adv.|在內部；向中心；向內|89|内心で；内側へ|h|||
-iota|n.|希臘字母第9位；極微小|89|ごく少量；ギリシャ文字のイオタ|h|||
-irritant|adj.|刺激的；刺激性的；刺激物；刺激劑|89|刺激物；刺激性の|h|||
-italic|adj.|斜體的；斜體字；斜體|89|イタリック体；斜体の|v|||
-jamb|n.|門窗側壁；側柱|89|戸口の側柱；窓枠の側柱|h|||
-jarring|adj.|輾軋的；刺耳的；不和諧的；輾軋聲|89|耳障りな；調和を欠いた|h|||
-jaundice|n.|黃疸；偏見；乖僻；使患黃疸|89|黄疸|b|||
-jiggle|v.|輕搖；微動|89|揺らす；小刻みに動かす|h|||
-joiner|n.|細工木匠；接合者；接合物|89|建具職人；接合するもの|h|||
+intracranial|adj.|顱內的|89|頭蓋内の|h|The doctor checked for intracranial pressure after the fall.|跌倒後，醫生檢查了顱內壓力。|転倒の後、医師は頭蓋内圧を調べた。
+invective|n.|惡言漫罵；臭罵；漫罵的；非難的|89|罵詈雑言；痛罵|d|The speaker shouted invective at the crowd.|演講者對群眾破口大罵。|話し手は群衆に罵声を浴びせた。
+inwardly|adv.|在內部；向中心；向內|89|内心で；内側へ|h|Inwardly, she was very nervous, but she smiled.|她內心非常緊張，卻仍微笑著。|内心はとても緊張していたが、彼女は微笑んだ。
+iota|n.|希臘字母第9位；極微小|89|ごく少量；ギリシャ文字のイオタ|h|There is not an iota of truth in his story.|他的故事裡沒有一絲真實。|彼の話には真実のかけらもない。
+irritant|adj.|刺激的；刺激性的；刺激物；刺激劑|89|刺激物；刺激性の|h|Smoke can be an irritant to the eyes.|煙可能會刺激眼睛。|煙は目への刺激物になりうる。
+italic|adj.|斜體的；斜體字；斜體|89|イタリック体；斜体の|v|The title was printed in italic letters.|標題是用斜體字印的。|タイトルは斜体の文字で印刷されていた。
+jamb|n.|門窗側壁；側柱|89|戸口の側柱；窓枠の側柱|h|She leaned against the door jamb and waited.|她靠在門框上等待。|彼女はドア枠にもたれて待った。
+jarring|adj.|輾軋的；刺耳的；不和諧的；輾軋聲|89|耳障りな；調和を欠いた|h|The jarring noise of the drill woke everyone up.|電鑽刺耳的噪音把大家都吵醒了。|ドリルの耳障りな音で皆が目を覚ました。
+jaundice|n.|黃疸；偏見；乖僻；使患黃疸|89|黄疸|b|The baby was treated for jaundice after birth.|寶寶出生後接受了黃疸的治療。|赤ちゃんは生後、黄疸の治療を受けた。
+jiggle|v.|輕搖；微動|89|揺らす；小刻みに動かす|h|Don't jiggle the table while I am drawing.|我畫畫時別晃桌子。|私が絵を描いている間、テーブルを揺らさないで。
+joiner|n.|細工木匠；接合者；接合物|89|建具職人；接合するもの|h|The joiner built a wooden cabinet for the kitchen.|細木工為廚房做了一個木櫃。|建具職人は台所用の木製の戸棚を作った。
 joyfully|adv.|高興地；喜悅地|89|喜んで；うれしそうに|h|My criterion is the ability to work joyfully.||私の判断の基準は楽しく働く能力だ。
-jubilation|n.|歡呼；喜歡；慶祝|89|歓喜；大喜び|d|||
-jurist|n.|法學家；法律學者；法律著作家|89|法学者|b|||
-kibbutz|n.|集體農場|89|キブツ|b|||
-kitsch|n.|粗劣作品；迎合低階趣味的作品|89|キッチュ|b|||
-knotty|adj.|有結的；多節的；多瘤的|89|節の多い；難解な；厄介な|h|||
+jubilation|n.|歡呼；喜歡；慶祝|89|歓喜；大喜び|d|There was jubilation in the streets after the victory.|勝利之後，街頭一片歡騰。|勝利の後、通りは歓喜に包まれた。
+jurist|n.|法學家；法律學者；法律著作家|89|法学者|b|The famous jurist wrote a book about the law.|那位著名的法學家寫了一本關於法律的書。|その有名な法学者は法律についての本を書いた。
+kibbutz|n.|集體農場|89|キブツ|b|They spent a summer working on a kibbutz.|他們在集體農場工作了一個夏天。|彼らはキブツで働いて一夏を過ごした。
+kitsch|n.|粗劣作品；迎合低階趣味的作品|89|キッチュ|b|The gift shop sold a lot of kitsch souvenirs.|禮品店賣了許多俗氣的紀念品。|そのギフトショップは俗悪な土産物をたくさん売っていた。
+knotty|adj.|有結的；多節的；多瘤的|89|節の多い；難解な；厄介な|h|We faced a knotty problem with no easy answer.|我們面臨一個棘手、沒有簡單答案的難題。|私たちは簡単な答えのない厄介な問題に直面した。
 labia|n.|陰唇|89|陰唇|d|||
-laconic|adj.|簡潔的；簡明的|89|口数の少ない；簡潔な|b|||
-lactate|v.|分泌乳汁；授乳；乳酸鹽|89|乳酸塩；乳を分泌する|h|||
-lanky|adj.|瘦長的|89|ひょろ長い|d|||
-lassie|n.|少女；姑娘；戀人|89|少女；娘；恋人|h|||
+laconic|adj.|簡潔的；簡明的|89|口数の少ない；簡潔な|b|His laconic reply was just one word: "Fine."|他簡短的回答只有一個詞：「好。」|彼の簡潔な返事は「いいよ」の一言だけだった。
+lactate|v.|分泌乳汁；授乳；乳酸鹽|89|乳酸塩；乳を分泌する|h|Mothers lactate to feed their babies.|母親會分泌乳汁來哺育寶寶。|母親は赤ちゃんに与えるために母乳を出す。
+lanky|adj.|瘦長的|89|ひょろ長い|d|The lanky boy was taller than all his classmates.|那個瘦高的男孩比所有同學都高。|ひょろ長い少年はクラスの誰よりも背が高かった。
+lassie|n.|少女；姑娘；戀人|89|少女；娘；恋人|h|The old song was about a bonny lassie from Scotland.|那首老歌唱的是一位來自蘇格蘭的漂亮姑娘。|その古い歌はスコットランドの可愛い娘についてのものだった。
 lather|n.|肥皂泡；塗以肥皂泡|89|泡；石けんの泡を立てる|d|I like this detergent because it lathers well.||この洗剤、泡立ちがいいから気に入ってる。
-lawnmower|n.|刈割者；草坪割草機；割草機|89|芝刈り機|d|||
-laxative|adj.|通便的；輕度腹瀉的；通瀉劑；緩瀉藥|89|下剤；腹下し|b|||
+lawnmower|n.|刈割者；草坪割草機；割草機|89|芝刈り機|d|He cut the grass with a new lawnmower.|他用新的割草機剪草。|彼は新しい芝刈り機で芝を刈った。
+laxative|adj.|通便的；輕度腹瀉的；通瀉劑；緩瀉藥|89|下剤；腹下し|b|The doctor gave her a mild laxative.|醫生給了她一種溫和的瀉藥。|医師は彼女に軽い下剤を出した。
 lazily|adv.|懶洋洋地|89|のんびりと；怠けて|h|The red fish is swimming lazily in the lake.|紅色的魚在湖裡懶洋洋地游泳。|
-leadoff|n.|開始；著手；第一拳|89|始まり；先頭打者；先制の一撃|h|||
-leaved|adj.|有葉的|89|葉のある|h|||
-lettered|adj.|標有字母的；有學問的；有文化修養的|89|学識のある；文字の書かれた|h|||
-libretto|n.|歌詞集；劇本|89|リブレット|b|||
-lifeblood|n.|鮮血；血；生機的根源|89|生命線；活力源|b|||
+leadoff|n.|開始；著手；第一拳|89|始まり；先頭打者；先制の一撃|h|The song was the leadoff track on the album.|這首歌是專輯的開場曲。|その曲はアルバムの一曲目だった。
+leaved|adj.|有葉的|89|葉のある|h|The tree has large, broad-leaved branches.|這棵樹有寬大多葉的枝條。|その木には幅広い葉をつけた枝がある。
+lettered|adj.|標有字母的；有學問的；有文化修養的|89|学識のある；文字の書かれた|h|The lettered sign above the shop was painted gold.|店鋪上方刻有字母的招牌漆成了金色。|店の上の文字入りの看板は金色に塗られていた。
+libretto|n.|歌詞集；劇本|89|リブレット|b|The opera's libretto was written by a famous poet.|這齣歌劇的劇本由一位著名詩人撰寫。|そのオペラの台本は有名な詩人によって書かれた。
+lifeblood|n.|鮮血；血；生機的根源|89|生命線；活力源|b|Rivers are the lifeblood of the region.|河流是這個地區的命脈。|川はその地域の生命線だ。
 lifter|n.|舉起的人；賊；升降機|89|持ち上げる人；泥棒；リフト|h|Tom looked like a weight lifter.||トムは重量挙げの選手みたいだったよ。
-linguistically|adv.|語言學方面|89|言語学的に|h|||
-lithography|n.|平版印刷術|89|リソグラフィー|b|||
-littoral|adj.|海濱的；湖岸的；沿海的；沿海地|89|沿岸の；沿岸地帯|h|||
+linguistically|adv.|語言學方面|89|言語学的に|h|Linguistically, the two languages are very close.|就語言學而言，這兩種語言非常接近。|言語学的には、その二つの言語はとても近い。
+lithography|n.|平版印刷術|89|リソグラフィー|b|Lithography was once the main method of printing posters.|平版印刷術曾是印製海報的主要方式。|リトグラフはかつてポスターを印刷する主な方法だった。
+littoral|adj.|海濱的；湖岸的；沿海的；沿海地|89|沿岸の；沿岸地帯|h|Many birds live in the littoral zone of the lake.|許多鳥類棲息在湖泊的沿岸地帶。|多くの鳥が湖の沿岸帯に生息している。
 lop|v.|剪；砍伐；斬；下垂|89|切り落とす；剪定する；垂れ下がる|h|I went with lopping most of my hair off.||髪をバッサリ切ってみた。
-loveless|adj.|無愛情的；不可愛的|89|愛のない；愛情に欠けた|h|||
-luge|n.|的仰臥小雪撬；坐小雪橇滑雪|89|リュージュ|a|||
-lumberjack|n.|伐木工人；板材上垛裝置|89|木こり；伐採作業員|d|||
-lye|n.|灰汁；鹼液|89|灰汁；アルカリ液|v|||
-lysine|n.|賴氨酸|89|リジン|b|||
-madhouse|n.|精神病院；極為吵鬧的場所|89|精神病院；大混乱の場所|h|||
-maharaja|n.|印度王公；土幫主|89|マハラジャ|b|||
-majorly|adv.|非常地；極端地|89|大いに；非常に|h|||
-malfeasance|n.|不正當；不法行為；壞事|89|不正行為；背任行為|h|||
-manicured|adj.|修剪整齊的|89|手入れの行き届いた；きれいに刈り込まれた|h|||
-marionette|n.|牽線木偶|89|マリオネット|b|||
-mastectomy|n.|乳房切除術|89|乳房切除術|d|||
-matriarch|n.|女家長；女族長|89|女家長；女族長|h|||
-measly|adj.|少得可憐的；患麻疹的|89|わずかな；麻疹にかかった|h|||
-mesquite|n.|豆科灌木|89|メスキート；マメ科の低木|d|||
-mimosa|n.|含羞草|89|ミモザ；おじぎそう|b|||
-minaret|n.|光塔|89|ミナレット；光塔|b|||
-minty|adj.|有薄荷香的；有薄荷味的|89|ミントの香りの|h|||
+loveless|adj.|無愛情的；不可愛的|89|愛のない；愛情に欠けた|h|The story is about a loveless marriage.|這個故事講的是一段沒有愛情的婚姻。|その物語は愛のない結婚についてのものだ。
+luge|n.|的仰臥小雪撬；坐小雪橇滑雪|89|リュージュ|a|She trained for the luge at the winter sports center.|她在冬季運動中心練習雪橇。|彼女は冬のスポーツセンターでリュージュの練習をした。
+lumberjack|n.|伐木工人；板材上垛裝置|89|木こり；伐採作業員|d|The lumberjack cut down the pine tree with an axe.|伐木工人用斧頭砍倒了松樹。|木こりは斧で松の木を切り倒した。
+lye|n.|灰汁；鹼液|89|灰汁；アルカリ液|v|Soap was once made from animal fat and lye.|肥皂過去是用動物脂肪和鹼液製成的。|石鹸はかつて動物の脂と灰汁から作られた。
+lysine|n.|賴氨酸|89|リジン|b|Lysine is an amino acid we get from food.|離胺酸是我們從食物中獲得的一種胺基酸。|リジンは私たちが食べ物から得るアミノ酸だ。
+madhouse|n.|精神病院；極為吵鬧的場所|89|精神病院；大混乱の場所|h|The kitchen was a madhouse at dinner time.|晚餐時間廚房裡亂成一團。|夕食の時間、台所は大混乱だった。
+maharaja|n.|印度王公；土幫主|89|マハラジャ|b|The maharaja lived in a grand palace.|那位大君住在一座宏偉的宮殿裡。|マハラジャは壮大な宮殿に住んでいた。
+majorly|adv.|非常地；極端地|89|大いに；非常に|h|I majorly messed up my math test.|我數學考試考得糟透了。|数学のテストを大失敗してしまった。
+malfeasance|n.|不正當；不法行為；壞事|89|不正行為；背任行為|h|The mayor was accused of malfeasance in office.|市長被指控在任內有不法行為。|市長は在職中の不正行為で告発された。
+manicured|adj.|修剪整齊的|89|手入れの行き届いた；きれいに刈り込まれた|h|She had neatly manicured nails.|她的指甲修剪得整整齊齊。|彼女の爪は整えられていて手入れが行き届いていた。
+marionette|n.|牽線木偶|89|マリオネット|b|The child played with a wooden marionette.|孩子玩著一個木製的牽線木偶。|子どもは木製のマリオネットで遊んだ。
+mastectomy|n.|乳房切除術|89|乳房切除術|d|The doctor explained the options after the mastectomy.|醫生說明了乳房切除術後的各種選擇。|医師は乳房切除術の後の選択肢を説明した。
+matriarch|n.|女家長；女族長|89|女家長；女族長|h|The matriarch of the family led the dinner prayer.|家族的女家長帶領大家進行晚餐前的祈禱。|一家の女家長が夕食前の祈りを導いた。
+measly|adj.|少得可憐的；患麻疹的|89|わずかな；麻疹にかかった|h|He gave me a measly slice of cake.|他給了我一小片少得可憐的蛋糕。|彼は私にほんのわずかなケーキ一切れをくれた。
+mesquite|n.|豆科灌木|89|メスキート；マメ科の低木|d|The meat was grilled over mesquite wood.|肉用牧豆樹木材燒烤。|肉はメスキートの木で焼かれた。
+mimosa|n.|含羞草|89|ミモザ；おじぎそう|b|The mimosa closes its leaves when you touch it.|含羞草被碰到時會合起葉子。|オジギソウは触れると葉を閉じる。
+minaret|n.|光塔|89|ミナレット；光塔|b|A tall minaret rose above the old mosque.|一座高高的光塔矗立在古老的清真寺上方。|高いミナレットが古いモスクの上にそびえていた。
+minty|adj.|有薄荷香的；有薄荷味的|89|ミントの香りの|h|I like the minty taste of this tea.|我喜歡這種茶的薄荷味。|私はこのお茶のミントの味が好きだ。
 misinform|v.|提供錯誤訊息|89|誤った情報を与える|h|Our guide misinformed us about the location of the hotel.||案内人は私たちにホテルの場所を間違えて教えた。
-modulator|n.|調節人；調光器；調製器|89|変調器；調節装置|d|||
+modulator|n.|調節人；調光器；調製器|89|変調器；調節装置|d|A modulator changes the signal before sending it.|調變器在發送訊號前會改變訊號。|変調器は信号を送る前にそれを変化させる。
 molester|n.|猥褻者；性騷擾者|89|痴漢；性犯罪者|v|||
-monetization|n.|定為貨幣；作為貨幣；貨幣鑄造|89|収益化；貨幣化|v|||
-monomer|n.|單體|89|モノマー|b|||
-monorail|n.|單軌鐵路|89|モノレール|a|||
-motherly|adj.|母親的|89|母親らしい；母親の|d|||
+monetization|n.|定為貨幣；作為貨幣；貨幣鑄造|89|収益化；貨幣化|v|The monetization of the app brought in new income.|這款應用程式的變現帶來了新的收入。|そのアプリの収益化は新たな収入をもたらした。
+monomer|n.|單體|89|モノマー|b|A monomer is a small molecule that can join with others.|單體是能與其他分子結合的小分子。|モノマーは他の分子と結合できる小さな分子だ。
+monorail|n.|單軌鐵路|89|モノレール|a|We rode the monorail to the airport.|我們搭單軌電車去機場。|私たちはモノレールで空港へ行った。
+motherly|adj.|母親的|89|母親らしい；母親の|d|She gave him a motherly hug.|她給了他一個充滿母愛的擁抱。|彼女は彼に母親のような抱擁をした。
 mouthwash|n.|漱口劑；洗口藥|89|マウスウォッシュ；洗口液|v|The flavors of this brand's mouthwash are weird.|這個牌子的漱口水的味道好怪。|
-muff|n.|暖手筒；笨人；接球失誤；弄糟|89|マフ|b|||
+muff|n.|暖手筒；笨人；接球失誤；弄糟|89|マフ|b|She wore a fur muff to keep her hands warm.|她戴著一個毛皮暖手筒讓雙手保暖。|彼女は手を温めるために毛皮のマフを使っていた。
 mujahideen|n.|穆斯林游擊隊員|89|ムジャヒディン；イスラムの義勇兵|h|||
-munchkin|n.|小不點；小矮人|89|ちびっ子|b|||
-nationalised|adj.|國有化；收歸國有|89|国有化した；国有化された|h|||
-nationalization|n.|同化；歸化；國有化|89|国有化；国営化|d|||
-nauseating|adj.|作嘔的；噁心的；厭惡的|89|吐き気を催させる；不快な|h|||
-neolithic|adj.|新石器時代的|89|新石器時代の|h|||
+munchkin|n.|小不點；小矮人|89|ちびっ子|b|The little munchkin hid behind her mother.|那個小不點躲在媽媽後面。|その小さな子は母親の後ろに隠れた。
+nationalised|adj.|國有化；收歸國有|89|国有化した；国有化された|h|The nationalised railway was put under public control.|這條國有化的鐵路被納入公共管理。|国有化された鉄道は公的な管理下に置かれた。
+nationalization|n.|同化；歸化；國有化|89|国有化；国営化|d|The nationalization of the bank was debated in parliament.|銀行國有化的議題在國會裡引發辯論。|銀行の国有化は議会で議論された。
+nauseating|adj.|作嘔的；噁心的；厭惡的|89|吐き気を催させる；不快な|h|The nauseating smell from the garbage made us leave.|垃圾散發的令人作嘔的氣味使我們離開了。|ごみからの吐き気を催す臭いで私たちはその場を離れた。
+neolithic|adj.|新石器時代的|89|新石器時代の|h|Neolithic people began to farm and build villages.|新石器時代的人們開始耕種並建立村落。|新石器時代の人々は農耕を始め、村を作った。
 nepotism|n.|偏袒親屬；起用親戚|89|ネポティズム|b|Nepotism is quite common in China.|裙帶關係在中國很普遍。|
-nightmarish|adj.|夢魘似的；可怕的；經常使人恐懼的|89|悪夢のような；恐ろしい|h|||
-nihilism|n.|虛無主義；無政府主義|89|ニヒリズム|b|||
+nightmarish|adj.|夢魘似的；可怕的；經常使人恐懼的|89|悪夢のような；恐ろしい|h|The dream was a nightmarish journey through a dark forest.|那個夢是一段穿越黑暗森林的可怕旅程。|その夢は暗い森を抜ける悪夢のような旅だった。
+nihilism|n.|虛無主義；無政府主義|89|ニヒリズム|b|The writer was often accused of nihilism for his bleak stories.|這位作家因為陰鬱的故事常被指責是虛無主義。|その作家は暗い物語のためにしばしばニヒリズムだと非難された。
 northernmost|adj.|最北的|89|最北の|h|The northernmost part of the city is a maze of alleys.||市の最北部の路地は、迷路のように入り組んでいる。
-obliquely|adv.|斜；傾斜；間接|89|斜めに；間接的に|d|||
-occidental|n.|歐美人；西方人；歐美的；西方的|89|西洋人；西洋の|h|||
-ochre|n.|赭石；赭色；塗赭色於|89|オークル|b|||
-oligarch|n.|寡頭政治執政者|89|オリガルヒ|b|||
-ontological|adj.|存在論的；本體論的；實體論的|89|存在論的な|h|||
-opacity|n.|不透明；電波不透過；不透明體|89|不透明さ；不透明性|d|||
-operationally|adv.|運作上；操作上|89|運用上；操作上|h|||
+obliquely|adv.|斜；傾斜；間接|89|斜めに；間接的に|d|She looked obliquely at him without turning her head.|她沒有轉頭，只是斜眼看著他。|彼女は頭を回さずに横目で彼を見た。
+occidental|n.|歐美人；西方人；歐美的；西方的|89|西洋人；西洋の|h|The museum has a gallery of Occidental art.|博物館有一間展示西方藝術的展廳。|その美術館には西洋美術の展示室がある。
+ochre|n.|赭石；赭色；塗赭色於|89|オークル|b|The artist painted the wall in warm ochre.|藝術家把牆漆成溫暖的赭色。|画家は壁を暖かい黄土色に塗った。
+oligarch|n.|寡頭政治執政者|89|オリガルヒ|b|The oligarch controlled much of the country's wealth.|那位寡頭掌握了國家的大部分財富。|そのオリガルヒは国の富の多くを支配していた。
+ontological|adj.|存在論的；本體論的；實體論的|89|存在論的な|h|The philosopher wrote an ontological argument for God.|哲學家寫了一篇關於上帝的本體論論證。|その哲学者は神についての存在論的証明を書いた。
+opacity|n.|不透明；電波不透過；不透明體|89|不透明さ；不透明性|d|The opacity of the glass protects your privacy.|玻璃的不透明性保護了你的隱私。|そのガラスの不透明さがあなたのプライバシーを守る。
+operationally|adv.|運作上；操作上|89|運用上；操作上|h|The new system is operationally ready for use.|新系統在運作上已準備好可以使用了。|新しいシステムは運用上、使える状態にある。
 ophthalmologist|n.|眼科醫師|89|眼科医|a|There are two doctors in his circle of friends, a surgeon and an ophthalmologist.|他的圈子裡有兩人是醫生，一個是外科醫生，另一個是眼科醫生。|彼の友人には医者が二人いる。一人は外科医で、もう一人は眼科医だ。
 opportune|adj.|恰好的；時機適宜的；適當的|89|好都合な；時宜にかなった|h|You have come at an opportune time.||あなたはちょうどよい折に来た。
-optically|adv.|眼睛地；視力地；光學地|89|視覚的に；光学的に|h|||
-orifice|n.|孔口|89|オリフィス|b|||
-origination|n.|開始；起始；起源|89|起源；始まり|h|||
-ornithologist|n.|鳥類學者|89|鳥類学者|d|||
-ouster|n.|驅逐；攆走；剝奪|89|追放；解任|h|||
+optically|adv.|眼睛地；視力地；光學地|89|視覚的に；光学的に|h|The two images are optically identical.|這兩張影像在光學上是一樣的。|その二つの画像は光学的には同じだ。
+orifice|n.|孔口|89|オリフィス|b|Gas escaped through a small orifice in the pipe.|氣體從管子上的一個小孔洩漏出來。|ガスはパイプの小さな穴から漏れた。
+origination|n.|開始；起始；起源|89|起源；始まり|h|The origination of the idea dates back to 1990.|這個想法的起源可追溯到一九九〇年。|そのアイデアの起こりは一九九〇年にさかのぼる。
+ornithologist|n.|鳥類學者|89|鳥類学者|d|The ornithologist counted the birds on the island.|鳥類學家清點了島上的鳥。|鳥類学者は島の鳥を数えた。
+ouster|n.|驅逐；攆走；剝奪|89|追放；解任|h|The ouster of the chairman surprised the whole company.|董事長被趕下台，讓整家公司都很驚訝。|会長の追放は会社全体を驚かせた。
 outlive|v.|比...經久；比...活得長；度過而健在|89|〜より長生きする；生き延びる|h|What accounts for the fact that women outlive men?||女性が男性よりも長生きするのはなぜだろう。
-outshine|v.|光亮強過...；使相形見絀；使失色；發光|89|〜より輝く；〜を凌ぐ|h|||
+outshine|v.|光亮強過...；使相形見絀；使失色；發光|89|〜より輝く；〜を凌ぐ|h|The bright moon seemed to outshine every star.|明亮的月亮似乎使所有星星都黯然失色。|明るい月はどの星よりも輝いて見えた。
 overheat|v.|使過熱；變得過熱|89|過熱させる；過熱する|h|The disadvantage of excellent insulation is that it quickly leads to overheating.||断熱性が優れていることの欠点は、すぐに過熱状態になってしまうということである。
 overpopulation|n.|人口過剩|89|人口過剰|d|Most developing countries are suffering from overpopulation.||たいていの発展途上国は過剰人口で苦しんでいる。
-overzealous|adj.|過分熱忱的|89|熱心すぎる；過激な|h|||
+overzealous|adj.|過分熱忱的|89|熱心すぎる；過激な|h|The overzealous guard checked every bag twice.|那位過度熱心的警衛把每個包包都檢查了兩次。|熱心すぎる警備員はすべてのかばんを二度確認した。
 oxymoron|n.|矛盾修飾法；逆喻|89|撞着語法；矛盾語法|d|The phrase "humanitarian bombing" is an oxymoron.|「人道主義轟炸」一詞是自相矛盾的。|
-palatial|adj.|宮殿似的；宏偉的；堂皇的|89|宮殿のような；壮麗な|h|||
-paleontology|n.|古生物學|89|古生物学|d|||
-palliative|adj.|緩和的；減輕的；掩飾的；辯解|89|一時しのぎの；緩和薬|h|||
-paraffin|n.|石蠟；石蠟烴|89|パラフィン|b|||
-parallelism|n.|平行；對應；類似|89|平行|a|||
+palatial|adj.|宮殿似的；宏偉的；堂皇的|89|宮殿のような；壮麗な|h|They live in a palatial house with a large garden.|他們住在一棟有大花園的宮殿般的宅邸。|彼らは広い庭のある宮殿のような邸宅に住んでいる。
+paleontology|n.|古生物學|89|古生物学|d|Paleontology is the study of ancient life and fossils.|古生物學是研究古代生命與化石的學問。|古生物学は古代の生物と化石を研究する学問だ。
+palliative|adj.|緩和的；減輕的；掩飾的；辯解|89|一時しのぎの；緩和薬|h|The nurse offered palliative care to ease his pain.|護理師提供緩和照護來減輕他的疼痛。|看護師は彼の痛みを和らげる緩和ケアを行った。
+paraffin|n.|石蠟；石蠟烴|89|パラフィン|b|The candle was made of white paraffin wax.|這支蠟燭是用白色石蠟做成的。|そのろうそくは白いパラフィンで作られていた。
+parallelism|n.|平行；對應；類似|89|平行|a|The poem uses parallelism to repeat its main idea.|這首詩運用排比來重複它的主要想法。|その詩は主題を繰り返すために対句法を使っている。
 peasantry|n.|農民；小農地位；農民行為|89|農民層；小作農|h|The tax bore hard on the peasantry.||その税は農民に重くのしかかった。
-pedicure|n.|腳治療；腳治療醫師；修趾甲術；修腳|89|ペディキュア|b|||
-periodontal|adj.|牙齒周圍的；齒根膜的；牙周病學的|89|歯周|b|||
-petroglyph|n.|岩石雕刻；巖畫|89|ペトログリフ|b|||
-petulant|adj.|任性的；暴躁的；易生氣的|89|気難しい；すねた|h|||
-pharmacology|n.|藥理學；藥物學|89|薬理学|d|||
-phenomenology|n.|現象學；現象論|89|現象学|d|||
-philistine|n.|庸人；門外漢；仇敵；俗氣的|89|俗物；無教養な人|d|||
-phonological|adj.|音位學的；音韻學的|89|音韻論の|h|||
-pied|adj.|斑駁的；雜色的；穿花衣服的|89|まだらの|b|||
-pinkish|adj.|略帶桃色的|89|ピンクがかった|h|||
-piqued|adj.|傷害…的自尊心；激起|89|気を悪くした；刺激された|h|||
+pedicure|n.|腳治療；腳治療醫師；修趾甲術；修腳|89|ペディキュア|b|She went to the salon for a pedicure before the trip.|旅行前她到美容院做了修腳。|彼女は旅行の前にサロンでペディキュアをしてもらった。
+periodontal|adj.|牙齒周圍的；齒根膜的；牙周病學的|89|歯周|b|Periodontal disease can cause loose teeth.|牙周病可能導致牙齒鬆動。|歯周病は歯のぐらつきを引き起こすことがある。
+petroglyph|n.|岩石雕刻；巖畫|89|ペトログリフ|b|A petroglyph of a deer was found on the canyon wall.|峽谷岩壁上發現了一幅鹿的岩畫。|峡谷の壁面でシカの岩絵が見つかった。
+petulant|adj.|任性的；暴躁的；易生氣的|89|気難しい；すねた|h|The petulant child threw his toy on the floor.|那個任性的孩子把玩具丟到地上。|わがままな子どもはおもちゃを床に投げつけた。
+pharmacology|n.|藥理學；藥物學|89|薬理学|d|She studied pharmacology to learn how drugs affect the body.|她研讀藥理學，了解藥物如何影響身體。|彼女は薬が体にどう作用するかを学ぶために薬理学を勉強した。
+phenomenology|n.|現象學；現象論|89|現象学|d|The course covers phenomenology and modern philosophy.|這門課涵蓋現象學與現代哲學。|その講座は現象学と現代哲学を扱っている。
+philistine|n.|庸人；門外漢；仇敵；俗氣的|89|俗物；無教養な人|d|The critic called him a philistine who knew nothing about art.|評論家說他是個對藝術一無所知的庸人。|批評家は彼を芸術のことを何も知らない俗物と呼んだ。
+phonological|adj.|音位學的；音韻學的|89|音韻論の|h|She studied the phonological patterns of the language.|她研究這種語言的音韻模式。|彼女はその言語の音韻パターンを研究した。
+pied|adj.|斑駁的；雜色的；穿花衣服的|89|まだらの|b|A pied horse stood in the field.|一匹斑駁的馬站在田野裡。|まだらの馬が野原に立っていた。
+pinkish|adj.|略帶桃色的|89|ピンクがかった|h|The sky turned pinkish at sunset.|日落時，天空變成淡粉紅色。|夕暮れに空はほんのりピンク色になった。
+piqued|adj.|傷害…的自尊心；激起|89|気を悪くした；刺激された|h|He was piqued that no one had asked for his opinion.|沒有人問他的意見，他感到不悅。|誰も彼の意見を求めなかったので、彼は気分を害した。
 pitman|n.|礦工；煤礦工；連桿|89|鉱夫；炭鉱夫；連接棒|h|||
 pittance|n.|少量津貼；小額施捨；少量|89|わずかな手当；小額の施し；わずかな量|h|He works for a mere pittance.||彼はわずかな金で働いている。
-pointedly|adv.|指向地；尖銳地|89|鋭く；あてつけがましく|h|||
-polymorphism|n.|多晶形；多形性；多型現象|89|ポリモーフィズム|b|||
-pontoon|n.|浮舟；浮筒；浮碼頭；架浮橋於|89|ポンツーン|b|||
-porosity|n.|多孔性；有孔性|89|多孔性；通気性|d|||
-prejudicial|adj.|造成偏見的；有侵害的|89|偏見を生じさせる；有害な|h|||
-pretence|n.|假裝；虛偽；藉口|89|見せかけ；口実|b|||
-pretrial|adj.|審判前的；審前預備會議|89|審理前の；公判前の準備会議|h|||
-primeval|adj.|初期的；原始的；遠古的|89|原始の；太古の|a|||
-probationary|adj.|試用的；預備期的；見習的|89|試用期間の；見習いの|h|||
+pointedly|adv.|指向地；尖銳地|89|鋭く；あてつけがましく|h|She pointedly looked at her watch while he talked.|他說話時，她刻意地看了看手錶。|彼が話している間、彼女はこれ見よがしに腕時計を見た。
+polymorphism|n.|多晶形；多形性；多型現象|89|ポリモーフィズム|b|Polymorphism lets a mineral form several different crystals.|多形性使同一種礦物能形成幾種不同的晶體。|多形性により、一つの鉱物がいくつかの異なる結晶を作ることができる。
+pontoon|n.|浮舟；浮筒；浮碼頭；架浮橋於|89|ポンツーン|b|A wooden pontoon floated near the shore.|一座木製的浮筒碼頭漂浮在岸邊附近。|木製の浮き桟橋が岸の近くに浮かんでいた。
+porosity|n.|多孔性；有孔性|89|多孔性；通気性|d|The porosity of the rock allows water to pass through.|岩石的多孔性使水能夠滲過。|その岩の多孔性により水が通り抜けられる。
+prejudicial|adj.|造成偏見的；有侵害的|89|偏見を生じさせる；有害な|h|The judge warned that the comment could be prejudicial to the case.|法官警告說，這段評論可能對案件造成偏見。|裁判官はそのコメントが裁判に偏見を与えかねないと警告した。
+pretence|n.|假裝；虛偽；藉口|89|見せかけ；口実|b|He made a pretence of being busy.|他假裝很忙。|彼は忙しいふりをした。
+pretrial|adj.|審判前的；審前預備會議|89|審理前の；公判前の準備会議|h|A pretrial meeting was held to set the schedule.|審前會議為了確定時程而召開。|日程を決めるために公判前の会議が開かれた。
+primeval|adj.|初期的；原始的；遠古的|89|原始の；太古の|a|The explorers walked through the primeval forest.|探險家們走過原始森林。|探検家たちは太古の森を歩いて通った。
+probationary|adj.|試用的；預備期的；見習的|89|試用期間の；見習いの|h|She is on a probationary period for the first three months.|她前三個月是試用期。|彼女は最初の三か月は試用期間中だ。
 promiscuity|n.|濫交；雜亂|89|乱交；雑多|b|||
 promontory|n.|岬；海角|89|岬；突堤|d|The boat sailed around the promontory.||船は岬に沿って回った。
-protege|n.|被保護者；門徒|89|被保護者；弟子|h|||
+protege|n.|被保護者；門徒|89|被保護者；弟子|h|The famous chef trained his young protege for years.|這位名廚多年來栽培他年輕的門徒。|その有名なシェフは若い弟子を何年も指導した。
 punctuality|n.|嚴守時間；正確|89|時間厳守；正確さ|d|Our teacher dwelt on the importance of punctuality.||先生は時間を守ることの大切さについて長々と述べた。
 purplish|adj.|略帶紫色的|89|紫がかった|d|The skin is changing to a purplish red.||皮膚が赤紫色に変色している。
-pygmy|n.|矮人；侏儒；矮小的|89|ピグミー|b|||
+pygmy|n.|矮人；侏儒；矮小的|89|ピグミー|b|The explorer met a pygmy tribe in the rainforest.|探險家在雨林裡遇見了一個矮小人種的部落。|探検家は熱帯雨林でピグミー族に出会った。
 quay|n.|碼頭；駁岸|89|岸壁|a|The boat moved slowly away from the quay.||船は岸壁からしだいに遠ざかって行った。
-racquet|n.|球拍；網拍式牆球|89|ラケット；ラケットボール|h|||
-rationalization|n.|合理化|89|合理化|a|||
-ravel|v.|使糾纏；使混亂；拆開；散開|89|もつれさせる；ほどく；混乱させる|h|||
-reductase|n.|還原酶|89|還元酵素|d|||
-reestablish|v.|重建；復興；恢復|89|再建する；復興させる；回復させる|h|||
-refocus|v.|重調…的焦距|89|焦点を合わせ直す；方向を修正する|h|||
-regalia|n.|王權；王位標識；標記|89|レガリア|b|||
-reintroduce|v.|再引進；再介紹|89|再導入する；再び紹介する|h|||
-reintroduction|n.|再介紹；再引入|89|再導入；再紹介|d|||
-relevancy|n.|關聯；恰當；中肯|89|関連性；適切さ|h|||
-renegotiate|v.|重新談判|89|再交渉する|h|||
-reposition|n.|復位；儲藏；改變...的位置；使...復位|89|位置を変える；再配置する|v|||
+racquet|n.|球拍；網拍式牆球|89|ラケット；ラケットボール|h|She swung the racquet and hit the ball hard.|她揮動球拍，用力擊球。|彼女はラケットを振ってボールを強く打った。
+rationalization|n.|合理化|89|合理化|a|His rationalization of the mistake did not convince anyone.|他對這個錯誤的合理化說辭沒有說服任何人。|彼の過ちの言い訳は誰も納得させなかった。
+ravel|v.|使糾纏；使混亂；拆開；散開|89|もつれさせる；ほどく；混乱させる|h|The kitten began to ravel the ball of yarn.|小貓開始把毛線球弄得糾纏不清。|子猫は毛糸玉をぐちゃぐちゃにし始めた。
+reductase|n.|還原酶|89|還元酵素|d|The enzyme reductase helps remove oxygen from molecules.|還原酶幫助從分子中移除氧。|還元酵素は分子から酸素を取り除くのを助ける。
+reestablish|v.|重建；復興；恢復|89|再建する；復興させる；回復させる|h|The town worked hard to reestablish its old market.|小鎮努力重建它的老市集。|その町は古い市場を再建するために努力した。
+refocus|v.|重調…的焦距|89|焦点を合わせ直す；方向を修正する|h|Please refocus the camera before you take the picture.|拍照前請重新調整相機焦距。|写真を撮る前にカメラのピントを合わせ直してください。
+regalia|n.|王權；王位標識；標記|89|レガリア|b|The king appeared in full regalia on the day of the ceremony.|典禮那天，國王穿著全套王室禮服出現。|式典の日、王は正装の王権の象徴を身にまとって現れた。
+reintroduce|v.|再引進；再介紹|89|再導入する；再び紹介する|h|The park hopes to reintroduce wolves to the area.|公園希望在這個地區重新引進狼。|公園はこの地域にオオカミを再導入したいと考えている。
+reintroduction|n.|再介紹；再引入|89|再導入；再紹介|d|The reintroduction of the bird saved the species.|這種鳥類的重新引入保住了這個物種。|その鳥の再導入がその種を救った。
+relevancy|n.|關聯；恰當；中肯|89|関連性；適切さ|h|The relevancy of the example was not clear to the students.|學生們不清楚這個例子的關聯性。|その例の関連性は生徒たちにははっきりしなかった。
+renegotiate|v.|重新談判|89|再交渉する|h|The union wants to renegotiate the contract.|工會想要重新談判合約。|組合は契約の再交渉を望んでいる。
+reposition|n.|復位；儲藏；改變...的位置；使...復位|89|位置を変える；再配置する|v|The nurse had to reposition the patient every two hours.|護理師必須每兩小時為病人調整一次姿勢。|看護師は二時間ごとに患者の体位を変えなければならなかった。
 reproducible|adj.|可再生的；可複寫的；能繁殖的|89|再現可能な；複製可能な；繁殖可能な|h|Does the error occur regularly or sporadically? Is the error reproducible?|錯誤是經常出現還是偶爾出現？錯誤是否可以重現？|
-reptilian|adj.|爬蟲類的；像爬蟲的；卑鄙的；爬行動物|89|爬虫類の；卑劣な|h|||
-retrenchment|n.|緊縮；節省；刪節|89|節減；切り詰め|a|||
-retrial|n.|再審；複試；再試驗|89|再審|a|||
+reptilian|adj.|爬蟲類的；像爬蟲的；卑鄙的；爬行動物|89|爬虫類の；卑劣な|h|The lizard looked at him with a cold, reptilian stare.|蜥蜴用冷冰冰、像爬蟲類般的眼神看著他。|トカゲは冷たい爬虫類のような目で彼を見た。
+retrenchment|n.|緊縮；節省；刪節|89|節減；切り詰め|a|The company announced a period of retrenchment to save money.|公司宣布進入緊縮期以節省開支。|会社は経費を節約するために緊縮期間に入ると発表した。
+retrial|n.|再審；複試；再試驗|89|再審|a|The court ordered a retrial of the case.|法院下令重新審理這個案件。|裁判所はその事件の再審を命じた。
 revelry|n.|鬧飲；狂歡|89|酒宴；騒ぎ|h|The party ended up becoming a great revelry.||パーティーはお祭り騒ぎで終わった。
-rigidly|adv.|嚴格地；堅硬地；嚴厲地|89|厳格に；頑なに|h|||
-ritualistic|adj.|儀式的；遵守儀式的|89|儀式的な；儀式を重んじる|h|||
-roan|adj.|沙毛的；沙毛牲畜；柔軟的羊皮|89|葦毛の；葦毛の馬|v|||
-rollback|n.|回降；捲回；推回去|89|ロールバック|b|||
-rota|n.|值班名冊；值班；花名冊|89|当番表；当番；名簿|h|||
-royally|adv.|帝王似地；莊嚴地|89|王者らしく；壮麗に|h|||
-saggy|adj.|鬆懈的；下垂的|89|たるんだ；垂れ下がった|h|||
-sandalwood|n.|檀香木；棕色；檀香木色|89|白檀；白檀色|h|||
+rigidly|adv.|嚴格地；堅硬地；嚴厲地|89|厳格に；頑なに|h|The school follows its rules rigidly.|這所學校嚴格遵守它的規定。|その学校は規則を厳格に守っている。
+ritualistic|adj.|儀式的；遵守儀式的|89|儀式的な；儀式を重んじる|h|The dance was part of an ancient ritualistic ceremony.|這支舞是古老儀式典禮的一部分。|その踊りは古代の儀式的な式典の一部だった。
+roan|adj.|沙毛的；沙毛牲畜；柔軟的羊皮|89|葦毛の；葦毛の馬|v|The roan horse had a mix of white and brown hairs.|那匹沙毛馬的毛色混合了白色和棕色。|その粕毛の馬は白と茶色の毛が混ざっていた。
+rollback|n.|回降；捲回；推回去|89|ロールバック|b|The government announced a rollback of the new tax.|政府宣布取消這項新稅。|政府は新しい税の撤回を発表した。
+rota|n.|值班名冊；值班；花名冊|89|当番表；当番；名簿|h|There is a rota on the wall showing who cleans on which day.|牆上有一張值班表，列出誰在哪天打掃。|壁には誰がどの日に掃除するかを示す当番表がある。
+royally|adv.|帝王似地；莊嚴地|89|王者らしく；壮麗に|h|The guests were royally treated at the palace.|賓客們在宮殿裡受到了隆重的款待。|客たちは宮殿で王侯のようにもてなされた。
+saggy|adj.|鬆懈的；下垂的|89|たるんだ；垂れ下がった|h|The old couch was saggy and uncomfortable.|那張舊沙發鬆垮垮的，坐起來不舒服。|その古いソファはたるんで座り心地が悪かった。
+sandalwood|n.|檀香木；棕色；檀香木色|89|白檀；白檀色|h|The room smelled of sandalwood and incense.|房間裡有檀香木和薰香的味道。|部屋には白檀とお香の香りがした。
 sandpaper|n.|砂紙|89|サンドペーパー|a|This toilet paper is like sandpaper.||このトイレットペーパーは、まるで紙やすりのようだ。
 sandstorm|n.|沙暴|89|砂嵐|b|One of the areas most vulnerable to sandstorms was Dallam County.||ダラム郡は、砂嵐で最も大きな被害を受けやすい地域の一つでした。
-sarcoma|n.|肉瘤|89|肉腫|b|||
-sate|v.|充分滿足；過分滿意；使厭膩|89|十分に満たす；飽きるほど満足させる|h|||
-scepter|n.|節杖；王權；擁登王位；授與王權|89|王笏；王権|d|||
-scrawny|adj.|瘦的；骨瘦如柴的|89|痩せこけた；骨ばった|h|||
-scurvy|n.|壞血病；卑鄙的|89|壊血病；卑劣な|b|||
+sarcoma|n.|肉瘤|89|肉腫|b|The doctor said the sarcoma needed treatment right away.|醫生說這個肉瘤需要馬上治療。|医師はその肉腫はすぐに治療が必要だと言った。
+sate|v.|充分滿足；過分滿意；使厭膩|89|十分に満たす；飽きるほど満足させる|h|A big meal can sate even the hungriest traveler.|一頓豐盛的飯能讓最餓的旅人也吃得飽足。|たっぷりの食事は一番空腹な旅人でも満たすことができる。
+scepter|n.|節杖；王權；擁登王位；授與王權|89|王笏；王権|d|The queen held a golden scepter in her hand.|女王手中握著一支金色的權杖。|女王は手に金の笏を持っていた。
+scrawny|adj.|瘦的；骨瘦如柴的|89|痩せこけた；骨ばった|h|The scrawny stray cat looked hungry.|那隻瘦巴巴的流浪貓看起來很餓。|やせこけた野良猫は空腹そうだった。
+scurvy|n.|壞血病；卑鄙的|89|壊血病；卑劣な|b|Sailors once suffered from scurvy on long voyages.|水手過去在長途航行中會罹患壞血病。|船乗りたちはかつて長い航海で壊血病に苦しんだ。
 secretarial|adj.|秘書的；書記的|89|秘書の；書記の|h|Has that secretarial position been filled?|秘書的職位已經有人了嗎？|秘書のポストは埋まってしまいましたか？
-serendipity|n.|偶然發現珍寶的運氣/才能；易遇奇緣的運氣|89|セレンディピティ|b|||
+serendipity|n.|偶然發現珍寶的運氣/才能；易遇奇緣的運氣|89|セレンディピティ|b|Finding the old book was pure serendipity.|找到那本舊書純屬意外的好運。|その古い本を見つけたのはまったくの偶然の幸運だった。
 sharpie|n.|騙子；非常機靈的人；狡詐精明的人|89|詐欺師；抜け目のない人|h|||
-sheeting|n.|鋪被單；覆蓋；被單料子|89|シーチング|b|||
-shockwave|n.|震盪波；爆震波；衝擊波|89|ショックウェーブ|b|||
-shuttered|adj.|關上百葉窗的；裝有百葉窗的|89|鎧戸のある；シャッターを閉めた|h|||
+sheeting|n.|鋪被單；覆蓋；被單料子|89|シーチング|b|The workers covered the furniture with plastic sheeting.|工人們用塑膠布蓋住家具。|作業員たちは家具をビニールシートで覆った。
+shockwave|n.|震盪波；爆震波；衝擊波|89|ショックウェーブ|b|The explosion sent a shockwave through the town.|爆炸使衝擊波傳遍全鎮。|爆発は町じゅうに衝撃波を伝えた。
+shuttered|adj.|關上百葉窗的；裝有百葉窗的|89|鎧戸のある；シャッターを閉めた|h|The shuttered windows kept the house cool.|關上百葉窗讓屋內保持涼爽。|よろい戸を閉めた窓のおかげで家の中は涼しかった。
 silurian|adj.|〈地〉志留紀的|89|シルル紀の|h|The Ordovician-Silurian Extinction Event wiped out nearly 85% of marine species.|奧陶紀—志留紀滅絕事件消滅了近 85% 的海洋物種。|
 singly|adv.|一個一個地；各自地；單身地|89|一人ずつ；単独で|h|I bear in mind that misfortunes never come singly.|我謹記禍不單行。|私は不幸は単独にはやってこないと言うことを忘れない。
-skein|n.|一束；飛鳥群；糾紛|89|糸束；雁の群れ；もつれ|h|||
+skein|n.|一束；飛鳥群；糾紛|89|糸束；雁の群れ；もつれ|h|She wound a skein of red wool into a ball.|她把一束紅色毛線繞成一個球。|彼女は赤い毛糸の束を丸めて玉にした。
 slop|n.|外衣；工作服；泥漿；濺出|89|作業着；泥；こぼれること|h|||
 snide|n.|贗品；假珠寶；偽造的；不誠實的|89|嫌味な；皮肉な；偽造の|v|||
 solvency|n.|償付能力；溶解力|89|支払い能力；溶解力|d|Solvency is entirely a matter of temperament and not of income.||支払能力は全く気質の問題であって、収入の問題ではない。
 sot|n.|醉鬼；酗酒者；因酗酒浪費掉|89|大酒飲み；飲んだくれ|h|||
-spillway|n.|溢洪道；洩洪道|89|洪水吐き；放水路|d|||
-spyware|n.|間諜軟體|89|スパイウェア|d|||
+spillway|n.|溢洪道；洩洪道|89|洪水吐き；放水路|d|The spillway lets extra water out of the dam.|溢洪道讓多餘的水從水壩排出。|放水路はダムから余分な水を逃がす。
+spyware|n.|間諜軟體|89|スパイウェア|d|Spyware can secretly collect information from your computer.|間諜軟體能偷偷蒐集你電腦裡的資訊。|スパイウェアはあなたのコンピューターから密かに情報を集めることがある。
 squeamish|adj.|過於拘謹的；神經質的；易嘔吐的|89|過敏な；吐き気を催しやすい|h|Tom is squeamish at the sight of blood.||トムは血を見ると吐き気を催します。
-stabilise|v.|穩定；使穩定|89|安定させる；安定する；安定装置を付ける|h|||
-statuary|n.|雕像；雕像藝術；雕像家；雕像的|89|彫像；彫刻芸術|h|||
-stiletto|n.|短劍；鑽孔錐|89|スティレット|b|||
-stolid|adj.|缺乏熱情的；神經麻木的|89|冷静な；無感動な|h|||
+stabilise|v.|穩定；使穩定|89|安定させる；安定する；安定装置を付ける|h|The doctor tried to stabilise the patient's condition.|醫生試圖穩定病人的病情。|医師は患者の容体を安定させようとした。
+statuary|n.|雕像；雕像藝術；雕像家；雕像的|89|彫像；彫刻芸術|h|The garden is decorated with beautiful marble statuary.|花園裡裝飾著美麗的大理石雕像。|庭は美しい大理石の彫像で飾られている。
+stiletto|n.|短劍；鑽孔錐|89|スティレット|b|She walked carefully in her tall stiletto heels.|她穿著高高的細跟鞋小心地走路。|彼女は高いスティレットヒールで慎重に歩いた。
+stolid|adj.|缺乏熱情的；神經麻木的|89|冷静な；無感動な|h|The guard stood in stolid silence at the gate.|警衛神情木然地沉默站在門口。|警備員は無表情に黙って門の前に立っていた。
 stooge|n.|喜劇配角；下手；助手；充當配角|89|引き立て役；手先；道化役|d|He is only someone's stooge.|他無非是別人的跟屁蟲。|彼は誰かの手先に過ぎない。
-stormwater|n.|雨水逕流|89|雨水；暴風雨による雨水|h|||
+stormwater|n.|雨水逕流|89|雨水；暴風雨による雨水|h|Stormwater flowed down the street and into the drain.|雨水沿著街道流進排水溝。|雨水が通りを流れて排水溝に入った。
 strapless|adj.|無帶的；無揹帶的|89|ストラップレス|b|Mary wore a strapless dress.|瑪麗穿了一件無肩帶洋裝。|メアリーはストラップレスのドレスを着てたよ。
-stratify|v.|成層|89|層を成す；層状にする|h|||
-strep|adj.|鏈球菌的|89|連鎖球菌の|h|||
-subcontractor|n.|轉包工作的承包者；分包者；轉包人|89|下請け業者|b|||
-subsidence|n.|沉澱；下沉；陷沒|89|地盤沈下；沈下|a|||
-sump|n.|汙水坑；水坑；機油箱|89|汚水だめ；水溜まり；油溜め|h|||
-superconducting|adj.|超導的；超導電的|89|超伝導の|h|||
-swank|v.|出風頭；炫耀|89|見せびらかす；気取る|h|||
-sympathise|v.|同情；表示同情；同感|89|同情する；共感する|h|||
-systolic|adj.|心臟收縮的|89|収縮期の|h|||
-taffy|n.|太妃糖；阿諛；威爾士人|89|タフィー|b|||
-tangential|adj.|切線的；相切的；正切的|89|接線の；本題から外れた|h|||
+stratify|v.|成層|89|層を成す；層状にする|h|The soil will stratify into layers over time.|土壤會隨著時間分成一層一層。|土は時間とともに層に分かれていく。
+strep|adj.|鏈球菌的|89|連鎖球菌の|h|He was given medicine for strep throat.|他因鏈球菌性喉嚨痛而拿到了藥。|彼は連鎖球菌性の喉の痛みの薬をもらった。
+subcontractor|n.|轉包工作的承包者；分包者；轉包人|89|下請け業者|b|The subcontractor installed the electrical system.|分包商安裝了電力系統。|下請け業者が電気系統を設置した。
+subsidence|n.|沉澱；下沉；陷沒|89|地盤沈下；沈下|a|Subsidence caused cracks to appear in the old walls.|地層下陷使老牆出現了裂縫。|地盤沈下のせいで古い壁にひびが入った。
+sump|n.|汙水坑；水坑；機油箱|89|汚水だめ；水溜まり；油溜め|h|The water collected in the sump at the bottom of the basement.|水積聚在地下室底部的集水坑裡。|水は地下室の底にある集水ピットにたまった。
+superconducting|adj.|超導的；超導電的|89|超伝導の|h|The train uses superconducting magnets to float above the track.|這列火車使用超導磁鐵浮在軌道上方。|その列車は超伝導磁石を使って線路の上に浮く。
+swank|v.|出風頭；炫耀|89|見せびらかす；気取る|h|He likes to swank around in his new sports car.|他喜歡開著新跑車到處炫耀。|彼は新しいスポーツカーで見せびらかして走り回るのが好きだ。
+sympathise|v.|同情；表示同情；同感|89|同情する；共感する|h|I sympathise with you, as I have had the same problem.|我很同情你，因為我也有過同樣的問題。|私も同じ問題を抱えたことがあるので、あなたに同情する。
+systolic|adj.|心臟收縮的|89|収縮期の|h|The nurse recorded his systolic blood pressure.|護理師記錄了他的收縮壓。|看護師は彼の収縮期血圧を記録した。
+taffy|n.|太妃糖；阿諛；威爾士人|89|タフィー|b|The children chewed on sweet salt-water taffy at the beach.|孩子們在海灘上嚼著甜甜的鹽水太妃糖。|子どもたちは浜辺で甘いソルトウォータータフィーをかんでいた。
+tangential|adj.|切線的；相切的；正切的|89|接線の；本題から外れた|h|His comment was tangential to the main discussion.|他的評論與主要討論只是擦邊而過。|彼のコメントは主な議論からは外れていた。
 tarantula|n.|鳥蛛；狼蛛|89|タランチュラ|b|The tarantula seized its victim very quickly.||タランチュラはそのいけにえを素早く捕まえた。
-taster|n.|嘗味道者；審閱人；試味儀|89|味見をする人；鑑定人|h|||
+taster|n.|嘗味道者；審閱人；試味儀|89|味見をする人；鑑定人|h|The wine taster smelled the glass before drinking.|品酒師喝之前先聞了酒杯。|ワインの試飲者は飲む前にグラスの香りをかいだ。
 teacup|n.|茶杯；滿茶杯|89|ティーカップ|a|Put your teacup on the saucer.||ティーカップはソーサーの上に置きなさい。
 teardrop|n.|淚珠；淚珠狀物|89|ティアドロップ|b|The ideal shape was the teardrop.||理想的な形は涙のひとしずくであった。
-technicolor|n.|彩色印片法；鮮豔的色彩；色彩鮮豔的|89|テクニカラー|b|||
+technicolor|n.|彩色印片法；鮮豔的色彩；色彩鮮豔的|89|テクニカラー|b|The garden was a technicolor display of flowers in spring.|春天的花園是一場色彩斑斕的花卉盛宴。|春の庭は色鮮やかな花々の饗宴だった。
 tern|n.|三個一組；燕鷗|89|アジサシ；三つ一組|d|Have you heard of a bird called the Arctic Tern?||あなたはキョクアジサシという鳥のことを聞いたことがありますか。
 thieving|n.|<正>偷竊；行竊；偷|89|窃盗；盗み|h|Have you ever heard the saying: "Lying leads to thieving?"||「嘘つきは泥棒の始まり」ということわざを聞いたことある？
-toasty|adj.|溫暖舒適的|89|暖かく心地よい|h|||
-toga|n.|寬外袍；參議員的職位|89|トーガ|b|||
-torrid|adj.|曬熱的；酷熱的；炎熱的|89|焼けつくような；猛烈な|h|||
-tourniquet|n.|止血器；壓脈器|89|止血帯|d|||
+toasty|adj.|溫暖舒適的|89|暖かく心地よい|h|We sat by the fire, feeling toasty and warm.|我們坐在火爐旁，覺得暖烘烘的。|私たちは火のそばに座り、ぽかぽかと暖かく感じた。
+toga|n.|寬外袍；參議員的職位|89|トーガ|b|The actor wore a white toga in the Roman play.|演員在羅馬劇中穿著一件白色托加袍。|その俳優はローマ劇で白いトーガを着た。
+torrid|adj.|曬熱的；酷熱的；炎熱的|89|焼けつくような；猛烈な|h|The torrid summer heat made it hard to sleep.|酷熱的夏季高溫讓人難以入睡。|酷暑の夏の暑さで眠りにくかった。
+tourniquet|n.|止血器；壓脈器|89|止血帯|d|The medic tied a tourniquet above the wound.|醫護人員在傷口上方綁了止血帶。|衛生兵は傷の上に止血帯を巻いた。
 trailblazer|n.|開路的人；開拓者|89|先駆者；開拓者|d|He is a trailblazer in this field.||彼はこの分野では草分けだ。
-transduction|n.|轉導|89|変換；形質導入|d|||
-transference|n.|轉移；調動；轉讓|89|移転；転移；譲渡|d|||
-translocation|n.|改變位置；易位|89|転座；位置の移動|d|||
-trapeze|n.|吊鞦韆|89|空中ブランコ|d|||
-trill|n.|顫聲；顫音；囀鳴；用顫聲說|89|トリル；震え声；さえずる|v|||
+transduction|n.|轉導|89|変換；形質導入|d|Transduction changes one form of energy into another.|轉換作用把一種形式的能量變成另一種。|トランスダクションはあるエネルギー形態を別の形態に変える。
+transference|n.|轉移；調動；轉讓|89|移転；転移；譲渡|d|The transference of power was smooth and peaceful.|權力的移轉平順而和平。|権力の移譲は円滑で平和的だった。
+translocation|n.|改變位置；易位|89|転座；位置の移動|d|The translocation of the birds to the island helped them survive.|把這些鳥遷移到島上有助於牠們存活。|鳥を島へ移すことで彼らが生き延びやすくなった。
+trapeze|n.|吊鞦韆|89|空中ブランコ|d|The acrobat swung high on the trapeze.|雜技演員在空中鞦韆上高高擺盪。|曲芸師はブランコで高く揺れた。
+trill|n.|顫聲；顫音；囀鳴；用顫聲說|89|トリル；震え声；さえずる|v|The bird's trill rang out from the tree at dawn.|黎明時分，那隻鳥的顫音從樹上傳出。|夜明けに木の上から鳥のさえずりが響いた。
 triplet|n.|三個一組；三件一套；三胞胎中的一個|89|トリプレット|b|Today at 8.10 a.m., Mary gave birth to healthy triplets.||今日の午前8時10分、メアリーが元気な三つ子を出産しました。
-tufted|adj.|植絨的；有簇飾的；成簇狀的|89|房のある；房状の|h|||
-tussle|n.|扭打；爭鬥；論爭|89|取っ組み合い；争い|h|||
-tweeter|n.|高頻揚聲器|89|ツイーター|b|||
-twisty|adj.|扭曲的；狡猾的；不老實的|89|曲がりくねった；ひねくれた|h|||
-unabated|adj.|不衰退的；不減弱的|89|衰えない；減じない|h|||
-unambiguously|adv.|明白地；不含糊地|89|明確に；あいまいさなく|h|||
+tufted|adj.|植絨的；有簇飾的；成簇狀的|89|房のある；房状の|h|A tufted duck floated on the pond.|一隻鳳頭潛鴨漂浮在池塘上。|キンクロハジロが池に浮かんでいた。
+tussle|n.|扭打；爭鬥；論爭|89|取っ組み合い；争い|h|The two boys had a tussle over the ball.|兩個男孩為了球扭打了起來。|二人の少年はボールを巡って取っ組み合った。
+tweeter|n.|高頻揚聲器|89|ツイーター|b|The tweeter plays the high sounds in the speaker.|高音揚聲器負責播放喇叭裡的高音。|ツイーターはスピーカーの高音を出す。
+twisty|adj.|扭曲的；狡猾的；不老實的|89|曲がりくねった；ひねくれた|h|The car followed a twisty road up the mountain.|汽車沿著蜿蜒曲折的路往山上開。|車は曲がりくねった道を山へ登っていった。
+unabated|adj.|不衰退的；不減弱的|89|衰えない；減じない|h|The rain continued unabated all night.|雨整夜不停地下。|雨は一晩中弱まることなく降り続いた。
+unambiguously|adv.|明白地；不含糊地|89|明確に；あいまいさなく|h|The mayor unambiguously rejected the plan.|市長明確地否決了這項計畫。|市長ははっきりとその計画を拒否した。
 unchanging|adj.|不變的|89|変わらない；不変の|h|The boy was bored with home routines that were dull and unchanging.||活気も変化もない家庭内のきまりきった生活に少年は退屈した。
-uncommitted|adj.|未遂的；不受約束的；獨立於...的|89|関与していない；拘束されない|h|||
-unearned|adj.|非勞動所得的；透過投資賺得的；不配的|89|不労の；不当な|v|||
-unfunded|adj.|未備基金的；債務短期的|89|資金のない；基金が設けられていない|h|||
-uninhabitable|adj.|不可居住的；不適宜居住的|89|住めない；居住に適さない|h|||
-uninspired|adj.|未受靈感啟迪的；無靈感的；缺乏創見的|89|霊感のない；独創性を欠く|h|||
-unionism|n.|工會主義；聯合主義；聯邦主義|89|労働組合主義；連邦主義|h|||
-universality|n.|普遍性；一般性；廣泛性|89|普遍性；一般性|d|||
-unmet|adj.|未滿足的；未相遇的；未應付的|89|満たされない；未達の|h|||
-unread|adj.|沒有人讀過的；讀書不多的；無學問的|89|未読の；無学な|v|||
+uncommitted|adj.|未遂的；不受約束的；獨立於...的|89|関与していない；拘束されない|h|The voter remained uncommitted until the last day.|這位選民直到最後一天都還沒有表態。|その有権者は最後の日まで態度を決めていなかった。
+unearned|adj.|非勞動所得的；透過投資賺得的；不配的|89|不労の；不当な|v|He felt that his big salary was unearned.|他覺得自己的高薪是不勞而獲的。|彼は自分の高い給料は不相応だと感じた。
+unfunded|adj.|未備基金的；債務短期的|89|資金のない；基金が設けられていない|h|The pension plan was unfunded and in trouble.|這項退休金計畫沒有資金，陷入了困境。|その年金制度は資金の裏付けがなく、困難に陥った。
+uninhabitable|adj.|不可居住的；不適宜居住的|89|住めない；居住に適さない|h|The flood left the area uninhabitable.|洪水使這個地區無法居住。|洪水でその地域は住めなくなった。
+uninspired|adj.|未受靈感啟迪的；無靈感的；缺乏創見的|89|霊感のない；独創性を欠く|h|The film was long and uninspired.|這部電影又長又缺乏創意。|その映画は長くて独創性に欠けていた。
+unionism|n.|工會主義；聯合主義；聯邦主義|89|労働組合主義；連邦主義|h|The history book explains the rise of unionism.|這本歷史書解釋了工會主義的興起。|その歴史の本は労働組合主義の台頭を説明している。
+universality|n.|普遍性；一般性；廣泛性|89|普遍性；一般性|d|They debated the universality of human rights.|他們辯論人權的普遍性。|彼らは人権の普遍性について議論した。
+unmet|adj.|未滿足的；未相遇的；未應付的|89|満たされない；未達の|h|The report lists the unmet needs of the community.|報告列出了社區尚未被滿足的需求。|その報告書は地域社会の満たされていないニーズを挙げている。
+unread|adj.|沒有人讀過的；讀書不多的；無學問的|89|未読の；無学な|v|The unread letters piled up on the desk.|沒拆讀的信件在桌上堆成一疊。|読まれていない手紙が机の上に積み重なった。
 unrequited|adj.|無報答的；沒有受到報復的|89|報われない；返されない|h|He was heartbroken from unrequited love.||彼は失恋のために傷心した。
-unsanitary|adj.|不衛生的；有礙健康的；不清潔的|89|非衛生的な；不潔な|h|||
-unsaturated|adj.|沒有飽和的；不飽和的|89|不飽和の|h|||
+unsanitary|adj.|不衛生的；有礙健康的；不清潔的|89|非衛生的な；不潔な|h|The inspector found the kitchen unsanitary.|檢查員發現廚房不衛生。|検査官は台所が不衛生だと判断した。
+unsaturated|adj.|沒有飽和的；不飽和的|89|不飽和の|h|Olive oil contains unsaturated fats.|橄欖油含有不飽和脂肪。|オリーブオイルには不飽和脂肪が含まれている。
 unsavory|adj.|沒有味道的；沒有香味的；難吃的|89|味のない；不快な；品の悪い|h|There were some unsavory rumors about him.||あの人にはとかくのうわさがあった。
 unsurpassed|adj.|未被超越的；非常卓越的|89|比類ない；卓越した|h|The quality of craftsmanship in this clock company is unsurpassed.||この時計会社の優れた技巧は群を抜いている。
-untoward|adj.|事與願違的；麻煩的；困難的|89|不都合な；厄介な|h|||
+untoward|adj.|事與願違的；麻煩的；困難的|89|不都合な；厄介な|h|Nothing untoward happened during the trip.|旅途中沒有發生任何不妙的事。|旅行中、不都合なことは何も起こらなかった。
 unturned|adj.|未翻轉的|89|ひっくり返されていない|h|He left no stone unturned to carry out the plan.||彼はその計画を実行するためにあらゆる手段をつくした。
-unverified|adj.|未經核對的；未經證實的|89|未確認の；検証されていない|h|||
-unwashed|adj.|未洗的；不潔的；平民百姓的|89|洗っていない；不潔な；庶民の|h|||
-uppermost|adj.|最高的；最上面的；在最上面；在最高處|89|最も高い；一番上の|h|||
+unverified|adj.|未經核對的；未經證實的|89|未確認の；検証されていない|h|The claim is still unverified, so we should wait.|這個說法尚未經過證實，所以我們應該等等。|その主張はまだ確認されていないので、待つべきだ。
+unwashed|adj.|未洗的；不潔的；平民百姓的|89|洗っていない；不潔な；庶民の|h|He arrived at the door with unwashed hands.|他帶著沒洗的手來到門口。|彼は洗っていない手でドアのところに来た。
+uppermost|adj.|最高的；最上面的；在最上面；在最高處|89|最も高い；一番上の|h|Safety is our uppermost concern.|安全是我們最優先的考量。|安全が私たちの最重要の関心事だ。
 urination|n.|撒尿|89|放尿；排尿|b|I have pain toward the end of urination.||排尿の終わり頃に痛みがあります。
-vacillate|v.|遊移不定；躊躇；猶豫|89|ためらう；揺れ動く|d|||
-valedictorian|n.|致告別辭者；告別演說者|89|告別の辞を述べる人；卒業生代表|h|||
+vacillate|v.|遊移不定；躊躇；猶豫|89|ためらう；揺れ動く|d|He tends to vacillate between the two choices.|他總是在兩個選擇之間猶豫不決。|彼は二つの選択肢の間でためらいがちだ。
+valedictorian|n.|致告別辭者；告別演說者|89|告別の辞を述べる人；卒業生代表|h|The valedictorian gave a speech at graduation.|畢業生代表在畢業典禮上致辭。|卒業生総代が卒業式でスピーチをした。
 vasectomy|n.|輸精管切除術|89|精管切除術|h|||
-verso|n.|偶數頁；背面；反面|89|偶数ページ；裏面|h|||
-vestibule|n.|前庭；門廊；前廳；為...設門廊|89|玄関；前室|d|||
-vestry|n.|法衣聖器儲藏室；祈禱室；教區委員會|89|聖具室；教区会|h|||
-vibrancy|n.|振動；振響；活力|89|活力；活気；響き|v|||
-vibrational|adj.|振動的|89|振動の|h|||
-vicarage|n.|教區牧師的住宅|89|牧師館|d|||
-vicariously|adv.|代理地；擔任代理者地；間接感受到地|89|代理で；間接的に|h|||
-volumetric|adj.|測定體積的|89|体積測定の；容積の|h|||
-waistline|n.|腰圍|89|ウエスト；腰回り|d|||
-wallop|v.|亂竄；猛衝；猛擊；擊潰|89|猛烈に打つ；打ち負かす|h|||
-walrus|n.|海象|89|せいうち|b|||
-weevil|n.|象甲|89|ゾウムシ|h|||
-whimper|n.|抽泣；嗚咽；啜泣|89|すすり泣き；むせび泣き|h|||
-whopper|n.|特大之物；彌天大謊|89|特大のもの；大うそ|h|||
-wimp|n.|懦弱的人；無能的人|89|意気地なし；弱虫|d|||
-winkle|n.|濱螺；食用螺；剔出；逐出|89|タマキビ；引き出す|h|||
-wintry|adj.|如冬的；寒冷的；冬的|89|冬のような；寒い；冷淡な|v|||
-workhorse|n.|載重馬；做重活的人|89|荷馬；働き者|h|||
+verso|n.|偶數頁；背面；反面|89|偶数ページ；裏面|h|The poem is printed on the verso of the page.|這首詩印在這一頁的背面。|その詩はページの裏面に印刷されている。
+vestibule|n.|前庭；門廊；前廳；為...設門廊|89|玄関；前室|d|We waited in the vestibule until the door opened.|我們在門廳等到門打開。|私たちはドアが開くまで玄関ホールで待った。
+vestry|n.|法衣聖器儲藏室；祈禱室；教區委員會|89|聖具室；教区会|h|The priest kept the robes in the vestry.|神父把長袍放在聖器室裡。|司祭は法衣を香部屋にしまっていた。
+vibrancy|n.|振動；振響；活力|89|活力；活気；響き|v|The city is known for the vibrancy of its music scene.|這座城市以活力充沛的音樂圈聞名。|その街は活気ある音楽シーンで知られている。
+vibrational|adj.|振動的|89|振動の|h|The machine's vibrational frequency is very high.|這台機器的振動頻率非常高。|その機械の振動数はとても高い。
+vicarage|n.|教區牧師的住宅|89|牧師館|d|The vicar lives in the vicarage next to the church.|牧師住在教堂旁邊的牧師住宅。|牧師は教会の隣の牧師館に住んでいる。
+vicariously|adv.|代理地；擔任代理者地；間接感受到地|89|代理で；間接的に|h|She lived vicariously through her daughter's adventures.|她透過女兒的冒險間接體驗人生。|彼女は娘の冒険を通して間接的に人生を味わった。
+volumetric|adj.|測定體積的|89|体積測定の；容積の|h|The scientist used a volumetric flask to measure the liquid.|科學家用容量瓶來測量液體。|科学者は液体を測るためにメスフラスコを使った。
+waistline|n.|腰圍|89|ウエスト；腰回り|d|He has gained a few inches around his waistline.|他的腰圍多了好幾吋。|彼はウエストが数インチ増えた。
+wallop|v.|亂竄；猛衝；猛擊；擊潰|89|猛烈に打つ；打ち負かす|h|The old fighter could still wallop an opponent hard.|那位老拳手還是能重重擊倒對手。|その老ボクサーはまだ相手を強く殴ることができた。
+walrus|n.|海象|89|せいうち|b|A walrus rested on the ice with its long tusks.|一隻海象帶著長長的象牙躺在冰上。|セイウチは長い牙を持って氷の上で休んでいた。
+weevil|n.|象甲|89|ゾウムシ|h|A weevil damaged the cotton crop.|一隻象鼻蟲破壞了棉花作物。|ゾウムシが綿花の作物に被害を与えた。
+whimper|n.|抽泣；嗚咽；啜泣|89|すすり泣き；むせび泣き|h|The puppy gave a soft whimper at the door.|小狗在門口發出一聲輕輕的嗚咽。|子犬はドアのところで小さくくんくん鳴いた。
+whopper|n.|特大之物；彌天大謊|89|特大のもの；大うそ|h|The fisherman told a whopper about the fish he caught.|那位漁夫吹了一個關於他釣到的魚的大牛皮。|漁師は釣った魚について大ぼらを吹いた。
+wimp|n.|懦弱的人；無能的人|89|意気地なし；弱虫|d|Don't be such a wimp and try the roller coaster.|別這麼膽小，去試試雲霄飛車吧。|そんな弱虫にならないで、ジェットコースターに乗ってみなよ。
+winkle|n.|濱螺；食用螺；剔出；逐出|89|タマキビ；引き出す|h|We ate a winkle with a small pin on the beach.|我們在海灘上用小針挑出海螺肉來吃。|私たちは浜辺で小さなピンを使ってタマキビ貝を食べた。
+wintry|adj.|如冬的；寒冷的；冬的|89|冬のような；寒い；冷淡な|v|A wintry wind blew across the empty field.|一陣寒冷的風吹過空曠的田野。|冬のような風が何もない野原を吹き抜けた。
+workhorse|n.|載重馬；做重活的人|89|荷馬；働き者|h|The old truck is the workhorse of the farm.|那輛舊卡車是農場裡的主力。|その古いトラックは農場の働き者だ。
 yachting|n.|駕帆船；風帆比賽；乘遊艇航行|89|ヨット操縦；ヨット競技|h|I often go yachting on weekends.||週末にはよくヨットに乗りにいきます。
-yeoman|n.|自由民；自耕農|89|自営農民；自由民|h|||
-yuk|n.|引起大笑的趣事；咯咯大笑|89|大笑いの種；くすくす笑い|h|||
-yule|n.|聖誕節；聖誕節期|89|クリスマス|b|||
-zonal|adj.|帶的；帶狀的；形成地帶的|89|帯状の；地帯の|h|||
+yeoman|n.|自由民；自耕農|89|自営農民；自由民|h|The yeoman farmer worked his land all his life.|那位自耕農一輩子都在耕種自己的土地。|そのヨーマンの農夫は生涯自分の土地を耕した。
+yuk|n.|引起大笑的趣事；咯咯大笑|89|大笑いの種；くすくす笑い|h|The joke gave us a good yuk during the long meeting.|那個笑話讓我們在冗長的會議中大笑了一場。|その冗談は長い会議の間に私たちを大笑いさせた。
+yule|n.|聖誕節；聖誕節期|89|クリスマス|b|Families gather at Yule to share a warm meal.|家人們在冬至節聚在一起，共享一頓溫暖的餐點。|家族はユールの時期に集まって温かい食事を分かち合う。
+zonal|adj.|帶的；帶狀的；形成地帶的|89|帯状の；地帯の|h|The map shows the climate zonal patterns of the world.|這張地圖顯示世界的氣候帶狀分布。|その地図は世界の気候の帯状分布を示している。
 abacus|n.|算盤|89|そろばん|a|A calculator is more efficient than an abacus.||電卓は、そろばんよりも効率的だよ。
 ably|adv.|能幹地；精明強幹地|89|有能に；巧みに|h|As head of the team I was ably assisted by him.||チームの長として私は彼に有能な助力を得た。
-acerbic|adj.|酸的；尖刻的|89|辛辣な；とげとげしい|h|||
-acetic|adj.|醋的；乙酸的|89|酢の；酢酸の|h|||
-adenosine|n.|腺苷|89|アデノシン|b|||
-adjournment|n.|延期；休會；休會期間|89|散会；休会|a|||
-adjuster|n.|調整員；調停者；調節器|89|アジャスター|b|||
+acerbic|adj.|酸的；尖刻的|89|辛辣な；とげとげしい|h|His acerbic wit made some people uncomfortable.|他尖酸的機智讓有些人不自在。|彼の辛辣な機知は一部の人を不快にさせた。
+acetic|adj.|醋的；乙酸的|89|酢の；酢酸の|h|Vinegar contains acetic acid.|醋裡含有乙酸。|酢には酢酸が含まれている。
+adenosine|n.|腺苷|89|アデノシン|b|Adenosine plays a role in sleep and energy in the body.|腺苷在人體的睡眠與能量中扮演一個角色。|アデノシンは体内の睡眠とエネルギーに関わっている。
+adjournment|n.|延期；休會；休會期間|89|散会；休会|a|The judge ordered an adjournment until the next morning.|法官下令休庭到隔天早上。|裁判官は翌朝までの休廷を命じた。
+adjuster|n.|調整員；調停者；調節器|89|アジャスター|b|The insurance adjuster examined the damaged car.|保險理賠員檢查了受損的汽車。|保険の査定人は損傷した車を調べた。
 agape|adj.|張口發呆的；目瞪口呆的；張口發呆地；目瞪口呆地|89|ぽかんと口を開けて；アガペー|v|That child stared at me, his mouth agape.||その子は口をぽかんと開けて私を見つめた。
-agnostic|n.|不可知論者|89|不可知論者|d|||
+agnostic|n.|不可知論者|89|不可知論者|d|He calls himself an agnostic and is not sure about God.|他稱自己為不可知論者，對神抱持不確定的態度。|彼は自分を不可知論者と呼び、神については確信がない。
 aikido|n.|合氣道|89|合気道|b|He had been a practitioner of Aikido for seven years.||彼は７年間、合気道をやっていた。
-aimless|adj.|無目的的；沒有目標的|90|目的のない|b|||
-alarmingly|adv.|讓人擔憂地|90|不安にさせるほど；危険なほど|h|||
-alopecia|n.|脫髮|90|脱毛症|d|||
-ambiance|n.|氣氛；周圍環境|90|雰囲気；環境|d|||
-ambrosia|n.|仙果；特別美味的食物|90|神々の食べ物；美味な食べ物|h|||
-anise|n.|茴芹|90|アニス|b|||
-apocryphal|adj.|偽的；不足憑信的|90|出所の怪しい；真偽不明の|h|||
-apostate|n.|叛教者；變節者；脫黨者；叛教的|90|背教者；離反者|d|||
-apotheosis|n.|尊崇為神；神化；美化|90|神格化；理想化|h|||
-appellation|n.|名稱；稱號|90|名称；称号|v|||
-appetizing|adj.|開胃的；促進食慾的；鮮美可口的|90|食欲をそそる；美味しそうな|h|||
+aimless|adj.|無目的的；沒有目標的|90|目的のない|b|He took an aimless walk through the quiet town.|他漫無目的地在安靜的小鎮裡散步。|彼は静かな町をあてもなく散歩した。
+alarmingly|adv.|讓人擔憂地|90|不安にさせるほど；危険なほど|h|The river rose alarmingly after the heavy rain.|大雨過後，河水上漲得令人擔憂。|大雨の後、川は心配なほど増水した。
+alopecia|n.|脫髮|90|脱毛症|d|Alopecia can cause hair loss in small patches.|禿髮症可能造成一小塊一小塊的掉髮。|脱毛症は部分的な髪の毛の抜け落ちを引き起こすことがある。
+ambiance|n.|氣氛；周圍環境|90|雰囲気；環境|d|The candles gave the restaurant a warm ambiance.|燭光為餐廳營造出溫暖的氣氛。|ろうそくのおかげでレストランは温かい雰囲気になった。
+ambrosia|n.|仙果；特別美味的食物|90|神々の食べ物；美味な食べ物|h|The fruit salad tasted like ambrosia on a hot day.|在炎熱的日子裡，這道水果沙拉嘗起來像仙饈般美味。|その果物のサラダは暑い日に天上の美味のような味がした。
+anise|n.|茴芹|90|アニス|b|The cookies were flavored with a little anise.|這些餅乾加了一點茴芹調味。|そのクッキーは少しのアニスで風味づけされていた。
+apocryphal|adj.|偽的；不足憑信的|90|出所の怪しい；真偽不明の|h|The apocryphal story about the king is probably not true.|那個關於國王的傳說多半是杜撰的，不太可信。|王についてのその作り話は、おそらく本当ではない。
+apostate|n.|叛教者；變節者；脫黨者；叛教的|90|背教者；離反者|d|The apostate left the church and joined another group.|那位叛教者離開了教會，加入另一個團體。|その背教者は教会を離れ、別の団体に加わった。
+apotheosis|n.|尊崇為神；神化；美化|90|神格化；理想化|h|The film shows the apotheosis of a young hero.|這部電影呈現了一位年輕英雄被神化的過程。|その映画は若い英雄の神格化を描いている。
+appellation|n.|名稱；稱號|90|名称；称号|v|"Doctor" is a common appellation for a physician.|「醫生」是對內科醫師常見的稱呼。|「ドクター」は医師の一般的な呼称だ。
+appetizing|adj.|開胃的；促進食慾的；鮮美可口的|90|食欲をそそる；美味しそうな|h|The smell of fresh bread was very appetizing.|剛出爐麵包的香味非常開胃。|焼きたてのパンの香りはとても食欲をそそった。
 arguable|adj.|可辯論的；可論證的|90|議論の余地がある；論証できる|h|Your conclusion is highly arguable.|你的結論具有高度爭議性。|君の結論には議論の余地がたくさんある。
-argumentation|n.|爭論；辯論；論證|90|議論；論証|d|||
-artfully|adv.|狡詐地；巧妙地|90|巧妙に；狡猾に|h|||
+argumentation|n.|爭論；辯論；論證|90|議論；論証|d|The lawyer's argumentation was clear and strong.|律師的論證清晰而有力。|弁護士の論証は明快で力強かった。
+artfully|adv.|狡詐地；巧妙地|90|巧妙に；狡猾に|h|She artfully avoided answering the question.|她巧妙地避開了這個問題。|彼女は巧みにその質問に答えるのを避けた。
 askance|adv.|懷疑地；斜眼看|90|疑わしげに；横目で|h|She looked at him askance.||彼女は彼を横目で見た。
-asphyxiation|n.|窒息|90|窒息|h|||
-aspirant|n.|懷抱大志者；野心家；上進的；有野心的|90|志願者；野心家|h|||
-authentically|adv.|可靠地；真正地|90|本物らしく；確実に|h|||
-automaton|n.|自動機；機器人|90|オートマトン|b|||
+asphyxiation|n.|窒息|90|窒息|h|Careful ventilation prevents asphyxiation in small rooms.|良好的通風能防止小房間裡的窒息。|しっかり換気をすれば、狭い部屋での窒息を防げる。
+aspirant|n.|懷抱大志者；野心家；上進的；有野心的|90|志願者；野心家|h|Each aspirant gave a short talk about their goals.|每位有志者都針對自己的目標做了簡短的演講。|志願者は一人ひとり自分の目標について短い話をした。
+authentically|adv.|可靠地；真正地|90|本物らしく；確実に|h|The restaurant cooks authentically Italian pasta.|這家餐廳煮的是道地的義大利麵。|そのレストランは本格的なイタリアのパスタを作る。
+automaton|n.|自動機；機器人|90|オートマトン|b|The robot moved like an automaton, without any feeling.|那個機器人像一台自動機器一樣毫無感情地移動。|そのロボットは感情のない自動人形のように動いた。
 avowed|adj.|坦率承認的；公開宣佈的|90|公言された；率直に認めた|h|The senator avowed his devotion to his constituents.||その上院議員は、自分の選挙区の人々のために一身を捧げると率直に言明した。
-axon|n.|軸突|90|軸索|d|||
+axon|n.|軸突|90|軸索|d|The axon carries signals away from the nerve cell.|軸突把訊號從神經細胞傳出去。|軸索は神経細胞から信号を運び出す。
 backflip|n.|後翻式；後滾翻；倒翻筋斗；後空翻|90|バック宙返り；後方宙返り|h|Tom did some backflips on the trampoline.|湯姆在蹦床上跳了幾個後空翻。|
 backstroke|n.|還擊；反手擊球；仰泳|90|背泳ぎ|a|No matter how hard I practiced, I wasn't able to do the backstroke.||どんなに練習しても、私は背泳ぎができませんでした。
-balsam|n.|香脂；產香脂的樹；香膏|90|ホウセンカ；バルサム|b|||
+balsam|n.|香脂；產香脂的樹；香膏|90|ホウセンカ；バルサム|b|The shop sells balsam to soothe sore muscles.|這家店賣用來舒緩痠痛肌肉的香脂。|その店は筋肉痛を和らげるバルサムを売っている。
 bandy|v.|打來打去；談論；往復投擲；向外彎曲的|90|打ち合う；言い交わす；湾曲した|h|It's no use bandying words with them.||彼らと議論しても無駄です。
-baptismal|adj.|洗禮的|90|洗礼の|h|||
+baptismal|adj.|洗禮的|90|洗礼の|h|The baby wore a white baptismal gown.|寶寶穿著白色的洗禮袍。|赤ちゃんは白い洗礼用のガウンを着ていた。
 baptize|v.|施洗禮；使經受考驗；命名|90|洗礼を施す；名付ける；試練を与える|h|And people were constantly coming to be baptized.||人々は、次々にやってきてバプテスマを受けていた。
 barbarous|adj.|野蠻的；殘暴的；粗野的|90|野蛮な；残酷な；粗野な|h|The slaughter of the prisoners was a barbarous act.||捕虜を虐殺したのは残忍な行為だ。
 bathhouse|n.|公共浴室；澡堂；更衣室|90|浴場|a|The fire started in the bathhouse.||火事は風呂屋からでた。
-bauble|n.|美觀而無價值的東西；玩具；小玩意|90|安物；がらくた；おもちゃ|h|||
-beatific|adj.|至福的；賜福的；極樂的|90|至福の；神々しい|h|||
-bedraggled|adj.|全身泥汙的；滿身溼透的；破爛的|90|泥まみれの；びしょ濡れの；みすぼらしい|h|||
+bauble|n.|美觀而無價值的東西；玩具；小玩意|90|安物；がらくた；おもちゃ|h|She hung a shiny bauble on the tree.|她在樹上掛了一個閃亮的小飾品。|彼女は木にきらきら光る小さな飾りを掛けた。
+beatific|adj.|至福的；賜福的；極樂的|90|至福の；神々しい|h|The saint in the painting has a beatific smile.|畫中的聖人帶著幸福祥和的微笑。|絵の聖人は至福の笑みを浮かべている。
+bedraggled|adj.|全身泥汙的；滿身溼透的；破爛的|90|泥まみれの；びしょ濡れの；みすぼらしい|h|The bedraggled kitten was found shivering in the rain.|人們發現那隻渾身濕透的小貓在雨中發抖。|びしょ濡れの子猫が雨の中で震えているのが見つかった。
 beeswax|n.|蜂蠟；蜜蠟；用蠟上光|90|蜜蝋|b|That's none of your beeswax.||大きなお世話だわ。
 bide|v.|等候；住；忍耐|90|待つ；住む；耐える|h|I decided to bide my time and wait for the argument to finish.||私は、議論が終わるのを辛抱強く待つことに決め込んだ。
-bight|n.|海灣；繩圈；用繩環扣住；結成繩圈|90|入り江；輪；ロープの輪を作る|h|||
-bilge|n.|底艙；艙底汙水；廢話；使船底漏水|90|船底；船底の汚水；くだらない話|d|||
-biodiesel|n.|生物柴油|90|バイオディーゼル|d|||
-biotic|adj.|生命的；生物的|90|生物の；生命の|h|||
+bight|n.|海灣；繩圈；用繩環扣住；結成繩圈|90|入り江；輪；ロープの輪を作る|h|The ship sailed around the bight to reach the harbor.|船繞過海灣來到港口。|船は港に着くために湾を回って航行した。
+bilge|n.|底艙；艙底汙水；廢話；使船底漏水|90|船底；船底の汚水；くだらない話|d|Water collected in the bilge at the bottom of the boat.|水積聚在船底的艙底。|水が船底のビルジにたまった。
+biodiesel|n.|生物柴油|90|バイオディーゼル|d|The truck runs on biodiesel made from vegetable oil.|這輛卡車使用由植物油製成的生質柴油。|そのトラックは植物油から作られたバイオディーゼルで走る。
+biotic|adj.|生命的；生物的|90|生物の；生命の|h|Both biotic and abiotic factors affect a forest.|生物與非生物因素都會影響森林。|生物的要因も非生物的要因も森林に影響を与える。
 bisexuality|n.|雙性戀；雌雄同體|90|両性愛；両性具有|d|||
-bismuth|n.|鉍|90|ビスマス|b|||
-biweekly|n.|雙週刊；兩週一次的；每週二次的|90|隔週刊の；週二回の|h|||
-bizarrely|adv.|古怪地；怪誕地|90|奇妙に；風変わりに|h|||
-blogosphere|n.|部落格世界|90|ブログ圏；ブログの世界|h|||
+bismuth|n.|鉍|90|ビスマス|b|Bismuth is a heavy metal used in some medicines.|鉍是一種重金屬，用於某些藥物中。|ビスマスは一部の薬に使われる重金属だ。
+biweekly|n.|雙週刊；兩週一次的；每週二次的|90|隔週刊の；週二回の|h|The magazine is a biweekly published every other Friday.|這本雜誌是雙週刊，每隔一個星期五出版。|その雑誌は一週おきの金曜日に発行される隔週刊だ。
+bizarrely|adv.|古怪地；怪誕地|90|奇妙に；風変わりに|h|The cat behaved bizarrely and ran in circles.|那隻貓行為古怪地一直繞圈跑。|猫は奇妙な行動をして円を描いて走った。
+blogosphere|n.|部落格世界|90|ブログ圏；ブログの世界|h|The news spread quickly across the blogosphere.|這則消息在部落格圈裡迅速傳開。|そのニュースはブログ界に急速に広まった。
 bobble|n.|在籃圈上跳動；漏接；漏踢|90|バウンドさせる；取り損ね|h|||
-bodyweight|n.|體重|90|体重|h|||
+bodyweight|n.|體重|90|体重|h|Your doctor may suggest exercises that use only your bodyweight.|你的醫生可能會建議只用自身體重的運動。|医師は自分の体重だけを使う運動を勧めるかもしれない。
 bola|n.|流星錘；兩端繫有鉛墜的繩子|90|ボーラ|b|In order to catch animals, they used the bola.||動物をつかまえるために、彼らはボーラを使った。
 bothersome|adj.|討厭的|90|厄介な；面倒な|a|Why are women such bothersome creatures?||女ってなんであんなにめんどくさい生き物なんだろう。
-bower|n.|涼亭；樹陰處|90|あずまや；木陰|d|||
-boxy|adj.|似盒子的；盒狀的|90|箱型の；四角ばった|h|||
+bower|n.|涼亭；樹陰處|90|あずまや；木陰|d|They sat under a shady bower covered with roses.|他們坐在一座爬滿玫瑰的蔭涼涼亭下。|彼らはバラに覆われた日陰のあずまやの下に座った。
+boxy|adj.|似盒子的；盒狀的|90|箱型の；四角ばった|h|The small car looked boxy but was surprisingly roomy.|那輛小車看起來方方正正，但出乎意料地寬敞。|その小さな車は箱型に見えたが、意外と広かった。
 brainwash|n.|洗腦；對人洗腦|90|洗脳；洗脳する|h|"You're being brainwashed by the media!" "What are you talking about?"||「君はマスコミに洗脳されてるんだよ！」「何の話をしてるの？」
-broiler|n.|小雞；適合於烤焙的小雞；烤肉師傅|90|ブロイラー；若鶏；焼き網|v|||
-buffoon|n.|小丑|90|道化者|b|||
-bulbous|adj.|球莖的；球莖狀的；由球莖生長的|90|球根の；球根状の|h|||
+broiler|n.|小雞；適合於烤焙的小雞；烤肉師傅|90|ブロイラー；若鶏；焼き網|v|The farmer raised a broiler for the family dinner.|農夫養了一隻肉雞當作家人的晚餐。|農夫は家族の夕食のためにブロイラーを育てた。
+buffoon|n.|小丑|90|道化者|b|The buffoon made the crowd laugh with his silly tricks.|那個小丑用他傻氣的把戲逗得群眾哈哈大笑。|道化者はばかげた芸で観客を笑わせた。
+bulbous|adj.|球莖的；球莖狀的；由球莖生長的|90|球根の；球根状の|h|The garden had red tulips with large bulbous roots.|花園裡有紅色鬱金香，根部是圓鼓鼓的球莖。|庭には大きな球根を持つ赤いチューリップがあった。
 butternut|n.|灰鬍桃|90|バターナッツ；灰色のクルミ|h|Cut the butternut squash into one-inch cubes.||バターナッツかぼちゃは1インチ角に切ります。
-caliper|n.|測徑規；卡鉗；用測徑規測量|90|キャリパー|b|||
-camber|n.|弧形；中凸形；彎曲度；成弧形|90|キャンバー；むくり|b|||
-cantankerous|adj.|專愛唱反調的；愛吵架的|90|けんか好きな；気難しい|h|||
-cantina|n.|小酒店；酒吧；掛在鞍頭的袋子|90|小さな酒場；鞍袋|h|||
-cartography|n.|地圖製作；製圖學；製圖|90|地図作成；製図法|d|||
-cataclysmic|adj.|洪水的；災變的；政治和社會大變動的|90|大変動の；破滅的な|h|||
-caulk|v.|填...以防漏|90|すき間を埋める；水漏れを防ぐ|h|||
+caliper|n.|測徑規；卡鉗；用測徑規測量|90|キャリパー|b|The mechanic checked the part with a caliper.|技師用卡尺檢查了這個零件。|整備士はキャリパーで部品を調べた。
+camber|n.|弧形；中凸形；彎曲度；成弧形|90|キャンバー；むくり|b|The road has a slight camber to let the rainwater run off.|這條路有些微的路拱，好讓雨水流走。|その道には雨水が流れるようにわずかなそりがある。
+cantankerous|adj.|專愛唱反調的；愛吵架的|90|けんか好きな；気難しい|h|The cantankerous old man argued with everyone.|那位脾氣古怪的老人跟每個人都吵架。|気難しい老人は誰とでも言い争った。
+cantina|n.|小酒店；酒吧；掛在鞍頭的袋子|90|小さな酒場；鞍袋|h|The travelers stopped at a small cantina for a cold drink.|旅客們在一間小酒館停下來喝冷飲。|旅人たちは冷たい飲み物を飲むために小さなカンティーナに立ち寄った。
+cartography|n.|地圖製作；製圖學；製圖|90|地図作成；製図法|d|Cartography has changed a lot with satellite images.|隨著衛星影像的發展，製圖學有了很大的變化。|地図作成は衛星画像によって大きく変わった。
+cataclysmic|adj.|洪水的；災變的；政治和社會大變動的|90|大変動の；破滅的な|h|The scientists warned of a cataclysmic event.|科學家們警告說會發生災變性的事件。|科学者たちは壊滅的な出来事を警告した。
+caulk|v.|填...以防漏|90|すき間を埋める；水漏れを防ぐ|h|They had to caulk the windows before winter.|冬天來臨前他們得用填縫料封好窗戶。|冬の前に窓にコーキングをしなければならなかった。
 causative|adj.|成為原因的；使役動詞|90|原因となる；使役の|h|Actually, there are many cases where 'have [object] done' is not causative.||実は、「have 目的語 done」は使役じゃない場合が多い。
-celluloid|n.|賽璐珞|90|セルロイド|a|||
-centaur|n.|半人半馬的怪物；半人馬座|90|ケンタウロス|b|||
+celluloid|n.|賽璐珞|90|セルロイド|a|Old film strips were made of celluloid.|舊的底片是用賽璐珞製成的。|古いフィルムはセルロイドで作られていた。
+centaur|n.|半人半馬的怪物；半人馬座|90|ケンタウロス|b|In the myth, a centaur carried the hero across the river.|神話裡，一個半人馬載著英雄渡過河。|神話の中で、ケンタウロスが英雄を背に乗せて川を渡った。
 cerebellum|n.|小腦|90|小脳|b|The cerebellum requires continuous blood supply.|小腦需要連續不斷的血液供給。|
 cesspool|n.|汙水坑；化糞池|90|汚水だめ|b|He fell into the cesspool and got covered from head to toe.||ころんでこえだめに落ち、頭からどっぷりと浸かってしまった。
-chalky|adj.|白堊的|90|白亜質の；白墨のような|h|||
-chipmunk|n.|金花鼠|90|シマリス|d|||
-chromatic|adj.|彩色的；色品的；易染色的|90|クロマチック|b|||
-cilia|n.|纖毛|90|繊毛|d|||
+chalky|adj.|白堊的|90|白亜質の；白墨のような|h|The teacher wiped the chalky board clean.|老師把沾滿粉筆灰的黑板擦乾淨。|先生は白墨だらけの黒板をきれいに拭いた。
+chipmunk|n.|金花鼠|90|シマリス|d|A chipmunk ran up the tree with a nut.|一隻花栗鼠叼著堅果跳上了樹。|シマリスがナッツをくわえて木に駆け上がった。
+chromatic|adj.|彩色的；色品的；易染色的|90|クロマチック|b|The musician played a chromatic scale on the piano.|音樂家在鋼琴上彈奏了一段半音階。|音楽家はピアノで半音階を弾いた。
+cilia|n.|纖毛|90|繊毛|d|Tiny cilia help move dust out of the lungs.|微小的纖毛幫助把灰塵排出肺部。|小さな繊毛が肺からほこりを運び出すのを助ける。
 cinch|n.|肚帶；緊握；必然的事情；給...系肚帶|90|腹帯；確実なこと；楽な仕事|h|It's a cinch to learn to swim.||泳ぎを身につけるのは簡単なことだ。
-cirrus|n.|卷鬚；蔓足；觸毛|90|巻雲|b|||
+cirrus|n.|卷鬚；蔓足；觸毛|90|巻雲|b|Thin cirrus clouds stretched across the sky.|薄薄的卷雲橫跨了天空。|薄い巻雲が空に広がっていた。
 clank|n.|叮噹聲；發叮噹聲；發鏗鏘聲|90|ガチャンという音；ガチャガチャ鳴る|h|The door closed with a clank.||ドアが閉まってコツンと音がした。
-classifier|n.|分類器；（語言）量詞|90|分類器；助数詞|b|||
-cloister|n.|修道院；迴廊；使與塵世隔絕|90|クロイスター|b|||
-colic|n.|絞痛；急腹痛|90|疝痛|b|||
-collaboratively|adv.|合作地；協作地|90|協力して；共同で|h|||
-collapsible|adj.|可摺疊的|90|折りたたみ式の|h|||
-collectable|adj.|可收集的；可蒐集的；可徵收的|90|収集できる；集める価値のある|h|||
-collude|v.|共謀；串通；勾結|90|共謀する；結託する|b|||
-commissar|n.|代表；委員；人民委員|90|委員；人民委員|h|||
-conga|n.|康茄舞；康茄舞樂曲；跳康茄舞|90|コンガ|b|||
-congestive|adj.|充血的；引起擁塞的|90|うっ血性の|h|||
-constitutive|adj.|有設立權的；有制定權的；組成的；要素|90|構成する；組織の；構成要素|h|||
-contractually|adv.|合約地；合同性地；契約規定地|90|契約上；契約により|h|||
-contravention|n.|違反；違背；矛盾|90|違反；違背|d|||
+classifier|n.|分類器；（語言）量詞|90|分類器；助数詞|b|In Chinese, a classifier goes between the number and the noun.|在中文裡，量詞位於數字與名詞之間。|中国語では、助数詞は数字と名詞の間に来る。
+cloister|n.|修道院；迴廊；使與塵世隔絕|90|クロイスター|b|The monks walked quietly around the cloister.|僧侶們靜靜地走過迴廊。|修道士たちは静かに回廊を歩いた。
+colic|n.|絞痛；急腹痛|90|疝痛|b|The baby cried because of colic pain.|寶寶因為腸絞痛而哭泣。|赤ちゃんは疝痛のために泣いた。
+collaboratively|adv.|合作地；協作地|90|協力して；共同で|h|The team worked collaboratively on the final project.|團隊協同完成了最後的專案。|チームは最終プロジェクトで協力して作業した。
+collapsible|adj.|可摺疊的|90|折りたたみ式の|h|We bought a collapsible chair for camping.|我們買了一把露營用的摺疊椅。|私たちはキャンプ用に折りたたみ椅子を買った。
+collectable|adj.|可收集的；可蒐集的；可徵收的|90|収集できる；集める価値のある|h|The shop sells collectable stamps from many countries.|這家店販售來自許多國家的可收藏郵票。|その店は多くの国の収集価値のある切手を売っている。
+collude|v.|共謀；串通；勾結|90|共謀する；結託する|b|The two companies were accused of trying to collude on prices.|這兩家公司被指控企圖在價格上串通。|その二社は価格で共謀しようとしたと非難された。
+commissar|n.|代表；委員；人民委員|90|委員；人民委員|h|The commissar read the orders to the troops.|政委向部隊宣讀了命令。|政治委員は部隊に命令を読み上げた。
+conga|n.|康茄舞；康茄舞樂曲；跳康茄舞|90|コンガ|b|The guests formed a conga line and danced across the room.|賓客們排成康加舞隊伍，舞過整個房間。|客たちはコンガの列を作って部屋を踊りながら進んだ。
+congestive|adj.|充血的；引起擁塞的|90|うっ血性の|h|The doctor discussed congestive heart failure with the patient.|醫生與病人討論了鬱血性心臟衰竭。|医師は患者とうっ血性心不全について話し合った。
+constitutive|adj.|有設立權的；有制定權的；組成的；要素|90|構成する；組織の；構成要素|h|Each part is constitutive of the whole system.|每個部分都是整個系統的組成要素。|それぞれの部分は全体のシステムを構成する要素だ。
+contractually|adv.|合約地；合同性地；契約規定地|90|契約上；契約により|h|The company is contractually bound to deliver the goods.|公司在合約上有義務交付貨物。|その会社は契約上、商品を納める義務がある。
+contravention|n.|違反；違背；矛盾|90|違反；違背|d|Parking here is a contravention of the rules.|在這裡停車違反了規定。|ここに駐車することは規則違反だ。
 coolly|adv.|沉著；自若|90|冷静に；冷淡に|h|She continued to talk coolly.||彼女は冷静に話し続けた。
 copier|n.|謄寫者；模仿者；抄寫員|90|コピー機|a|I learned about your portable copier at the Tokyo-Office '97 Expo.||貴社の小型コピー機を東京オフィス・エキスポ９７でしりました。
-coronal|n.|冠；花冠；冠狀物；冠的|90|冠状の；頭頂の；冠|h|||
-counterweight|n.|平衡物；平衡力；秤錘|90|カウンターウェイト|b|||
-coupler|n.|連結者；聯結器；耦合器|90|カプラー；継手|a|||
-courageously|adv.|勇敢地|90|勇敢に|h|||
+coronal|n.|冠；花冠；冠狀物；冠的|90|冠状の；頭頂の；冠|h|The coronal plane divides the body into front and back.|冠狀面把身體分成前後兩部分。|冠状面は体を前と後ろに分ける。
+counterweight|n.|平衡物；平衡力；秤錘|90|カウンターウェイト|b|A heavy counterweight keeps the crane from tipping over.|沉重的配重塊使起重機不會翻倒。|重いカウンターウエイトがクレーンの転倒を防いでいる。
+coupler|n.|連結者；聯結器；耦合器|90|カプラー；継手|a|The train cars are linked by a strong coupler.|火車車廂由堅固的連結器連接在一起。|列車の車両は丈夫な連結器でつながれている。
+courageously|adv.|勇敢地|90|勇敢に|h|The firefighter courageously entered the burning house.|消防員勇敢地衝進燃燒的房子。|消防士は勇敢に燃える家に入った。
 courtesan|n.|高等妓女；名妓|90|高級娼婦；遊女|h|||
-covalent|adj.|共有原子價的；共價的|90|共有結合の|h|||
+covalent|adj.|共有原子價的；共價的|90|共有結合の|h|A covalent bond forms when atoms share electrons.|當原子共用電子時，就形成共價鍵。|原子が電子を共有すると共有結合ができる。
 crackhead|n.|強效可卡因癮君子|90|クラック中毒者|h|||
-crawfish|n.|蛄；小龍蝦；後退；退卻|90|ザリガニ；後退する|d|||
-creamery|n.|乳品廠；乳製品商店|90|乳製品工場；乳製品店|h|||
-cruciate|adj.|十字形的；十字狀的|90|十字形の|h|||
-cryogenic|adj.|低溫學的|90|極低温の；低温学の|h|||
-cupola|n.|圓屋頂；圓頂篷；圓頂的塔|90|キューポラ|b|||
-curable|adj.|可醫治的；醫得好的|90|治療可能な；治せる|h|||
-cushy|adj.|舒適的；安逸的|90|楽な；安楽な|h|||
-cytokine|n.|細胞激素|90|サイトカイン|b|||
+crawfish|n.|蛄；小龍蝦；後退；退卻|90|ザリガニ；後退する|d|We ate boiled crawfish at the picnic.|野餐時我們吃了水煮小龍蝦。|ピクニックで私たちはゆでたザリガニを食べた。
+creamery|n.|乳品廠；乳製品商店|90|乳製品工場；乳製品店|h|The creamery sells fresh milk and cheese.|這間乳品廠販售新鮮的牛奶和起司。|その乳製品工場は新鮮な牛乳とチーズを売っている。
+cruciate|adj.|十字形的；十字狀的|90|十字形の|h|The cruciate ligament in the knee is easy to injure.|膝蓋的十字韌帶很容易受傷。|膝の十字靱帯は傷めやすい。
+cryogenic|adj.|低溫學的|90|極低温の；低温学の|h|Cryogenic freezers keep samples at very low temperatures.|低溫冷凍櫃把樣本保存在極低的溫度。|極低温冷凍庫は試料を非常に低い温度に保つ。
+cupola|n.|圓屋頂；圓頂篷；圓頂的塔|90|キューポラ|b|A small cupola stood on top of the old barn.|古老穀倉的頂上有一座小圓頂。|古い納屋の上には小さな丸屋根があった。
+curable|adj.|可醫治的；醫得好的|90|治療可能な；治せる|h|The doctor said the infection is curable.|醫生說這種感染是可以治癒的。|医師はその感染症は治せると言った。
+cushy|adj.|舒適的；安逸的|90|楽な；安楽な|h|He found a cushy job with short hours.|他找到一份工時短又輕鬆的工作。|彼は勤務時間が短く楽な仕事を見つけた。
+cytokine|n.|細胞激素|90|サイトカイン|b|A cytokine helps cells send signals to each other.|細胞激素幫助細胞彼此傳遞訊號。|サイトカインは細胞同士が信号を送るのを助ける。
 daffy|adj.|愚笨的；瘋狂的|90|ばかげた；頭のおかしい|h|||
-daguerreotype|n.|達蓋爾銀板照相法；用達蓋爾銀板法照相|90|ダゲレオタイプ|b|||
+daguerreotype|n.|達蓋爾銀板照相法；用達蓋爾銀板法照相|90|ダゲレオタイプ|b|The museum shows an early daguerreotype of the city.|博物館展示了一張這座城市早期的銀版照片。|その博物館はその街の初期のダゲレオタイプを展示している。
 dandruff|n.|頭皮屑|90|ふけ|b|Dust mites love things like dandruff and dead skin cells.||チリダニは、人のフケや、アカを好む。
-darkroom|n.|暗房|90|暗室|b|||
+darkroom|n.|暗房|90|暗室|b|He developed the photos in the darkroom.|他在暗房裡沖洗相片。|彼は暗室で写真を現像した。
 daunt|v.|威嚇；難倒；使氣餒|90|おじけづかせる；くじく|h|Girl as she was, Joan was not daunted at all.||女の子であったが、ジョーンは少しもおびえなかった。
-decentralised|adj.|分散；分權|90|分散した；地方分権化された|h|||
-decentralize|v.|使分散；下放；疏散|90|分散させる；地方分権化する|h|||
-decrypt|v.|解...的密碼|90|解読する；暗号を解く|h|||
-deductive|adj.|推論的；演繹的|90|演繹的な|h|||
-desirability|n.|值得想望；可取|90|望ましさ；魅力|h|||
-despotism|n.|獨裁；專制；專制政治|90|専制|a|||
-deuterium|n.|氘；重氫|90|重水素|b|||
+decentralised|adj.|分散；分權|90|分散した；地方分権化された|h|The decentralised system has no single control point.|這個去中心化的系統沒有單一的控制點。|その分散型システムには単一の制御点がない。
+decentralize|v.|使分散；下放；疏散|90|分散させる；地方分権化する|h|The government plans to decentralize decision making.|政府計畫把決策權下放。|政府は意思決定を分散させることを計画している。
+decrypt|v.|解...的密碼|90|解読する；暗号を解く|h|You need a key to decrypt the message.|你需要一把金鑰才能解開這則訊息。|メッセージを復号するには鍵が必要だ。
+deductive|adj.|推論的；演繹的|90|演繹的な|h|The detective used deductive reasoning to find the thief.|偵探運用演繹推理找出了小偷。|探偵は泥棒を見つけるために演繹的推理を用いた。
+desirability|n.|值得想望；可取|90|望ましさ；魅力|h|They discussed the desirability of a new road.|他們討論了修建新道路的可取性。|彼らは新しい道路を作ることの望ましさを話し合った。
+despotism|n.|獨裁；專制；專制政治|90|専制|a|The people rebelled against the despotism of the king.|人民起義反抗國王的專制統治。|人々は王の専制政治に反旗を翻した。
+deuterium|n.|氘；重氫|90|重水素|b|Deuterium is a heavy form of hydrogen.|氘是氫的一種較重的形式。|重水素は水素の重い形態だ。
 devalue|v.|vi. 降低...的價值；貶值；降低價值|90|価値を下げる；切り下げる|h|The dollar was devalued against the Japanese currency from 360 yen to 308 yen.||ドルは日本の通貨に対し１ドル３６０円から３０８円に切り下げられた。
-dialectical|adj.|辯證的；辯證法的|90|弁証法的な|h|||
-dicey|adj.|不確定的；危險的；冒險性的|90|危険な；不確実な|h|||
-digestible|adj.|可消化的；易消化的；可摘要的|90|消化しやすい；理解しやすい|h|||
+dialectical|adj.|辯證的；辯證法的|90|弁証法的な|h|The philosopher wrote a dialectical essay on freedom.|哲學家寫了一篇關於自由的辯證論文。|その哲学者は自由についての弁証法的な論文を書いた。
+dicey|adj.|不確定的；危險的；冒險性的|90|危険な；不確実な|h|The weather looks dicey for a boat trip today.|今天的天氣看來不太適合搭船出遊，有點危險。|今日の天気は船旅には危なっかしそうだ。
+digestible|adj.|可消化的；易消化的；可摘要的|90|消化しやすい；理解しやすい|h|The soup is light and easily digestible.|這碗湯清淡又容易消化。|そのスープは軽くて消化しやすい。
 dingle|n.|小峽谷；幽谷；發叮噹聲；發抖|90|小さな谷間；鈴の音|h|||
-diphtheria|n.|白喉|90|ジフテリア|b|||
-disconnection|n.|分離；斷開；分開|90|切断；断絶|b|||
-disembark|v.|上岸；登陸|90|上陸する；降機する|h|||
+diphtheria|n.|白喉|90|ジフテリア|b|Diphtheria is now rare thanks to vaccines.|由於疫苗，白喉現在已經很少見。|ワクチンのおかげで、ジフテリアは今ではまれだ。
+disconnection|n.|分離；斷開；分開|90|切断；断絶|b|The disconnection of the power lasted two hours.|斷電持續了兩個小時。|電源の遮断は二時間続いた。
+disembark|v.|上岸；登陸|90|上陸する；降機する|h|The passengers began to disembark from the ship.|乘客們開始下船。|乗客たちは船から降り始めた。
 disenchanted|adj.|感到幻滅的；不再抱幻想的；不再著迷的|90|幻滅した|h|I feel disenchanted by the limited capacity of the computer.||その限られた性能のために私はコンピューターに幻滅を感じている。
-disgorge|v.|吐出；流注；被迫交出；嘔吐|90|吐き出す；明け渡す|d|||
-dishonorable|adj.|不名譽的；無恥的；恥辱的|90|不名誉な；恥ずべき|h|||
-disinfection|n.|消毒|90|消毒；除菌|a|||
-disjunction|n.|分離；分裂；分斷|90|分離；分裂|h|||
+disgorge|v.|吐出；流注；被迫交出；嘔吐|90|吐き出す；明け渡す|d|The river will disgorge its water into the sea.|這條河會把水注入大海。|川はその水を海に注ぎ出す。
+dishonorable|adj.|不名譽的；無恥的；恥辱的|90|不名誉な；恥ずべき|h|He was dismissed from the army for dishonorable conduct.|他因行為不光彩而被軍隊開除。|彼は不名誉な行為のために軍を解雇された。
+disinfection|n.|消毒|90|消毒；除菌|a|The nurse used alcohol for the disinfection of the tools.|護理師用酒精消毒器具。|看護師は器具の消毒にアルコールを使った。
+disjunction|n.|分離；分裂；分斷|90|分離；分裂|h|The disjunction between his words and actions was clear.|他的言語與行為之間的脫節很明顯。|彼の言葉と行動の食い違いは明らかだった。
 disobedient|adj.|不服從的；不孝的；違背的|90|従わない；不従順な|h|Children are inclined to be disobedient.||子供は反抗的になる傾向がある。
 distantly|adv.|遠；遠隔；久遠|90|遠くに；かすかに|h|He is distantly related to her.||彼は彼女の遠い親戚だ。
-disturbingly|adv.|動搖地；令人不安地|90|不安を覚えるほど|h|||
-divestment|n.|剝奪；奪取|90|剥奪；売却|h|||
+disturbingly|adv.|動搖地；令人不安地|90|不安を覚えるほど|h|The room was disturbingly quiet.|房間安靜得令人不安。|部屋は不安になるほど静かだった。
+divestment|n.|剝奪；奪取|90|剥奪；売却|h|The fund announced the divestment of its oil shares.|基金宣布撤資其石油股票。|その基金は石油株の売却を発表した。
 doer|n.|行為者；實幹家|90|実行者；やり手|v|Strong measures should be taken against wrong doers.||非行者に対して強硬な対策を講じるべきだ。
-dopey|adj.|被麻醉的；呆笨的；遲鈍的|90|ぼんやりした；鈍い|h|||
+dopey|adj.|被麻醉的；呆笨的；遲鈍的|90|ぼんやりした；鈍い|h|He felt dopey after taking the cold medicine.|吃了感冒藥後，他覺得昏昏沉沉的。|風邪薬を飲んだ後、彼はぼんやりした。
 downsize|v.|以較小尺寸設計；縮小尺寸；裁減人數|90|小型化する；人員を削減する|h|After all, even salesmen are desperate to avoid being targeted for downsizing.||営業マンだって、リストラ予備軍に配属されないように必死な訳です。
-downtrodden|adj.|被蹂躪的；受壓制的|90|虐げられた|h|||
-downwind|adj.|順風的；順風|90|風下の；風下へ|h|||
-dragoon|n.|龍騎兵；騎兵；暴徒；以武力迫害|90|ドラグーン；竜騎兵|b|||
-drawbridge|n.|吊橋|90|跳ね橋|b|||
-droll|adj.|好笑的；滑稽的；逗趣的|90|おどけた；ひょうきんな|h|||
+downtrodden|adj.|被蹂躪的；受壓制的|90|虐げられた|h|The downtrodden workers asked for fair pay.|受壓迫的工人們要求公平的薪資。|虐げられた労働者たちは公正な賃金を求めた。
+downwind|adj.|順風的；順風|90|風下の；風下へ|h|The campfire smoke blew downwind and away from us.|營火的煙往下風處飄走，離我們遠去。|キャンプファイヤーの煙は風下へ私たちから離れて流れていった。
+dragoon|n.|龍騎兵；騎兵；暴徒；以武力迫害|90|ドラグーン；竜騎兵|b|The dragoon rode into the village at dawn.|那位龍騎兵在黎明時騎馬進入村莊。|竜騎兵は夜明けに村へ馬で入ってきた。
+drawbridge|n.|吊橋|90|跳ね橋|b|The castle's drawbridge was raised at night.|城堡的吊橋在夜裡被拉起。|城の跳ね橋は夜に引き上げられた。
+droll|adj.|好笑的；滑稽的；逗趣的|90|おどけた；ひょうきんな|h|He told a droll story about his dog.|他講了一個關於他的狗的滑稽故事。|彼は犬についてのおかしな話をした。
 ducky|adj.|極好的；可愛的；令人愉快的|90|すてきな；かわいらしい|h|||
-dutifully|adv.|忠實地；忠貞地|90|忠実に；義務に従って|h|||
-dysplasia|n.|發育異常；發育不良|90|形成異常；発育異常|h|||
+dutifully|adv.|忠實地；忠貞地|90|忠実に；義務に従って|h|The boy dutifully did his homework every day.|男孩每天盡責地寫功課。|少年は毎日忠実に宿題をした。
+dysplasia|n.|發育異常；發育不良|90|形成異常；発育異常|h|The doctor explained the hip dysplasia in the puppy.|醫生說明了小狗的髖關節發育不良。|医師は子犬の股関節形成不全について説明した。
 easygoing|adj.|脾氣隨和的；逍遙自在的；悠閒的|90|のんきな；おおらかな|h|Tom seems to be easygoing.|湯姆看來隨和。|
 ectopic|adj.|異位的|90|異所性の|h|I had an ectopic pregnancy two years ago.||２年前に子宮外妊娠をしました。
-egocentric|adj.|自我中心的；利己主義的；利己主義者|90|自己中心的な；利己的な|h|||
-ellipse|n.|橢圓；橢圓形|90|楕円；長円|a|||
-empiricism|n.|經驗主義；庸醫的醫術；經驗論|90|経験主義；経験論|d|||
-encephalopathy|n.|腦病|90|脳症|b|||
+egocentric|adj.|自我中心的；利己主義的；利己主義者|90|自己中心的な；利己的な|h|She felt his egocentric attitude made teamwork hard.|她覺得他以自我為中心的態度使團隊合作變得困難。|彼女は彼の自己中心的な態度のせいでチームワークが難しくなると感じた。
+ellipse|n.|橢圓；橢圓形|90|楕円；長円|a|The planet moves around the sun in an ellipse.|行星沿著橢圓形的軌道繞太陽運行。|惑星は楕円を描いて太陽の周りを回る。
+empiricism|n.|經驗主義；庸醫的醫術；經驗論|90|経験主義；経験論|d|The scientist believes in empiricism and learns from experiments.|這位科學家信奉經驗主義，從實驗中學習。|その科学者は経験主義を信じ、実験から学ぶ。
+encephalopathy|n.|腦病|90|脳症|b|The doctor ordered tests to look for encephalopathy.|醫生安排了檢查以找出是否有腦病。|医師は脳症がないか調べるために検査を指示した。
 encoder|n.|譯碼器|90|エンコーダ|b|Is it true that the iTunes' MP3 encoder has poor sound quality?||iTunesのＭＰ３エンコーダは音質が悪いって本当？
-endangerment|n.|危害；受到危害|90|危険にさらすこと；危険|h|||
-endoscopic|adj.|內窺鏡的；用內窺鏡檢查的|90|内視鏡の|h|||
+endangerment|n.|危害；受到危害|90|危険にさらすこと；危険|h|The law punishes the endangerment of children.|法律會懲處危害兒童安全的行為。|その法律は子どもを危険にさらす行為を罰する。
+endoscopic|adj.|內窺鏡的；用內窺鏡檢查的|90|内視鏡の|h|The doctor used an endoscopic camera to look inside.|醫生用內視鏡相機查看內部。|医師は内部を見るために内視鏡カメラを使った。
 enrol|v.|登記；使加入；參軍；註冊|90|登録する；入隊させる|h|They enrolled him as a jury member.||彼らは彼を陪審員として登録した。
-epidermal|adj.|表皮的|90|表皮の|h|||
-equine|n.|馬；馬的；象馬的|90|馬の；馬科の|h|||
-equivalency|n.|均等；同類；同義|90|同等；同義|h|||
-essayist|n.|隨筆作家；評論家|90|エッセイスト|a|||
-eventuality|n.|可能發生的事；可能性|90|起こりうること；可能性|h|||
-evermore|adv.|永遠；經常；從此以後|90|永遠に；絶えず|h|||
-exaltation|n.|提升；提高；得意洋洋|90|高揚；昇進|b|||
-excretion|n.|排洩；分泌；排洩物|90|排泄；排泄物|b|||
-exemplar|n.|模範；榜樣；原型|90|模範|a|||
-exhibitor|n.|參加者；電影院經理；電影院老闆|90|出品者；映画館経営者|d|||
-extradite|v.|引渡；獲取的引渡|90|引き渡す；身柄を引き渡す|d|||
-extrajudicial|adj.|法庭職權以外的|90|司法外の；法定外の|h|||
+epidermal|adj.|表皮的|90|表皮の|h|The epidermal layer protects the body from germs.|表皮層保護身體免受細菌侵害。|表皮の層は体を細菌から守っている。
+equine|n.|馬；馬的；象馬的|90|馬の；馬科の|h|The equine doctor visited the farm to check the horses.|馬科醫生到農場檢查馬匹。|馬の獣医が馬を診るために農場を訪れた。
+equivalency|n.|均等；同類；同義|90|同等；同義|h|The school grants equivalency for work done elsewhere.|學校承認在其他地方完成的課程為同等學歷。|その学校は他の場所で行った学習の同等性を認めている。
+essayist|n.|隨筆作家；評論家|90|エッセイスト|a|The essayist wrote a short piece about autumn.|這位散文作家寫了一篇關於秋天的短文。|そのエッセイストは秋についての短い作品を書いた。
+eventuality|n.|可能發生的事；可能性|90|起こりうること；可能性|h|We should be ready for any eventuality.|我們應該為任何可能發生的情況做好準備。|あらゆる不測の事態に備えておくべきだ。
+evermore|adv.|永遠；經常；從此以後|90|永遠に；絶えず|h|He promised to love her evermore.|他承諾永遠愛她。|彼は永遠に彼女を愛すると約束した。
+exaltation|n.|提升；提高；得意洋洋|90|高揚；昇進|b|The crowd shouted in exaltation as the team won.|球隊獲勝時，群眾興高采烈地歡呼。|チームが勝つと、群衆は歓喜して叫んだ。
+excretion|n.|排洩；分泌；排洩物|90|排泄；排泄物|b|Excretion is the way the body gets rid of waste.|排泄是身體清除廢物的方式。|排泄は体が老廃物を取り除く方法だ。
+exemplar|n.|模範；榜樣；原型|90|模範|a|She is an exemplar of kindness and honesty.|她是善良與誠實的榜樣。|彼女は親切さと誠実さの手本だ。
+exhibitor|n.|參加者；電影院經理；電影院老闆|90|出品者；映画館経営者|d|Each exhibitor set up a table at the trade fair.|每位參展商都在商展上擺了一張桌子。|出展者はそれぞれ見本市にテーブルを設置した。
+extradite|v.|引渡；獲取的引渡|90|引き渡す；身柄を引き渡す|d|The court agreed to extradite the suspect to his home country.|法院同意將嫌疑人引渡回他的祖國。|裁判所は容疑者を母国へ引き渡すことに同意した。
+extrajudicial|adj.|法庭職權以外的|90|司法外の；法定外の|h|The report criticized extrajudicial punishments.|報告批評了法庭以外的處罰。|その報告書は司法手続きによらない処罰を批判した。
 extramarital|adj.|婚外的|90|婚外の|h|He has never had extramarital relations.||彼は決して浮気をしなかった。
-extraordinaire|adj.|特別的；非凡的|90|特別な；並外れた|h|||
-fallback|n.|可依靠的東西；退卻|90|フォールバック|b|||
-fandango|n.|胡鬧；方丹戈舞|90|ファンダンゴ；騒ぎ|d|||
-farcical|adj.|笑劇的；滑稽的；笑劇性的|90|喜劇的な；ばかげた|h|||
-fearlessly|adv.|無畏地；大膽地|90|恐れずに；大胆に|h|||
-featherweight|n.|非常輕的人或物；不重要的人；輕量級選手|90|フェザー級の選手；取るに足りない人|h|||
-fess|v.|供認；坦白|90|白状する；告白する|h|||
-fetid|adj.|惡臭的|90|悪臭を放つ|h|||
-fib|n.|小謊話；撒小謊|90|つまらない嘘；小さな嘘をつく|h|||
-filename|n.|檔名|90|ファイル名|d|||
-firebrand|n.|火把；在燃燒的木柴；煽動叛亂者|90|扇動者；燃えさし|h|||
+extraordinaire|adj.|特別的；非凡的|90|特別な；並外れた|h|She is a chef extraordinaire in our town.|她是我們鎮上非凡出色的廚師。|彼女は私たちの町の非凡な料理人だ。
+fallback|n.|可依靠的東西；退卻|90|フォールバック|b|We have a fallback plan in case it rains.|我們有備用方案以防下雨。|雨の場合に備えた代替案がある。
+fandango|n.|胡鬧；方丹戈舞|90|ファンダンゴ；騒ぎ|d|The dancers performed a lively fandango on stage.|舞者們在舞台上跳了一支活潑的方丹戈舞。|ダンサーたちは舞台で陽気なファンダンゴを踊った。
+farcical|adj.|笑劇的；滑稽的；笑劇性的|90|喜劇的な；ばかげた|h|The meeting turned into a farcical argument.|這場會議變成了一場荒謬的爭吵。|その会議は茶番のような言い争いになった。
+fearlessly|adv.|無畏地；大膽地|90|恐れずに；大胆に|h|She fearlessly walked up to the large dog.|她毫無畏懼地走向那隻大狗。|彼女は恐れることなくその大きな犬に歩み寄った。
+featherweight|n.|非常輕的人或物；不重要的人；輕量級選手|90|フェザー級の選手；取るに足りない人|h|The featherweight boxer was quick on his feet.|那位羽量級拳擊手腳步迅速。|そのフェザー級のボクサーは足が速かった。
+fess|v.|供認；坦白|90|白状する；告白する|h|He decided to fess up about breaking the vase.|他決定坦白承認自己打破了花瓶。|彼は花瓶を割ったことを白状することにした。
+fetid|adj.|惡臭的|90|悪臭を放つ|h|A fetid smell came from the old cellar.|一股惡臭從舊地窖裡飄出來。|古い地下室から悪臭が漂ってきた。
+fib|n.|小謊話；撒小謊|90|つまらない嘘；小さな嘘をつく|h|She told a fib to avoid going to the party.|她為了不去派對撒了個小謊。|彼女はパーティーに行かないために小さな嘘をついた。
+filename|n.|檔名|90|ファイル名|d|Please type the filename and press Enter.|請輸入檔名後按下 Enter 鍵。|ファイル名を入力して Enter キーを押してください。
+firebrand|n.|火把；在燃燒的木柴；煽動叛亂者|90|扇動者；燃えさし|h|The firebrand speaker stirred up the crowd.|那位煽動性的演說家激起了群眾的情緒。|扇動的な演説者は群衆を熱くさせた。
 flavorful|adj.|充滿...味道的；可口的|90|風味豊かな；おいしい|h|The veggie burger was flavorful.|素食漢堡味道鮮美。|
-forfeiture|n.|沒收物；罰金；喪失|90|没収；喪失|b|||
-formalism|n.|拘泥形式；形式主義|90|形式主義；形式尊重|d|||
-forthwith|adv.|立刻；不猶豫地；不延遲地|90|直ちに；すぐに|h|||
-franchisee|n.|有代銷權的人|90|フランチャイジー|b|||
-gaff|n.|魚叉；斜桁；用魚叉捉；用魚鉤拖上來|90|魚鉤；へま|h|||
-gangrene|n.|壞疽；腐敗墮落；生壞疽；腐敗|90|壊疽|b|||
-gardenia|n.|梔子|90|クチナシ|d|||
-gestalt|n.|完全形態；完形|90|ゲシュタルト|b|||
-ghee|n.|印度液體奶油|90|ギー；醍醐|b|||
+forfeiture|n.|沒收物；罰金；喪失|90|没収；喪失|b|The forfeiture of the property was ordered by the court.|法院下令沒收這筆財產。|その財産の没収は裁判所によって命じられた。
+formalism|n.|拘泥形式；形式主義|90|形式主義；形式尊重|d|The artist rejected formalism and chose a freer style.|藝術家拒絕形式主義，選擇了更自由的風格。|その芸術家は形式主義を退け、より自由な様式を選んだ。
+forthwith|adv.|立刻；不猶豫地；不延遲地|90|直ちに；すぐに|h|The manager asked them to leave forthwith.|經理要求他們立刻離開。|マネージャーは彼らにただちに退出するよう求めた。
+franchisee|n.|有代銷權的人|90|フランチャイジー|b|The franchisee opened a new shop in the mall.|加盟店主在購物中心開了一家新店。|フランチャイジーはモールに新しい店を開いた。
+gaff|n.|魚叉；斜桁；用魚叉捉；用魚鉤拖上來|90|魚鉤；へま|h|The fisherman used a gaff to pull the fish into the boat.|漁夫用魚鉤把魚拉進船裡。|漁師はギャフを使って魚を船に引き上げた。
+gangrene|n.|壞疽；腐敗墮落；生壞疽；腐敗|90|壊疽|b|The doctor warned that untreated gangrene could be deadly.|醫生警告說未經治療的壞疽可能致命。|医師は治療しなければ壊疽は命にかかわると警告した。
+gardenia|n.|梔子|90|クチナシ|d|The garden was full of white gardenia flowers.|花園裡開滿了白色的梔子花。|庭は白いクチナシの花でいっぱいだった。
+gestalt|n.|完全形態；完形|90|ゲシュタルト|b|In gestalt psychology, we see the whole before the parts.|在完形心理學中，我們先看到整體，再看到部分。|ゲシュタルト心理学では、部分より先に全体を見る。
+ghee|n.|印度液體奶油|90|ギー；醍醐|b|She cooked the rice in ghee for extra flavor.|她用澄清奶油煮米飯來增添風味。|彼女はもっと風味を出すためにギーでご飯を炊いた。
 gigabyte|n.|吉位元組|90|ギガバイト|d|I suppose then an 8-Gigabyte hard drive will be adequate.||８ギガバイトのハードディスクがあれば十分だと思います。
-glint|n.|閃光；一閃；閃耀；閃閃發光|90|きらめき；ひらめき；きらめく|d|||
-glitz|n.|閃光；炫目；浮華|90|派手さ；華やかさ|h|||
+glint|n.|閃光；一閃；閃耀；閃閃發光|90|きらめき；ひらめき；きらめく|d|There was a glint of humor in his eyes.|他眼裡閃過一絲幽默的光芒。|彼の目にはユーモアのきらめきがあった。
+glitz|n.|閃光；炫目；浮華|90|派手さ；華やかさ|h|The show was full of glitz and bright lights.|這場秀充滿了浮華與明亮的燈光。|そのショーは華やかさと明るい照明にあふれていた。
 gluttony|n.|暴食；貪食|90|大食；食い意地|b|Tom's gluttony knows no bounds.||トムはとんでもない食いしん坊です。
-goaltending|n.|干擾投籃得分|90|ゴールテンディング；ゴールへの妨害|h|||
-godlike|adj.|似神的；莊嚴的|90|神のような；神々しい|h|||
-granddad|n.|爺爺；老太爺；外公|90|おじいちゃん|d|||
+goaltending|n.|干擾投籃得分|90|ゴールテンディング；ゴールへの妨害|h|The player was called for goaltending near the basket.|球員因為在籃框附近干擾球而被判違例。|選手はゴール付近でゴールテンディングを取られた。
+godlike|adj.|似神的；莊嚴的|90|神のような；神々しい|h|The statue had a godlike face full of calm.|那座雕像有一張宛如神明、充滿平靜的臉。|その像は穏やかさに満ちた神のような顔をしていた。
+granddad|n.|爺爺；老太爺；外公|90|おじいちゃん|d|My granddad tells stories about the old days.|我爺爺會講以前的故事。|おじいちゃんは昔の話をしてくれる。
 greyish|adj.|淡灰色的|90|灰色がかった|h|The sky turned a greyish color just before the storm.|暴風雨來臨前，天空變成了淡灰色。|嵐の直前、空は灰色がかった色に変わった。
 gridiron|n.|烤架；格狀物|90|焼き網；格子状のもの|d|The cook placed the steaks on the gridiron over the fire.|廚師把牛排放在火上的烤架上。|料理人は火の上の焼き網にステーキを載せた。
 grist|n.|穀物；麵粉；碎麥芽|90|穀物；粉砕する麦|h|All's grist that comes to his mill.||転んでもただでは起きない。
